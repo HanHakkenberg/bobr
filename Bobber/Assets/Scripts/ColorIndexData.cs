@@ -1,0 +1,41 @@
+using UnityEngine;
+using System.Collections.Generic;
+
+[CreateAssetMenu(fileName = "ColorIndexData", menuName = "ScriptableObjects/ColorIndexData", order = 1)]
+public class ColorIndexData : ScriptableObject {
+    public Gradient gradient;
+    public List<AnimationCurve> animationCurves = new List<AnimationCurve>();
+    public List<string> countryRegionName = new List<string>();
+
+    public Color defaultColor = Color.blue;
+
+    public Color GetColor(int _countryRegion, int _number) {
+        Debug.Log((animationCurves[_countryRegion].Evaluate(_number)));
+        return gradient.Evaluate((animationCurves[_countryRegion].Evaluate(_number)));
+    }
+
+    public int GetCountryRegionIndex(string _countryRegion) {
+        return FindStringIndex(_countryRegion.ToLower());
+    }
+
+    public bool ContainsKey(string _toCheck) {
+        if(FindStringIndex(_toCheck.ToLower()) == -1) {
+            return false;
+        } else {
+            return true;
+        }
+    }
+
+    int FindStringIndex(string searchString) {
+        // Iterate through the list to find the index of the search string
+        for(int i = 0; i < countryRegionName.Count; i++) {
+            if(countryRegionName[i] == searchString) {
+                // Return the index if the string is found
+                return i;
+            }
+        }
+
+        // Return -1 if the string is not found
+        return -1;
+    }
+}
