@@ -657,6 +657,357 @@ ModelImporter:
   - first:
       74: -6457004056858624404
     second: Azores|Earth_Diffuse_6KAction.178
+  - first:
+      74: 7989156831483438158
+    second: Colombia|Earth_Diffuse_6KAction.015
+  - first:
+      74: 4950631652374412464
+    second: Costa Rica|Earth_Diffuse_6KAction.017
+  - first:
+      74: 2967807386185079827
+    second: Nicaragua|Earth_Diffuse_6KAction.018
+  - first:
+      74: 1085659749836587032
+    second: Guatemala|Earth_Diffuse_6KAction.021
+  - first:
+      74: 5127482350179121735
+    second: Liechtenstein|Earth_Diffuse_6KAction.030
+  - first:
+      74: -6794610756544647811
+    second: Luxembourg|Earth_Diffuse_6KAction.032
+  - first:
+      74: 6553552770532806126
+    second: Slovenia|Earth_Diffuse_6KAction.056
+  - first:
+      74: 6368607341381528996
+    second: Bosnia and Herzegovina|Earth_Diffuse_6KAction.065
+  - first:
+      74: 4026968584645602907
+    second: Democratic Republic of the Congo|Earth_Diffuse_6KAction.085
+  - first:
+      74: -2391993064507046126
+    second: Uganda|Earth_Diffuse_6KAction.105
+  - first:
+      74: -6151356042233946719
+    second: Djibouti|Earth_Diffuse_6KAction.107
+  - first:
+      74: -3997850525156862780
+    second: Nigeria|Earth_Diffuse_6KAction.127
+  - first:
+      74: -3444111446059482291
+    second: Morocco|Earth_Diffuse_6KAction.128
+  - first:
+      74: 6132170874544738017
+    second: Egypt|Earth_Diffuse_6KAction.132
+  - first:
+      74: -3818751026350306322
+    second: Palestine|Earth_Diffuse_6KAction.147
+  - first:
+      74: -1873526402821765585
+    second: Democratic Republic of the CongoDemoratic Republic of the Congo|Earth_Diffuse_6KAction.085
+  - first:
+      74: -7250665650988144397
+    second: Demoratic Republic of the Congo|Earth_Diffuse_6KAction.085
+  - first:
+      74: 1619088193045959026
+    second: Trinidad and Tobago|Earth_Diffuse_6KAction.161
+  - first:
+      74: 613796171991762972
+    second: The Bahamas|Earth_Diffuse_6KAction.162
+  - first:
+      74: -9221928056942367078
+    second: Turks and Caicos Islands|Earth_Diffuse_6KAction.169
+  - first:
+      74: -7258295851294187834
+    second: Cayman Islands|Earth_Diffuse_6KAction.173
+  - first:
+      74: -3459653403340237719
+    second: ABC Islands|Earth_Diffuse_6KAction.179
+  - first:
+      74: 2120767761483731493
+    second: Grenada|Earth_Diffuse_6KAction.180
+  - first:
+      74: -9123225625570550922
+    second: Barbados|Earth_Diffuse_6KAction.181
+  - first:
+      74: -8913479983323224227
+    second: St Vincent and the Grenadines|Earth_Diffuse_6KAction.182
+  - first:
+      74: 602431026316452313
+    second: St Lucia|Earth_Diffuse_6KAction.183
+  - first:
+      74: -1782546409805497017
+    second: Martinique|Earth_Diffuse_6KAction.184
+  - first:
+      74: -8360246314450044641
+    second: Dominica|Earth_Diffuse_6KAction.185
+  - first:
+      74: 3583147313454252548
+    second: Guadeloupe|Earth_Diffuse_6KAction.186
+  - first:
+      74: -7692658641544557149
+    second: Montserrat|Earth_Diffuse_6KAction.187
+  - first:
+      74: 1888176368547493725
+    second: Antigua and Barbuda|Earth_Diffuse_6KAction.188
+  - first:
+      74: 7019259588937419617
+    second: St Kitts & Nevis|Earth_Diffuse_6KAction.189
+  - first:
+      74: -6783182804386271178
+    second: Sint Eustatius|Earth_Diffuse_6KAction.190
+  - first:
+      74: 8812914354571522436
+    second: Saba|Earth_Diffuse_6KAction.191
+  - first:
+      74: -2745693161508847511
+    second: "Saint Barth\xE9lemy|Earth_Diffuse_6KAction.192"
+  - first:
+      74: 5157948301696494203
+    second: Sint Maarten|Earth_Diffuse_6KAction.193
+  - first:
+      74: 3556896298814510413
+    second: St Martin|Earth_Diffuse_6KAction.194
+  - first:
+      74: 7851702315847119681
+    second: Anguilla|Earth_Diffuse_6KAction.195
+  - first:
+      74: -8513174159027318608
+    second: British Virgin Islands|Earth_Diffuse_6KAction.196
+  - first:
+      74: 2013098338706211596
+    second: U.S. Virgin Islands|Earth_Diffuse_6KAction.197
+  - first:
+      74: -2139842132034109549
+    second: Australia|Earth_Diffuse_6KAction.199
+  - first:
+      74: 4433631426406235121
+    second: Tasmania|Earth_Diffuse_6KAction.200
+  - first:
+      74: -5191378574487411327
+    second: New Zealand|Earth_Diffuse_6KAction.201
+  - first:
+      74: 555759024735436385
+    second: Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 705802450763625599
+    second: South Georgia and the South Sandwich Islands|Earth_Diffuse_6KAction.203
+  - first:
+      74: -7469263573384861199
+    second: New Caledonia|Earth_Diffuse_6KAction.204
+  - first:
+      74: 6806899723312530108
+    second: Vanuatu|Earth_Diffuse_6KAction.205
+  - first:
+      74: -6400508382062831521
+    second: Papua New Guinea|Earth_Diffuse_6KAction.206
+  - first:
+      74: 6921872812468461598
+    second: Solomon Islands|Earth_Diffuse_6KAction.207
+  - first:
+      74: 391941585986808728
+    second: Fiji|Earth_Diffuse_6KAction.208
+  - first:
+      74: -6441080589773656363
+    second: Wallis and Futuna|Earth_Diffuse_6KAction.209
+  - first:
+      74: -3163321642589851066
+    second: Samoa|Earth_Diffuse_6KAction.210
+  - first:
+      74: -7542652026158837702
+    second: American Samoa|Earth_Diffuse_6KAction.211
+  - first:
+      74: -1989963126619217957
+    second: Niue|Earth_Diffuse_6KAction.212
+  - first:
+      74: 6808178132908783419
+    second: Tonga|Earth_Diffuse_6KAction.213
+  - first:
+      74: 2263150093793482970
+    second: Cook Islands|Earth_Diffuse_6KAction.214
+  - first:
+      74: 167448055372389376
+    second: French Polynesia|Earth_Diffuse_6KAction.215
+  - first:
+      74: 8696636768231297351
+    second: Easter Island|Earth_Diffuse_6KAction.216
+  - first:
+      74: 2279545694630555124
+    second: "Gal\xE1pagos Islands|Earth_Diffuse_6KAction.217"
+  - first:
+      74: -5495548896080061290
+    second: Kiribati|Earth_Diffuse_6KAction.218
+  - first:
+      74: -8340615568305586984
+    second: Nauru|Earth_Diffuse_6KAction.219
+  - first:
+      74: -5607699601152606185
+    second: Hawaii|Earth_Diffuse_6KAction.220
+  - first:
+      74: -2674483378754015205
+    second: Northern Mariana Islands|Earth_Diffuse_6KAction.222
+  - first:
+      74: 3845239726640568809
+    second: Guam|Earth_Diffuse_6KAction.223
+  - first:
+      74: -4233803636901384623
+    second: Palau|Earth_Diffuse_6KAction.224
+  - first:
+      74: 7263296000851306757
+    second: Micronesia|Earth_Diffuse_6KAction.225
+  - first:
+      74: 4968045264679577658
+    second: Marshall Islands|Earth_Diffuse_6KAction.227
+  - first:
+      74: 5517458301787587442
+    second: Timor-Leste|Earth_Diffuse_6KAction.229
+  - first:
+      74: -8761325629093889353
+    second: Pitcairn Islands|Earth_Diffuse_6KAction.230
+  - first:
+      74: 2061618283302128019
+    second: "S\xE3o Tom\xE9 and Pr\xEDncipe|Earth_Diffuse_6KAction.221"
+  - first:
+      74: 923430053705854321
+    second: "R\xE9union|Earth_Diffuse_6KAction.226"
+  - first:
+      74: 6375827871639104344
+    second: Mauritius|Earth_Diffuse_6KAction.231
+  - first:
+      74: -2431656496877654922
+    second: Mayotte|Earth_Diffuse_6KAction.232
+  - first:
+      74: 5484627545594491742
+    second: Comoros|Earth_Diffuse_6KAction.233
+  - first:
+      74: -4738363475455452729
+    second: Seychelles|Earth_Diffuse_6KAction.234
+  - first:
+      74: -2540993686348267342
+    second: British Indian Ocean Territory|Earth_Diffuse_6KAction.235
+  - first:
+      74: 3763579958882490681
+    second: Maldives|Earth_Diffuse_6KAction.236
+  - first:
+      74: 8365801961505084597
+    second: Japan|Earth_Diffuse_6KAction.237
+  - first:
+      74: -5246059927846352489
+    second: Brunei|Earth_Diffuse_6KAction.240
+  - first:
+      74: 2890846212754170105
+    second: Andaman and Nicobar Islands|Earth_Diffuse_6KAction.241
+  - first:
+      74: 1625588815872648764
+    second: Malaysia|Earth_Diffuse_6KAction.242
+  - first:
+      74: 4223175325720237264
+    second: Singapore|Earth_Diffuse_6KAction.243
+  - first:
+      74: -2863361815637140472
+    second: Indonesia|Earth_Diffuse_6KAction.244
+  - first:
+      74: -2280755046635344326
+    second: Bouvet Island|Earth_Diffuse_6KAction.245
+  - first:
+      74: 8194527578480163640
+    second: French Southern and Antarctic Lands|Earth_Diffuse_6KAction.246
+  - first:
+      74: 4304459668889237530
+    second: Heard Island and McDonald Islands|Earth_Diffuse_6KAction.247
+  - first:
+      74: 5193928010015454413
+    second: Saint Helena, Ascension and Tristan da Cunha|Earth_Diffuse_6KAction.248
+  - first:
+      74: 4156249443652724570
+    second: Akrotiri and Dhekelia|Earth_Diffuse_6KAction.249
+  - first:
+      74: -4390761722591025833
+    second: Ashmore and Cartier Islands|Earth_Diffuse_6KAction.250
+  - first:
+      74: -4479322254710837469
+    second: Christmas Island|Earth_Diffuse_6KAction.251
+  - first:
+      74: 9208203427879689529
+    second: Cocos (Keeling) Islands|Earth_Diffuse_6KAction.252
+  - first:
+      74: -3166222642735927575
+    second: Macau|Earth_Diffuse_6KAction.253
+  - first:
+      74: 7735402899791620386
+    second: Hong Kong|Earth_Diffuse_6KAction.254
+  - first:
+      74: 8607131694270292280
+    second: Gibraltar|Earth_Diffuse_6KAction.255
+  - first:
+      74: -1601414172055119715
+    second: Isle of Man|Earth_Diffuse_6KAction.256
+  - first:
+      74: 1746581238061788261
+    second: Jan Mayen|Earth_Diffuse_6KAction.257
+  - first:
+      74: 746038095001719479
+    second: Guernsey|Earth_Diffuse_6KAction.258
+  - first:
+      74: 838066482650950618
+    second: Jersey|Earth_Diffuse_6KAction.259
+  - first:
+      74: -2613922395875736488
+    second: "\xC5land Islands|Earth_Diffuse_6KAction.260"
+  - first:
+      74: -7079944864237847756
+    second: Clipperton Island|Earth_Diffuse_6KAction.261
+  - first:
+      74: -7398355921666837240
+    second: Navassa Island|Earth_Diffuse_6KAction.262
+  - first:
+      74: -6530171452029978483
+    second: Baker Island|Earth_Diffuse_6KAction.263
+  - first:
+      74: -3534300822394266860
+    second: Coral Sea Islands|Earth_Diffuse_6KAction.264
+  - first:
+      74: 6511592078729730932
+    second: Tokelau|Earth_Diffuse_6KAction.265
+  - first:
+      74: 3599739008388953520
+    second: Howland Island|Earth_Diffuse_6KAction.266
+  - first:
+      74: 7970331132092211654
+    second: Johnston Island|Earth_Diffuse_6KAction.268
+  - first:
+      74: -1139635285664443533
+    second: Jarvis Island|Earth_Diffuse_6KAction.269
+  - first:
+      74: 4576685882700213185
+    second: Palmyra Atoll|Earth_Diffuse_6KAction.270
+  - first:
+      74: -7178216642151771891
+    second: Midway Atoll|Earth_Diffuse_6KAction.271
+  - first:
+      74: -3543971353856312625
+    second: Norfolk Island|Earth_Diffuse_6KAction.272
+  - first:
+      74: 3782521924724517072
+    second: Kingman Reef|Earth_Diffuse_6KAction.273
+  - first:
+      74: 789466050408509333
+    second: Wake Island|Earth_Diffuse_6KAction.274
+  - first:
+      74: -5316020676371589356
+    second: Saint  Vincent and the Grenadines|Earth_Diffuse_6KAction.182
+  - first:
+      74: 4083456966794622391
+    second: Saint Lucia|Earth_Diffuse_6KAction.183
+  - first:
+      74: 8648503103226368623
+    second: Saint Kitts and Nevis|Earth_Diffuse_6KAction.189
+  - first:
+      74: 8104950261022973787
+    second: Bermuda|Earth_Diffuse_6KAction.098
+  - first:
+      74: -5889728310539843625
+    second: Tristan da Cunha|Earth_Diffuse_6KAction.174
   externalObjects: {}
   materials:
     materialImportMode: 2
@@ -695,8 +1046,8 @@ ModelImporter:
     sortHierarchyByName: 1
     importVisibility: 1
     importBlendShapes: 1
-    importCameras: 1
-    importLights: 1
+    importCameras: 0
+    importLights: 0
     fileIdsGeneration: 2
     swapUVChannels: 0
     generateSecondaryUV: 0

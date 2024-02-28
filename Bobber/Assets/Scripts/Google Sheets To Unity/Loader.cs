@@ -33,7 +33,7 @@ public class Loader : MonoBehaviour {
         currentEddit.countryRegionName.Clear();
         currentEddit.animationCurves.Clear();
         CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
-        EditorUtility.SetDirty(currentEddit);
+        currentEddit.SetDirty();
     }
 
     public void InstantAfterDownload(string data) {
@@ -60,7 +60,7 @@ public class Loader : MonoBehaviour {
             Debug.LogError("Was not able to process data: " + errorMessage);
             // TODO:
         } else {
-            EditorUtility.SetDirty(currentEddit);
+            currentEddit.SetDirty();
         }
     }
 
@@ -239,21 +239,19 @@ public class Loader : MonoBehaviour {
             int lastValueLoaction = 0;
             for(int i = 0; i < lines.Count; i++) {
                 if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
-                    Keyframe key = new Keyframe(i, (lines[i] - 1) / amountOfColors);
-                    key.inTangent = 0;
-                    key.outTangent = 0;
+                    Keyframe key;
+                    if(i != 0 && i != lines.Count - 1) {
+                        key = new Keyframe(i - 1, (lastValue - 1) / amountOfColors);
+
+                        curve.AddKey(key);
+                    }
+                    key = new Keyframe(i, (lines[i] - 1) / amountOfColors);
 
 
                     curve.AddKey(key);
                     lastValueLoaction = i;
                     lastValue = lines[i];
                 }
-            }
-
-            for(int i = 0; i < curve.length; i++) {
-                AnimationUtility.SetKeyBroken(curve, i, true);
-                AnimationUtility.SetKeyLeftTangentMode(curve, i, AnimationUtility.TangentMode.Constant);
-                AnimationUtility.SetKeyRightTangentMode(curve, i, AnimationUtility.TangentMode.Constant);
             }
 
             currentEddit.animationCurves.Add(curve);

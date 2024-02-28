@@ -8,6 +8,7 @@ public class ChangeColor : MonoBehaviour {
     private int[] countryRegionIndexes;
 
     void Start() {
+        DateManager.Instance.myDelegate += SetCountryRegion;
         SetCountryRegion();
     }
 

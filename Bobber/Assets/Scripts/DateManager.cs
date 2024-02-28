@@ -8,6 +8,8 @@ using Unity.Collections;
 public class DateManager : MonoBehaviour {
 
     private DateTime currentDate;
+    public delegate void MyDelegate();
+    public MyDelegate myDelegate;
     public DateTime CurrentDate {
         set {
             updateMap = true;
@@ -19,14 +21,25 @@ public class DateManager : MonoBehaviour {
     }
     public static int selectedDay;
 
-    private int currentData = 0;
+    private int currentDataIndex = 0;
+    private int _currentDataIndex {
+        set {
+            if(currentDataIndex != value) {
+                currentDataIndex = value;
+                myDelegate.Invoke();
+            }
+        }
+        get {
+            return currentDataIndex;
+        }
+    }
     public ColorIndexData _currentData {
         get {
-            if(currentData < backupData.Count) {
-                return backupData[currentData];
+            if(_currentDataIndex < backupData.Count) {
+                return backupData[_currentDataIndex];
             } else {
-                return backupData[0];
                 Debug.LogError("Data Index Too High");
+                return backupData[0];
             }
         }
     }
@@ -52,10 +65,10 @@ public class DateManager : MonoBehaviour {
 
     public void NextMap() {
         updateMap = true;
-        if(currentData == backupData.Count - 1) {
-            currentData = 0;
+        if(_currentDataIndex == backupData.Count - 1) {
+            _currentDataIndex = 0;
         } else {
-            currentData++;
+            _currentDataIndex++;
         }
     }
 
