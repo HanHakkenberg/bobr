@@ -5,6 +5,10 @@ using UnityEngine;
 public class CountrySelector : MonoBehaviour
 {
     public void SelectCountry(){
+        DateManager.Instance.currentlySelectedCountry = transform.parent.gameObject;
+    }
 
+    private void OnMouseDown() {
+        SelectCountry();
     }
 }

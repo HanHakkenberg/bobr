@@ -24,6 +24,10 @@ public class CameraController : MonoBehaviour {
     }
 
     void Update() {
+        if(!DateManager.Instance.canDeselect) {
+            return;
+        }
+
         if(!hasStartedRotating) {
             if(Input.GetMouseButton(0) || Input.touchCount == 1) {
                 hasStartedRotating = true;

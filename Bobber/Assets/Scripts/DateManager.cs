@@ -4,12 +4,31 @@ using UnityEngine;
 using UnityEngine.UI;
 using System;
 using Unity.Collections;
+using UnityEditor;
+using System.Linq;
 
 public class DateManager : MonoBehaviour {
 
     private DateTime currentDate;
     public delegate void MyDelegate();
+    public delegate void SelectedCountryChanged();
     public MyDelegate myDelegate;
+    public SelectedCountryChanged selectedCountryChanged;
+    public bool canDeselect = true;
+
+    public GameObject _currentlySelectedCountry;
+    public GameObject currentlySelectedCountry {
+        set {
+            if(!canDeselect && value == null) {
+                return;
+            }
+            _currentlySelectedCountry = value;
+            selectedCountryChanged.Invoke();
+        }
+        get { return _currentlySelectedCountry; }
+    }
+
+
     public DateTime CurrentDate {
         set {
             updateMap = true;
@@ -35,17 +54,19 @@ public class DateManager : MonoBehaviour {
     }
     public ColorIndexData _currentData {
         get {
-            if(_currentDataIndex < backupData.Count) {
-                return backupData[_currentDataIndex];
+            if(_currentDataIndex < liveData.Length) {
+                return liveData[_currentDataIndex];
             } else {
                 Debug.LogError("Data Index Too High");
-                return backupData[0];
+                return liveData[0];
             }
         }
     }
-    //public int currentData
     public bool updateMap = false;
-    public List<ColorIndexData> backupData = new List<ColorIndexData>();
+    public ColorIndexData[] liveData;
+    public CountryInfoData liveCountryInfoData;
+
+    private bool useBackup;
 
     private static DateManager instance;
     public static DateManager Instance {
@@ -65,15 +86,35 @@ public class DateManager : MonoBehaviour {
 
     public void NextMap() {
         updateMap = true;
-        if(_currentDataIndex == backupData.Count - 1) {
+        if(_currentDataIndex == liveData.Length - 1) {
             _currentDataIndex = 0;
         } else {
             _currentDataIndex++;
         }
     }
 
+    private void Awake() {
+        if(liveData.Length == 0 || liveCountryInfoData == null) {
+            LoadData();
+        }
+    }
+
+    public void LoadData() {
+        liveData = Resources.LoadAll<ColorIndexData>("Assets/Resources/Data/Downloaded/ColorMapData");
+        liveCountryInfoData = AssetDatabase.LoadAssetAtPath<CountryInfoData>("Assets/Resources/Data/Downloaded/CountryInfoData.asset");
+        if(liveData.Length == 0 || liveCountryInfoData == null) {
+            LoadBackupData();
+        }
+    }
+
     private void SetDate() {
         currentDate = DateTime.Now;
+    }
+
+    private void LoadBackupData() {
+        //liveData = (ColorIndexData[])Resources.LoadAll("Assets/ColorData/Backup/ColorMapData");
+        liveData = Resources.LoadAll<ColorIndexData>("Data/Backup/ColorMapData");
+        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Backup/CountryInfoData");
     }
 
     public TimeSpan GetDateDifference(DateTime date1, DateTime date2) {

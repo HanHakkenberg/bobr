@@ -12,7 +12,7 @@ public static class CSVDownloader {
     private const string urlStart = "https://docs.google.com/spreadsheets/d/";
     private const string urlEnd = "/export?format=csv";
 
-    internal static IEnumerator DownloadData(System.Action<string> onCompleted) {
+    internal static IEnumerator DownloadData(System.Action<string, Loader.DataType> onCompleted,Loader.DataType toPassOn) {
         yield return new WaitForEndOfFrame();
 
         string downloadData = null;
@@ -35,7 +35,7 @@ public static class CSVDownloader {
             }
         }
 
-        onCompleted(downloadData);
+        onCompleted(downloadData, toPassOn);
     }
 
     internal static void InstantDownloadData(System.Action<string> onCompleted, string key) {

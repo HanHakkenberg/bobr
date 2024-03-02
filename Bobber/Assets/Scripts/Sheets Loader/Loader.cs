@@ -13,12 +13,42 @@ public class Loader : MonoBehaviour {
     List<string> countryRegions = new List<string>();
     public static bool loadComplete = false;
     private ColorIndexData currentEddit;
+    private CountryInfoData currentEdditCountryInfo;
     private float amountOfColors;
 
-    public void Load() {
-        StartCoroutine(CSVDownloader.DownloadData(AfterDownload));
+    public enum KindOfInfo {
+        Plug = 1,
+        Currency = 2,
+        Voltage = 3,
+        Continent = 4,
+        Regions = 5,
+        RegionsDescription = 6,
+        ATMInformation = 7,
+        CurrencyIcon = 8,
+        TransportInfo = 9,
+        TransportLink = 10,
+        TheGood = 11,
+        TheBad = 12,
+        TheUgly = 13,
+        SimcardInfo = 14,
+        SimcardCompanies = 15,
     }
-    public void AfterDownload(string data) {
+
+    public KindOfInfo kindOfInfo;
+
+    public enum DataType {
+        ColorIndexData,
+        CountryInfoData
+    }
+
+    public DataType currentDataType;
+
+    public void Load(DataType dataType) {
+        StartCoroutine(CSVDownloader.DownloadData(AfterDownload, dataType));
+        StartCoroutine(CSVDownloader.DownloadData(AfterDownload, dataType));
+    }
+
+    public void AfterDownload(string data, DataType dataType) {
         if(null == data) {
             Debug.LogError("Was not able to download data or retrieve stale data.");
             // TODO: Display a notification that this is likely due to poor internet connectivity
@@ -27,8 +57,9 @@ public class Loader : MonoBehaviour {
             StartCoroutine(ProcessData(data, AfterProcessData));
         }
     }
-
-    public void LoadInstantly(string key, ColorIndexData currentColorIndexData) {
+    #region Country Info Data
+    public void LoadColorIndexDataInstantly(string key, ColorIndexData currentColorIndexData) {
+        currentDataType = DataType.ColorIndexData;
         currentEddit = currentColorIndexData;
         currentEddit.countryRegionName.Clear();
         currentEddit.animationCurves.Clear();
@@ -36,6 +67,17 @@ public class Loader : MonoBehaviour {
         currentEddit.SetDirty();
     }
 
+    public void LoadCountryInfoDataInstantly(string key, CountryInfoData _currentCountryInfoData) {
+        currentDataType = DataType.CountryInfoData;
+        currentEdditCountryInfo = _currentCountryInfoData;
+        currentEdditCountryInfo.countryRegionName.Clear();
+        CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
+        currentEdditCountryInfo.SetDirty();
+    }
+    #endregion
+
+    #region Color Index Data
+    #endregion
     public void InstantAfterDownload(string data) {
         if(null == data) {
             Debug.LogError("Was not able to download data or retrieve stale data.");
@@ -60,7 +102,11 @@ public class Loader : MonoBehaviour {
             Debug.LogError("Was not able to process data: " + errorMessage);
             // TODO:
         } else {
-            currentEddit.SetDirty();
+            if(currentDataType == DataType.ColorIndexData) {
+                currentEddit.SetDirty();
+            } else {
+                currentEdditCountryInfo.SetDirty();
+            }
         }
     }
 
@@ -103,7 +149,7 @@ public class Loader : MonoBehaviour {
                 currEntryContainedQuote = false;
 
                 // Line ended
-                ProcessLineFromCSV(currLineEntries, currLineIndex);
+                ProcessLineFromCSV(currLineEntries, currLineIndex, currentDataType);
                 currLineIndex++;
                 currLineEntries = new List<string>();
 
@@ -181,7 +227,7 @@ public class Loader : MonoBehaviour {
                 currEntryContainedQuote = false;
 
                 // Line ended
-                ProcessLineFromCSV(currLineEntries, currLineIndex);
+                ProcessLineFromCSV(currLineEntries, currLineIndex, currentDataType);
                 currLineIndex++;
                 currLineEntries = new List<string>();
 
@@ -222,42 +268,112 @@ public class Loader : MonoBehaviour {
         onCompleted(null);
     }
 
-    private void ProcessLineFromCSV(List<string> currLineElements, int currLineIndex) {
-
+    private void ProcessLineFromCSV(List<string> currLineElements, int currLineIndex, DataType dataType) {
         if(currLineIndex != 0) {
-            string currentCountyRegion = currLineElements[0];
-            List<int> lines = new List<int>();
-            for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
-                Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
-                lines.Add(int.Parse(currLineElements[columnIndex]));
-            }
+            if(dataType == DataType.ColorIndexData) {
+                string currentCountyRegion = currLineElements[0];
+                List<int> lines = new List<int>();
+                for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
+                    Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
+                    lines.Add(int.Parse(currLineElements[columnIndex]));
+                }
 
-            AnimationCurve curve = new AnimationCurve();
+                AnimationCurve curve = new AnimationCurve();
 
-            // Populate the curve with points from the list of integers
-            int lastValue = 0;
-            int lastValueLoaction = 0;
-            for(int i = 0; i < lines.Count; i++) {
-                if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
-                    Keyframe key;
-                    if(i != 0 && i != lines.Count - 1) {
-                        key = new Keyframe(i - 1, (lastValue - 1) / amountOfColors);
+                // Populate the curve with points from the list of integers
+                int lastValue = 0;
+                int lastValueLoaction = 0;
+                for(int i = 0; i < lines.Count; i++) {
+                    if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
+                        Keyframe key;
+                        if(i != 0 && i != lines.Count - 1) {
+                            key = new Keyframe(i - 1, (lastValue - 1) / amountOfColors);
+
+                            curve.AddKey(key);
+                        }
+                        key = new Keyframe(i, (lines[i] - 1) / amountOfColors);
+
 
                         curve.AddKey(key);
+                        lastValueLoaction = i;
+                        lastValue = lines[i];
                     }
-                    key = new Keyframe(i, (lines[i] - 1) / amountOfColors);
-
-
-                    curve.AddKey(key);
-                    lastValueLoaction = i;
-                    lastValue = lines[i];
                 }
-            }
+                currentEddit.animationCurves.Add(curve);
+                Debug.Log(currentCountyRegion.ToLower());
+                currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
+                currentEddit.SetDirty();
+            } else {
+                string currentCountyRegion = currLineElements[0];
+                List<string> lines = new List<string>();
+                for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
+                    Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
+                    switch(columnIndex) {
 
-            currentEddit.animationCurves.Add(curve);
-            Debug.Log(currentCountyRegion.ToLower());
-            currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
-            currentEddit.SetDirty();
+                        case (int)KindOfInfo.Plug:
+                        currentEdditCountryInfo.plugInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Currency:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Voltage:
+                        currentEdditCountryInfo.VoltageInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Continent:
+                        currentEdditCountryInfo.continentInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Regions:
+                        currentEdditCountryInfo.countryRegions.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.RegionsDescription:
+                        currentEdditCountryInfo.regionDiscription.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.ATMInformation:
+                        currentEdditCountryInfo.atmInformation.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.CurrencyIcon:
+                        currentEdditCountryInfo.currencySymbol.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TheBad:
+                        currentEdditCountryInfo.TheBad.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TheGood:
+                        currentEdditCountryInfo.TheGood.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TheUgly:
+                        currentEdditCountryInfo.TheUgly.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TransportInfo:
+                        currentEdditCountryInfo.TransportInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TransportLink:
+                        currentEdditCountryInfo.TransportLink.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.SimcardInfo:
+                        currentEdditCountryInfo.SimcardInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.SimcardCompanies:
+                        currentEdditCountryInfo.SimcardCompanies.Add(currLineElements[columnIndex]);
+                        break;
+                    }
+                }
+                currentEdditCountryInfo.countryRegionName.Add(currentCountyRegion.ToLower());
+                currentEdditCountryInfo.SetDirty();
+            }
         }
     }
 }

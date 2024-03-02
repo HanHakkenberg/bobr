@@ -10,21 +10,21 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c68ee3909f160b24e884a03dd5867641, type: 3}
-  m_Name: Monsoon Map
+  m_Name: Travel Season Map
   m_EditorClassIdentifier: 
   gradient:
     serializedVersion: 2
-    key0: {r: 1, g: 0.22812498, b: 0, a: 1}
-    key1: {r: 0, g: 0.4058392, b: 1, a: 1}
-    key2: {r: 0, g: 0, b: 0, a: 0}
+    key0: {r: 0.7735849, g: 0.21529014, b: 0.21529014, a: 1}
+    key1: {r: 1, g: 0.7156651, b: 0.11792451, a: 1}
+    key2: {r: 0.17354932, g: 0.8514592, b: 0.9433962, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
     key5: {r: 0, g: 0, b: 0, a: 0}
     key6: {r: 0, g: 0, b: 0, a: 0}
     key7: {r: 0, g: 0, b: 0, a: 0}
     ctime0: 0
-    ctime1: 65535
-    ctime2: 0
+    ctime1: 32768
+    ctime2: 65535
     ctime3: 0
     ctime4: 0
     ctime5: 0
@@ -39,7 +39,7 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_NumColorKeys: 2
+    m_NumColorKeys: 3
     m_NumAlphaKeys: 2
   animationCurves:
   - serializedVersion: 2
@@ -2638,6 +2638,42 @@ MonoBehaviour:
     m_Curve:
     - serializedVersion: 3
       time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 120
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 121
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 181
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 182
       value: 0.5
       inSlope: 0
       outSlope: 0
@@ -2646,8 +2682,44 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 365
+      time: 243
       value: 0.5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 244
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 334
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 335
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 365
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -4741,13 +4813,12 @@ MonoBehaviour:
   - algeria
   - andorra
   - angola
-  - antigua & deps
+  - antigua and barbuda
   - argentina
   - armenia
   - australia
   - austria
   - azerbaijan
-  - bahamas
   - bahrain
   - bangladesh
   - barbados
@@ -4785,7 +4856,7 @@ MonoBehaviour:
   - djibouti
   - dominica
   - dominican republic
-  - east timor
+  - timor-leste
   - ecuador
   - egypt
   - el salvador
@@ -4798,7 +4869,6 @@ MonoBehaviour:
   - finland
   - france
   - gabon
-  - the gambia
   - georgia
   - germany
   - ghana
@@ -4882,10 +4952,10 @@ MonoBehaviour:
   - romania
   - russia
   - rwanda
-  - saint vincent & the grenadines
+  - saint vincent and the grenadines
   - samoa
   - san marino
-  - sao tome & principe
+  - "s\xE3o tom\xE9 and pr\xEDncipe"
   - saudi arabia
   - senegal
   - serbia
@@ -4901,8 +4971,8 @@ MonoBehaviour:
   - south sudan
   - spain
   - sri lanka
-  - st kitts & nevis
-  - st lucia
+  - saint kitts and nevis
+  - saint lucia
   - sudan
   - suriname
   - sweden
@@ -4912,9 +4982,11 @@ MonoBehaviour:
   - tajikistan
   - tanzania
   - thailand
+  - the bahamas
+  - the gambia
   - togo
   - tonga
-  - trinidad & tobago
+  - trinidad and tobago
   - tunisia
   - turkey
   - turkmenistan

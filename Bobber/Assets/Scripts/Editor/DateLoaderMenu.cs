@@ -21,8 +21,10 @@ public class GradientColorIndexDataPair {
 
 public class DateLoaderMenu : EditorWindow {
     public List<GradientColorIndexDataPair> gradientColorIndexPairs = new List<GradientColorIndexDataPair>();
+    public CountryInfoData countryInfoData;
     private string newName = "New Pair Name";
     private string newKey = "New Key";
+    private static string countryInfoDataKey = "118zJz9oBE9vvSeDJwLGt8kgrPADS4Xg1BfGodKNFPms";
 
     [MenuItem("Window/Date Loader")]
     public static void ShowWindow() {
@@ -31,6 +33,9 @@ public class DateLoaderMenu : EditorWindow {
 
     void OnGUI() {
         for(int i = 0; i < gradientColorIndexPairs.Count; i++) {
+            if(gradientColorIndexPairs[i].colorIndexData == null) {
+                RemoveGradientColorIndexPair(i);
+            }
             EditorGUILayout.BeginVertical(EditorStyles.helpBox);
             EditorGUILayout.BeginHorizontal();
 
@@ -77,7 +82,7 @@ public class DateLoaderMenu : EditorWindow {
             // Create ColorIndexData ScriptableObject
             ColorIndexData newData = ScriptableObject.CreateInstance<ColorIndexData>();
             newData.gradient = new Gradient(); // Initialize gradient
-            AssetDatabase.CreateAsset(newData, "Assets/ColorData/Backup/NewColorIndexData.asset");
+            AssetDatabase.CreateAsset(newData, "Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData" + Random.Range(1,1000) + ".asset");
             AssetDatabase.SaveAssets();
 
             // Add pair with created ColorIndexData to the list
@@ -91,8 +96,17 @@ public class DateLoaderMenu : EditorWindow {
             SaveScriptableAssets();
         }
 
-        if(GUILayout.Button("Click Me")) {
-            Debug.Log(gradientColorIndexPairs[0].colorIndexData.ContainsKey("afghanistan"));
+        if(GUILayout.Button("Load Country Data")) {
+            if(countryInfoData != null) {
+                AssetDatabase.DeleteAsset("Assets/Resources/Data/Backup/CountryInfoData.asset");
+            }
+            CountryInfoData newData = ScriptableObject.CreateInstance<CountryInfoData>();
+            AssetDatabase.CreateAsset(newData, "Assets/Resources/Data/Backup/CountryInfoData.asset");
+            AssetDatabase.SaveAssets();
+            countryInfoData = newData;
+            LoadCountryData(countryInfoDataKey);
+            EditorUtility.SetDirty(countryInfoData);
+            AssetDatabase.SaveAssets();
         }
     }
 
@@ -101,8 +115,13 @@ public class DateLoaderMenu : EditorWindow {
         // Implement your logic here to load data using the provided key
         if(currentLoad.key != null) {
             Loader myLoader = new Loader();
-            myLoader.LoadInstantly(currentLoad.key, currentLoad.colorIndexData);
+            myLoader.LoadColorIndexDataInstantly(currentLoad.key, currentLoad.colorIndexData);
         }
+    }
+
+    private void LoadCountryData(string countryKey) {
+        Loader myLoader = new Loader();
+        myLoader.LoadCountryInfoDataInstantly(countryKey, countryInfoData);
     }
 
     // Function to rename ColorIndexData asset
