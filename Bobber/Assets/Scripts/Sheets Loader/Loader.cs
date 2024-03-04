@@ -17,21 +17,26 @@ public class Loader : MonoBehaviour {
     private float amountOfColors;
 
     public enum KindOfInfo {
-        Plug = 1,
-        Currency = 2,
-        Voltage = 3,
-        Continent = 4,
-        Regions = 5,
-        RegionsDescription = 6,
-        ATMInformation = 7,
-        CurrencyIcon = 8,
-        TransportInfo = 9,
-        TransportLink = 10,
-        TheGood = 11,
-        TheBad = 12,
-        TheUgly = 13,
-        SimcardInfo = 14,
-        SimcardCompanies = 15,
+        Continent = 1,
+        Regions = 2,
+        RegionsDescription = 3,
+        Plug = 4,
+        Voltage = 5,
+        Currency = 6,
+        CurrencyIcon = 7,
+        CurrencyInfo = 8,
+        ATMInformation = 9,
+        TheGood = 10,
+        TheBad = 11,
+        TheUgly = 12,
+        SimcardInfo = 13,
+        SimcardCompanies = 14,
+        NationalDish = 15,
+        localCuisine = 16,
+        TaxiAndFoodApps = 17,
+        TippingCulture = 18,
+        TransportInfo = 19,
+        TransportLink = 20,
     }
 
     public KindOfInfo kindOfInfo;
@@ -315,7 +320,7 @@ public class Loader : MonoBehaviour {
                         break;
 
                         case (int)KindOfInfo.Currency:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        currentEdditCountryInfo.currency.Add(currLineElements[columnIndex]);
                         break;
 
                         case (int)KindOfInfo.Voltage:
@@ -368,6 +373,14 @@ public class Loader : MonoBehaviour {
 
                         case (int)KindOfInfo.SimcardCompanies:
                         currentEdditCountryInfo.SimcardCompanies.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.CurrencyInfo:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.NationalDish:
+                        currentEdditCountryInfo.nationalDish.Add(currLineElements[columnIndex]);
                         break;
                     }
                 }

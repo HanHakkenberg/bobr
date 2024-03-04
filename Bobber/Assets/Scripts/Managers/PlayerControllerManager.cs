@@ -23,6 +23,11 @@ public class PlayerControllerManager : MonoBehaviour {
         get { return isDragging; }
     }
 
+    private bool noGlobeAction = false;
+    public bool NoGlobeAction {
+        get { return noGlobeAction; }
+    }
+
     private void Awake() {
         // Check if an instance already exists
         if(_instance != null && _instance != this) {
@@ -38,14 +43,26 @@ public class PlayerControllerManager : MonoBehaviour {
         DontDestroyOnLoad(gameObject);
     }
 
+    private bool isPointerDown = false;
+    private float pointerDownTime = 0f;
+    private float longPressDuration = 0.2f;
     void Update() {
-        // Input handling logic remains the same
         if(Input.GetMouseButtonDown(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)) {
-            isDragging = false;
-        } else if(Input.GetMouseButton(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Moved)) {
-            isDragging = true;
+            isPointerDown = true;
+            pointerDownTime = Time.time;
+            if(!DateManager.Instance.canDeselect) {
+                noGlobeAction = true;
+            } else {
+                noGlobeAction = false;
+            }
         } else if(Input.GetMouseButtonUp(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Ended)) {
+            isPointerDown = false;
             isDragging = false;
+            noGlobeAction = false;
+        }
+
+        if(isPointerDown && Time.time - pointerDownTime > longPressDuration) {
+            isDragging = true;
         }
     }
 }

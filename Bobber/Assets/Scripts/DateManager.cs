@@ -100,8 +100,8 @@ public class DateManager : MonoBehaviour {
     }
 
     public void LoadData() {
-        liveData = Resources.LoadAll<ColorIndexData>("Assets/Resources/Data/Downloaded/ColorMapData");
-        liveCountryInfoData = AssetDatabase.LoadAssetAtPath<CountryInfoData>("Assets/Resources/Data/Downloaded/CountryInfoData.asset");
+        liveData = Resources.LoadAll<ColorIndexData>("/Data/Downloaded/ColorMapData");
+        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Downloaded/CountryInfoData");
         if(liveData.Length == 0 || liveCountryInfoData == null) {
             LoadBackupData();
         }

@@ -2,6 +2,7 @@
 #     https://github.com/github/gitignore/blob/master/Unity.gitignore
 
 /[Ll]ibrary/
+/Bobber/Library/
 /[Uu]serSettings/
 [Tt]emp/
 [Oo]bj/

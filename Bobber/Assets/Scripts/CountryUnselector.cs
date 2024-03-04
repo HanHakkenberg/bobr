@@ -2,9 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CountryUnselector : MonoBehaviour
-{
+public class CountryUnselector : MonoBehaviour {
     private void OnMouseUp() {
-        DateManager.Instance.currentlySelectedCountry = null;
+        if(!PlayerControllerManager.Instance.NoGlobeAction && !PlayerControllerManager.Instance.IsDragging) {
+            DateManager.Instance.currentlySelectedCountry = null;
+        }
     }
 }

@@ -21,10 +21,11 @@ public class CameraController : MonoBehaviour {
     void Start() {
         transform.position = Vector3.zero - (transform.forward * startDistance);
         currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
-    }
+    } 
 
+    bool dragFromOutside;
     void Update() {
-        if(!DateManager.Instance.canDeselect) {
+        if(PlayerControllerManager.Instance.NoGlobeAction) {
             return;
         }
 

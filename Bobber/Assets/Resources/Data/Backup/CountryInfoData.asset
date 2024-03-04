@@ -211,6 +211,96 @@ MonoBehaviour:
   - zambia
   - zimbabwe
   plugInfo:
+  - CF
+  - CF
+  - CF
+  - CF
+  - C
+  - AB
+  - CI
+  - CF
+  - I
+  - CF
+  - CF
+  - G
+  - ACDGK
+  - 
+  - CF
+  - CE
+  - ABG
+  - CE
+  - CDG
+  - AC
+  - CF
+  - DG
+  - CN
+  - G
+  - CF
+  - CE
+  - CE
+  - ACG
+  - CE
+  - AB
+  - CF
+  - CE
+  - CDEF
+  - CL
+  - ACI
+  - AB
+  - CE
+  - AB
+  - 
+  - CF
+  - ABCL
+  - G
+  - CE
+  - 
+  - CEFK
+  - CEFK
+  - DG
+  - AB
+  - CEFI
+  - AB
+  - CF
+  - AB
+  - CE
+  - CL
+  - CF
+  - 
+  - CF
+  - I
+  - CF
+  - CE
+  - C
+  - CF
+  - CF
+  - DG
+  - CF
+  - G
+  - AB
+  - CFK
+  - C
+  - ABDG
+  - AB
+  - AB
+  - CF
+  - CF
+  - CDM
+  - CF
+  - CF
+  - CDG
+  - G
+  - CH
+  - CFL
+  - AB
+  - AB
+  - CDFGJ
+  - CF
+  - G
+  - I
+  - CF
+  - G
+  - CF
   - 
   - 
   - 
@@ -229,6 +319,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - AB
   - 
   - 
   - 
@@ -236,32 +327,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - ACDGI
   - 
   - 
   - 
@@ -342,163 +408,97 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
   VoltageInfo:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - 220 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 
+  - 220 V
+  - 230 V
+  - 110 V / 220 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 127 V / 220 V
+  - 240 V
+  - 230 V
+  - 220 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 120 V
+  - 230 V
+  - 220 V
+  - 220 V
+  - 220 V
+  - 220 V
+  - 110 V
+  - 220 V
+  - 120 V
+  - 
+  - 230 V
+  - 110 V / 220 V
+  - 230 V
+  - 230 V
+  - 
+  - 230 V
+  - 220 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 120 V
+  - 220 V
+  - 120 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 
+  - 220 V
+  - 240 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 220 V
+  - 120 V / 240 V
+  - 110 V
+  - 120 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 110 V
+  - 100 V
+  - 230 V
+  - 220 V
+  - 240 V
+  - 240 V
+  - 230 V
+  - 240 V
+  - 220 V
   - 
   - 
   - 
@@ -525,6 +525,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 230 V
   - 
   - 
   - 
@@ -582,6 +583,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 115 V
   - 
   - 
   - 
@@ -604,8 +606,414 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  currency:
+  - Afghan Afghani
+  - Albanian Lek
+  - Algerian Dinar
+  - Euro
+  - Angolan Kwanza
+  - Eastern Caribbean Dollar
+  - Argentina Peso
+  - Armenian Dram
+  - Australian Dollar
+  - Euro
+  - Azerbaijan Manat
+  - Bahraini Dinar
+  - Bangladeshi Taka
+  - Barbadian Dollar
+  - Belarusian Ruble
+  - Euro
+  - Belize Dollar
+  - West African CFA franc
+  - Bhutanese Ngultrum
+  - "Bolivia Bol\xEDviano"
+  - Bosnia and Herzegovina Convertible Mark
+  - Botswana Pula
+  - Brazil Real
+  - Brunei Darussalam Dollar
+  - Bulgaria Lev
+  - West African CFA franc
+  - Burundian Franc
+  - Cambodia Riel
+  - Central African CFA franc
+  - Canada Dollar
+  - Cape Verdean escudo
+  - Central African CFA franc
+  - Central African CFA franc
+  - Chile Peso
+  - China Yuan Renminbi
+  - Colombia Peso
+  - Comorian Franc
+  - Costa Rica Colon
+  - West African CFA franc
+  - Euro
+  - Cuba Peso
+  - Euro
+  - Czech Republic Koruna
+  - Congolese Franc
+  - Denmark Krone
+  - Djiboutian Franc
+  - Dominican Peso
+  - "Dominican Republic Peso\r"
+  - United States Dollar
+  - United States Dollar
+  - Egypt Pound
+  - El Salvador Colon
+  - West African CFA franc
+  - Eritrean Nakfa
+  - Euro
+  - Swazi Lilangeni
+  - Ethiopian Birr
+  - '
+
+    Fiji Dollar'
+  - Euro
+  - Euro
+  - Central African CFA franc
+  - Georgian Lari
+  - Euro
+  - Ghana Cedi
+  - Euro
+  - Eastern Caribbean dollar
+  - Guatemala Quetzal
+  - Guinean Franc
+  - West African CFA franc
+  - Guyana Dollar
+  - Haitian Gourde
+  - Honduras Lempira
+  - 'Hungary Forin
+
+'
+  - Iceland Krona
+  - India Rupee
+  - Indonesia Rupiah
+  - Iran Rial
+  - Iraqi Dinar
+  - Euro
+  - Israel Shekel
+  - Euro
+  - Jamaica Dollar
+  - Japan Yen
+  - Jordanian Dinar
+  - Kazakhstan Tenge
+  - Kenyan Shilling
+  - Kiribati Dollar
+  - Euro|Dollar
+  - Kuwaiti Dinar
+  - Kyrgyzstan Som
+  - Laos Kip
+  - Euro
+  - 'Lebanon Pound
+
+'
+  - Lesotho Loti
+  - Liberia Dollar
+  - Libyan Dinar
+  - Swiss franc
+  - Euro
+  - Euro
+  - Malagasy Ariary
+  - Malawian Kwacha
+  - Malaysia Ringgit
+  - Maldivian Rufiyaa
+  - West African CFA franc
+  - Euro
+  - United States Dollar
+  - Mauritanian Ouguiya
+  - Mauritius Rupee
+  - Mexican peso
+  - United States Dollar
+  - Moldovan Leu
+  - Euro
+  - Mongolia Tughrik
+  - Euro
+  - Moroccan Dirham
+  - Mozambique Metical
+  - Myanmar Kyat
+  - Namibia Dollar
+  - Australian Dollar
+  - Nepal Rupee
+  - Euro
+  - '
+
+    New Zealand Dollar'
+  - Nicaragua Cordoba
+  - West African CFA franc
+  - Nigeria Naira
+  - North Korea Won
+  - Macedonia Denar
+  - Norway Krone
+  - Oman Rial
+  - Pakistan Rupee
+  - United States Dollar
+  - Palestine Pound
+  - Panama Balboa
+  - Australian Dollar
+  - Paraguay Guarani
+  - Peru Sol
+  - Philippines Peso
+  - "Polish z\u0142oty"
+  - Euro
+  - Qatar Riyal
+  - Congolese Franc
+  - Romania Leu
+  - Russia Ruble
+  - Rwandan Franc
+  - Eastern Caribbean Dollar
+  - "Samoan T\u0101l\u0101"
+  - Euro
+  - "S\xE3o Tom\xE9 and Pr\xEDncipe Dobra"
+  - Saudi Arabia Riyal
+  - West African CFA franc
+  - Serbia Dinar
+  - Seychelles Rupee
+  - Sierra Leonean Leone
+  - Singapore Dollar
+  - Euro
+  - Euro
+  - Solomon Islands Dollar
+  - Somalia Shilling
+  - South Africa Rand
+  - Eastern Caribbean Dollar
+  - South Sudanese pound
+  - Euro
+  - Sri Lanka Rupee
+  - Eastern Caribbean Dollar
+  - Eastern Caribbean Dollar
+  - Sudanese Pound
+  - Surinamese Dollar
+  - Swedish Krona
+  - Swiss franc
+  - Syrian Pound
+  - Taiwan New Dollar
+  - Tajikistani Somoni
+  - Tanzanian shilling
+  - Thailand Baht
+  - Bahamian Dollar
+  - Gambian Dalasi
+  - West African CFA franc
+  - "Tongan pa\u02BBanga"
+  - Trinidad and Tobago Dollar
+  - Tunisian Dinar
+  - Turkey Lira
+  - Turkmenistani Manat
+  - Tuvalu Dollar
+  - Ugandan Shilling
+  - Ukraine Hryvnia
+  - United Arab Emirates Dirham
+  - United Kingdom Pound
+  - United States Dollar
+  - Uruguay Peso
+  - Uzbekistan Som
+  - Vanuatu Vatu
+  - Euro
+  - "Venezuela Bol\xEDvar"
+  - "Viet Nam Dong\r"
+  - Yemen Rial
+  - Zambian Kwacha
+  - Zimbabwe Dollar
+  currencySymbol:
+  - "\u060B"
+  - Lek
+  - DA
+  - "\u20AC"
+  - Kz
+  - EC$
+  - ARS$
+  - "\u058F"
+  - A$
+  - "\u20AC"
+  - "\u20BC"
+  - ".\u062F.\u0628"
+  - "\u09F3"
+  - BB$
+  - Rbl
+  - "\u20AC"
+  - BZ$
+  - F.CFA
+  - Nu.
+  - $b
+  - '
+
+    KM'
+  - P
+  - '
+
+    R$'
+  - B$
+  - "\u043B\u0432"
+  - F.CFA
+  - FBu
+  - "\r\n\u17DB"
+  - F.CFA
+  - CA$
+  - Esc
+  - F.CFA
+  - F.CFA
+  - CL$
+  - "\r\n\xA5"
+  - Col$
+  - FC
+  - "\u20A1"
+  - F.CFA
+  - "\u20AC"
+  - "\r\n\u20B1"
+  - "\u20AC"
+  - kr
+  - FC
+  - kr
+  - Fdj
+  - RD$
+  - RD$
+  - $
+  - $
+  - "E\xA3"
+  - "\u20A1"
+  - F.CFA
+  - Nfk
+  - "\u20AC"
+  - L
+  - "\u1265\u122D"
+  - FJ$
+  - "\u20AC"
+  - "\u20AC"
+  - F.CFA
+  - "\u20BE"
+  - "\u20AC"
+  - "GH\u20B5"
+  - "\u20AC"
+  - EC$
+  - Q
+  - FG
+  - F.CFA
+  - GY$
+  - G
+  - L
+  - Ft
+  - kr
+  - "\u20B9"
+  - Rp
+  - "\uFDFC"
+  - "\u062F.\u0639"
+  - "\u20AC"
+  - "\u20AA"
+  - "\u20AC"
+  - J$
+  - "\xA5"
+  - "\u062F.\u0623"
+  - "\u043B\u0432"
+  - KSh
+  - KI
+  - "\u20AC|\u0434\u0438\u043D"
+  - "\u062F.\u0643"
+  - "\u043B\u0432"
+  - "\u20AD"
+  - "\u20AC"
+  - "L\xA3"
+  - L
+  - L$
+  - "\u0644.\u062F"
+  - "\u20A3"
+  - "\u20AC"
+  - "\u20AC"
+  - Ar
+  - K
+  - RM
+  - "\u0783"
+  - F.CFA
+  - "\u20AC"
+  - $
+  - UM
+  - "\u20A8"
+  - Mex$
+  - $
+  - L
+  - "\u20AC"
+  - "\u20AE"
+  - "\u20AC"
+  - "\u062F.\u0645."
+  - MT
+  - "K\u200E"
+  - N$
+  - A$
+  - "\u0930\u0941"
+  - "\u20AC"
+  - NZ$
+  - C$
+  - F.CFA
+  - "\u20A6"
+  - "\u20A9"
+  - "\u0434\u0435\u043D"
+  - kr
+  - "\uFDFC"
+  - "\u20A8"
+  - $
+  - "\xA3P"
+  - B/.
+  - A$
+  - Gs
+  - S/.
+  - "\u20B1"
+  - "z\u0142"
+  - "\u20AC"
+  - "\uFDFC"
+  - FC
+  - lei
+  - "\u20BD"
+  - "R\u20A3"
+  - EC$
+  - WS$
+  - "\u20AC"
+  - Db
+  - "\uFDFC"
+  - F.CFA
+  - "\u0434\u0438\u043D"
+  - "\u20A8"
+  - Le
+  - S$
+  - "\u20AC"
+  - "\u20AC"
+  - SI$
+  - S
+  - R
+  - EC$
+  - "SS\xA3"
+  - "\u20AC"
+  - "\u20A8"
+  - EC$
+  - EC$
+  - "\u062C.\u0633"
+  - Sr$
+  - SEK
+  - "\u20A3"
+  - "\u0644.\u0633"
+  - NT$
+  - SM
+  - TZS
+  - "\u0E3F"
+  - B$
+  - D
+  - F.CFA
+  - T$
+  - TT$
+  - "\u062F.\u062A"
+  - "\u20BA"
+  - m
+  - $T
+  - UGX
+  - "\u20B4"
+  - "\t\u062F.\u0625"
+  - "\xA3"
+  - $
+  - $U
+  - "\u043B\u0432"
+  - VT
+  - "\u20AC"
+  - Bs
+  - "\u20AB"
+  - "\uFDFC"
+  - ZK
+  - Z$
   currencyInfo:
   - 
   - 
@@ -715,205 +1123,13 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Mexican peso
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  currencySymbol:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Mex$
+  - Mexico is a cash Heavy Country. What this means is that in a lot of cases cash
+    is the only way to pay at restaurants shops and other everyday stops. It's better
+    to pay in pesos than in dollars even if it's accepted. With pesos you will end
+    up paying less for the same because local buisnesses usually have bad exchange
+    rates. When using an ATM and it asks you if you want them to do the conversion
+    always decline. Don't go to the ATM on thee 15th or 30th of the month because
+    it's pay day
   - 
   - 
   - 
@@ -1003,401 +1219,401 @@ MonoBehaviour:
   - 
   - 
   continentInfo:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - ' Asia'
+  - Europe
+  - Africa
+  - Europe
+  - Africa
+  - North America
   - South America
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - ' Asia'
+  - Oceania
+  - Europe
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - North America
+  - Europe
+  - Europe
+  - North America
+  - Africa
+  - ' Asia'
+  - South America
+  - Europe
+  - Africa
+  - South America
+  - ' Asia'
+  - Europe
+  - Africa
+  - Africa
+  - ' Asia'
+  - Africa
+  - North America
+  - Africa
+  - Africa
+  - Africa
+  - South America
+  - ' Asia'
+  - South America
+  - Africa
+  - North America
+  - Africa
+  - Europe
+  - North America
+  - ' Asia'
+  - Europe
+  - Africa
+  - Europe
+  - Africa
+  - North America
+  - North America
+  - ' Asia'
+  - South America
+  - Africa
+  - North America
+  - Africa
+  - Africa
+  - Europe
+  - Africa
+  - Africa
+  - Oceania
+  - Europe
+  - Europe
+  - Africa
+  - Europe
+  - Europe
+  - Africa
+  - Europe
+  - North America
+  - North America
+  - Africa
+  - Africa
+  - South America
+  - North America
+  - North America
+  - Europe
+  - Europe
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - Europe
+  - ' Asia'
+  - Europe
+  - North America
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - Africa
+  - Oceania
+  - Europe
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - Europe
+  - Africa
+  - Africa
+  - Africa
+  - Africa
+  - Europe
+  - Europe
+  - Europe
+  - Africa
+  - Africa
+  - ' Asia'
+  - ' Asia'
+  - Africa
+  - Europe
+  - Oceania
+  - Africa
+  - Africa
+  - South America
+  - Oceania
+  - Europe
+  - Europe
+  - ' Asia'
+  - Europe
+  - ' Asia'
+  - Africa
+  - ' Asia'
+  - Africa
+  - Oceania
+  - ' Asia'
+  - Europe
+  - Oceania
+  - North America
+  - Africa
+  - Africa
+  - ' Asia'
+  - Europe
+  - Europe
+  - ' Asia'
+  - ' Asia'
+  - Oceania
+  - ' Asia'
+  - North America
+  - Oceania
+  - South America
+  - South America
+  - ' Asia'
+  - Europe
+  - Europe
+  - ' Asia'
+  - Africa
+  - Europe
+  - Europe
+  - Africa
+  - North America
+  - Oceania
+  - Europe
+  - Africa
+  - ' Asia'
+  - ' Asia'
+  - Europe
+  - Africa
+  - Africa
+  - ' Asia'
+  - Europe
+  - Europe
+  - Oceania
+  - Africa
+  - Africa
+  - ' Asia'
+  - Africa
+  - Europe
+  - ' Asia'
+  - North America
+  - North America
+  - Africa
+  - South America
+  - Europe
+  - Europe
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - Africa
+  - ' Asia'
+  - North America
+  - Africa
+  - Africa
+  - Oceania
+  - South America
+  - ' Asia'
+  - ' Asia'
+  - ' Asia'
+  - Oceania
+  - Africa
+  - Europe
+  - ' Asia'
+  - Europe
+  - North America
+  - South America
+  - ' Asia'
+  - Oceania
+  - Europe
+  - South America
+  - ' Asia'
+  - ' Asia'
+  - Africa
+  - Africa
   countryRegions:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Andorra
+  - Angola
+  - Antigua and Barbuda
+  - Argentina
+  - Armenia
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belarus
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Bosnia and Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso
+  - Burundi
+  - Cambodia
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Costa Rica
+  - "C\xF4te d'Ivoire"
+  - Croatia
+  - Cuba
+  - Cyprus
+  - Czech Republic
+  - Demoratic Republic of the Congo
+  - Denmark
+  - Djibouti
+  - Dominica
+  - Dominican Republic
+  - Timor-Leste
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Eswatini
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - Gabon
+  - Georgia
+  - Germany
+  - Ghana
+  - Greece
+  - Grenada
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Kiribati
+  - Kosovo
+  - Kuwait
+  - Kyrgyzstan
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Liechtenstein
+  - Lithuania
+  - Luxembourg
+  - Madagascar
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Marshall Islands
+  - Mauritania
+  - Mauritius
   - Mexico
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Micronesia
+  - Moldova
+  - Monaco
+  - Mongolia
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Myanmar
+  - Namibia
+  - Nauru
+  - Nepal
+  - Netherlands
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - North Korea
+  - North Macedonia
+  - Norway
+  - Oman
+  - Pakistan
+  - Palau
+  - Palestine
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Qatar
+  - Republic of the Congo
+  - Romania
+  - Russia
+  - Rwanda
+  - Saint Vincent and the Grenadines
+  - Samoa
+  - San Marino
+  - "S\xE3o Tom\xE9 and Pr\xEDncipe"
+  - Saudi Arabia
+  - Senegal
+  - Serbia
+  - Seychelles
+  - Sierra Leone
+  - Singapore
+  - Slovakia
+  - Slovenia
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - South Korea
+  - South Sudan
+  - Spain
+  - Sri Lanka
+  - Saint Kitts and Nevis
+  - Saint Lucia
+  - Sudan
+  - Suriname
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tajikistan
+  - Tanzania
+  - Thailand
+  - The Bahamas
+  - The Gambia
+  - Togo
+  - Tonga
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey
+  - Turkmenistan
+  - Tuvalu
+  - Uganda
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States
+  - Uruguay
+  - Uzbekistan
+  - Vanuatu
+  - Vatican City
+  - Venezuela
+  - Vietnam
+  - Yemen
+  - Zambia
+  - Zimbabwe
   regionDiscription:
   - 
   - 
@@ -1507,10 +1723,208 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Mexico offers diverse experiences for travelers, from ancient ruins like Chichen
-    Itza to beautiful beaches along the Riviera Maya.Enjoy activities like snorkeling,
-    surfing, and exploring vibrant colonial cities such as Oaxaca. Sample delicious
-    cuisine from street tacos to mole sauce.
+  - Experience the energy of Mexico City, wander through colonial cities of Oaxaca
+    and Guanajuato, and bask in the sun-kissed beaches of the Riviera Maya. Explore
+    ancient civilizations at iconic sites like Chichen Itza, and tantalize your taste
+    buds with the diverse flavors of Mexican cuisine, from street tacos to mole.
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  nationalDish:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Mole poblano
   - 
   - 
   - 
@@ -1731,7 +2145,7 @@ MonoBehaviour:
 
     Multiva|67|Unknown|
 
-    BBVA|174|Unknown|'
+    BBVA|174|Unknown'
   - 
   - 
   - 
@@ -2919,7 +3333,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - _______
+  - 
   - 
   - 
   - 
