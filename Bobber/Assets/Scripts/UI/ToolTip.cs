@@ -6,8 +6,10 @@ public class ToolTip : MonoBehaviour {
     public GameObject toolTipPanel;
     public TextMeshProUGUI toolTipText;
 
-    private void Start() {
-        ShowTooltip(new Vector2(200,200), "Bergers are important too"); ;
+    private void OnMouseUp() {
+        if(!PlayerControllerManager.Instance.IsDragging) {
+            ShowTooltip(new Vector2(200, 200), "Bergers are important too"); ;
+        }
     }
 
     public void ShowTooltip(Vector2 position, string text) {
@@ -15,7 +17,7 @@ public class ToolTip : MonoBehaviour {
         toolTipText.text = text;
 
         // Set tooltip position
-        toolTipPanel.transform.position = position; 
+        toolTipPanel.transform.position = position;
 
         // Activate the tooltip panel
         toolTipPanel.SetActive(true);

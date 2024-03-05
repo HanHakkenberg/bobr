@@ -37,6 +37,13 @@ public class Loader : MonoBehaviour {
         TippingCulture = 18,
         TransportInfo = 19,
         TransportLink = 20,
+        DrivingInformation = 21,
+        Commonscams = 22,
+        Heathcare = 23,
+        Clothing = 24,
+        TapWater = 25,
+        SoloFemaleTraveler = 26,
+        EventsAndHolidays = 27,
     }
 
     public KindOfInfo kindOfInfo;
@@ -382,6 +389,46 @@ public class Loader : MonoBehaviour {
                         case (int)KindOfInfo.NationalDish:
                         currentEdditCountryInfo.nationalDish.Add(currLineElements[columnIndex]);
                         break;
+
+                        case (int)KindOfInfo.EventsAndHolidays:
+                        currentEdditCountryInfo.eventsAndHolidays.Add(currLineElements[columnIndex]);
+                        break;
+
+                        // to config
+                        /*case (int)KindOfInfo.Heathcare:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Clothing:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+                        case (int)KindOfInfo.localCuisine:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TapWater:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TaxiAndFoodApps:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.TippingCulture:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.SoloFemaleTraveler:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.DrivingInformation:
+                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
+                        break;
+
+                        case (int)KindOfInfo.Commonscams:
+                        currentEdditCountryInfo.nationalDish.Add(currLineElements[columnIndex]);
+                        break;*/
                     }
                 }
                 currentEdditCountryInfo.countryRegionName.Add(currentCountyRegion.ToLower());

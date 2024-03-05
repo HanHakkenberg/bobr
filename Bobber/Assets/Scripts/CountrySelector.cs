@@ -7,7 +7,7 @@ public class CountrySelector : MonoBehaviour {
         DateManager.Instance.currentlySelectedCountry = transform.parent.gameObject;
     }
 
-    private void OnMouseDown() {
+    private void OnMouseUp() {
         if(!PlayerControllerManager.Instance.NoGlobeAction && !PlayerControllerManager.Instance.IsDragging) {
             SelectCountry();
         }

@@ -1,7 +1,5 @@
 using System;
-using System.Collections.Generic;
 using TMPro;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -62,6 +60,23 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     public TextMeshProUGUI theBadText;
     public TextMeshProUGUI theUglyText;
 
+    [Header("Events and Holidays")]
+    public GameObject[] eventDateDataDisplay;
+    private TextMeshProUGUI[] eventDateNameDisplay;
+    private TextMeshProUGUI[] eventDateDisplay;
+    private TextMeshProUGUI[] eventLocationDisplay;
+    public TextMeshProUGUI yearDisplayText;
+
+    public RectTransform pointPrefab;
+
+    [Header("Color Map Graph")]
+    public RectTransform graphContainer;
+    public float padding = 5f;
+
+    [Header("Dates graph")]
+    public RectTransform dateGraphContainer;
+
+
 
     void Start() {
         panelRectTransform = GetComponent<RectTransform>();
@@ -80,6 +95,22 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         DateManager.Instance.selectedCountryChanged += SelectedCountryChange;
         gameObject.SetActive(false);
 
+
+
+        eventDateNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
+        eventDateDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
+        eventLocationDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
+
+        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
+            Transform[] children = eventDateDataDisplay[i].GetComponentsInChildren<Transform>();
+
+            eventDateNameDisplay[i] = children[1].GetComponent<TextMeshProUGUI>();
+            eventLocationDisplay[i] = children[2].GetComponent<TextMeshProUGUI>();
+            eventDateDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
+        }
+
+
+
         atmBankNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
         atmWithdrawlFeeDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
         atmWithdrawlLimitDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
@@ -91,6 +122,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
             atmWithdrawlFeeDisplay[i] = children[2].GetComponent<TextMeshProUGUI>();
             atmWithdrawlLimitDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
         }
+
+        yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
     }
 
     void Update() {
@@ -120,6 +153,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
 
         FillData();
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
         myScrollRect.normalizedPosition = new Vector2(0, 1);
         myScrollRect.velocity = new Vector2(0, 0);
     }
@@ -129,10 +163,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
             atmDataDisplay[i].SetActive(false);
         }
     }
-
+    CountryInfoData liveCountryInfoData;
     private void FillData() {
         string countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
-        CountryInfoData liveCountryInfoData = DateManager.Instance.liveCountryInfoData;
+        liveCountryInfoData = DateManager.Instance.liveCountryInfoData;
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
 
         #region Plug Info
@@ -223,87 +257,179 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         nationalDishText.text = liveCountryInfoData.nationalDish[countryInfoDataIndex];
         nationalDishImage.sprite = Resources.Load<Sprite>("NationalDish/" + nationalDishText.text);
         #endregion
-
+        string[] _dataSplit;
         #region ATMData
-        string[] atmDataSplit = liveCountryInfoData.atmInformation[countryInfoDataIndex].Split('|');
+        currencyInfo.text = liveCountryInfoData.currencyInfo[countryInfoDataIndex];
 
-        for(int i = 0; i < atmDataSplit.Length; i += 3) {
-            if(i > atmDataSplit.Length) {
+        _dataSplit = liveCountryInfoData.atmInformation[countryInfoDataIndex].Split('|');
+
+        for(int i = 0; i < _dataSplit.Length; i += 3) {
+            if(i > _dataSplit.Length) {
                 break;
             }
 
             if(i == 0) {
                 atmDataDisplay[i].SetActive(true);
-                atmBankNameDisplay[i].text = atmDataSplit[i] + currencyIcon;
-                atmWithdrawlFeeDisplay[i].text = atmDataSplit[i + 1] + currencyIcon;
-                atmWithdrawlLimitDisplay[i].text = atmDataSplit[i + 2] + currencyIcon;
+                atmBankNameDisplay[i].text = _dataSplit[i] + currencyIcon;
+                atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1] + currencyIcon;
+                atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2] + currencyIcon;
             } else {
                 atmDataDisplay[i / 3].SetActive(true);
-                atmBankNameDisplay[i / 3].text = atmDataSplit[i] + currencyIcon;
-                atmWithdrawlFeeDisplay[i / 3].text = atmDataSplit[i + 1] + currencyIcon;
-                atmWithdrawlLimitDisplay[i / 3].text = atmDataSplit[i + 2] + currencyIcon;
+                atmBankNameDisplay[i / 3].text = _dataSplit[i] + currencyIcon;
+                atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1] + currencyIcon;
+                atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2] + currencyIcon;
             }
 
         }
         #endregion
 
-        AnimationCurve animationCurve = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)];
+        FillEventAndHolidayData();
 
-        // Get keyframes from the animation curve
-        Keyframe[] keyframes = animationCurve.keys;
-
-        // Find maximum time and value
-        float maxTime = keyframes[keyframes.Length - 1].time;
-        float maxValue = 0f;
-        foreach(Keyframe keyframe in keyframes) {
-            if(keyframe.value > maxValue)
-                maxValue = keyframe.value;
+        #region Make Graph
+        Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
+        Keyframe firstKey = new Keyframe();
+        for(int i = 0; i < _keyframes.Length; i++) {
+            if(i == 0) {
+                CreateGraph(graphContainer, _keyframes[i], firstKey, false);
+                firstKey = _keyframes[i];
+            } else {
+                CreateGraph(graphContainer, _keyframes[i], firstKey, true);
+                firstKey = _keyframes[i];
+            }
         }
+        #endregion
+    }
 
-        // Create points at keyframe positions
-        for(int i = 0; i < keyframes.Length; i++) {
-            // Normalize time and value
-            float normalizedTime = keyframes[i].time / maxTime;
-            float normalizedValue = keyframes[i].value / maxValue;
 
-            // Calculate anchored position relative to the graph container size
-            float x = normalizedTime * (graphContainer.rect.width);
-            float y = normalizedValue * (graphContainer.rect.height);
+    private void FillEventAndHolidayData() {
+        foreach(Transform child in dateGraphContainer.transform) {
+            Destroy(child.gameObject);
+        }
+        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
+            eventDateDataDisplay[i].SetActive(false);
+        }
+        string[] _dataSplit;
 
-            CreatePoint(new Vector2(x - padding, y - padding));
+        _dataSplit = liveCountryInfoData.eventsAndHolidays[countryInfoDataIndex].Split('|');
+        int currentYear = DateManager.Instance.CurrentDate.Year;
+        DateTime startDate = new DateTime(currentYear, 1, 1);
 
-            // Draw line
-            if(i > 0) {
-                Vector2 previousPosition = new Vector2(
-                    keyframes[i - 1].time / maxTime * (graphContainer.rect.width),
-                    keyframes[i - 1].value / maxValue * (graphContainer.rect.height)
-                );
+        DateTime currentDate;
+        int daysPassed;
+        Keyframe key;
+        Keyframe firstKey = new Keyframe();
+        float randomL;
+        string[] dateParts = null;
 
-                DrawLine(previousPosition, new Vector2(x, y));
+        for(int i = 0; i < _dataSplit.Length; i += 3) {
+            if(i > _dataSplit.Length) {
+                break;
+            }
+            randomL = UnityEngine.Random.Range(0f, 1.0f);
+
+            dateParts = _dataSplit[i + 2].Split('~');
+
+            if(!dateParts[0].Contains(currentYear.ToString())) {
+                break;
+            }
+
+            for(int c = 0; c < dateParts.Length; c++) {
+                currentDate = DateTime.Parse(dateParts[c]);
+                daysPassed = (currentDate - startDate).Days;
+                key = new Keyframe(daysPassed, randomL);
+
+                if(c == 1) {
+                    CreateGraph(dateGraphContainer, key, firstKey, true);
+                } else {
+                    firstKey = key;
+                    CreateGraph(dateGraphContainer, key, firstKey, false);
+                }
+            }
+
+
+            if(i == 0) {
+                eventDateDataDisplay[i].SetActive(true);
+                eventDateNameDisplay[i].text = _dataSplit[i];
+                eventDateDisplay[i].text = _dataSplit[i + 1];
+                eventLocationDisplay[i].text = _dataSplit[i + 2];
+            } else {
+                eventDateDataDisplay[i / 3].SetActive(true);
+                eventDateNameDisplay[i / 3].text = _dataSplit[i];
+                eventDateDisplay[i / 3].text = _dataSplit[i + 1];
+                eventLocationDisplay[i / 3].text = _dataSplit[i + 2];
             }
         }
     }
 
-    public RectTransform pointPrefab;
-    public RectTransform graphContainer;
-    public float padding = 5f;
+    float maxTime = 365f;
+    float maxValue = 1;
 
+    public void CreateGraph(RectTransform _graphContainer, Keyframe[] _keyframes, bool[] connectPoints) {
+        // Create points at keyframe positions
+        for(int i = 0; i < _keyframes.Length; i++) {
+            // Normalize time and value
+            float normalizedTime = _keyframes[i].time / maxTime;
+            float normalizedValue = _keyframes[i].value / maxValue;
 
-    private void CreatePoint(Vector2 anchoredPosition) {
-        // Instantiate point prefab
-        RectTransform point = Instantiate(pointPrefab, graphContainer);
+            // Calculate anchored position relative to the graph container size
+            float x = normalizedTime * (_graphContainer.rect.width);
+            float y = normalizedValue * (_graphContainer.rect.height);
 
-        // Set anchored position
-        point.anchoredPosition = anchoredPosition;
+            CreatePoint(new Vector2(x - padding, y - padding), _graphContainer);
+
+            // Draw line
+            if(i > 0) {
+                if(connectPoints == null || connectPoints[i]) {
+
+                    Vector2 previousPosition = new Vector2(
+                        _keyframes[i - 1].time / maxTime * (_graphContainer.rect.width),
+                        _keyframes[i - 1].value / maxValue * (_graphContainer.rect.height)
+                    );
+
+                    DrawLine(previousPosition, new Vector2(x, y), _graphContainer);
+                }
+            }
+        }
     }
 
-    private void DrawLine(Vector2 startPos, Vector2 endPos) {
+    public void CreateGraph(RectTransform _graphContainer, Keyframe _keyframe, Keyframe _previousKeyframe, bool connectPoints) {
+        // Normalize time and value for the current keyframe
+        float normalizedTime = _keyframe.time / maxTime;
+        float normalizedValue = _keyframe.value / maxValue;
+
+        // Calculate anchored position relative to the graph container size for the current keyframe
+        float x = normalizedTime * (_graphContainer.rect.width);
+        float y = normalizedValue * (_graphContainer.rect.height);
+
+        CreatePoint(new Vector2(x - padding, y - padding), _graphContainer);
+
+        // Draw line if previous keyframe exists and connectPoints is true
+        if(connectPoints) { // Check if _previousKeyframe is not null
+            Vector2 previousPosition = new Vector2(
+                _previousKeyframe.time / maxTime * (_graphContainer.rect.width),
+                _previousKeyframe.value / maxValue * (_graphContainer.rect.height)
+            );
+
+            DrawLine(previousPosition, new Vector2(x, y), _graphContainer);
+        }
+    }
+
+    private void CreatePoint(Vector2 _anchoredPosition, RectTransform _graphContainer) {
+        // Instantiate point prefab
+        RectTransform point = Instantiate(pointPrefab, _graphContainer);
+
+        // Set anchored position
+        point.anchoredPosition = _anchoredPosition;
+    }
+
+    private void DrawLine(Vector2 startPos, Vector2 endPos, RectTransform _graphContainer) {
         GameObject line = new GameObject("Line", typeof(Image));
-        line.transform.SetParent(graphContainer, false);
+        line.transform.SetParent(_graphContainer, false);
         Image lineImage = line.GetComponent<Image>();
         lineImage.color = Color.black;
 
         RectTransform lineRect = line.GetComponent<RectTransform>();
+        lineRect.SetAsFirstSibling();
 
         // Calculate direction and distance
         Vector2 direction = (endPos - startPos).normalized;
@@ -360,6 +486,14 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     public void OnPointerUp(PointerEventData eventData) {
         if(isDragging)
             isDragging = false;
+    }
+
+    public void ChangeYear(int _yearsToAdd) {
+        DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
+        yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
+        FillEventAndHolidayData();
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
     }
 }
 

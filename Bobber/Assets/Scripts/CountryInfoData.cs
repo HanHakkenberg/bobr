@@ -31,6 +31,8 @@ public class CountryInfoData : ScriptableObject {
     public List<string> SimcardInfo = new List<string>();
     public List<string> SimcardCompanies = new List<string>();
 
+    public List<string> eventsAndHolidays = new List<string>();
+
     public int GetCountryRegionIndex(string _countryRegion) {
         return FindStringIndex(_countryRegion.ToLower());
     }

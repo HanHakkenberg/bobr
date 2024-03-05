@@ -254,7 +254,7 @@ MonoBehaviour:
   - ABCL
   - G
   - CE
-  - 
+  - CEF
   - CEFK
   - CEFK
   - DG
@@ -266,7 +266,7 @@ MonoBehaviour:
   - CE
   - CL
   - CF
-  - 
+  - M
   - CF
   - I
   - CF
@@ -301,113 +301,113 @@ MonoBehaviour:
   - CF
   - G
   - CF
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - ABCDEF
+  - CF
+  - CDG
+  - M
   - AB
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - ACDGI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - CL
+  - CJ
+  - CF
+  - CF
+  - CE
+  - G
+  - G
+  - CDGJKL
+  - CE
+  - G
   - AB
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - C
+  - CG
+  - AB
+  - AB
+  - CF
+  - CEF
+  - CE
+  - CF
+  - CE
+  - CFM
+  - ACDFGI
+  - DM
+  - I
+  - CDM
+  - CF
+  - I
+  - A
+  - CDEF
+  - DG
+  - C
+  - CF
+  - CF
+  - G
+  - CD
+  - AB
+  - CH
+  - AB
+  - I
+  - C
+  - AC
+  - ABC
+  - CE
+  - CF
+  - G
+  - CE
+  - CF
+  - CF
+  - CJ
+  - ABG
+  - I
+  - CFL
+  - CF
+  - G
+  - CDEK
+  - CF
+  - G
+  - DG
+  - G
+  - CE
+  - CF
+  - GI
+  - C
+  - 'Belize: '
+  - CF
+  - CD
+  - CF
+  - DG
+  - DG
+  - G
+  - CD
+  - ABCF
+  - CF
+  - CJ
+  - CEL
+  - AB
+  - CF
+  - DG
+  - ABCO
+  - AB
+  - G
+  - C
+  - I
+  - AB
+  - CE
+  - CF
+  - CF
+  - I
+  - G
+  - CF
+  - G
+  - G
+  - AB
+  - CFL
+  - CF
+  - I
+  - CFL
+  - AB
+  - ABCD
+  - ADG
+  - CDG
+  - DG
   VoltageInfo:
   - 220 V
   - 230 V
@@ -452,7 +452,7 @@ MonoBehaviour:
   - 110 V / 220 V
   - 230 V
   - 230 V
-  - 
+  - 220 V
   - 230 V
   - 220 V
   - 230 V
@@ -464,7 +464,7 @@ MonoBehaviour:
   - 220 V
   - 230 V
   - 230 V
-  - 
+  - 230 V
   - 220 V
   - 240 V
   - 230 V
@@ -499,113 +499,113 @@ MonoBehaviour:
   - 230 V
   - 240 V
   - 220 V
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 127V
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
   - 230 V
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - 230 V
+  - 230 V
+  - 220 V
+  - 120 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 240 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 230 V
+  - 127V
+  - 120 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 240 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 240 V
+  - 230 V
+  - 120 V
+  - 230 V
+  - 120 V
+  - 240 V
+  - 220 V
+  - 220 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 240 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 110 V / 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 240 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 127 V / 230 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 110 V
+  - 220 V
+  - 230 V
+  - 230 V
   - 115 V
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - 230 V
+  - 220 V
+  - 240 V
+  - 115 V
+  - 230 V
+  - 230 V
+  - 220 V
+  - 230 V
+  - 240 V
+  - 230 V
+  - 230 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 120 V
+  - 220 V
+  - 230 V
+  - 230 V
+  - 240 V
   currency:
   - Afghan Afghani
   - Albanian Lek
@@ -698,7 +698,7 @@ MonoBehaviour:
   - Kazakhstan Tenge
   - Kenyan Shilling
   - Kiribati Dollar
-  - Euro|Dollar
+  - Euro|Dinar
   - Kuwaiti Dinar
   - Kyrgyzstan Som
   - Laos Kip
@@ -1102,7 +1102,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - The Euro is the main currency of Kosovo but because there are also ethnic Serbian
+    Majorities inside of Kosovo. These areas mostly at the north and east of Kosovo
+    is where they somtimes use Serbian Dinar
   - 
   - 
   - 
@@ -3532,6 +3534,212 @@ MonoBehaviour:
   - 
   - 
   - _______
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  eventsAndHolidays:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - "La Fiesta Grande De Enero(Parachico Race)|Chiapa de Corzo|2024-01-08|\nLa Fiesta
+    Grande De Enero(performances)|Chiapa de Corzo|2024-01-15 ~ 2024-01-23|\nCarnaval
+    De Mazatl\xE1n|Celebrated across Mexico|2024-02-08 ~ 2024-02-13|\nFestival De
+    San Jos\xE9|San Jos\xE9 del Cabo|2024-03-19 ~ 2024-03-26|\nSemana Santa|Celebrated
+    across Mexico|2024-03-24 ~ 2024-03-30|\nTantra Festival Tulum|Tulum|2024-03-13
+    ~ 2024-03-17|\nDia De Los Locos|San Miguel de Allende|2024-06-16|\nGuelaguetza
+    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nGuelaguetza
+    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nGuelaguetza
+    Festival|Oaxaca City and surrounding villages|2025-07-19 ~ 2025-07-25"
   - 
   - 
   - 
