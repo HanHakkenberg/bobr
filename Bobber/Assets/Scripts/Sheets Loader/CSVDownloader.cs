@@ -5,18 +5,14 @@ using UnityEngine;
 using UnityEngine.Networking;
 
 public static class CSVDownloader {
-    private const string k_googleSheetDocID = "1jRaJHYfLG1lvjKvfpJVO4HsMa-FaaP7boUyqtJYA1sE";
-
-    // docs.google.com/spreadsheets/d/13zXZxMWmS5ShIIxXd8OIOIf6JCBYmwziav9OsLdPH1U/edit#gid=0
-    private const string url = "https://docs.google.com/spreadsheets/d/" + k_googleSheetDocID + "/export?format=csv";
     private const string urlStart = "https://docs.google.com/spreadsheets/d/";
     private const string urlEnd = "/export?format=csv";
 
-    internal static IEnumerator DownloadData(System.Action<string, Loader.DataType> onCompleted,Loader.DataType toPassOn) {
+    internal static IEnumerator DownloadData(System.Action<string> onCompleted, string key) {
         yield return new WaitForEndOfFrame();
 
         string downloadData = null;
-        using(UnityWebRequest webRequest = UnityWebRequest.Get(url)) {
+        using(UnityWebRequest webRequest = UnityWebRequest.Get(urlStart + key + urlEnd)) {
             Debug.Log("Starting Download...");
             yield return webRequest.SendWebRequest();
             int equalsIndex = ExtractEqualsIndex(webRequest.downloadHandler);
@@ -35,7 +31,7 @@ public static class CSVDownloader {
             }
         }
 
-        onCompleted(downloadData, toPassOn);
+        onCompleted(downloadData);
     }
 
     internal static void InstantDownloadData(System.Action<string> onCompleted, string key) {

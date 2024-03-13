@@ -4,6 +4,8 @@ using UnityEngine;
 
 [CreateAssetMenu(fileName = "CountryInfoData", menuName = "ScriptableObjects/CountryInfoData", order = 1)]
 public class CountryInfoData : ScriptableObject {
+    public string mykey;
+
     public List<string> countryRegionName = new List<string>();
 
     public List<string> plugInfo = new List<string>();
@@ -21,7 +23,7 @@ public class CountryInfoData : ScriptableObject {
 
     public List<string> atmInformation = new List<string>();
 
-    public List<string> TransportInfo = new List<string>();
+    public List<string> TransportInfo = new List<string>(); 
     public List<string> TransportLink = new List<string>();
 
     public List<string> TheGood = new List<string>();
@@ -32,6 +34,9 @@ public class CountryInfoData : ScriptableObject {
     public List<string> SimcardCompanies = new List<string>();
 
     public List<string> eventsAndHolidays = new List<string>();
+
+    public List<string> commonScams = new List<string>();
+
 
     public int GetCountryRegionIndex(string _countryRegion) {
         return FindStringIndex(_countryRegion.ToLower());

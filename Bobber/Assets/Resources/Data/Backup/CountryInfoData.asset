@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e89e1cdef9e5719498909fffdf5ab52f, type: 3}
   m_Name: CountryInfoData
   m_EditorClassIdentifier: 
+  mykey: 118zJz9oBE9vvSeDJwLGt8kgrPADS4Xg1BfGodKNFPms
   countryRegionName:
   - afghanistan
   - albania
@@ -56,7 +57,7 @@ MonoBehaviour:
   - cuba
   - cyprus
   - czech republic
-  - demoratic republic of the congo
+  - democratic republic of the congo
   - denmark
   - djibouti
   - dominica
@@ -623,7 +624,7 @@ MonoBehaviour:
   - Barbadian Dollar
   - Belarusian Ruble
   - Euro
-  - Belize Dollar
+  - Belize Dollar|US Dollar
   - West African CFA franc
   - Bhutanese Ngultrum
   - "Bolivia Bol\xEDviano"
@@ -681,7 +682,7 @@ MonoBehaviour:
   - Guyana Dollar
   - Haitian Gourde
   - Honduras Lempira
-  - 'Hungary Forin
+  - 'Hungary Forint
 
 '
   - Iceland Krona
@@ -737,7 +738,7 @@ MonoBehaviour:
   - '
 
     New Zealand Dollar'
-  - Nicaragua Cordoba
+  - "Nicaragua C\xF3rdoba"
   - West African CFA franc
   - Nigeria Naira
   - North Korea Won
@@ -796,7 +797,7 @@ MonoBehaviour:
   - Trinidad and Tobago Dollar
   - Tunisian Dinar
   - Turkey Lira
-  - Turkmenistani Manat
+  - Turkmenistan Manat
   - Tuvalu Dollar
   - Ugandan Shilling
   - Ukraine Hryvnia
@@ -829,7 +830,7 @@ MonoBehaviour:
   - BB$
   - Rbl
   - "\u20AC"
-  - BZ$
+  - BZ$|$
   - F.CFA
   - Nu.
   - $b
@@ -1031,7 +1032,23 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - '14th payday Belmopan and 15th rest of the country
+
+    frydays buzzy
+
+    ATMs
+    Are rare
+
+    Cash heavy country
+
+    you can pay with us dollars
+
+    Paying
+    in cash might be cheaper for tours since some oporators wont include the tax
+
+
+    Heritage
+    Bank can only be used by specific cards'
   - 
   - 
   - 
@@ -1104,7 +1121,7 @@ MonoBehaviour:
   - 
   - The Euro is the main currency of Kosovo but because there are also ethnic Serbian
     Majorities inside of Kosovo. These areas mostly at the north and east of Kosovo
-    is where they somtimes use Serbian Dinar
+    is where they sometimes use Serbian Dinar
   - 
   - 
   - 
@@ -1125,13 +1142,19 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Mexico is a cash Heavy Country. What this means is that in a lot of cases cash
-    is the only way to pay at restaurants shops and other everyday stops. It's better
-    to pay in pesos than in dollars even if it's accepted. With pesos you will end
-    up paying less for the same because local buisnesses usually have bad exchange
-    rates. When using an ATM and it asks you if you want them to do the conversion
-    always decline. Don't go to the ATM on thee 15th or 30th of the month because
-    it's pay day
+  - 'Mexico relies heavily on cash transactions. In many instances, cash is the primary
+    method of payment at restaurants, shops, and other daily establishments. It''s
+    advisable to use pesos rather than dollars, even if both currencies are accepted.
+    Opting for pesos often results in lower costs, as local businesses typically
+    offer unfavorable exchange rates.
+
+    
+
+    When using an ATM, decline the
+    option to have the conversion done by the machine. Avoid visiting ATMs on the
+    15th or 30th of the month, as these are payday periods and the machines may be
+    busier. Additionally, if you have Dollar bills, ensure they are in nearly perfect
+    condition for them to be accepted in Mexico.'
   - 
   - 
   - 
@@ -1462,7 +1485,7 @@ MonoBehaviour:
   - Cuba
   - Cyprus
   - Czech Republic
-  - Demoratic Republic of the Congo
+  - Democratic Republic of the Congo
   - Denmark
   - Djibouti
   - Dominica
@@ -1617,206 +1640,206 @@ MonoBehaviour:
   - Zambia
   - Zimbabwe
   regionDiscription:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Andorra
+  - Angola
+  - Antigua and Barbuda
+  - Argentina
+  - Armenia
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belarus
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Bosnia and Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso
+  - Burundi
+  - Cambodia
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Costa Rica
+  - "C\xF4te d'Ivoire"
+  - Croatia
+  - Cuba
+  - Cyprus
+  - Czech Republic
+  - Democratic Republic of the Congo
+  - Denmark
+  - Djibouti
+  - Dominica
+  - Dominican Republic
+  - Timor-Leste
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Eswatini
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - Gabon
+  - Georgia
+  - Germany
+  - Ghana
+  - Greece
+  - Grenada
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Kiribati
+  - Kosovo
+  - Kuwait
+  - Kyrgyzstan
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Liechtenstein
+  - Lithuania
+  - Luxembourg
+  - Madagascar
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Marshall Islands
+  - Mauritania
+  - Mauritius
   - Experience the energy of Mexico City, wander through colonial cities of Oaxaca
     and Guanajuato, and bask in the sun-kissed beaches of the Riviera Maya. Explore
     ancient civilizations at iconic sites like Chichen Itza, and tantalize your taste
     buds with the diverse flavors of Mexican cuisine, from street tacos to mole.
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Micronesia
+  - Moldova
+  - Monaco
+  - Mongolia
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Myanmar
+  - Namibia
+  - Nauru
+  - Nepal
+  - Netherlands
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - North Korea
+  - North Macedonia
+  - Norway
+  - Oman
+  - Pakistan
+  - Palau
+  - Palestine
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Qatar
+  - Republic of the Congo
+  - Romania
+  - Russia
+  - Rwanda
+  - Saint Vincent and the Grenadines
+  - Samoa
+  - San Marino
+  - "S\xE3o Tom\xE9 and Pr\xEDncipe"
+  - Saudi Arabia
+  - Senegal
+  - Serbia
+  - Seychelles
+  - Sierra Leone
+  - Singapore
+  - Slovakia
+  - Slovenia
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - South Korea
+  - South Sudan
+  - Spain
+  - Sri Lanka
+  - Saint Kitts and Nevis
+  - Saint Lucia
+  - Sudan
+  - Suriname
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tajikistan
+  - Tanzania
+  - Thailand
+  - The Bahamas
+  - The Gambia
+  - Togo
+  - Tonga
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey
+  - Turkmenistan
+  - Tuvalu
+  - Uganda
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States
+  - Uruguay
+  - Uzbekistan
+  - Vanuatu
+  - Vatican City
+  - Venezuela
+  - Vietnam
+  - Yemen
+  - Zambia
+  - Zimbabwe
   nationalDish:
   - 
   - 
@@ -1834,7 +1857,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - Rice and Beans
   - 
   - 
   - 
@@ -2005,7 +2028,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - Apple pie
   - 
   - 
   - 
@@ -2032,6 +2055,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Atlantic Bank|Free|No Max|Scotiabank|BZ $16.00|BZ $1500|Belize Bank|BZ $7.00
+    +1%|BZ $1,000|Heritage Bank|BZ $6.00|BZ $1000.00
   - 
   - 
   - 
@@ -2123,31 +2148,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 'Inbursa|22|Unknown|
-
-    BanBajio|23|Unknown|
-
-    Banca Mifel|27|Unknown|
-
-    BanCoppel|29|Unknown|
-
-    CitiBanamex|31|Unknown|
-
-    Banco
-    Azteca|35|Unknown|
-
-    Santander|35|9000|
-
-    HSBC|36|15000|
-
-    Banregio|36|Unknown|
-
-    Banorte|58|Unknown|
-
-    Multiva|67|Unknown|
-
-    BBVA|174|Unknown'
+  - Inbursa|22|Unknown|BanBajio|23|Unknown|Banca Mifel|27|Unknown|BanCoppel|29|Unknown|CitiBanamex|31|Unknown|Banco
+    Azteca|35|Unknown|Santander|35|9000|HSBC|36|15000|Banregio|36|Unknown|Banorte|58|Unknown|Multiva|67|Unknown|BBVA|174|Unknown
   - 
   - 
   - 
@@ -2345,7 +2347,17 @@ MonoBehaviour:
   - 
   - 
   - 
-  - _______
+  - 'Mexico city app taxis(Pink and white)
+
+
+    Uber not everywhere in mexico
+
+
+    Mexico
+    city metro
+
+
+    Colectivos(public bus system might be hard with luggadge)'
   - 
   - 
   - 
@@ -2543,7 +2555,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - _______
+  - 'ETN Turistar Lujo APP
+
+
+    Mexico city app'
   - 
   - 
   - 
@@ -2741,7 +2756,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - _______
+  - 'The value for money is amazing in mexico. From delishous food to amazing beaches
+    and cultural cities. '
   - 
   - 
   - 
@@ -2847,6 +2863,11 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'You can''t flush the toilet paper!
+
+    Island time
+
+    Lots of muskitos'
   - 
   - 
   - 
@@ -2938,8 +2959,12 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - _______
+  - 'Poor infrastructure and improper waste disposal damage marine life and ecosystems,
+    letting excessive waste, like plastic and sewage, into the sea.
+
+
+    Popular
+    tourist destinations are often targeted by scams and deception.'
   - 
   - 
   - 
@@ -3137,7 +3162,15 @@ MonoBehaviour:
   - 
   - 
   - 
-  - _______
+  - 'While traveling in Mexico, please be aware of potential risks such as homicides,
+    kidnappings, carjackings, and assaults, which can occur throughout the country.
+    Additionally, criminal organizations and drug cartels operate even in tourist
+    areas. Stay vigilant and exercise caution during your travels.
+
+
+    Express
+    kidnappings are a genuine risk for travelers, where gangs abduct individuals
+    and demand large withdrawals from their accounts.'
   - 
   - 
   - 
@@ -3243,6 +3276,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Digi has better covarige
   - 
   - 
   - 
@@ -3334,8 +3368,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Turn on data roming if you use your home sim
   - 
   - 
   - 
@@ -3441,7 +3474,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - 'Digi
+
+    Smart'
   - 
   - 
   - 
@@ -3737,9 +3772,316 @@ MonoBehaviour:
     San Jos\xE9|San Jos\xE9 del Cabo|2024-03-19 ~ 2024-03-26|\nSemana Santa|Celebrated
     across Mexico|2024-03-24 ~ 2024-03-30|\nTantra Festival Tulum|Tulum|2024-03-13
     ~ 2024-03-17|\nDia De Los Locos|San Miguel de Allende|2024-06-16|\nGuelaguetza
-    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nGuelaguetza
-    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nGuelaguetza
-    Festival|Oaxaca City and surrounding villages|2025-07-19 ~ 2025-07-25"
+    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nRomer\xEDa
+    De La Virgen De Zapopan|Guadalajara Metropolitan Region|2024-10-12|\nFestival
+    Internacional Cervantino|Guanajuato City|2024-10-15 ~ 2024-11-02|\nJanal Pix\xE1n|M\xE9rida|2024-10-31
+    ~ 2024-11-02|\nLas Posadas|Celebrated across Mexico|2024-12-16 ~ 2024-12-24"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  commonScams:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'Customs:
+
+    When flying into Mexico, you might encounter customs officials
+    who accuse you of bringing in too many cigarettes and demand a fine.
+
+
+    Services:
+
+    In
+    various situations, you may pay for a service only to find it incomplete or not
+    done at all. This could happen on the street or even in restaurants, where the
+    final bill may exceed your initial expectation.
+
+
+    Restaurants:
+
+    Some
+    restaurants may add unrequested items to your bill. Always review your bill carefully
+    before paying to avoid overcharges.
+
+
+    Menu:
+
+    Be aware that the prices
+    on the menu might differ from what''s on your final bill. Feel free to ask to
+    see the menu again, as some restaurants might have multiple menus with varying
+    prices.
+
+
+    Card Payment:
+
+    When paying by card, ensure the establishment
+    brings a card reader to your table. Be cautious of establishments claiming your
+    card didn''t work and requesting cash payment, as this could result in double
+    payment.
+
+
+    Currency:
+
+    Verify that you''re paying in pesos, not dollars,
+    especially when using a card. Some dishonest shop owners may attempt to charge
+    in dollars to overcharge you.
+
+
+    Change:
+
+    Incorrect change is a common
+    issue. Always double-check the change you receive, particularly when using large
+    bills, to avoid being shortchanged.
+
+
+    Accidents:
+
+    In the event of an
+    accident, be cautious as it could be a setup for robbery. Prioritize knowing
+    the location of your valuables in such situations.
+
+
+    Taxis:
+
+    Taxi drivers
+    on the street may overcharge. It''s preferable to use a taxi app or official
+    taxi stand. If using street taxis, agree on the fare before getting in.
+
+
+    Valuables:
+
+    Beware
+    of scams involving fake diamonds and gold. Deals may seem enticing, but they''re
+    often fraudulent.
+
+
+    Airbnb:
+
+    Watch out for fake property listings or
+    misleading images. Ensure the property matches the description and images provided.
+
+
+    Gas
+    Stations:
+
+    Check that the gas pump starts at zero to avoid overcharging.
+    Stay focused until you''ve paid the correct amount.
+
+
+    Bills:
+
+    Be cautious
+    of bill switching. Confirm the denominations of bills you hand over to prevent
+    being cheated.
+
+
+    ATMs:
+
+    Always decline ATM conversion rates. Check that
+    all cash dispenses properly, and use ATMs from reputable banks rather than standalone
+    machines.
+
+
+    Toll: In some parts of mexico watch out for fake toll stops
+
+
+    Taxi:
+    If any Taxi diver tells you your bus or shuttle is not going its probrably a
+    lie to get you to take his taxi
+
+
+    Extra Fees: Extra fees after already renting
+    a car online'
   - 
   - 
   - 

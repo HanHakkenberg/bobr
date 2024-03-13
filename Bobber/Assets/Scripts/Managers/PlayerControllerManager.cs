@@ -50,7 +50,7 @@ public class PlayerControllerManager : MonoBehaviour {
         if(Input.GetMouseButtonDown(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)) {
             isPointerDown = true;
             pointerDownTime = Time.time;
-            if(!DateManager.Instance.canDeselect) {
+            if(!GUIManager.Instance.CursorOutsideUIArea()) {
                 noGlobeAction = true;
             } else {
                 noGlobeAction = false;

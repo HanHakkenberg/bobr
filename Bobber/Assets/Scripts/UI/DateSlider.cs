@@ -7,6 +7,7 @@ using System.Text.RegularExpressions;
 
 public class DateSlider : MonoBehaviour {
     public Slider dateSlider;
+    public DatePanal datePanal;
     private float lastSliderValue;
     public float interpolationSpeed = 1000f;
 
@@ -52,5 +53,9 @@ public class DateSlider : MonoBehaviour {
         DateManager.Instance.CurrentDate = interpolatedDate;
         DateManager.selectedDay = daysElapsed;
         CameraController.canTurn = false;
+    }
+    public void ChangeYear(int _yearsToAdd) {
+        DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
+        datePanal.UpdateText();
     }
 }

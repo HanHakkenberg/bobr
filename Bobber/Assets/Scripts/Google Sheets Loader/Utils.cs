@@ -14,4 +14,12 @@ public class Utils : MonoBehaviour{
     public static bool IsIOS(){
         return !IsAndroid();
     }
+
+    public static char NewLineCharacter() {
+        return Utils.IsIOS() ? '\n' : '\r';
+    }
+
+    public static string NewLineString() {
+        return Utils.IsIOS() ? "\r" : "\n";
+    }
 }

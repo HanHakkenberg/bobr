@@ -14,7 +14,6 @@ public class Loader : MonoBehaviour {
     public static bool loadComplete = false;
     private ColorIndexData currentEddit;
     private CountryInfoData currentEdditCountryInfo;
-    private float amountOfColors;
 
     public enum KindOfInfo {
         Continent = 1,
@@ -55,12 +54,9 @@ public class Loader : MonoBehaviour {
 
     public DataType currentDataType;
 
-    public void Load(DataType dataType) {
-        StartCoroutine(CSVDownloader.DownloadData(AfterDownload, dataType));
-        StartCoroutine(CSVDownloader.DownloadData(AfterDownload, dataType));
-    }
 
-    public void AfterDownload(string data, DataType dataType) {
+
+    public void AfterDownload(string data) {
         if(null == data) {
             Debug.LogError("Was not able to download data or retrieve stale data.");
             // TODO: Display a notification that this is likely due to poor internet connectivity
@@ -69,43 +65,51 @@ public class Loader : MonoBehaviour {
             StartCoroutine(ProcessData(data, AfterProcessData));
         }
     }
-    #region Country Info Data
+
     public void LoadColorIndexDataInstantly(string key, ColorIndexData currentColorIndexData) {
         currentDataType = DataType.ColorIndexData;
         currentEddit = currentColorIndexData;
+        currentEddit.myKey = key;
         currentEddit.countryRegionName.Clear();
         currentEddit.animationCurves.Clear();
         CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
         currentEddit.SetDirty();
     }
 
+    public void LoadColorIndexData(string key, ColorIndexData _currentCountryInfoData) {
+        currentDataType = DataType.ColorIndexData;
+        currentEddit = _currentCountryInfoData;
+        currentEddit.myKey = key;
+        StartCoroutine(CSVDownloader.DownloadData(InstantAfterDownload, key));
+    }
+
+    public void LoadCountryInfoData(string key, CountryInfoData _currentCountryInfoData) {
+        currentDataType = DataType.CountryInfoData;
+        currentEdditCountryInfo = _currentCountryInfoData;
+        StartCoroutine(CSVDownloader.DownloadData(InstantAfterDownload, key));
+    }
+
     public void LoadCountryInfoDataInstantly(string key, CountryInfoData _currentCountryInfoData) {
         currentDataType = DataType.CountryInfoData;
         currentEdditCountryInfo = _currentCountryInfoData;
+        _currentCountryInfoData.mykey = key;
         currentEdditCountryInfo.countryRegionName.Clear();
         CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
         currentEdditCountryInfo.SetDirty();
     }
-    #endregion
 
-    #region Color Index Data
-    #endregion
+
     public void InstantAfterDownload(string data) {
         if(null == data) {
             Debug.LogError("Was not able to download data or retrieve stale data.");
             // TODO: Display a notification that this is likely due to poor internet connectivity
             //       Maybe ask them about if they want to report a bug over this, though if there's no internet I guess they can't
         } else {
-            amountOfColors = 0;
-            int charcc = 0;
-            while(amountOfColors == 0 || charcc == 200) {
-                charcc++;
-                if(data[charcc] == ',') {
-                    Debug.Log(data[charcc - 1]);
-                    amountOfColors = int.Parse(data[charcc - 1].ToString()) - 1;
-                }
+            if(Application.isPlaying) {
+                StartCoroutine(StartProcessData(data, AfterProcessData));
+            } else {
+                ProcessDataInstantly(data, AfterProcessData);
             }
-            ProcessDataInstantly(data, AfterProcessData);
         }
     }
 
@@ -142,7 +146,7 @@ public class Loader : MonoBehaviour {
         List<string> currLineEntries = new List<string>();
 
         // "\r\n" means end of line and should be only occurence of '\r' (unless on macOS/iOS in which case lines ends with just \n)
-        char lineEnding = Utils.IsIOS() ? '\n' : '\r';
+        char lineEnding = Utils.NewLineCharacter();
         int lineEndingLength = Utils.IsIOS() ? 1 : 2;
 
         while(currCharIndex < data.Length) {
@@ -203,9 +207,18 @@ public class Loader : MonoBehaviour {
         onCompleted(null);
     }
 
-    public void ProcessDataInstantly(string data, System.Action<string> onCompleted) {
+    public IEnumerator StartProcessData(string data, System.Action<string> onCompleted) {
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
+        ProcessDataInstantly(data, onCompleted);
+    }
 
-        //Manager.instance.translator.termData = new TermData.Terms();
+    public IEnumerator WaitFrame() {
+        yield return new WaitForEndOfFrame();
+    }
+
+    public void ProcessDataInstantly(string data, System.Action<string> onCompleted) {
 
         // Line level
         int currLineIndex = 0;
@@ -220,7 +233,7 @@ public class Loader : MonoBehaviour {
         List<string> currLineEntries = new List<string>();
 
         // "\r\n" means end of line and should be only occurence of '\r' (unless on macOS/iOS in which case lines ends with just \n)
-        char lineEnding = Utils.IsIOS() ? '\n' : '\r';
+        char lineEnding = Utils.NewLineCharacter();
         int lineEndingLength = Utils.IsIOS() ? 1 : 2;
 
         while(currCharIndex < data.Length) {
@@ -246,6 +259,11 @@ public class Loader : MonoBehaviour {
                 linesSinceUpdate++;
                 if(linesSinceUpdate > kLinesBetweenUpdate) {
                     linesSinceUpdate = 0;
+                    if(Application.isPlaying) {
+                        StartCoroutine(WaitFrame());
+                        IEnumerator waitFor = WaitFrame();
+                        while(waitFor.MoveNext()) { }
+                    }
                 }
             } else {
                 if(data[currCharIndex] == '"') {
@@ -284,35 +302,31 @@ public class Loader : MonoBehaviour {
         if(currLineIndex != 0) {
             if(dataType == DataType.ColorIndexData) {
                 string currentCountyRegion = currLineElements[0];
-                List<int> lines = new List<int>();
+                List<float> lines = new List<float>();
                 for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
                     Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
-                    lines.Add(int.Parse(currLineElements[columnIndex]));
+                    lines.Add(float.Parse(currLineElements[columnIndex]));
                 }
 
                 AnimationCurve curve = new AnimationCurve();
 
                 // Populate the curve with points from the list of integers
-                int lastValue = 0;
-                int lastValueLoaction = 0;
+                float lastValue = 0;
                 for(int i = 0; i < lines.Count; i++) {
                     if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
                         Keyframe key;
                         if(i != 0 && i != lines.Count - 1) {
-                            key = new Keyframe(i - 1, (lastValue - 1) / amountOfColors);
-
+                            key = new Keyframe(i - 1, (lastValue));
                             curve.AddKey(key);
                         }
-                        key = new Keyframe(i, (lines[i] - 1) / amountOfColors);
+                        key = new Keyframe(i, (lines[i]));
 
 
                         curve.AddKey(key);
-                        lastValueLoaction = i;
                         lastValue = lines[i];
                     }
                 }
                 currentEddit.animationCurves.Add(curve);
-                Debug.Log(currentCountyRegion.ToLower());
                 currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
                 currentEddit.SetDirty();
             } else {
@@ -347,7 +361,9 @@ public class Loader : MonoBehaviour {
                         break;
 
                         case (int)KindOfInfo.ATMInformation:
-                        currentEdditCountryInfo.atmInformation.Add(currLineElements[columnIndex]);
+                        string newString = currLineElements[columnIndex];
+                        newString = newString.Replace(Utils.NewLineString(), "");
+                        currentEdditCountryInfo.atmInformation.Add(newString);
                         break;
 
                         case (int)KindOfInfo.CurrencyIcon:
@@ -394,6 +410,10 @@ public class Loader : MonoBehaviour {
                         currentEdditCountryInfo.eventsAndHolidays.Add(currLineElements[columnIndex]);
                         break;
 
+                        case (int)KindOfInfo.Commonscams:
+                        currentEdditCountryInfo.commonScams.Add(currLineElements[columnIndex]);
+                        break;
+
                         // to config
                         /*case (int)KindOfInfo.Heathcare:
                         currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
@@ -424,10 +444,6 @@ public class Loader : MonoBehaviour {
 
                         case (int)KindOfInfo.DrivingInformation:
                         currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Commonscams:
-                        currentEdditCountryInfo.nationalDish.Add(currLineElements[columnIndex]);
                         break;*/
                     }
                 }

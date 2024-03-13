@@ -4,10 +4,10 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler {
+public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private RectTransform panelRectTransform;
+    public RectTransform topSliderRectTransform;
     private RectTransform canvasRectTransform;
-    private Canvas myCanvas;
 
     private bool isDragging = false;
     private Vector2 originalLocalPointerPosition;
@@ -38,6 +38,13 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     public TextMeshProUGUI currencyIconText;
     public TextMeshProUGUI nationalDishText;
     public Image nationalDishImage;
+    [Space(10)]
+    public TextMeshProUGUI voltageText;
+    public TextMeshProUGUI plugText;
+    public GameObject[] plugsImages;
+    public GridLayoutGroup plugLayoutGroup;
+
+    private int plugStartSize = 220;
 
     [Header("Currency And ATM Info")]
     public TextMeshProUGUI currencyInfo;
@@ -45,13 +52,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     private TextMeshProUGUI[] atmBankNameDisplay;
     private TextMeshProUGUI[] atmWithdrawlFeeDisplay;
     private TextMeshProUGUI[] atmWithdrawlLimitDisplay;
-
-    [Space(10)]
-    public TextMeshProUGUI plugText;
-    public GameObject[] plugsImages;
-    public GridLayoutGroup plugLayoutGroup;
-
-    private int plugStartSize = 220;
 
     int countryInfoDataIndex;
 
@@ -77,11 +77,13 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     public RectTransform dateGraphContainer;
 
 
+    [Header("Common Scams")]
+    public TextMeshProUGUI commonScams;
 
     void Start() {
         panelRectTransform = GetComponent<RectTransform>();
-        myCanvas = GetComponentInParent<Canvas>();
-        canvasRectTransform = myCanvas.GetComponent<RectTransform>();
+        GUIManager.Instance.mainCanvas = GetComponentInParent<Canvas>();
+        canvasRectTransform = GUIManager.Instance.mainCanvas.GetComponent<RectTransform>();
         myScrollRect = GetComponentInChildren<ScrollRect>();
         GetComponentInChildren<RectMask2D>().enabled = true;
 
@@ -109,8 +111,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
             eventDateDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
         }
 
-
-
         atmBankNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
         atmWithdrawlFeeDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
         atmWithdrawlLimitDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
@@ -124,22 +124,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         }
 
         yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
-    }
-
-    void Update() {
-        Vector2 cursorPosition = Input.mousePosition;
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(myCanvas.transform as RectTransform, cursorPosition, myCanvas.worldCamera, out Vector2 localCursorPos);
-
-        if(localCursorPos.y > panelRectTransform.localPosition.y && !isDragging) {
-            DateManager.Instance.canDeselect = true;
-        } else {
-            DateManager.Instance.canDeselect = false;
-        }
+        GUIManager.Instance.scrollRectRebuildEvent += ScrollRectRebuildLayout;
     }
 
     void OnDisable() {
         ClearData();
-        DateManager.Instance.canDeselect = true;
+        GUIManager.Instance.ResetScreenRange();
+    }
+
+    private void ScrollRectRebuildLayout() {
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
     }
 
     Vector2 orginVolocity = new Vector2(0, 0);
@@ -152,8 +147,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         gameObject.SetActive(true);
 
         FillData();
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        ScrollRectRebuildLayout();
         myScrollRect.normalizedPosition = new Vector2(0, 1);
         myScrollRect.velocity = new Vector2(0, 0);
     }
@@ -170,6 +164,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
 
         #region Plug Info
+        voltageText.text = liveCountryInfoData.VoltageInfo[countryInfoDataIndex];
+
         string plugInfo = liveCountryInfoData.plugInfo[countryInfoDataIndex];
         if(plugInfo.Length == 1) {
             plugLayoutGroup.cellSize = new Vector2(150, 150);
@@ -298,6 +294,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
             }
         }
         #endregion
+
+        commonScams.text = liveCountryInfoData.commonScams[countryInfoDataIndex];
     }
 
 
@@ -311,6 +309,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
         string[] _dataSplit;
 
         _dataSplit = liveCountryInfoData.eventsAndHolidays[countryInfoDataIndex].Split('|');
+        if(_dataSplit.Length <= 1) {
+            return;
+        }
         int currentYear = DateManager.Instance.CurrentDate.Year;
         DateTime startDate = new DateTime(currentYear, 1, 1);
 
@@ -456,15 +457,15 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
     }
 
     public void OnPointerDown(PointerEventData eventData) {
-        if(!isDragging) {
-            isDragging = true;
+        if(!PlayerControllerManager.Instance.IsDragging) {
             RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRectTransform, eventData.position, eventData.pressEventCamera, out originalLocalPointerPosition);
             originalPanelLocalPosition = panelRectTransform.localPosition;
+            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y;
         }
     }
 
     public void OnDrag(PointerEventData eventData) {
-        if(!isDragging) { return; }
+        if(!PlayerControllerManager.Instance.IsDragging) { return; }
 
 
         Vector2 localPointerPosition;
@@ -479,21 +480,15 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoin
             // Set the new local position with smoothing
             float smoothY = Mathf.Lerp(panelRectTransform.localPosition.y, newYClamped, dragSpeed * Time.deltaTime);
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, smoothY);
+            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y;
         }
-    }
-
-
-    public void OnPointerUp(PointerEventData eventData) {
-        if(isDragging)
-            isDragging = false;
     }
 
     public void ChangeYear(int _yearsToAdd) {
         DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
         yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
         FillEventAndHolidayData();
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        ScrollRectRebuildLayout();
     }
 }
 

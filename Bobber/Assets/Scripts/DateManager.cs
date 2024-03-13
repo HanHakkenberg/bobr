@@ -10,16 +10,15 @@ using System.Linq;
 public class DateManager : MonoBehaviour {
 
     private DateTime currentDate;
-    public delegate void MyDelegate();
+    public delegate void MapChanged();
     public delegate void SelectedCountryChanged();
-    public MyDelegate myDelegate;
+    public MapChanged mapChanged;
     public SelectedCountryChanged selectedCountryChanged;
-    public bool canDeselect = true;
 
     public GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
         set {
-            if(!canDeselect && value == null) {
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null) {
                 return;
             }
             _currentlySelectedCountry = value;
@@ -45,7 +44,7 @@ public class DateManager : MonoBehaviour {
         set {
             if(currentDataIndex != value) {
                 currentDataIndex = value;
-                myDelegate.Invoke();
+                mapChanged.Invoke();
             }
         }
         get {
@@ -65,8 +64,6 @@ public class DateManager : MonoBehaviour {
     public bool updateMap = false;
     public ColorIndexData[] liveData;
     public CountryInfoData liveCountryInfoData;
-
-    private bool useBackup;
 
     private static DateManager instance;
     public static DateManager Instance {
@@ -94,17 +91,67 @@ public class DateManager : MonoBehaviour {
     }
 
     private void Awake() {
-        if(liveData.Length == 0 || liveCountryInfoData == null) {
-            LoadData();
-        }
+        LoadData();
     }
 
     public void LoadData() {
-        liveData = Resources.LoadAll<ColorIndexData>("/Data/Downloaded/ColorMapData");
-        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Downloaded/CountryInfoData");
+        liveData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData");
+        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
         if(liveData.Length == 0 || liveCountryInfoData == null) {
             LoadBackupData();
         }
+        StartCoroutine(LoadNewData());
+    }
+
+    private IEnumerator LoadNewData() {
+        string path = "Assets/Resources/Data/Download/CountryInfoData.asset";
+        Loader myLoader = GetComponent<Loader>();
+
+        CountryInfoData existingData = Resources.Load<CountryInfoData>(path);
+        if(existingData != null)
+            Destroy(existingData);
+
+        CountryInfoData newData = ScriptableObject.CreateInstance<CountryInfoData>();
+
+        AssetDatabase.CreateAsset(newData, path);
+
+
+        myLoader.LoadCountryInfoData(liveCountryInfoData.mykey, newData);
+        while(!Loader.loadComplete) {
+            yield return null;
+        }
+        Loader.loadComplete = false;
+        liveCountryInfoData = newData;
+
+
+
+        ColorIndexData newColorData;
+        ColorIndexData existingColorData;
+        ColorIndexData countryColorData;
+
+        for(int i = 0; i < liveData.Length; i++) {
+            path = "Assets/Resources/Data/Download/ColorMapData/" + liveData[i].name + ".asset";
+            existingColorData = Resources.Load<ColorIndexData>(path);
+
+            if(existingColorData != null)
+                Destroy(existingColorData);
+
+            newColorData = ScriptableObject.CreateInstance<ColorIndexData>();
+
+            AssetDatabase.CreateAsset(newColorData, path);
+
+            myLoader.LoadColorIndexData(liveData[i].myKey, newColorData);
+            while(!Loader.loadComplete) {
+                yield return null;
+            }
+            Loader.loadComplete = false;
+            newColorData.colorNames = liveData[i].colorNames;
+            newColorData.gradient = liveData[i].gradient;
+            newColorData.defaultColor = liveData[i].defaultColor;
+            liveData[i] = newColorData;
+        }
+
+        AssetDatabase.Refresh();
     }
 
     private void SetDate() {
@@ -112,7 +159,6 @@ public class DateManager : MonoBehaviour {
     }
 
     private void LoadBackupData() {
-        //liveData = (ColorIndexData[])Resources.LoadAll("Assets/ColorData/Backup/ColorMapData");
         liveData = Resources.LoadAll<ColorIndexData>("Data/Backup/ColorMapData");
         liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Backup/CountryInfoData");
     }

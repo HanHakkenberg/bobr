@@ -2,7 +2,6 @@
 using UnityEditor;
 using System.Collections.Generic;
 using System.IO;
-using System.Linq;
 
 [System.Serializable]
 public class GradientColorIndexDataPair {
@@ -107,7 +106,7 @@ public class DateLoaderMenu : EditorWindow {
             LoadCountryData(countryInfoDataKey);
             EditorUtility.SetDirty(countryInfoData);
             AssetDatabase.SaveAssets();
-        }
+        } 
     }
 
     // Function to load data using key
