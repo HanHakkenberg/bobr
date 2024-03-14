@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 public class SetMapColors : MonoBehaviour
 {
-    public GameObject[] colorDisplays;
+    public RectTransform[] colorDisplays;
     private Image[] colorDisplayImages;
     private TextMeshProUGUI[] colorDisplayTexts;
     private RectTransform myRect;
@@ -31,7 +31,7 @@ public class SetMapColors : MonoBehaviour
 
     public void DisableColorHolders(){ 
         for (int i = 0;i < colorDisplays.Length; i++) {
-            colorDisplays[i].SetActive(false);
+            colorDisplays[i].gameObject.SetActive(false);
         }
     }
 
@@ -41,10 +41,12 @@ public class SetMapColors : MonoBehaviour
         string[] nameToSet = DateManager.Instance._currentData.colorNames;
 
         for(int i = 0; i < colorToSet.Length; i++) {
-            colorDisplays[i].SetActive(true);
-            colorDisplayImages[i].color = colorToSet[i].color;
             colorDisplayTexts[i].text = nameToSet[i];
+            colorDisplayImages[i].color = colorToSet[i].color;
+            colorDisplays[i].gameObject.SetActive(true);
         }
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
         LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
     }
 }
