@@ -219,7 +219,6 @@ public class Loader : MonoBehaviour {
     }
 
     public void ProcessDataInstantly(string data, System.Action<string> onCompleted) {
-
         // Line level
         int currLineIndex = 0;
         bool inQuote = false;
@@ -301,39 +300,54 @@ public class Loader : MonoBehaviour {
     private void ProcessLineFromCSV(List<string> currLineElements, int currLineIndex, DataType dataType) {
         if(currLineIndex != 0) {
             if(dataType == DataType.ColorIndexData) {
-                string currentCountyRegion = currLineElements[0];
-                List<float> lines = new List<float>();
-                for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
-                    Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
-                    lines.Add(float.Parse(currLineElements[columnIndex]));
-                }
+                if(currLineElements.Count <= 3) {
+                    string currentCountyRegion = currLineElements[0];
+                    float line = float.Parse(currLineElements[1]);
 
-                AnimationCurve curve = new AnimationCurve();
+                    AnimationCurve curve = new AnimationCurve();
 
-                // Populate the curve with points from the list of integers
-                float lastValue = 0;
-                for(int i = 0; i < lines.Count; i++) {
-                    if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
-                        Keyframe key;
-                        if(i != 0 && i != lines.Count - 1) {
-                            key = new Keyframe(i - 1, (lastValue));
-                            curve.AddKey(key);
-                        }
-                        key = new Keyframe(i, (lines[i]));
+                    Keyframe key;
+                    key = new Keyframe(0, line);
+                    curve.AddKey(key);
+                    key = new Keyframe(366, line);
+                    curve.AddKey(key);
 
-
-                        curve.AddKey(key);
-                        lastValue = lines[i];
+                    currentEddit.animationCurves.Add(curve);
+                    currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
+                    currentEddit.SetDirty();
+                } else {
+                    string currentCountyRegion = currLineElements[0];
+                    List<float> lines = new List<float>();
+                    for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
+                        lines.Add(float.Parse(currLineElements[columnIndex]));
                     }
+
+                    AnimationCurve curve = new AnimationCurve();
+
+                    // Populate the curve with points from the list of integers
+                    float lastValue = 0;
+                    for(int i = 0; i < lines.Count; i++) {
+                        if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
+                            Keyframe key;
+                            if(i != 0 && i != lines.Count - 1) {
+                                key = new Keyframe(i - 1, (lastValue));
+                                curve.AddKey(key);
+                            }
+                            key = new Keyframe(i, (lines[i]));
+
+
+                            curve.AddKey(key);
+                            lastValue = lines[i];
+                        }
+                    }
+                    currentEddit.animationCurves.Add(curve);
+                    currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
+                    currentEddit.SetDirty();
                 }
-                currentEddit.animationCurves.Add(curve);
-                currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
-                currentEddit.SetDirty();
             } else {
                 string currentCountyRegion = currLineElements[0];
                 List<string> lines = new List<string>();
                 for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
-                    Assert.IsTrue((columnIndex != 0 || currentCountyRegion == "Afghanistan"), "First column first row was:" + currentCountyRegion);
                     switch(columnIndex) {
 
                         case (int)KindOfInfo.Plug:

@@ -14,6 +14,7 @@ public class DateManager : MonoBehaviour {
     public delegate void SelectedCountryChanged();
     public MapChanged mapChanged;
     public SelectedCountryChanged selectedCountryChanged;
+    Loader myLoader;
 
     public GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
@@ -56,7 +57,6 @@ public class DateManager : MonoBehaviour {
             if(_currentDataIndex < liveData.Length) {
                 return liveData[_currentDataIndex];
             } else {
-                Debug.LogError("Data Index Too High");
                 return liveData[0];
             }
         }
@@ -91,6 +91,7 @@ public class DateManager : MonoBehaviour {
     }
 
     private void Awake() {
+        myLoader = GetComponent<Loader>();
         LoadData();
     }
 
@@ -104,16 +105,7 @@ public class DateManager : MonoBehaviour {
     }
 
     private IEnumerator LoadNewData() {
-        string path = "Assets/Resources/Data/Download/CountryInfoData.asset";
-        Loader myLoader = GetComponent<Loader>();
-
-        CountryInfoData existingData = Resources.Load<CountryInfoData>(path);
-        if(existingData != null)
-            Destroy(existingData);
-
         CountryInfoData newData = ScriptableObject.CreateInstance<CountryInfoData>();
-
-        AssetDatabase.CreateAsset(newData, path);
 
 
         myLoader.LoadCountryInfoData(liveCountryInfoData.mykey, newData);
@@ -126,32 +118,21 @@ public class DateManager : MonoBehaviour {
 
 
         ColorIndexData newColorData;
-        ColorIndexData existingColorData;
-        ColorIndexData countryColorData;
 
         for(int i = 0; i < liveData.Length; i++) {
-            path = "Assets/Resources/Data/Download/ColorMapData/" + liveData[i].name + ".asset";
-            existingColorData = Resources.Load<ColorIndexData>(path);
-
-            if(existingColorData != null)
-                Destroy(existingColorData);
-
             newColorData = ScriptableObject.CreateInstance<ColorIndexData>();
 
-            AssetDatabase.CreateAsset(newColorData, path);
-
             myLoader.LoadColorIndexData(liveData[i].myKey, newColorData);
+            newColorData.colorNames = liveData[i].colorNames;
+            newColorData.gradient = liveData[i].gradient;
+            newColorData.defaultColor = liveData[i].defaultColor;
+
             while(!Loader.loadComplete) {
                 yield return null;
             }
             Loader.loadComplete = false;
-            newColorData.colorNames = liveData[i].colorNames;
-            newColorData.gradient = liveData[i].gradient;
-            newColorData.defaultColor = liveData[i].defaultColor;
             liveData[i] = newColorData;
         }
-
-        AssetDatabase.Refresh();
     }
 
     private void SetDate() {

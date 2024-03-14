@@ -12,7 +12,6 @@ public class ColorIndexData : ScriptableObject {
     public Color defaultColor = Color.blue;
 
     public Color GetColor(int _countryRegion, int _number) {
-        Debug.Log((animationCurves[_countryRegion].Evaluate(_number)));
         return gradient.Evaluate((animationCurves[_countryRegion].Evaluate(_number)));
     }
 

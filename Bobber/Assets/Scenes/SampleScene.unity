@@ -27056,6 +27056,11 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -1871856814226272814, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 92f028ad29561f640a7c2d3a914fcb6f, type: 2}
     - target: {fileID: -1844430608829656146, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -44411,7 +44416,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 84.949, y: 0}
+  m_AnchoredPosition: {x: 152.27899, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1157704181

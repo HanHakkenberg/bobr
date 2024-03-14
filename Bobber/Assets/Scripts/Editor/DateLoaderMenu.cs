@@ -156,6 +156,5 @@ public class DateLoaderMenu : EditorWindow {
             }
         }
         AssetDatabase.SaveAssets();
-        Debug.Log("Scriptable assets saved.");
     }
 }
