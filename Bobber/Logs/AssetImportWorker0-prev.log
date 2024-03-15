@@ -1,6 +1,6 @@
 Using pre-set license
 Built from '2020.3/release' branch; Version is '2020.3.7f1 (dd97f2c94397) revision 14522354'; Using compiler version '192528614'; Build Type 'Release'
-OS: 'Windows 10 Home; OS build 19045.4046; Version 2009; 64bit' Language: 'en' Physical Memory: 8019 MB
+OS: 'Windows 10 Home; OS build 19045.4170; Version 2009; 64bit' Language: 'en' Physical Memory: 8019 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
 
  COMMAND LINE ARGUMENTS:
@@ -15,11 +15,11 @@ D:/Unity/Projects/Bobber/bobr/Bobber
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-49898
+50114
 Successfully changed project path to: D:/Unity/Projects/Bobber/bobr/Bobber
 D:/Unity/Projects/Bobber/bobr/Bobber
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 45.54 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 53.91 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.7f1 (dd97f2c94397)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Resources/UnitySubsystems
@@ -35,1612 +35,341 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56900
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56484
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002642 seconds.
+Registered in 0.002951 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 29.73 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 37.04 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.922 seconds
+- Completed reload, in  2.820 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.001079 seconds.
+Registered in 0.001141 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.139 seconds
+- Completed reload, in  1.232 seconds
 Platform modules already initialized, skipping
 ========================================================================
 Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 0.99 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1253 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 62.8 MB.
-System memory in use after: 62.8 MB.
+Unloading 1255 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 64.5 MB.
+System memory in use after: 64.6 MB.
 
-Unloading 22 unused Assets to reduce memory usage. Loaded Objects now: 1683.
-Total: 2.515000 ms (FindLiveObjects: 0.259000 ms CreateObjectMapping: 0.121300 ms MarkObjects: 1.981300 ms  DeleteObjects: 0.152700 ms)
-
-========================================================================
-Received Import Request.
-  path: Assets/TextMesh Pro
-  artifactKey: Guid(f54d1bd14bd3ca042bd867b519fee8cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/TextMesh Pro using Guid(f54d1bd14bd3ca042bd867b519fee8cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6121cc340ed628e9d5ab341dee30f1db') in 0.011817 seconds
-  Import took 0.049574 seconds .
+Unloading 22 unused Assets to reduce memory usage. Loaded Objects now: 1688.
+Total: 2.775400 ms (FindLiveObjects: 0.235600 ms CreateObjectMapping: 0.086200 ms MarkObjects: 2.368200 ms  DeleteObjects: 0.083700 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 8.484136 seconds.
-  path: Assets/Scripts/Sheets Loader/Loader.cs
-  artifactKey: Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Sheets Loader/Loader.cs using Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '073e09dfa1176415fae9ade53852d955') in 0.067836 seconds
-  Import took 0.200867 seconds .
+  path: Assets/Scenes/SampleScene/OcclusionCullingData.asset
+  artifactKey: Guid(04dad27d3e2be594680ce5a3df3e9efd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/SampleScene/OcclusionCullingData.asset using Guid(04dad27d3e2be594680ce5a3df3e9efd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6239bef83937bf706a625ee0e3ef338f') in 0.099777 seconds
+  Import took 0.102896 seconds .
 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001363 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.014 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.72 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.1 MB.
-System memory in use after: 61.2 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1686.
-Total: 3.658100 ms (FindLiveObjects: 0.498500 ms CreateObjectMapping: 0.110500 ms MarkObjects: 3.003300 ms  DeleteObjects: 0.038800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 297.003195 seconds.
-  path: Assets/Scripts/Sheets Loader/Loader.cs
-  artifactKey: Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Sheets Loader/Loader.cs using Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a618f4f6edcb49412a7c97aeda7afdf') in 0.013277 seconds
-  Import took 0.035172 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 24.576013 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c5ef6a9c8c2b456901035783110400d1') in 0.039021 seconds
-  Import took 0.178668 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 36.867337 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cbbbdce30ced9b7acb10f86b46d4dbd') in 0.006293 seconds
-  Import took 0.027558 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.001993 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cbbbdce30ced9b7acb10f86b46d4dbd') in 0.017309 seconds
-  Import took 0.020236 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 52.198128 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/NewColorIndexData387.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b4cfa0fab6ecb70806c7ea7955a3d13') in 0.063526 seconds
-  Import took 0.067198 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000337 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset using Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e7c6edc12d23eaf6e9d4ec8e2a1c909') in 0.088008 seconds
-  Import took 0.091535 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 5.076035 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6effd8af94e0399a456554ea36704300') in 0.019803 seconds
-  Import took 0.023759 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.025927 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6effd8af94e0399a456554ea36704300') in 0.011896 seconds
-  Import took 0.015920 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001070 seconds.
+Registered in 0.000960 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.936 seconds
+- Completed reload, in  0.989 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.1 MB.
-System memory in use after: 61.2 MB.
+System memory in use before: 62.5 MB.
+System memory in use after: 62.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1689.
-Total: 2.351900 ms (FindLiveObjects: 0.312500 ms CreateObjectMapping: 0.080700 ms MarkObjects: 1.896800 ms  DeleteObjects: 0.060800 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1691.
+Total: 3.114200 ms (FindLiveObjects: 0.276500 ms CreateObjectMapping: 0.079300 ms MarkObjects: 2.734000 ms  DeleteObjects: 0.022800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
-Received Import Request.
-  Time since last request: 230.829405 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3ed3992ec10ba53c5233c017f392fb3') in 0.022622 seconds
-  Import took 0.026608 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.016235 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3ed3992ec10ba53c5233c017f392fb3') in 0.010778 seconds
-  Import took 0.013624 seconds .
-
-========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000928 seconds.
+Registered in 0.001349 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.64 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.74 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.092 seconds
+- Completed reload, in  1.057 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.60 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.1 MB.
-System memory in use after: 61.2 MB.
+System memory in use before: 62.5 MB.
+System memory in use after: 62.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1692.
-Total: 2.414600 ms (FindLiveObjects: 0.205800 ms CreateObjectMapping: 0.080400 ms MarkObjects: 2.072200 ms  DeleteObjects: 0.054700 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1694.
+Total: 2.551800 ms (FindLiveObjects: 0.252500 ms CreateObjectMapping: 0.054500 ms MarkObjects: 2.221500 ms  DeleteObjects: 0.021200 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000899 seconds.
+Registered in 0.235127 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.70 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.222 seconds
+- Completed reload, in 22.173 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.2 MB.
-System memory in use after: 61.3 MB.
+System memory in use before: 62.5 MB.
+System memory in use after: 62.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1695.
-Total: 2.917400 ms (FindLiveObjects: 0.427500 ms CreateObjectMapping: 0.145900 ms MarkObjects: 2.321900 ms  DeleteObjects: 0.019800 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1697.
+Total: 2.250100 ms (FindLiveObjects: 0.180100 ms CreateObjectMapping: 0.052200 ms MarkObjects: 1.948100 ms  DeleteObjects: 0.068300 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001819 seconds.
+Registered in 0.000923 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.270 seconds
+- Completed reload, in  1.085 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.78 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.54 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.2 MB.
-System memory in use after: 61.3 MB.
+System memory in use before: 62.5 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1698.
-Total: 3.387200 ms (FindLiveObjects: 0.513000 ms CreateObjectMapping: 0.139200 ms MarkObjects: 2.663700 ms  DeleteObjects: 0.059300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000977 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.229 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.66 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 61.2 MB.
-System memory in use after: 61.3 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1701.
-Total: 3.572400 ms (FindLiveObjects: 1.078600 ms CreateObjectMapping: 0.118100 ms MarkObjects: 2.331400 ms  DeleteObjects: 0.037100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 605.306063 seconds.
-  path: Assets/CountryEdge.shader
-  artifactKey: Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CountryEdge.shader using Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '79024b9b32fd93f668b9c7915144d10d') in 0.045194 seconds
-  Import took 0.050286 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 75.256555 seconds.
-  path: Assets/CountryEdge.shader
-  artifactKey: Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CountryEdge.shader using Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5bc3aabed5462f6c3f26276deaa2aeb2') in 0.003306 seconds
-  Import took 0.006206 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 31.145336 seconds.
-  path: Assets/CountryEdge.shader
-  artifactKey: Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CountryEdge.shader using Guid(89080fabd2c4cff4488cbe129b8f123a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6d2187113b816961496abd1eefa0ecfc') in 0.004086 seconds
-  Import took 0.007436 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 429.496361 seconds.
-  path: Assets/CustomStandardShader.shader
-  artifactKey: Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CustomStandardShader.shader using Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b91573fbd0735ed048e9214fd28d3325') in 0.023275 seconds
-  Import took 0.027490 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.787382 seconds.
-  path: Assets/CustomStandardShader.shader
-  artifactKey: Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CustomStandardShader.shader using Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '89494a3e2cb7f3574a525a5d3e195b36') in 0.007403 seconds
-  Import took 0.011286 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 28.344783 seconds.
-  path: Assets/Materials/Paraguay 4.mat
-  artifactKey: Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Paraguay 4.mat using Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '64ba254605d750143558558998969d81') in 0.662935 seconds
-  Import took 0.666399 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000323 seconds.
-  path: Assets/Materials/Water.mat
-  artifactKey: Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Water.mat using Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33e7b0c0f0426d0ec74ad1d62ee33d95') in 0.025858 seconds
-  Import took 0.029221 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 400.348996 seconds.
-  path: Assets/OnlyEdgeShader.shader
-  artifactKey: Guid(4e0135a9eb883e343bcf3f06fe71e5f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OnlyEdgeShader.shader using Guid(4e0135a9eb883e343bcf3f06fe71e5f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '09bb6079aa8551404f3c29cbc9547c32') in 0.057251 seconds
-  Import took 0.066651 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 24.914144 seconds.
-  path: Assets/OnlyEdgeShader.shader
-  artifactKey: Guid(4e0135a9eb883e343bcf3f06fe71e5f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OnlyEdgeShader.shader using Guid(4e0135a9eb883e343bcf3f06fe71e5f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5338b37eec578483e6c527c8c3be5d8') in 0.004944 seconds
-  Import took 0.008418 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 21.019209 seconds.
-  path: Assets/Materials/Water 1.mat
-  artifactKey: Guid(59bda83a9f733a74ba50a3feaad8c9c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Water 1.mat using Guid(59bda83a9f733a74ba50a3feaad8c9c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bfb62970d8aa510114c1877ade6bdc3d') in 0.022358 seconds
-  Import took 0.025882 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000547 seconds.
-  path: Assets/Materials/Water.mat
-  artifactKey: Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Water.mat using Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '27d1479bc7de42c58df3872ab8583aca') in 0.217477 seconds
-  Import took 0.221543 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000948 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.83 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.539 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1238 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 1746.
-Total: 3.999500 ms (FindLiveObjects: 0.440200 ms CreateObjectMapping: 0.106900 ms MarkObjects: 3.310600 ms  DeleteObjects: 0.138700 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1700.
+Total: 2.918200 ms (FindLiveObjects: 0.352900 ms CreateObjectMapping: 0.212400 ms MarkObjects: 2.309600 ms  DeleteObjects: 0.041500 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001124 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.82 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.346 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 1.33 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1237 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 1749.
-Total: 3.230800 ms (FindLiveObjects: 0.296200 ms CreateObjectMapping: 0.231100 ms MarkObjects: 2.603500 ms  DeleteObjects: 0.098300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001215 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.55 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.286 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1237 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 1752.
-Total: 3.527400 ms (FindLiveObjects: 0.282000 ms CreateObjectMapping: 0.121000 ms MarkObjects: 3.036000 ms  DeleteObjects: 0.085800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000906 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.202 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.66 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1237 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 1755.
-Total: 2.960000 ms (FindLiveObjects: 0.309200 ms CreateObjectMapping: 0.080700 ms MarkObjects: 2.479100 ms  DeleteObjects: 0.088100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000924 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.70 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.190 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1237 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 1758.
-Total: 3.191100 ms (FindLiveObjects: 0.345000 ms CreateObjectMapping: 0.062700 ms MarkObjects: 2.660300 ms  DeleteObjects: 0.119500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 612.250338 seconds.
-  path: Assets/CustomStandardShader.shader
-  artifactKey: Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CustomStandardShader.shader using Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '016ca4d42e63773e4ec70f1adee616f1') in 0.027276 seconds
-  Import took 0.030836 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.017545 seconds.
-  path: Assets/CustomStandardShader.shader
-  artifactKey: Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/CustomStandardShader.shader using Guid(ac82b931ebc820a40986271ba18b5505) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '016ca4d42e63773e4ec70f1adee616f1') in 0.002802 seconds
-  Import took 0.006108 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.823944 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc75753a174b7476d5dc411261e66d4f') in 0.184789 seconds
-  Import took 0.188769 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.008856 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc75753a174b7476d5dc411261e66d4f') in 0.008941 seconds
-  Import took 0.012287 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.172551 seconds.
-  path: Assets/Scripts/Sheets Loader/Loader.cs
-  artifactKey: Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Sheets Loader/Loader.cs using Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd75b73f7015a03d2f19434592724c753') in 0.010560 seconds
-  Import took 0.013161 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000843 seconds.
-  path: Assets/Scripts/Sheets Loader/Loader.cs
-  artifactKey: Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/Sheets Loader/Loader.cs using Guid(6e89d1452746c5245a5ac5b86632dedf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd75b73f7015a03d2f19434592724c753') in 0.003115 seconds
-  Import took 0.005813 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 71.709477 seconds.
-  path: Assets/Materials/Above Outline Material.mat
-  artifactKey: Guid(59bda83a9f733a74ba50a3feaad8c9c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Above Outline Material.mat using Guid(59bda83a9f733a74ba50a3feaad8c9c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '789ad1398d3fe70694043cf4c538741e') in 0.079575 seconds
-  Import took 0.082978 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 28.283621 seconds.
-  path: Assets/Materials/Only Edge Material.mat
-  artifactKey: Guid(51564009a8d77b946873fd2072731faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Only Edge Material.mat using Guid(51564009a8d77b946873fd2072731faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c97dc70fa71a5ff4c5d93c6fbe59037') in 0.452058 seconds
-  Import took 0.454764 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.067893 seconds.
-  path: Assets/Materials/Globe Material.mat
-  artifactKey: Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Globe Material.mat using Guid(5ed249e1d49bfe04aa016fbb8f8acfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6cfb5d4dd49066e79c4d35d54d775b31') in 0.022858 seconds
-  Import took 0.025487 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.473433 seconds.
-  path: Assets/Materials/Country Material.mat
-  artifactKey: Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Country Material.mat using Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5637e9ffb9ffdc077c56e535cc0a63d6') in 0.136713 seconds
-  Import took 0.139848 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 20.690462 seconds.
-  path: Assets/Materials/Country Edge Material.mat
-  artifactKey: Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Country Edge Material.mat using Guid(92f028ad29561f640a7c2d3a914fcb6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b30dbb5f03b3b12c7b22267bdca3ed7') in 0.263365 seconds
-  Import took 0.266414 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000888 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 1.01 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.663 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1237 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1763.
-Total: 2.343100 ms (FindLiveObjects: 0.361900 ms CreateObjectMapping: 0.089500 ms MarkObjects: 1.841600 ms  DeleteObjects: 0.049000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000910 seconds.
+Registered in 0.001185 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.444 seconds
+- Completed reload, in  1.311 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.5 MB.
-System memory in use after: 65.6 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1766.
-Total: 3.015200 ms (FindLiveObjects: 0.213900 ms CreateObjectMapping: 0.097300 ms MarkObjects: 2.635300 ms  DeleteObjects: 0.050100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 95.190506 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd808e7a6d4fd9e872f2354d816d32dd3') in 0.025373 seconds
-  Import took 0.029160 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000326 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset using Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88a7653768ad73d1a228c36fd00ca645') in 0.022834 seconds
-  Import took 0.026496 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 25.115895 seconds.
-  path: Assets/Resources/Data/Download/ColorMapData/Short.asset
-  artifactKey: Guid(0d14b37501b9bbd408e49f851618ac64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Download/ColorMapData/Short.asset using Guid(0d14b37501b9bbd408e49f851618ac64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d6ccb5e46a1a347ba8a0d6cbca0962c') in 0.004746 seconds
-  Import took 0.007757 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000488 seconds.
-  path: Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset using Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9794dc69f2fad95574300887b5ccb535') in 0.003325 seconds
-  Import took 0.005579 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001189 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.412 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1769.
-Total: 3.349500 ms (FindLiveObjects: 0.312700 ms CreateObjectMapping: 0.089500 ms MarkObjects: 2.916100 ms  DeleteObjects: 0.028200 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1703.
+Total: 2.237700 ms (FindLiveObjects: 0.151500 ms CreateObjectMapping: 0.042700 ms MarkObjects: 1.993700 ms  DeleteObjects: 0.048400 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000959 seconds.
+Registered in 0.000950 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
 - Completed reload, in  1.226 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1772.
-Total: 2.553300 ms (FindLiveObjects: 0.286500 ms CreateObjectMapping: 0.081700 ms MarkObjects: 2.157700 ms  DeleteObjects: 0.025700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001977 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.62 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.632 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.84 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1775.
-Total: 3.157200 ms (FindLiveObjects: 0.325200 ms CreateObjectMapping: 0.169500 ms MarkObjects: 2.619600 ms  DeleteObjects: 0.041000 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1706.
+Total: 3.274600 ms (FindLiveObjects: 0.250500 ms CreateObjectMapping: 0.060200 ms MarkObjects: 2.931800 ms  DeleteObjects: 0.028400 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000888 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.313 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1778.
-Total: 2.589900 ms (FindLiveObjects: 0.498100 ms CreateObjectMapping: 0.126900 ms MarkObjects: 1.883000 ms  DeleteObjects: 0.080300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000912 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.292 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.90 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1781.
-Total: 2.465900 ms (FindLiveObjects: 0.222500 ms CreateObjectMapping: 0.051900 ms MarkObjects: 2.169800 ms  DeleteObjects: 0.019800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000798 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.425 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1784.
-Total: 2.936800 ms (FindLiveObjects: 0.380900 ms CreateObjectMapping: 0.064400 ms MarkObjects: 2.445700 ms  DeleteObjects: 0.044100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000919 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.247 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.72 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1787.
-Total: 2.855400 ms (FindLiveObjects: 0.539700 ms CreateObjectMapping: 0.107600 ms MarkObjects: 2.184700 ms  DeleteObjects: 0.021700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001255 seconds.
+Registered in 0.000853 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.409 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.77 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1790.
-Total: 3.512400 ms (FindLiveObjects: 0.489900 ms CreateObjectMapping: 0.085900 ms MarkObjects: 2.897400 ms  DeleteObjects: 0.036800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001030 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.322 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1793.
-Total: 2.306100 ms (FindLiveObjects: 0.305300 ms CreateObjectMapping: 0.068900 ms MarkObjects: 1.869100 ms  DeleteObjects: 0.061700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000842 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.90 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.440 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1796.
-Total: 2.631600 ms (FindLiveObjects: 0.343400 ms CreateObjectMapping: 0.128600 ms MarkObjects: 2.108200 ms  DeleteObjects: 0.048900 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000903 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.55 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.603 seconds
+- Completed reload, in  1.040 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1799.
-Total: 3.133500 ms (FindLiveObjects: 0.370600 ms CreateObjectMapping: 0.072900 ms MarkObjects: 2.649100 ms  DeleteObjects: 0.038600 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000933 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.552 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1802.
-Total: 2.298700 ms (FindLiveObjects: 0.216700 ms CreateObjectMapping: 0.057700 ms MarkObjects: 1.917400 ms  DeleteObjects: 0.085300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 700.882509 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset using Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '07967c2e9e9547765ca085d5ef5fde1f') in 0.029008 seconds
-  Import took 0.032872 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001205 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.601 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1805.
-Total: 2.516500 ms (FindLiveObjects: 0.248200 ms CreateObjectMapping: 0.075900 ms MarkObjects: 2.171300 ms  DeleteObjects: 0.020000 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1709.
+Total: 3.341600 ms (FindLiveObjects: 0.354300 ms CreateObjectMapping: 0.137400 ms MarkObjects: 2.824500 ms  DeleteObjects: 0.019900 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001280 seconds.
+Registered in 0.000923 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.426 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1808.
-Total: 2.277100 ms (FindLiveObjects: 0.230800 ms CreateObjectMapping: 0.050100 ms MarkObjects: 1.935400 ms  DeleteObjects: 0.059800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 111.566056 seconds.
-  path: Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset using Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b978f2df1fd40faddfed7ac3ebcce3e') in 0.027683 seconds
-  Import took 0.031976 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000903 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.71 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.695 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.62 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1811.
-Total: 3.367900 ms (FindLiveObjects: 0.337300 ms CreateObjectMapping: 0.156900 ms MarkObjects: 2.848000 ms  DeleteObjects: 0.023200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000786 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.800 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1814.
-Total: 3.139600 ms (FindLiveObjects: 0.447000 ms CreateObjectMapping: 0.144700 ms MarkObjects: 2.503000 ms  DeleteObjects: 0.042300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001360 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.839 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.61 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.6 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1817.
-Total: 2.802900 ms (FindLiveObjects: 0.465100 ms CreateObjectMapping: 0.114300 ms MarkObjects: 2.188400 ms  DeleteObjects: 0.033200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000924 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.776 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1820.
-Total: 2.323700 ms (FindLiveObjects: 0.225500 ms CreateObjectMapping: 0.109900 ms MarkObjects: 1.955100 ms  DeleteObjects: 0.031700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000913 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 1.02 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.744 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1823.
-Total: 3.124500 ms (FindLiveObjects: 0.378200 ms CreateObjectMapping: 0.100300 ms MarkObjects: 2.595900 ms  DeleteObjects: 0.048200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001333 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.742 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1826.
-Total: 3.266400 ms (FindLiveObjects: 0.433600 ms CreateObjectMapping: 0.193700 ms MarkObjects: 2.604600 ms  DeleteObjects: 0.032800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000899 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.592 seconds
+- Completed reload, in  1.118 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1829.
-Total: 2.006100 ms (FindLiveObjects: 0.205800 ms CreateObjectMapping: 0.055000 ms MarkObjects: 1.700600 ms  DeleteObjects: 0.043200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001232 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.769 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.83 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1832.
-Total: 3.202300 ms (FindLiveObjects: 0.339300 ms CreateObjectMapping: 0.270000 ms MarkObjects: 2.566100 ms  DeleteObjects: 0.023800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001074 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.866 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1835.
-Total: 2.530300 ms (FindLiveObjects: 0.315900 ms CreateObjectMapping: 0.070800 ms MarkObjects: 2.113100 ms  DeleteObjects: 0.028700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 611.942411 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3687321df9ae6b5bdbbab16a30c849e9') in 0.135027 seconds
-  Import took 0.138359 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001740 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.681 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.68 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1838.
-Total: 2.699400 ms (FindLiveObjects: 0.349000 ms CreateObjectMapping: 0.088900 ms MarkObjects: 2.235900 ms  DeleteObjects: 0.024400 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000916 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.778 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1841.
-Total: 3.293000 ms (FindLiveObjects: 0.618000 ms CreateObjectMapping: 0.141700 ms MarkObjects: 2.479900 ms  DeleteObjects: 0.035200 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1712.
+Total: 2.652500 ms (FindLiveObjects: 0.471100 ms CreateObjectMapping: 0.108700 ms MarkObjects: 2.014100 ms  DeleteObjects: 0.056700 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001784 seconds.
+Registered in 0.001128 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.61 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.142 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1844.
-Total: 2.715400 ms (FindLiveObjects: 0.195700 ms CreateObjectMapping: 0.054200 ms MarkObjects: 2.413000 ms  DeleteObjects: 0.048500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000929 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.98 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.933 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1847.
-Total: 2.519900 ms (FindLiveObjects: 0.262500 ms CreateObjectMapping: 0.116700 ms MarkObjects: 2.113300 ms  DeleteObjects: 0.024700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001061 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.54 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.953 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1850.
-Total: 2.956800 ms (FindLiveObjects: 0.289100 ms CreateObjectMapping: 0.101400 ms MarkObjects: 2.543900 ms  DeleteObjects: 0.020900 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Import Request.
-  Time since last request: 635.674780 seconds.
-  path: Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Download/ColorMapData/Travel Season Map.asset using Guid(2936c83c4b94d2045872afd395b9ccc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6bb195a2e39464f0e6f68f6e3633c5f3') in 0.039274 seconds
-  Import took 0.043115 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000929 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.626 seconds
+- Completed reload, in  1.257 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1853.
-Total: 2.826700 ms (FindLiveObjects: 0.311800 ms CreateObjectMapping: 0.095000 ms MarkObjects: 2.369200 ms  DeleteObjects: 0.049500 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1715.
+Total: 3.013400 ms (FindLiveObjects: 0.415700 ms CreateObjectMapping: 0.073600 ms MarkObjects: 2.482300 ms  DeleteObjects: 0.039800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001631 seconds.
+Registered in 0.000868 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.67 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.007 seconds
+- Completed reload, in  1.157 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.88 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1856.
-Total: 3.173600 ms (FindLiveObjects: 0.407200 ms CreateObjectMapping: 0.101500 ms MarkObjects: 2.640600 ms  DeleteObjects: 0.021600 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1718.
+Total: 2.753200 ms (FindLiveObjects: 0.358900 ms CreateObjectMapping: 0.052800 ms MarkObjects: 2.216000 ms  DeleteObjects: 0.123500 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001215 seconds.
+Registered in 0.001179 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.55 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.038 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1859.
-Total: 3.561200 ms (FindLiveObjects: 0.309500 ms CreateObjectMapping: 0.214800 ms MarkObjects: 3.011000 ms  DeleteObjects: 0.024100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001417 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.61 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.102 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.66 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1862.
-Total: 3.274600 ms (FindLiveObjects: 0.393700 ms CreateObjectMapping: 0.096300 ms MarkObjects: 2.715600 ms  DeleteObjects: 0.067100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000965 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.54 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.037 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.77 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1865.
-Total: 3.313700 ms (FindLiveObjects: 0.457100 ms CreateObjectMapping: 0.132800 ms MarkObjects: 2.698600 ms  DeleteObjects: 0.023500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001237 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.620 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1868.
-Total: 4.190700 ms (FindLiveObjects: 1.592900 ms CreateObjectMapping: 0.221800 ms MarkObjects: 2.310400 ms  DeleteObjects: 0.064000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001147 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.645 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.7 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1871.
-Total: 3.631200 ms (FindLiveObjects: 0.237400 ms CreateObjectMapping: 0.188500 ms MarkObjects: 3.154600 ms  DeleteObjects: 0.048000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001346 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.72 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.086 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1874.
-Total: 2.712800 ms (FindLiveObjects: 0.274600 ms CreateObjectMapping: 0.064000 ms MarkObjects: 2.350400 ms  DeleteObjects: 0.022200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001906 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 2.39 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.168 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1877.
-Total: 4.371900 ms (FindLiveObjects: 0.470600 ms CreateObjectMapping: 0.165800 ms MarkObjects: 3.696700 ms  DeleteObjects: 0.036500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001247 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.55 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.067 seconds
+- Completed reload, in  1.550 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1880.
-Total: 2.653700 ms (FindLiveObjects: 0.380000 ms CreateObjectMapping: 0.142100 ms MarkObjects: 2.062200 ms  DeleteObjects: 0.066700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001139 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.880 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1883.
-Total: 3.140100 ms (FindLiveObjects: 0.315200 ms CreateObjectMapping: 0.122400 ms MarkObjects: 2.644500 ms  DeleteObjects: 0.056200 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1721.
+Total: 3.112400 ms (FindLiveObjects: 0.265100 ms CreateObjectMapping: 0.255300 ms MarkObjects: 2.559500 ms  DeleteObjects: 0.029800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001327 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.097 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1886.
-Total: 2.131600 ms (FindLiveObjects: 0.243700 ms CreateObjectMapping: 0.057300 ms MarkObjects: 1.807900 ms  DeleteObjects: 0.021700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001202 seconds.
+Registered in 0.001040 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.733 seconds
+- Completed reload, in  1.172 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1889.
-Total: 2.401500 ms (FindLiveObjects: 0.239300 ms CreateObjectMapping: 0.089000 ms MarkObjects: 2.009600 ms  DeleteObjects: 0.062200 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1724.
+Total: 2.374700 ms (FindLiveObjects: 0.232200 ms CreateObjectMapping: 0.072500 ms MarkObjects: 2.047000 ms  DeleteObjects: 0.021500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001095 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.267 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1727.
+Total: 2.382900 ms (FindLiveObjects: 0.305300 ms CreateObjectMapping: 0.065200 ms MarkObjects: 1.963400 ms  DeleteObjects: 0.046600 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
@@ -1650,71 +379,315 @@ Registering precompiled user dll's ...
 Registered in 0.001210 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.296 seconds
+- Completed reload, in  1.120 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.64 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
-System memory in use after: 65.9 MB.
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1892.
-Total: 3.195600 ms (FindLiveObjects: 0.359400 ms CreateObjectMapping: 0.065400 ms MarkObjects: 2.749800 ms  DeleteObjects: 0.019700 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1730.
+Total: 2.197100 ms (FindLiveObjects: 0.269900 ms CreateObjectMapping: 0.067200 ms MarkObjects: 1.799100 ms  DeleteObjects: 0.058300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000843 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.199 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1733.
+Total: 2.241400 ms (FindLiveObjects: 0.289300 ms CreateObjectMapping: 0.043600 ms MarkObjects: 1.852500 ms  DeleteObjects: 0.054000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001121 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.193 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1736.
+Total: 2.881200 ms (FindLiveObjects: 0.314400 ms CreateObjectMapping: 0.060300 ms MarkObjects: 2.426900 ms  DeleteObjects: 0.077800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001022 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.168 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1739.
+Total: 2.497000 ms (FindLiveObjects: 0.363400 ms CreateObjectMapping: 0.103200 ms MarkObjects: 1.935400 ms  DeleteObjects: 0.093700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001086 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.323 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1742.
+Total: 3.006500 ms (FindLiveObjects: 0.410100 ms CreateObjectMapping: 0.064700 ms MarkObjects: 2.487400 ms  DeleteObjects: 0.042200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001019 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.226 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1745.
+Total: 2.429300 ms (FindLiveObjects: 0.199300 ms CreateObjectMapping: 0.045000 ms MarkObjects: 2.143600 ms  DeleteObjects: 0.040400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001067 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.379 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.6 MB.
+System memory in use after: 62.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1748.
+Total: 2.756700 ms (FindLiveObjects: 0.344400 ms CreateObjectMapping: 0.095400 ms MarkObjects: 2.266700 ms  DeleteObjects: 0.048900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001065 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.362 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.81 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.7 MB.
+System memory in use after: 62.8 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1751.
+Total: 3.729600 ms (FindLiveObjects: 0.369400 ms CreateObjectMapping: 0.057900 ms MarkObjects: 3.243800 ms  DeleteObjects: 0.056600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001496 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.76 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.569 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 62.7 MB.
+System memory in use after: 62.8 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1754.
+Total: 3.110000 ms (FindLiveObjects: 0.372700 ms CreateObjectMapping: 0.116500 ms MarkObjects: 2.573200 ms  DeleteObjects: 0.041200 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Import Request.
-  Time since last request: 622.282779 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Short.asset
-  artifactKey: Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Short.asset using Guid(85679d4108016bb4784cb3ba31a3f618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53c3f316bc48981437eb0ff31eabd07b') in 0.020313 seconds
-  Import took 0.023980 seconds .
+  Time since last request: 2481.753127 seconds.
+  path: Assets/Sprites/Capital.png
+  artifactKey: Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Capital.png using Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '548b36f0d183e3d264057817fbb060ae') in 0.143318 seconds
+  Import took 0.148357 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000403 seconds.
-  path: Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset
-  artifactKey: Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Data/Backup/ColorMapData/Travel Season Map.asset using Guid(6e8844ca1f71d3c4aadfe6d52f60fe59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8b599347d7aa9a9b156752e525b7713') in 0.021383 seconds
-  Import took 0.026631 seconds .
+  Time since last request: 0.000343 seconds.
+  path: Assets/Sprites/Place.png
+  artifactKey: Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Place.png using Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8277140a08352778a3baee58fdfb419b') in 0.030898 seconds
+  Import took 0.037955 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000380 seconds.
+  path: Assets/Sprites/City.png
+  artifactKey: Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/City.png using Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '60fb3a43e24f4186e0790605698c3588') in 0.025954 seconds
+  Import took 0.030048 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.881341 seconds.
+  path: Assets/Sprites/Capital.png
+  artifactKey: Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Capital.png using Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cf9ca6de7ead003f7e6139c57f7e553c') in 0.092649 seconds
+  Import took 0.095975 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000295 seconds.
+  path: Assets/Sprites/Place.png
+  artifactKey: Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Place.png using Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6d9a058576e0ac9a187604919925b73') in 0.027544 seconds
+  Import took 0.030382 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000341 seconds.
+  path: Assets/Sprites/City.png
+  artifactKey: Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/City.png using Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '41f59871c6f61b30276315193eae5eb4') in 0.027496 seconds
+  Import took 0.031716 seconds .
 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000908 seconds.
+Registered in 0.001541 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.696 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 65.7 MB.
+System memory in use after: 65.8 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1763.
+Total: 2.361000 ms (FindLiveObjects: 0.302800 ms CreateObjectMapping: 0.058800 ms MarkObjects: 1.940500 ms  DeleteObjects: 0.056300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1067.529936 seconds.
+  path: Assets/Sprites/airport.png
+  artifactKey: Guid(f21db7ea3b38b4547bf962dfb5969b93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/airport.png using Guid(f21db7ea3b38b4547bf962dfb5969b93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3d6e11b6a41b590a0ff067a688e02d81') in 0.083667 seconds
+  Import took 0.100872 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.370727 seconds.
+  path: Assets/Sprites/airport.png
+  artifactKey: Guid(f21db7ea3b38b4547bf962dfb5969b93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/airport.png using Guid(f21db7ea3b38b4547bf962dfb5969b93) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd8561afeb188eca1f56089eb4ccd0a93') in 0.057439 seconds
+  Import took 0.077679 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001250 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.940 seconds
+- Completed reload, in  1.857 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1236 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 65.8 MB.
+System memory in use before: 65.7 MB.
 System memory in use after: 65.9 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1895.
-Total: 2.592200 ms (FindLiveObjects: 0.514800 ms CreateObjectMapping: 0.091900 ms MarkObjects: 1.963200 ms  DeleteObjects: 0.020600 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1767.
+Total: 2.064500 ms (FindLiveObjects: 0.315900 ms CreateObjectMapping: 0.046300 ms MarkObjects: 1.680300 ms  DeleteObjects: 0.020900 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 6.27 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 41.7 MB.
-System memory in use after: 41.8 MB.
-
-Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 1895.
-Total: 3.000900 ms (FindLiveObjects: 0.416400 ms CreateObjectMapping: 0.114900 ms MarkObjects: 2.445800 ms  DeleteObjects: 0.022400 ms)
-
 AssetImportWorkerClient::OnTransportError - code=2 error=End of file

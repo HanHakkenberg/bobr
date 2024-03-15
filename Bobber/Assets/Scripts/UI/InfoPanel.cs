@@ -6,7 +6,6 @@ using UnityEngine.UI;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private RectTransform panelRectTransform;
-    public RectTransform topSliderRectTransform;
     private RectTransform canvasRectTransform;
 
     private bool isDragging = false;
@@ -282,6 +281,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         FillEventAndHolidayData();
 
         #region Make Graph
+        foreach(Transform child in graphContainer.transform) {
+            Destroy(child.gameObject);
+        }
+
         Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {

@@ -9,7 +9,6 @@ public class SetMapColors : MonoBehaviour
     public RectTransform[] colorDisplays;
     private Image[] colorDisplayImages;
     private TextMeshProUGUI[] colorDisplayTexts;
-    private RectTransform myRect;
 
     void Start()
     {
@@ -24,7 +23,6 @@ public class SetMapColors : MonoBehaviour
         }
 
         DateManager.Instance.mapChanged += SetColorHolders;
-        myRect = gameObject.GetComponent<RectTransform>();
         SetColorHolders();
 
     }
@@ -45,8 +43,5 @@ public class SetMapColors : MonoBehaviour
             colorDisplayImages[i].color = colorToSet[i].color;
             colorDisplays[i].gameObject.SetActive(true);
         }
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myRect);
     }
 }

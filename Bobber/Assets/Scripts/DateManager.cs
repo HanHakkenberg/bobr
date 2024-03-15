@@ -19,7 +19,7 @@ public class DateManager : MonoBehaviour {
     public GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
         set {
-            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null) {
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value) {
                 return;
             }
             _currentlySelectedCountry = value;
