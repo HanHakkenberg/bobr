@@ -8,7 +8,7 @@ public class CountrySelector : MonoBehaviour {
     }
 
     private void OnMouseUp() {
-        if(!PlayerControllerManager.Instance.NoGlobeAction && !PlayerControllerManager.Instance.IsDragging) {
+        if(!PlayerControllerManager.Instance.MouseOverUI && !PlayerControllerManager.Instance.IsDragging) {
             SelectCountry();
         }
     }

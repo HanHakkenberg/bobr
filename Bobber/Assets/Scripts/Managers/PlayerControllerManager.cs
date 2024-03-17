@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class PlayerControllerManager : MonoBehaviour {
     private static PlayerControllerManager _instance;
@@ -23,9 +24,9 @@ public class PlayerControllerManager : MonoBehaviour {
         get { return isDragging; }
     }
 
-    private bool noGlobeAction = false;
-    public bool NoGlobeAction {
-        get { return noGlobeAction; }
+    private bool mouseOverUI = false;
+    public bool MouseOverUI {
+        get { return mouseOverUI; }
     }
 
     private void Awake() {
@@ -45,21 +46,28 @@ public class PlayerControllerManager : MonoBehaviour {
 
     private bool isPointerDown = false;
     private float pointerDownTime = 0f;
-    private float longPressDuration = 0.2f;
+    private float longPressDuration = 0.1f;
+
     void Update() {
+        if(EventSystem.current.IsPointerOverGameObject() && !isDragging) {
+            mouseOverUI = true;
+        }
+        else if(isPointerDown == false) {
+            mouseOverUI = false;
+        }
+
         if(Input.GetMouseButtonDown(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)) {
             isPointerDown = true;
             pointerDownTime = Time.time;
-            if(!GUIManager.Instance.CursorOutsideUIArea()) {
-                noGlobeAction = true;
-            } else {
-                noGlobeAction = false;
+            if(EventSystem.current.IsPointerOverGameObject()) {
+                mouseOverUI = true;
             }
         } else if(Input.GetMouseButtonUp(0) || (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Ended)) {
             isPointerDown = false;
             isDragging = false;
-            noGlobeAction = false;
+            mouseOverUI = false;
         }
+
 
         if(isPointerDown && Time.time - pointerDownTime > longPressDuration) {
             isDragging = true;

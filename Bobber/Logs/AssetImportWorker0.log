@@ -15,11 +15,11 @@ D:/Unity/Projects/Bobber/bobr/Bobber
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-49977
+59611
 Successfully changed project path to: D:/Unity/Projects/Bobber/bobr/Bobber
 D:/Unity/Projects/Bobber/bobr/Bobber
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 52.00 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 72.61 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.7f1 (dd97f2c94397)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Resources/UnitySubsystems
@@ -35,1081 +35,227 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56820
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56160
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002674 seconds.
+Registered in 0.006375 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 37.21 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 40.73 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  2.634 seconds
+- Completed reload, in  8.114 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.000938 seconds.
+Registered in 0.014338 seconds.
 Begin MonoManager ReloadAssembly
-Symbol file data-0000020C0C458050 doesn't match image D:\Unity\Projects\Bobber\bobr\Bobber\Library\ScriptAssemblies\Assembly-CSharp.dll
-Symbol file LoadedFromMemory is not a mono symbol file
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 35.87 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 37.77 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.060 seconds
+- Completed reload, in  1.661 seconds
 Platform modules already initialized, skipping
 ========================================================================
 Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.11 seconds
+Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1335 Unused Serialized files (Serialized files now loaded: 0)
 System memory in use before: 67.3 MB.
 System memory in use after: 67.4 MB.
 
 Unloading 22 unused Assets to reduce memory usage. Loaded Objects now: 1768.
-Total: 3.500900 ms (FindLiveObjects: 0.332300 ms CreateObjectMapping: 0.171000 ms MarkObjects: 2.771500 ms  DeleteObjects: 0.224000 ms)
+Total: 2.717300 ms (FindLiveObjects: 0.332700 ms CreateObjectMapping: 0.087100 ms MarkObjects: 2.212300 ms  DeleteObjects: 0.084100 ms)
 
 ========================================================================
 Received Import Request.
-  path: Assets/Resources/Flags/Flags
-  artifactKey: Guid(4741eede5d788ae4dbe1cc80e11f9935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags using Guid(4741eede5d788ae4dbe1cc80e11f9935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bfd64d0580ba51204edd1f6720e07bf7') in 0.101779 seconds
-  Import took 0.114886 seconds .
+  path: Assets/Sprites/World Temp.png
+  artifactKey: Guid(bb9dbe95994cd6e4bbe580ab1e46c3fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/World Temp.png using Guid(bb9dbe95994cd6e4bbe580ab1e46c3fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e86d812c0d00678b2d0c7fd0164a6a0c') in 0.175908 seconds
+  Import took 0.312337 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000351 seconds.
-  path: Assets/Resources/Flags/Flags/Croatia.png
-  artifactKey: Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Croatia.png using Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd37accbe30ca37b0e52efa7483533300') in 0.190654 seconds
-  Import took 0.212716 seconds .
+  Time since last request: 7.514738 seconds.
+  path: Assets/Sprites/World Temp.png
+  artifactKey: Guid(bb9dbe95994cd6e4bbe580ab1e46c3fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/World Temp.png using Guid(bb9dbe95994cd6e4bbe580ab1e46c3fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c8925828b0b5ee4f68cedaec5a3e005') in 0.023746 seconds
+  Import took 0.068012 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000429 seconds.
-  path: Assets/Resources/Flags/Flags/Falkland Islands.png
-  artifactKey: Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Falkland Islands.png using Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ce79fe509e562c6f9b71b8578bfe672') in 0.055125 seconds
-  Import took 0.096837 seconds .
+  Time since last request: 81.244712 seconds.
+  path: Assets/Sprites/City Temp.png
+  artifactKey: Guid(7e49cad0e0301a94eb70edd64405536d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/City Temp.png using Guid(7e49cad0e0301a94eb70edd64405536d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a1d5b841662624803c6d8a27dbd1a3f') in 0.044486 seconds
+  Import took 0.097486 seconds .
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000370 seconds.
-  path: Assets/Resources/Flags/Flags/Argentina.png
-  artifactKey: Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Argentina.png using Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c86d70720894f56ed5b6b6942ef1382') in 0.049993 seconds
-  Import took 0.070775 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000436 seconds.
-  path: Assets/Resources/Flags/Flags/Paraguay.png
-  artifactKey: Guid(7f3cbec15604bdf4cb70ec9db7c9fe36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Paraguay.png using Guid(7f3cbec15604bdf4cb70ec9db7c9fe36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aae52a5132d7fc1ba163a40a99964380') in 0.052397 seconds
-  Import took 0.063139 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000406 seconds.
-  path: Assets/Resources/Flags/Flags/Peru.png
-  artifactKey: Guid(82d5f40494ad0b04c867643e04fadd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Peru.png using Guid(82d5f40494ad0b04c867643e04fadd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd19acb28b74c5e41d1652b0f4cba836') in 0.055673 seconds
-  Import took 0.093352 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000494 seconds.
-  path: Assets/Resources/Flags/Flags/Iceland.png
-  artifactKey: Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Iceland.png using Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '302402d9f01e57180701893de34ecbc0') in 0.037588 seconds
-  Import took 0.059369 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000732 seconds.
-  path: Assets/Resources/Flags/Flags/Honduras.png
-  artifactKey: Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Honduras.png using Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2d2ada75c6782be09476969bb32dfe36') in 0.044941 seconds
-  Import took 0.049984 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000509 seconds.
-  path: Assets/Resources/Flags/Flags/Spain.png
-  artifactKey: Guid(730047f2a7d209f4c82874f039e51976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Spain.png using Guid(730047f2a7d209f4c82874f039e51976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45b9c9363a7653bfd5649b1ae4acd382') in 0.047660 seconds
-  Import took 0.050763 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000389 seconds.
-  path: Assets/Resources/Flags/Flags/Vatican City.png
-  artifactKey: Guid(e6ed4e4b6d071754f976ee313acdd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Vatican City.png using Guid(e6ed4e4b6d071754f976ee313acdd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'beaf6ab2a516b93869248146b8094eb3') in 0.038823 seconds
-  Import took 0.043833 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000466 seconds.
-  path: Assets/Resources/Flags/Flags/Faroe Islands.png
-  artifactKey: Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Faroe Islands.png using Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '11ddeb766ea8b77c8909203d1425cbc9') in 0.036967 seconds
-  Import took 0.040318 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000378 seconds.
-  path: Assets/Resources/Flags/Flags/Panama.png
-  artifactKey: Guid(544e6e750274b544eb47d8035dddb000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Panama.png using Guid(544e6e750274b544eb47d8035dddb000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e14967c490dd95e9a624e8de98f06e87') in 0.070688 seconds
-  Import took 0.092777 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000410 seconds.
-  path: Assets/Resources/Flags/Flags/Canada.png
-  artifactKey: Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Canada.png using Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '574eb2d96ce1cb75d2b3ee3d915075f0') in 0.061174 seconds
-  Import took 0.077780 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000355 seconds.
-  path: Assets/Resources/Flags/Flags/Italy.png
-  artifactKey: Guid(9f1e00abb10053548b14309705e3d657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Italy.png using Guid(9f1e00abb10053548b14309705e3d657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dbbca45c6f83cc825687eb1e375e0de4') in 0.040838 seconds
-  Import took 0.050288 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000468 seconds.
-  path: Assets/Resources/Flags/Flags/Bolivia.png
-  artifactKey: Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bolivia.png using Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '678a30cea81998a90cd0e7fed6252cec') in 0.039092 seconds
-  Import took 0.076906 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000314 seconds.
-  path: Assets/Resources/Flags/Flags/Slovakia.png
-  artifactKey: Guid(4e10d7804eb116b41af4617cfeda4290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Slovakia.png using Guid(4e10d7804eb116b41af4617cfeda4290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b92746c9d6df184fe6989443b5dd13c') in 0.038629 seconds
-  Import took 0.057896 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000402 seconds.
-  path: Assets/Resources/Flags/Flags/Brazil.png
-  artifactKey: Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Brazil.png using Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '55c4a666a39c5ff74305ebe7de28bfa9') in 0.038497 seconds
-  Import took 0.063519 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000322 seconds.
-  path: Assets/Resources/Flags/Flags/Chile.png
-  artifactKey: Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Chile.png using Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '714cbf7d986f7312a49e2470281a21a7') in 0.034527 seconds
-  Import took 0.057408 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000400 seconds.
-  path: Assets/Resources/Flags/Flags/England.png
-  artifactKey: Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/England.png using Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '122495edc349f9c87b691ee92ef5b637') in 0.055645 seconds
-  Import took 0.059327 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000374 seconds.
-  path: Assets/Resources/Flags/Flags/Easter Island.png
-  artifactKey: Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Easter Island.png using Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '46e593c952b5a690cd28b24616160694') in 0.058262 seconds
-  Import took 0.117675 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000596 seconds.
-  path: Assets/Resources/Flags/Flags/Latvia.png
-  artifactKey: Guid(33977ba643f019048933b2d63a8bf700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Latvia.png using Guid(33977ba643f019048933b2d63a8bf700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'db4d74b79c023789f99273ed6c92f6c3') in 0.085334 seconds
-  Import took 0.090932 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000358 seconds.
-  path: Assets/Resources/Flags/Flags/Slovenia.png
-  artifactKey: Guid(28d87c287cb074244bae1b2de9a84ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Slovenia.png using Guid(28d87c287cb074244bae1b2de9a84ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77c2f0901a800d25eec3fafef01bf0cb') in 0.056830 seconds
-  Import took 0.060128 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000360 seconds.
-  path: Assets/Resources/Flags/Flags/Luxembourg.png
-  artifactKey: Guid(26c63172d6893e54384b759217404323) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Luxembourg.png using Guid(26c63172d6893e54384b759217404323) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26d9fd41464dedae1cb60fadf17a071a') in 0.059768 seconds
-  Import took 0.074903 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000395 seconds.
-  path: Assets/Resources/Flags/Flags/Austria.png
-  artifactKey: Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Austria.png using Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f86d49fb219dc07422625ce4069b551b') in 0.035020 seconds
-  Import took 0.058172 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000385 seconds.
-  path: Assets/Resources/Flags/Flags/Bulgaria.png
-  artifactKey: Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bulgaria.png using Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ab2abf263446752755044b84067dd5f') in 0.054080 seconds
-  Import took 0.062882 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000214 seconds.
-  path: Assets/Resources/Flags/Flags/Scotland.png
-  artifactKey: Guid(c40a6d6a3c4a8944b917e40b9b27b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Scotland.png using Guid(c40a6d6a3c4a8944b917e40b9b27b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ab3f32e314c0f3e725dd6e80e601576') in 0.056595 seconds
-  Import took 0.062897 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000218 seconds.
-  path: Assets/Resources/Flags/Flags/Nicaragua.png
-  artifactKey: Guid(64a439f3c3ccb6b40a563cc0eec06d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Nicaragua.png using Guid(64a439f3c3ccb6b40a563cc0eec06d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '506a7438bce7432afd5f90ca542b6432') in 0.054417 seconds
-  Import took 0.069420 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000452 seconds.
-  path: Assets/Resources/Flags/Flags/Malta.png
-  artifactKey: Guid(b8f5faa95492e66409f74b13d127d836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Malta.png using Guid(b8f5faa95492e66409f74b13d127d836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '81bf0f3653af9114340bdd4e7f2a639c') in 0.103412 seconds
-  Import took 0.107094 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000552 seconds.
-  path: Assets/Resources/Flags/Flags/Lithuania.png
-  artifactKey: Guid(9befd8b0f224f4943af6513bc0da08d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Lithuania.png using Guid(9befd8b0f224f4943af6513bc0da08d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a034e71289ebddc2e5675c691f14431b') in 0.064458 seconds
-  Import took 0.087932 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000424 seconds.
-  path: Assets/Resources/Flags/Flags/Serbia.png
-  artifactKey: Guid(596122ac01b38b84a945636c8c4f6aa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Serbia.png using Guid(596122ac01b38b84a945636c8c4f6aa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dcb1be5db9bb545453cd4238abdc8003') in 0.039577 seconds
-  Import took 0.052707 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000868 seconds.
-  path: Assets/Resources/Flags/Flags/Isle of Man.png
-  artifactKey: Guid(45a3ae8e6f532eb4fb4ad5717d9f2d3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Isle of Man.png using Guid(45a3ae8e6f532eb4fb4ad5717d9f2d3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ee39a24998e677d0c8fdcf7a10b90e0d') in 0.066890 seconds
-  Import took 0.072911 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000456 seconds.
-  path: Assets/Resources/Flags/Flags/Colombia.png
-  artifactKey: Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Colombia.png using Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e41ae848b06603979738302c50a2c77d') in 0.036481 seconds
-  Import took 0.043909 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000369 seconds.
-  path: Assets/Resources/Flags/Flags/Romania.png
-  artifactKey: Guid(d41f284d0b62cf74ea3345aec826703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Romania.png using Guid(d41f284d0b62cf74ea3345aec826703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2973141dbb5386a8da97a7c085797ba8') in 0.036491 seconds
-  Import took 0.064756 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000414 seconds.
-  path: Assets/Resources/Flags/Flags/Ukraine.png
-  artifactKey: Guid(d5000776b3f8e1b4a8b00f2b1c2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ukraine.png using Guid(d5000776b3f8e1b4a8b00f2b1c2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '10c793097e1413fa3ffd236af9c10fc9') in 0.036650 seconds
-  Import took 0.088397 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000437 seconds.
-  path: Assets/Resources/Flags/Flags/Ecuador.png
-  artifactKey: Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ecuador.png using Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd3b18f8054b0b00fc78aa1fa6faa4a2') in 0.035853 seconds
-  Import took 0.042522 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000365 seconds.
-  path: Assets/Resources/Flags/Flags/Germany.png
-  artifactKey: Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Germany.png using Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '647a418da41ae4709f638e38ecaf6262') in 0.058276 seconds
-  Import took 0.070738 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000450 seconds.
-  path: Assets/Resources/Flags/Flags/North Macedonia.png
-  artifactKey: Guid(9d02eb92e422c7b40bde7192ca69026a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/North Macedonia.png using Guid(9d02eb92e422c7b40bde7192ca69026a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d7883fee658d5e1187fe5f7b7ccfa60') in 0.062597 seconds
-  Import took 0.074056 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000368 seconds.
-  path: Assets/Resources/Flags/Flags/Poland.png
-  artifactKey: Guid(7435b4f8ac881864cb082efa739557eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Poland.png using Guid(7435b4f8ac881864cb082efa739557eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d13a9de5a9ed57312febc85ba9d5dc4') in 0.059957 seconds
-  Import took 0.071513 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000345 seconds.
-  path: Assets/Resources/Flags/Flags/Wales.png
-  artifactKey: Guid(518fd70fed12bb442af0b8b0b2896df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Wales.png using Guid(518fd70fed12bb442af0b8b0b2896df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e62494bcde375542de31204d689c388c') in 0.066062 seconds
-  Import took 0.138823 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000406 seconds.
-  path: Assets/Resources/Flags/Flags/El Salvador.png
-  artifactKey: Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/El Salvador.png using Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b275b7d390417d5fa52e9fd580fe403d') in 0.053645 seconds
-  Import took 0.085680 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000462 seconds.
-  path: Assets/Resources/Flags/Flags/Sweden.png
-  artifactKey: Guid(d5190985ed1d6f14c89a998172dc6119) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Sweden.png using Guid(d5190985ed1d6f14c89a998172dc6119) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f8f8a35d0c3656e04152030e45b9726') in 0.059574 seconds
-  Import took 0.095036 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000389 seconds.
-  path: Assets/Resources/Flags/Flags/Greece.png
-  artifactKey: Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Greece.png using Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '894037e58088244b8c9d9508342ebea6') in 0.030918 seconds
-  Import took 0.050458 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000331 seconds.
-  path: Assets/Resources/Flags/Flags/Suriname.png
-  artifactKey: Guid(355bb6a44fb80f64ca45687b647dd15c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Suriname.png using Guid(355bb6a44fb80f64ca45687b647dd15c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '67548f6b4420bf8a0b74c8146e5c5496') in 0.032846 seconds
-  Import took 0.036557 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000328 seconds.
-  path: Assets/Resources/Flags/Flags/Liechtenstein.png
-  artifactKey: Guid(2630e032229a1614694c64a28daa859f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Liechtenstein.png using Guid(2630e032229a1614694c64a28daa859f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '909b6bfea2aba21876fde39563163ae6') in 0.148290 seconds
-  Import took 0.153800 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000329 seconds.
-  path: Assets/Resources/Flags/Flags/Cyprus.png
-  artifactKey: Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Cyprus.png using Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '59bc9780dd96f1f0ba1c76f18476fc49') in 0.033326 seconds
-  Import took 0.048404 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000386 seconds.
-  path: Assets/Resources/Flags/Flags/Kosovo.png
-  artifactKey: Guid(fab187bc0ede7514ab0c87319e4e65b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Kosovo.png using Guid(fab187bc0ede7514ab0c87319e4e65b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d84b87e9b6cc17843d928883b8e3456') in 0.027896 seconds
-  Import took 0.033266 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000356 seconds.
-  path: Assets/Resources/Flags/Flags/Costa Rica.png
-  artifactKey: Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Costa Rica.png using Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22dc755f56ee23d4945afa7c26c7704b') in 0.041094 seconds
-  Import took 0.055258 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000289 seconds.
-  path: Assets/Resources/Flags/Flags/Netherlands.png
-  artifactKey: Guid(65aa715afda71584d9d573c192872e55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Netherlands.png using Guid(65aa715afda71584d9d573c192872e55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a4bf8b78b3d18ca274c90d908120617') in 0.029567 seconds
-  Import took 0.056363 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000427 seconds.
-  path: Assets/Resources/Flags/Flags/Estonia.png
-  artifactKey: Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Estonia.png using Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '91088fa2b6f0aba193167b514578094b') in 0.053429 seconds
-  Import took 0.070612 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000504 seconds.
-  path: Assets/Resources/Flags/Flags/Guatemala.png
-  artifactKey: Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Guatemala.png using Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e76480b60fb3d6ff7f6119c60a55a92') in 0.052350 seconds
-  Import took 0.080066 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000398 seconds.
-  path: Assets/Resources/Flags/Flags/Switzerland.png
-  artifactKey: Guid(ccc15348b3aebfe4d957f114710cdd54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Switzerland.png using Guid(ccc15348b3aebfe4d957f114710cdd54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c2898d562e9a9e0d9446fa5c4b38e7cc') in 0.035076 seconds
-  Import took 0.038824 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000409 seconds.
-  path: Assets/Resources/Flags/Flags/Greenland.png
-  artifactKey: Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Greenland.png using Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b2dd061795375bdf5249bbf6ecadbd6a') in 0.036824 seconds
-  Import took 0.059053 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000362 seconds.
-  path: Assets/Resources/Flags/Flags/Uruguay.png
-  artifactKey: Guid(c69f7d2b13154b04e893b5e0c0c6e12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Uruguay.png using Guid(c69f7d2b13154b04e893b5e0c0c6e12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '030de546a4c3e08f712f41fc8db05971') in 0.036915 seconds
-  Import took 0.039678 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000293 seconds.
-  path: Assets/Resources/Flags/Flags/Norway.png
-  artifactKey: Guid(de0c30ee2eb77eb40acef87250aefe6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Norway.png using Guid(de0c30ee2eb77eb40acef87250aefe6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c070b993802678b2b79f3f683843c588') in 0.042150 seconds
-  Import took 0.058933 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000265 seconds.
-  path: Assets/Resources/Flags/Flags/Montenegro.png
-  artifactKey: Guid(9491b476a6b201b41b876a68edbbf2d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Montenegro.png using Guid(9491b476a6b201b41b876a68edbbf2d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8dfccd6871808da0ee594de3f336a9d0') in 0.018194 seconds
-  Import took 0.040938 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000307 seconds.
-  path: Assets/Resources/Flags/Flags/Hungary.png
-  artifactKey: Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Hungary.png using Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ca7fe210b8c563d0a06df12596c33734') in 0.054213 seconds
-  Import took 0.063454 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000394 seconds.
-  path: Assets/Resources/Flags/Flags/United Kingdom.png
-  artifactKey: Guid(9a69ab8a79c70be44a2a955d89c0b3e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/United Kingdom.png using Guid(9a69ab8a79c70be44a2a955d89c0b3e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd998be79c3f47940d9ebbaa3eaf31195') in 0.050701 seconds
-  Import took 0.052901 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000398 seconds.
-  path: Assets/Resources/Flags/Flags/Czech Republic.png
-  artifactKey: Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Czech Republic.png using Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '890c4d2f9ea2c01a6515b8ed719583c1') in 0.031472 seconds
-  Import took 0.034124 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000356 seconds.
-  path: Assets/Resources/Flags/Flags/Venezuela.png
-  artifactKey: Guid(4561cfca1894f4340a0c2075cecf785c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Venezuela.png using Guid(4561cfca1894f4340a0c2075cecf785c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '704748ce79bc2bfddc9886fd29c75d33') in 0.038114 seconds
-  Import took 0.049218 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000363 seconds.
-  path: Assets/Resources/Flags/Flags/San Marino.png
-  artifactKey: Guid(bfd2c2dec4d38954f96fac58d757b0a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/San Marino.png using Guid(bfd2c2dec4d38954f96fac58d757b0a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2bad2fbecfbd8ec170d4598efe10b2ac') in 0.044094 seconds
-  Import took 0.047773 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000283 seconds.
-  path: Assets/Resources/Flags/Flags/France.png
-  artifactKey: Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/France.png using Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0637686551b5eec3022da30b4ebc5d93') in 0.037666 seconds
-  Import took 0.042424 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000540 seconds.
-  path: Assets/Resources/Flags/Flags/Bosnia and Herzegovina.png
-  artifactKey: Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bosnia and Herzegovina.png using Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5bb88f9c0eca572910bded5f3393ffc0') in 0.050927 seconds
-  Import took 0.054284 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000483 seconds.
-  path: Assets/Resources/Flags/Flags/Ireland.png
-  artifactKey: Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ireland.png using Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c8daab769192bfc97d2547acb29e0453') in 0.056712 seconds
-  Import took 0.077044 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000332 seconds.
-  path: Assets/Resources/Flags/Flags/Guyana.png
-  artifactKey: Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Guyana.png using Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8042324e7c36ad9b8b61c78a19e857e') in 0.058391 seconds
-  Import took 0.073347 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000368 seconds.
-  path: Assets/Resources/Flags/Flags/Monaco.png
-  artifactKey: Guid(12d7869fe51acae44818de5cbff33f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Monaco.png using Guid(12d7869fe51acae44818de5cbff33f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3802a09f4ce3f823c91cd57f2bc6aece') in 0.034098 seconds
-  Import took 0.037324 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000260 seconds.
-  path: Assets/Resources/Flags/Flags/Portugal.png
-  artifactKey: Guid(8136b0a401a87af4f931020a8b16c001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Portugal.png using Guid(8136b0a401a87af4f931020a8b16c001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2170ed31230c609f89290716d7b76778') in 0.037484 seconds
-  Import took 0.058576 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000342 seconds.
-  path: Assets/Resources/Flags/Flags/Russia.png
-  artifactKey: Guid(2884b405db1857a4eba25c0102747abe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Russia.png using Guid(2884b405db1857a4eba25c0102747abe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cb970dc934fbe00eac36a7e0451a1516') in 0.036086 seconds
-  Import took 0.077685 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000471 seconds.
-  path: Assets/Resources/Flags/Flags/Gibraltar.png
-  artifactKey: Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Gibraltar.png using Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '286c7eac94af5cac511f0043d4fd4f30') in 0.053540 seconds
-  Import took 0.072032 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000326 seconds.
-  path: Assets/Resources/Flags/Flags/Finland.png
-  artifactKey: Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Finland.png using Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '847ceb900342213d378000825448db1b') in 0.054001 seconds
-  Import took 0.056795 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 23.107727 seconds.
-  path: Assets/Resources/Flags/Flags/North Macedonia.png
-  artifactKey: Guid(9d02eb92e422c7b40bde7192ca69026a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/North Macedonia.png using Guid(9d02eb92e422c7b40bde7192ca69026a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b462d581ae9765115cf1c59e14ecc23d') in 0.074719 seconds
-  Import took 0.098050 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000391 seconds.
-  path: Assets/Resources/Flags/Flags/Paraguay.png
-  artifactKey: Guid(7f3cbec15604bdf4cb70ec9db7c9fe36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Paraguay.png using Guid(7f3cbec15604bdf4cb70ec9db7c9fe36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '026d7b06da6bf6b20676229780d246ff') in 0.028831 seconds
-  Import took 0.054880 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000312 seconds.
-  path: Assets/Resources/Flags/Flags/Peru.png
-  artifactKey: Guid(82d5f40494ad0b04c867643e04fadd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Peru.png using Guid(82d5f40494ad0b04c867643e04fadd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed07e173e3f7e229b30f045c8e5c6ea5') in 0.035753 seconds
-  Import took 0.053320 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000359 seconds.
-  path: Assets/Resources/Flags/Flags/Spain.png
-  artifactKey: Guid(730047f2a7d209f4c82874f039e51976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Spain.png using Guid(730047f2a7d209f4c82874f039e51976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c98f43724236a65d08d0a14312895fb2') in 0.020973 seconds
-  Import took 0.027050 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000839 seconds.
-  path: Assets/Resources/Flags/Flags/Vatican City.png
-  artifactKey: Guid(e6ed4e4b6d071754f976ee313acdd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Vatican City.png using Guid(e6ed4e4b6d071754f976ee313acdd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d7cbd0e27700680f2a93d788d2c1f2d') in 0.026245 seconds
-  Import took 0.058813 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000362 seconds.
-  path: Assets/Resources/Flags/Flags/Panama.png
-  artifactKey: Guid(544e6e750274b544eb47d8035dddb000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Panama.png using Guid(544e6e750274b544eb47d8035dddb000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8642a0c1a405bf263de75439ebdcc62a') in 0.021694 seconds
-  Import took 0.025647 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000293 seconds.
-  path: Assets/Resources/Flags/Flags/Slovakia.png
-  artifactKey: Guid(4e10d7804eb116b41af4617cfeda4290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Slovakia.png using Guid(4e10d7804eb116b41af4617cfeda4290) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '823de917441798257fd39ff5f3303857') in 0.018043 seconds
-  Import took 0.021267 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000339 seconds.
-  path: Assets/Resources/Flags/Flags/Slovenia.png
-  artifactKey: Guid(28d87c287cb074244bae1b2de9a84ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Slovenia.png using Guid(28d87c287cb074244bae1b2de9a84ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7fc9bf91c3b7a6e425d57dc62b622ee5') in 0.018908 seconds
-  Import took 0.029590 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000419 seconds.
-  path: Assets/Resources/Flags/Flags/Scotland.png
-  artifactKey: Guid(c40a6d6a3c4a8944b917e40b9b27b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Scotland.png using Guid(c40a6d6a3c4a8944b917e40b9b27b705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f81dec73370dc1729916088ee3e3693e') in 0.023148 seconds
-  Import took 0.039331 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000278 seconds.
-  path: Assets/Resources/Flags/Flags/Ukraine.png
-  artifactKey: Guid(d5000776b3f8e1b4a8b00f2b1c2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ukraine.png using Guid(d5000776b3f8e1b4a8b00f2b1c2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7b91f217847fdc2eb0c5bff88dba2ce4') in 0.020686 seconds
-  Import took 0.058810 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000478 seconds.
-  path: Assets/Resources/Flags/Flags/Serbia.png
-  artifactKey: Guid(596122ac01b38b84a945636c8c4f6aa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Serbia.png using Guid(596122ac01b38b84a945636c8c4f6aa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5eccf7c84335f5b940b40a1905927db') in 0.022135 seconds
-  Import took 0.026284 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000314 seconds.
-  path: Assets/Resources/Flags/Flags/Romania.png
-  artifactKey: Guid(d41f284d0b62cf74ea3345aec826703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Romania.png using Guid(d41f284d0b62cf74ea3345aec826703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3daf36bf913309e127723422cfed5908') in 0.018606 seconds
-  Import took 0.022259 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000389 seconds.
-  path: Assets/Resources/Flags/Flags/Wales.png
-  artifactKey: Guid(518fd70fed12bb442af0b8b0b2896df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Wales.png using Guid(518fd70fed12bb442af0b8b0b2896df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac4fca49bfd551d1c27b139388a8cf47') in 0.021339 seconds
-  Import took 0.041620 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000433 seconds.
-  path: Assets/Resources/Flags/Flags/Poland.png
-  artifactKey: Guid(7435b4f8ac881864cb082efa739557eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Poland.png using Guid(7435b4f8ac881864cb082efa739557eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '738fa677b22a5a0aeeed6bc8e2d552ca') in 0.028508 seconds
-  Import took 0.065524 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000383 seconds.
-  path: Assets/Resources/Flags/Flags/Sweden.png
-  artifactKey: Guid(d5190985ed1d6f14c89a998172dc6119) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Sweden.png using Guid(d5190985ed1d6f14c89a998172dc6119) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a77bb5e7d64205a9c6dead1e74784b25') in 0.023323 seconds
-  Import took 0.027823 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000273 seconds.
-  path: Assets/Resources/Flags/Flags/Suriname.png
-  artifactKey: Guid(355bb6a44fb80f64ca45687b647dd15c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Suriname.png using Guid(355bb6a44fb80f64ca45687b647dd15c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e1ae85579f2fcdfd1e185f9aa0b047be') in 0.023557 seconds
-  Import took 0.028197 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000298 seconds.
-  path: Assets/Resources/Flags/Flags/Norway.png
-  artifactKey: Guid(de0c30ee2eb77eb40acef87250aefe6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Norway.png using Guid(de0c30ee2eb77eb40acef87250aefe6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '580f15336de2ab43f5d4fe2e9abeaa16') in 0.019378 seconds
-  Import took 0.034138 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000318 seconds.
-  path: Assets/Resources/Flags/Flags/Switzerland.png
-  artifactKey: Guid(ccc15348b3aebfe4d957f114710cdd54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Switzerland.png using Guid(ccc15348b3aebfe4d957f114710cdd54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0de402831f38a5e043586173154ad302') in 0.021330 seconds
-  Import took 0.039269 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000323 seconds.
-  path: Assets/Resources/Flags/Flags/Uruguay.png
-  artifactKey: Guid(c69f7d2b13154b04e893b5e0c0c6e12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Uruguay.png using Guid(c69f7d2b13154b04e893b5e0c0c6e12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b40986c9752b534a21b149e578c0983') in 0.020659 seconds
-  Import took 0.027739 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000321 seconds.
-  path: Assets/Resources/Flags/Flags/United Kingdom.png
-  artifactKey: Guid(9a69ab8a79c70be44a2a955d89c0b3e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/United Kingdom.png using Guid(9a69ab8a79c70be44a2a955d89c0b3e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '13928e0bf0515397baf753d8c1f197af') in 0.016672 seconds
-  Import took 0.020290 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000320 seconds.
-  path: Assets/Resources/Flags/Flags/Venezuela.png
-  artifactKey: Guid(4561cfca1894f4340a0c2075cecf785c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Venezuela.png using Guid(4561cfca1894f4340a0c2075cecf785c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8c99d8a09b47fbca8823dbdf96d11b19') in 0.021450 seconds
-  Import took 0.048474 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000541 seconds.
-  path: Assets/Resources/Flags/Flags/San Marino.png
-  artifactKey: Guid(bfd2c2dec4d38954f96fac58d757b0a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/San Marino.png using Guid(bfd2c2dec4d38954f96fac58d757b0a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff7bedf2ec88d4520388ef9e7b693d69') in 0.027960 seconds
-  Import took 0.052493 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000456 seconds.
-  path: Assets/Resources/Flags/Flags/Portugal.png
-  artifactKey: Guid(8136b0a401a87af4f931020a8b16c001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Portugal.png using Guid(8136b0a401a87af4f931020a8b16c001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d5e891ca6b1035221176d99d91f22eb') in 0.025541 seconds
-  Import took 0.029588 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000531 seconds.
-  path: Assets/Resources/Flags/Flags/Russia.png
-  artifactKey: Guid(2884b405db1857a4eba25c0102747abe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Russia.png using Guid(2884b405db1857a4eba25c0102747abe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ece8858cdab0641e25656c9c2146b2cc') in 0.017477 seconds
-  Import took 0.020223 seconds .
+  Time since last request: 5.465453 seconds.
+  path: Assets/Sprites/City Temp.png
+  artifactKey: Guid(7e49cad0e0301a94eb70edd64405536d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/City Temp.png using Guid(7e49cad0e0301a94eb70edd64405536d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14df0a98f958d28a1e49a1554b11bf93') in 0.027854 seconds
+  Import took 0.050433 seconds .
 
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.120433 seconds.
+Registered in 0.001149 seconds.
 Begin MonoManager ReloadAssembly
-Symbol file data-0000020C067A4020 doesn't match image D:\Unity\Projects\Bobber\bobr\Bobber\Library\ScriptAssemblies\Assembly-CSharp.dll
-Symbol file LoadedFromMemory is not a mono symbol file
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in 13.710 seconds
+- Completed reload, in  1.019 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.86 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.85 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.5 MB.
-System memory in use after: 68.6 MB.
+System memory in use before: 68.4 MB.
+System memory in use after: 68.5 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1791.
-Total: 2.859500 ms (FindLiveObjects: 0.329100 ms CreateObjectMapping: 0.058400 ms MarkObjects: 2.430600 ms  DeleteObjects: 0.039000 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1777.
+Total: 2.528100 ms (FindLiveObjects: 0.219800 ms CreateObjectMapping: 0.117900 ms MarkObjects: 2.138600 ms  DeleteObjects: 0.050500 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000871 seconds.
+Registered in 0.001045 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.206 seconds
+- Completed reload, in  1.128 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.81 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.5 MB.
-System memory in use after: 68.6 MB.
+System memory in use before: 68.4 MB.
+System memory in use after: 68.5 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1794.
-Total: 2.702900 ms (FindLiveObjects: 0.328200 ms CreateObjectMapping: 0.060800 ms MarkObjects: 2.268900 ms  DeleteObjects: 0.039300 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1780.
+Total: 2.717500 ms (FindLiveObjects: 0.443300 ms CreateObjectMapping: 0.084200 ms MarkObjects: 2.130800 ms  DeleteObjects: 0.041400 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001507 seconds.
+Registered in 0.001170 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.90 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.142 seconds
+- Completed reload, in  1.429 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.61 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.5 MB.
-System memory in use after: 68.6 MB.
+System memory in use before: 68.4 MB.
+System memory in use after: 68.5 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1797.
-Total: 2.476600 ms (FindLiveObjects: 0.256100 ms CreateObjectMapping: 0.094800 ms MarkObjects: 2.081400 ms  DeleteObjects: 0.023500 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1783.
+Total: 2.720600 ms (FindLiveObjects: 0.278200 ms CreateObjectMapping: 0.082500 ms MarkObjects: 2.334900 ms  DeleteObjects: 0.022900 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000925 seconds.
+Registered in 0.000927 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.491 seconds
+- Completed reload, in  1.107 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.64 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.5 MB.
-System memory in use after: 68.6 MB.
+System memory in use before: 68.4 MB.
+System memory in use after: 68.5 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1800.
-Total: 2.458100 ms (FindLiveObjects: 0.186700 ms CreateObjectMapping: 0.052100 ms MarkObjects: 2.145900 ms  DeleteObjects: 0.071600 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1786.
+Total: 2.492300 ms (FindLiveObjects: 0.259200 ms CreateObjectMapping: 0.047100 ms MarkObjects: 2.106000 ms  DeleteObjects: 0.078700 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001478 seconds.
+Registered in 0.000907 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.67 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.483 seconds
+- Completed reload, in  1.144 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
 System memory in use before: 68.5 MB.
 System memory in use after: 68.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1803.
-Total: 5.646900 ms (FindLiveObjects: 0.579400 ms CreateObjectMapping: 0.074800 ms MarkObjects: 4.837600 ms  DeleteObjects: 0.152700 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1789.
+Total: 2.119000 ms (FindLiveObjects: 0.186100 ms CreateObjectMapping: 0.048100 ms MarkObjects: 1.861100 ms  DeleteObjects: 0.021600 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.001648 seconds.
+Registered in 0.001608 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.60 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.140 seconds
+- Completed reload, in  1.169 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
 System memory in use before: 68.5 MB.
 System memory in use after: 68.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1806.
-Total: 2.526600 ms (FindLiveObjects: 0.456500 ms CreateObjectMapping: 0.158000 ms MarkObjects: 1.866300 ms  DeleteObjects: 0.044200 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1792.
+Total: 2.365900 ms (FindLiveObjects: 0.268200 ms CreateObjectMapping: 0.082800 ms MarkObjects: 1.951300 ms  DeleteObjects: 0.062200 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.000996 seconds.
+Registered in 0.000926 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 1.42 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.476 seconds
+- Completed reload, in  1.495 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.54 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
 System memory in use before: 68.5 MB.
 System memory in use after: 68.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1809.
-Total: 3.577300 ms (FindLiveObjects: 0.394700 ms CreateObjectMapping: 0.142300 ms MarkObjects: 3.000500 ms  DeleteObjects: 0.037600 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000989 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.193 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.5 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1812.
-Total: 2.377800 ms (FindLiveObjects: 0.224400 ms CreateObjectMapping: 0.052100 ms MarkObjects: 2.038100 ms  DeleteObjects: 0.061800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000918 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.190 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1815.
-Total: 4.267500 ms (FindLiveObjects: 1.028200 ms CreateObjectMapping: 0.171300 ms MarkObjects: 2.993300 ms  DeleteObjects: 0.072800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000933 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.215 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.63 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1818.
-Total: 2.608600 ms (FindLiveObjects: 0.267300 ms CreateObjectMapping: 0.081600 ms MarkObjects: 2.195700 ms  DeleteObjects: 0.062500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000967 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 1.04 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.274 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1821.
-Total: 2.701400 ms (FindLiveObjects: 0.329100 ms CreateObjectMapping: 0.090900 ms MarkObjects: 2.221200 ms  DeleteObjects: 0.058900 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.000909 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.648 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1824.
-Total: 2.415600 ms (FindLiveObjects: 0.295900 ms CreateObjectMapping: 0.047300 ms MarkObjects: 2.051400 ms  DeleteObjects: 0.019400 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001879 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.216 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1827.
-Total: 2.342700 ms (FindLiveObjects: 0.243000 ms CreateObjectMapping: 0.087300 ms MarkObjects: 1.955700 ms  DeleteObjects: 0.055400 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1795.
+Total: 4.301900 ms (FindLiveObjects: 0.413400 ms CreateObjectMapping: 0.145600 ms MarkObjects: 3.700400 ms  DeleteObjects: 0.037000 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
@@ -1119,696 +265,44 @@ Registering precompiled user dll's ...
 Registered in 0.001073 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.64 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  2.053 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1830.
-Total: 2.740400 ms (FindLiveObjects: 0.240600 ms CreateObjectMapping: 0.118900 ms MarkObjects: 2.354600 ms  DeleteObjects: 0.024200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001569 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.219 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1833.
-Total: 2.522000 ms (FindLiveObjects: 0.347600 ms CreateObjectMapping: 0.080700 ms MarkObjects: 2.033200 ms  DeleteObjects: 0.058600 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001550 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.325 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1836.
-Total: 2.256600 ms (FindLiveObjects: 0.188200 ms CreateObjectMapping: 0.087700 ms MarkObjects: 1.920400 ms  DeleteObjects: 0.059400 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001514 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.38 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.289 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.65 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1839.
-Total: 3.307100 ms (FindLiveObjects: 0.388400 ms CreateObjectMapping: 0.184000 ms MarkObjects: 2.708400 ms  DeleteObjects: 0.024400 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001026 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.65 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.223 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1842.
-Total: 2.551200 ms (FindLiveObjects: 0.303600 ms CreateObjectMapping: 0.152800 ms MarkObjects: 2.043000 ms  DeleteObjects: 0.050200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001216 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.256 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1845.
-Total: 3.201700 ms (FindLiveObjects: 0.216200 ms CreateObjectMapping: 0.108900 ms MarkObjects: 2.813700 ms  DeleteObjects: 0.061000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001368 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.62 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.363 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1848.
-Total: 2.552300 ms (FindLiveObjects: 0.410900 ms CreateObjectMapping: 0.158200 ms MarkObjects: 1.958600 ms  DeleteObjects: 0.022500 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001352 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.68 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.422 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1851.
-Total: 2.066400 ms (FindLiveObjects: 0.208800 ms CreateObjectMapping: 0.112500 ms MarkObjects: 1.698900 ms  DeleteObjects: 0.045000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001598 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.939 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1854.
-Total: 2.462300 ms (FindLiveObjects: 0.219700 ms CreateObjectMapping: 0.120700 ms MarkObjects: 2.096600 ms  DeleteObjects: 0.023000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001615 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.69 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.340 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
 Refreshing native plugins compatible for Editor in 0.46 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1857.
-Total: 3.800200 ms (FindLiveObjects: 0.263900 ms CreateObjectMapping: 0.051500 ms MarkObjects: 3.425000 ms  DeleteObjects: 0.058800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001070 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  1.351 seconds
+- Completed reload, in  1.139 seconds
 Platform modules already initialized, skipping
 Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.7 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1860.
-Total: 2.359000 ms (FindLiveObjects: 0.275600 ms CreateObjectMapping: 0.127700 ms MarkObjects: 1.878400 ms  DeleteObjects: 0.075800 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001167 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.351 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.6 MB.
-System memory in use after: 68.8 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1863.
-Total: 2.349800 ms (FindLiveObjects: 0.350100 ms CreateObjectMapping: 0.068500 ms MarkObjects: 1.875400 ms  DeleteObjects: 0.054200 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001705 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
 Refreshing native plugins compatible for Editor in 0.60 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.501 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.7 MB.
-System memory in use after: 68.8 MB.
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
 
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1866.
-Total: 2.293600 ms (FindLiveObjects: 0.215300 ms CreateObjectMapping: 0.048400 ms MarkObjects: 1.989000 ms  DeleteObjects: 0.039600 ms)
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1798.
+Total: 2.378100 ms (FindLiveObjects: 0.239700 ms CreateObjectMapping: 0.057400 ms MarkObjects: 2.001700 ms  DeleteObjects: 0.057800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
 ========================================================================
-Received Import Request.
-  Time since last request: 4682.717884 seconds.
-  path: Assets/Resources/Flags/Flags/Argentina.png
-  artifactKey: Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Argentina.png using Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '27778387e8eb1a78432aa3d606615b4f') in 0.598663 seconds
-  Import took 0.606251 seconds .
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001537 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.260 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1316 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000984 seconds.
-  path: Assets/Resources/Flags/Flags/Croatia.png
-  artifactKey: Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Croatia.png using Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '303b47ee17e90be6b4f3427e26278e31') in 0.110034 seconds
-  Import took 0.116174 seconds .
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1801.
+Total: 3.955000 ms (FindLiveObjects: 0.305600 ms CreateObjectMapping: 0.066000 ms MarkObjects: 3.541100 ms  DeleteObjects: 0.040600 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000450 seconds.
-  path: Assets/Resources/Flags/Flags/Falkland Islands.png
-  artifactKey: Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Falkland Islands.png using Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c0a057181b36f6c850019f03b615444d') in 0.209283 seconds
-  Import took 0.215710 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000834 seconds.
-  path: Assets/Resources/Flags/Flags/Iceland.png
-  artifactKey: Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Iceland.png using Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5f3bdcd5e446e8c11b6ccb5884511057') in 0.149418 seconds
-  Import took 0.154407 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000364 seconds.
-  path: Assets/Resources/Flags/Flags/Honduras.png
-  artifactKey: Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Honduras.png using Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fc27b7ba7b0252b150585c579b69323f') in 0.054495 seconds
-  Import took 0.060483 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000362 seconds.
-  path: Assets/Resources/Flags/Flags/Faroe Islands.png
-  artifactKey: Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Faroe Islands.png using Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '569401efd23f4ddb203a99b2be3b9697') in 0.117205 seconds
-  Import took 0.121098 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000290 seconds.
-  path: Assets/Resources/Flags/Flags/Canada.png
-  artifactKey: Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Canada.png using Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b65cb43cde645ce47ecfbe1e2e74554e') in 0.060991 seconds
-  Import took 0.064641 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000287 seconds.
-  path: Assets/Resources/Flags/Flags/Italy.png
-  artifactKey: Guid(9f1e00abb10053548b14309705e3d657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Italy.png using Guid(9f1e00abb10053548b14309705e3d657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0e376625bc2c1aee2f05d9e1f336679') in 0.206270 seconds
-  Import took 0.210395 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000311 seconds.
-  path: Assets/Resources/Flags/Flags/Bolivia.png
-  artifactKey: Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bolivia.png using Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2046c0ad542ccf95c61dbff5bebfa959') in 0.295164 seconds
-  Import took 0.298845 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000308 seconds.
-  path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
-  artifactKey: Guid(f952c082cb03451daed3ee968ac6c63e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset using Guid(f952c082cb03451daed3ee968ac6c63e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c530c6e6f8e8b31e3a90b9a2bb11a4b2') in 0.046848 seconds
-  Import took 0.050857 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000385 seconds.
-  path: Assets/Resources/Flags/Flags/Brazil.png
-  artifactKey: Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Brazil.png using Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4fd0b9ecf49b1bb8a8d2f2f935373479') in 0.067763 seconds
-  Import took 0.070981 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000307 seconds.
-  path: Assets/Resources/Flags/Flags/Chile.png
-  artifactKey: Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Chile.png using Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1f0a4aacd0d181584c9d341d47472ba0') in 0.129414 seconds
-  Import took 0.132661 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000384 seconds.
-  path: Assets/Resources/Flags/Flags/England.png
-  artifactKey: Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/England.png using Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b12a0b34ad831f0b2b3a0a2d144264df') in 0.137450 seconds
-  Import took 0.140611 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000287 seconds.
-  path: Assets/Resources/Flags/Flags/Easter Island.png
-  artifactKey: Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Easter Island.png using Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d48e56295c40bd2b9217c2818fa49e4') in 0.157768 seconds
-  Import took 0.160521 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000394 seconds.
-  path: Assets/Resources/Flags/Flags/Austria.png
-  artifactKey: Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Austria.png using Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '72a51466205ef306d1a06394061c6e77') in 0.138626 seconds
-  Import took 0.142340 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000344 seconds.
-  path: Assets/Resources/Flags/Flags/Bulgaria.png
-  artifactKey: Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bulgaria.png using Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd194bd0d1699c0858bda86c625fc2572') in 0.102724 seconds
-  Import took 0.107291 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000346 seconds.
-  path: Assets/Resources/Flags/Flags/Isle of Man.png
-  artifactKey: Guid(45a3ae8e6f532eb4fb4ad5717d9f2d3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Isle of Man.png using Guid(45a3ae8e6f532eb4fb4ad5717d9f2d3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b802e9e18e3b51ca38f0bb1c3d75e3e') in 0.066990 seconds
-  Import took 0.071023 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000278 seconds.
-  path: Assets/Resources/Flags/Flags/Colombia.png
-  artifactKey: Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Colombia.png using Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'beeb92a7ab947300ea476e6a8cff69c9') in 0.087902 seconds
-  Import took 0.092404 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000449 seconds.
-  path: Assets/Resources/Flags/Flags/Ecuador.png
-  artifactKey: Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ecuador.png using Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b638e8e440416f590fd687bd57ed421') in 0.179024 seconds
-  Import took 0.182251 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000396 seconds.
-  path: Assets/Resources/Flags/Flags/Germany.png
-  artifactKey: Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Germany.png using Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '29f1f529eebbfd019c293d99e4ea4cc1') in 0.108964 seconds
-  Import took 0.113675 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000315 seconds.
-  path: Assets/Resources/Flags/Flags/El Salvador.png
-  artifactKey: Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/El Salvador.png using Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3c1483bc7d1b64966ab99f02b72a8878') in 0.210632 seconds
-  Import took 0.213931 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000383 seconds.
-  path: Assets/Resources/Flags/Flags/Greece.png
-  artifactKey: Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Greece.png using Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '178bea798558075ada059eed391b4672') in 0.307410 seconds
-  Import took 0.310400 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000427 seconds.
-  path: Assets/Resources/Flags/Flags/Cyprus.png
-  artifactKey: Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Cyprus.png using Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3cb7a1c51ce0fe10b621c3b04b4f778') in 0.113756 seconds
-  Import took 0.116715 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000411 seconds.
-  path: Assets/Resources/Flags/Flags/Costa Rica.png
-  artifactKey: Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Costa Rica.png using Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7c2045f1fd2e9ce3196d8cfa42e60b87') in 0.132822 seconds
-  Import took 0.135774 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000439 seconds.
-  path: Assets/Resources/Flags/Flags/Estonia.png
-  artifactKey: Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Estonia.png using Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd10b3cb107752b74dc2505197318f3cc') in 0.117970 seconds
-  Import took 0.121871 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000357 seconds.
-  path: Assets/Resources/Flags/Flags/Guatemala.png
-  artifactKey: Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Guatemala.png using Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b0200b4fd26dd28e8a3c8b897c7d45a5') in 0.368890 seconds
-  Import took 0.371843 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000479 seconds.
-  path: Assets/Resources/Flags/Flags/Greenland.png
-  artifactKey: Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Greenland.png using Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a62d29f64ab9cf60048d023167ba2cc4') in 0.138202 seconds
-  Import took 0.141657 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000371 seconds.
-  path: Assets/Resources/Flags/Flags/Hungary.png
-  artifactKey: Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Hungary.png using Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ee2fd8cb85c7bbcd1cc50050cd9dc995') in 0.050739 seconds
-  Import took 0.054285 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000360 seconds.
-  path: Assets/Resources/Flags/Flags/Czech Republic.png
-  artifactKey: Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Czech Republic.png using Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd3f1d52ce52b90ab9c6c0ae858e6322d') in 0.135332 seconds
-  Import took 0.138028 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000414 seconds.
-  path: Assets/Resources/Flags/Flags/France.png
-  artifactKey: Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/France.png using Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '224a4ebce46d037a6438d792b7ef429f') in 0.119195 seconds
-  Import took 0.122508 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000389 seconds.
-  path: Assets/Resources/Flags/Flags/Bosnia and Herzegovina.png
-  artifactKey: Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Bosnia and Herzegovina.png using Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd1a3f941d1f80f9368e5d38f772c70ac') in 0.069828 seconds
-  Import took 0.072668 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000388 seconds.
-  path: Assets/Resources/Flags/Flags/Ireland.png
-  artifactKey: Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Ireland.png using Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fefee8f79005f0abe1cc6d39307c6d9') in 0.084884 seconds
-  Import took 0.087812 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000348 seconds.
-  path: Assets/Resources/Flags/Flags/Guyana.png
-  artifactKey: Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Guyana.png using Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'adba0532d509e563826a7955f80eea04') in 0.167130 seconds
-  Import took 0.170546 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000474 seconds.
-  path: Assets/Resources/Flags/Flags/Gibraltar.png
-  artifactKey: Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Gibraltar.png using Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'adeeb7f84f441a9f546dc0d4b531153f') in 0.050251 seconds
-  Import took 0.054203 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000481 seconds.
-  path: Assets/Resources/Flags/Flags/Finland.png
-  artifactKey: Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Finland.png using Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4614249731da29fd35b9b5afa2803019') in 0.148497 seconds
-  Import took 0.152516 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.373610 seconds.
-  path: Assets/Resources/Flags/Flags/Kosovo.png
-  artifactKey: Guid(fab187bc0ede7514ab0c87319e4e65b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Kosovo.png using Guid(fab187bc0ede7514ab0c87319e4e65b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '884bae047d197ed75cf77f23218fd9b7') in 0.024534 seconds
-  Import took 0.028134 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000414 seconds.
-  path: Assets/Resources/Flags/Flags/Latvia.png
-  artifactKey: Guid(33977ba643f019048933b2d63a8bf700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Latvia.png using Guid(33977ba643f019048933b2d63a8bf700) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bfef373d350f179dfe7c24fbee2e2b48') in 0.022998 seconds
-  Import took 0.027106 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000436 seconds.
-  path: Assets/Resources/Flags/Flags/Luxembourg.png
-  artifactKey: Guid(26c63172d6893e54384b759217404323) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Luxembourg.png using Guid(26c63172d6893e54384b759217404323) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9b5a8cc48c398ca5c71efd1646c8365c') in 0.080076 seconds
-  Import took 0.084155 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000463 seconds.
-  path: Assets/Resources/Flags/Flags/Nicaragua.png
-  artifactKey: Guid(64a439f3c3ccb6b40a563cc0eec06d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Nicaragua.png using Guid(64a439f3c3ccb6b40a563cc0eec06d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d2cd75c7a09f5184cc8800f16cc4612') in 0.021948 seconds
-  Import took 0.026538 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000381 seconds.
-  path: Assets/Resources/Flags/Flags/Malta.png
-  artifactKey: Guid(b8f5faa95492e66409f74b13d127d836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Malta.png using Guid(b8f5faa95492e66409f74b13d127d836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '24cfbbefba90f55217d7a8d487c657d0') in 0.026207 seconds
-  Import took 0.031795 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000366 seconds.
-  path: Assets/Resources/Flags/Flags/Lithuania.png
-  artifactKey: Guid(9befd8b0f224f4943af6513bc0da08d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Lithuania.png using Guid(9befd8b0f224f4943af6513bc0da08d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '47effed81457b6c799f752dbf56f560d') in 0.024679 seconds
-  Import took 0.029195 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000422 seconds.
-  path: Assets/Resources/Flags/Flags/Liechtenstein.png
-  artifactKey: Guid(2630e032229a1614694c64a28daa859f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Liechtenstein.png using Guid(2630e032229a1614694c64a28daa859f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '60507b59baf7a4d323d1a82f9f224a1e') in 0.062232 seconds
-  Import took 0.066505 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000345 seconds.
-  path: Assets/Resources/Flags/Flags/Netherlands.png
-  artifactKey: Guid(65aa715afda71584d9d573c192872e55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Netherlands.png using Guid(65aa715afda71584d9d573c192872e55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '87159c531c04b62ff8b671a7b987259b') in 0.026013 seconds
-  Import took 0.030153 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000465 seconds.
-  path: Assets/Resources/Flags/Flags/Montenegro.png
-  artifactKey: Guid(9491b476a6b201b41b876a68edbbf2d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Montenegro.png using Guid(9491b476a6b201b41b876a68edbbf2d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '083df697ee4ab32e8b0719ce581cfedd') in 0.028115 seconds
-  Import took 0.033227 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000453 seconds.
-  path: Assets/Resources/Flags/Flags/Monaco.png
-  artifactKey: Guid(12d7869fe51acae44818de5cbff33f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Flags/Monaco.png using Guid(12d7869fe51acae44818de5cbff33f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd547cef737a7fc48c06c1a37da7383f6') in 0.032525 seconds
-  Import took 0.039225 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 17.091040 seconds.
-  path: Assets/Resources/Flags/Turkey.webp
-  artifactKey: Guid(aa40ed7c02469684f8d9293cba291b1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Turkey.webp using Guid(aa40ed7c02469684f8d9293cba291b1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd8b3e75950f2347c77c757e9b06f20c6') in 0.029373 seconds
-  Import took 0.032261 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 73.903940 seconds.
-  path: Assets/Resources/Flags/Turkey.png
-  artifactKey: Guid(c1cf0cbdcd2e91b47b2902b40c5f4570) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Turkey.png using Guid(c1cf0cbdcd2e91b47b2902b40c5f4570) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2168353d9d87e918b47dd72303f21281') in 0.060939 seconds
-  Import took 0.085802 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 3.251220 seconds.
-  path: Assets/Resources/Flags/Denmark.png
-  artifactKey: Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Denmark.png using Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb52d8159c90505ec685a165cebe0798') in 0.040138 seconds
-  Import took 0.160661 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 16.037973 seconds.
-  path: Assets/Resources/Flags/Denmark.png
-  artifactKey: Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Denmark.png using Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9fb8cb86c1c2af169923a42bd116404d') in 0.027816 seconds
-  Import took 0.032412 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000553 seconds.
-  path: Assets/Resources/Flags/Turkey.png
-  artifactKey: Guid(c1cf0cbdcd2e91b47b2902b40c5f4570) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Resources/Flags/Turkey.png using Guid(c1cf0cbdcd2e91b47b2902b40c5f4570) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22240a7b4685f4c61be20f39f61cba3e') in 0.024915 seconds
-  Import took 0.030321 seconds .
-
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file

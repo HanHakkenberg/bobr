@@ -5,129 +5,100 @@ using UnityEngine;
 public class CameraController : MonoBehaviour {
     public float rotationSpeed = 1f; // Speed of rotation
     public float startRotationSpeed = 1f; // Speed of rotation
-    public float rotationSpeedPCMultiplier = 1f; // Speed of rotation for PC
+    public int pcRotationSpeedMultiplier = 800; // Speed of rotation for PC
+    public int pcZoomSpeedMultiplier = 20; // Speed of zoom for PC
     public float zoomSpeed = 1f; // Speed of zooming
     public float minZoomDistance = 3.5f; // Minimum distance for zooming
     public float maxZoomDistance = 25f; // Maximum distance for zooming
     public float startDistance = 20f; // Maximum distance for zooming
+    public float startHeight = -5; // Maximum distance for zooming
 
     public float currentZoomDistance = 20f; // Current distance from camera to target
     public static bool canTurn = true;
 
-    // Variables to store touch positions for rotation
-    private Vector2 touchStart, touchEnd;
     private bool hasStartedRotating = false;
 
+    private Transform parentTransform;
+
     void Start() {
-        transform.position = Vector3.zero - (transform.forward * startDistance);
+        parentTransform = transform.parent;
+
+        // Set camera's initial position
+        transform.localPosition = new Vector3(0f, startHeight, -startDistance);
         currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
-    } 
+    }
 
     bool dragFromOutside;
     void Update() {
-        if(PlayerControllerManager.Instance.NoGlobeAction) {
-            return;
-        }
-
         if(!hasStartedRotating) {
-            if(Input.GetMouseButton(0) || Input.touchCount == 1) {
-                hasStartedRotating = true;
+
+            RotateSlowly();
+            if(!PlayerControllerManager.Instance.MouseOverUI) {
+                if(Input.GetMouseButton(0) || Input.touchCount == 1) {
+                    hasStartedRotating = true;
+                    horizontalInput = parentTransform.eulerAngles.y;
+                    Debug.Log(parentTransform.eulerAngles);
+                    Debug.Log(parentTransform.rotation);
+                    Debug.Log(parentTransform.localEulerAngles);
+                } else {
+                    return;
+                }
             } else {
-                RotateSlowly();
                 return;
             }
+        }
+
+        if(PlayerControllerManager.Instance.MouseOverUI) {
+            return;
         }
 
         if(!canTurn) {
             canTurn = true;
             return;
         }
-        // Rotate camera slowly until the first touch
-        // Check for mouse input on PC
-        if(Application.platform == RuntimePlatform.WindowsEditor || Application.platform == RuntimePlatform.WindowsPlayer) {
-            if(Input.GetMouseButton(0)) {
-                RotateCamera();
-            }
-        }
-        // Check for touch input on mobile devices
-        else if(Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer) {
-            if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
-                RotateCamera();
-            }
-        }
 
-        // Zoom in/out
+
+#if UNITY_EDITOR || UNITY_PLAYMODE
+        if(Input.GetMouseButton(0)) {
+            RotateCamera();
+        }
+#else
+       if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
+            RotateCamera();
+       }
+#endif
+
+
         ZoomCamera();
     }
-
+    float verticalInput;
+    float horizontalInput;
     void RotateCamera() {
-        // Check if the input is within the middle 60% of the screen vertically
-        float screenHeight = Screen.height;
-        float screenMiddle = screenHeight * 0.1f;
-        float inputY = 0f;
 
-        if(Application.platform == RuntimePlatform.WindowsEditor || Application.platform == RuntimePlatform.WindowsPlayer) {
-            // Mouse input on PC
-            inputY = Input.mousePosition.y;
-        } else if(Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer) {
-            // Touch input on mobile devices
-            inputY = Input.GetTouch(0).position.y;
-        }
+#if UNITY_EDITOR || UNITY_PLAYMODE
+        float swipeDistanceX = Input.GetAxis("Mouse X");
+        float swipeDistanceY = Input.GetAxis("Mouse Y");
+#else
+   float swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
+   float swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
+#endif
 
-        if(inputY > screenMiddle && inputY < screenHeight - screenMiddle) {
-            // Calculate rotation based on input
-            float swipeDistanceX = 0f;
-            float swipeDistanceY = 0f;
+        horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * pcRotationSpeedMultiplier;
+        verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * pcRotationSpeedMultiplier;
 
-            float horizontalInput = 0;
-            float verticalInput = 0;
-            if(Application.platform == RuntimePlatform.WindowsEditor || Application.platform == RuntimePlatform.WindowsPlayer) {
-                // Mouse input on PC
-                swipeDistanceX = Input.GetAxis("Mouse X");
-                swipeDistanceY = Input.GetAxis("Mouse Y");
-                horizontalInput = (swipeDistanceX * rotationSpeed * Time.deltaTime * rotationSpeedPCMultiplier) * (currentZoomDistance - (minZoomDistance - 0.5f));
-                verticalInput = (swipeDistanceY * rotationSpeed * Time.deltaTime * rotationSpeedPCMultiplier) * (currentZoomDistance - (minZoomDistance - 0.5f));
-            } else if(Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer) {
-                // Touch input on mobile devices
-                swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
-                swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
-                horizontalInput = (swipeDistanceX * rotationSpeed * Time.deltaTime) * (currentZoomDistance - (minZoomDistance - 0.5f));
-                verticalInput = (swipeDistanceY * rotationSpeed * Time.deltaTime) * (currentZoomDistance - (minZoomDistance - 0.5f));
-            }
-
-            transform.RotateAround(Vector3.zero, Vector3.up, horizontalInput);
-            transform.RotateAround(Vector3.zero, transform.right, -verticalInput);
-        }
+        verticalInput = Mathf.Clamp(verticalInput, -80, 80);
+        parentTransform.rotation = Quaternion.Euler(verticalInput, horizontalInput, 0);
     }
 
     void RotateSlowly() {
-        // Slowly rotate the camera until the first touch
-        transform.RotateAround(Vector3.zero, Vector3.up, startRotationSpeed * Time.deltaTime);
+        parentTransform.Rotate(Vector3.up, startRotationSpeed * Time.deltaTime);
     }
 
     void ZoomCamera() {
-        // Check for mouse input on PC
-        if(Application.platform == RuntimePlatform.WindowsEditor || Application.platform == RuntimePlatform.WindowsPlayer) {
-            // Calculate zoom based on mouse scroll wheel input
-            float zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * (currentZoomDistance - minZoomDistance - 0.5f);
-
-            // Calculate the new zoom distance
-            float newZoomDistance = currentZoomDistance - zoomInput;
-
-            // Ensure the new zoom distance stays within the limits
-            newZoomDistance = Mathf.Clamp(newZoomDistance, minZoomDistance, maxZoomDistance);
-
-            // Calculate the difference in zoom distance
-            float zoomDelta = currentZoomDistance - newZoomDistance;
-
-            // Move the camera along its forward direction by the calculated zoom delta
-            transform.Translate(transform.forward * zoomDelta, Space.World);
-
-            // Update the current zoom distance
-            currentZoomDistance = newZoomDistance;
-        }
-        // Check for pinch gesture input on mobile devices
-        else if(Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer) {
+        float zoomInput = 0f;
+#if UNITY_EDITOR || UNITY_PLAYMODE
+        zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier;
+#else
             if(Input.touchCount == 2) {
                 Touch touchZero = Input.GetTouch(0);
                 Touch touchOne = Input.GetTouch(1);
@@ -144,23 +115,15 @@ public class CameraController : MonoBehaviour {
                 float deltaMagnitudeDiff = prevTouchDeltaMag - touchDeltaMag;
 
                 // Calculate zoom input
-                float zoomInput = deltaMagnitudeDiff * zoomSpeed * Time.deltaTime;
-
-                // Calculate the new zoom distance
-                float newZoomDistance = currentZoomDistance + zoomInput;
-
-                // Ensure the new zoom distance stays within the limits
-                newZoomDistance = Mathf.Clamp(newZoomDistance, minZoomDistance, maxZoomDistance);
-
-                // Calculate the difference in zoom distance
-                float zoomDelta = currentZoomDistance - newZoomDistance;
-
-                // Move the camera along its forward direction by the calculated zoom delta
-                transform.Translate(transform.forward * zoomDelta, Space.World);
-
-                // Update the current zoom distance
-                currentZoomDistance = newZoomDistance;
+                zoomInput = deltaMagnitudeDiff * zoomSpeed * Time.deltaTime;
             }
-        }
+#endif
+
+        currentZoomDistance -= zoomInput;
+        currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
+
+        float normalizedValue = (currentZoomDistance - minZoomDistance) / (maxZoomDistance - minZoomDistance);
+
+        transform.localPosition = new Vector3(0f, startHeight * normalizedValue, -currentZoomDistance);
     }
 }

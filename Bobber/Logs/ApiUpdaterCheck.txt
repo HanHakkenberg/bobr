@@ -998,3 +998,13 @@ C# parse time         : 353ms
 candidates check time : 64ms
 console write time    : 1ms
 
+[api-updater (non-obsolete-error-filter)] 3/17/2024 10:06:33 PM : Starting C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Tools/ScriptUpdater/APIUpdater.NonObsoleteApiUpdaterDetector.exe
+[api-updater (non-obsolete-error-filter)] 
+----------------------------------
+jit/startup time      : 1546.9843ms
+moved types parse time: 71ms
+candidates parse time : 1ms
+C# parse time         : 419ms
+candidates check time : 39ms
+console write time    : 1ms
+
