@@ -59,8 +59,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private TextMeshProUGUI[] atmWithdrawlFeeDisplay;
     private TextMeshProUGUI[] atmWithdrawlLimitDisplay;
 
-    int countryInfoDataIndex;
-
     [Header("Good Bad Ugly")]
     public TextMeshProUGUI theGoodText;
     public TextMeshProUGUI theBadText;
@@ -154,7 +152,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             gameObject.SetActive(true);
         }
 
-        FillData();
+        StartFillData();
     }
 
     public void SelectedCountryChange() {
@@ -185,15 +183,36 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     CountryInfoData liveCountryInfoData;
     string countryRegionName;
-    private void FillData() {
+
+    int countryInfoDataIndex;
+    int regionInfoDataIndex;
+    int CheckString(string inputString) => string.IsNullOrEmpty(inputString) ? countryInfoDataIndex : regionInfoDataIndex;
+
+    private void StartFillData() {
         countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
         liveCountryInfoData = DateManager.Instance.liveCountryInfoData;
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
 
-        #region Plug Info
-        voltageText.text = liveCountryInfoData.VoltageInfo[countryInfoDataIndex];
+        #region Region/Continent Information
+        regions = liveCountryInfoData.countryRegions[countryInfoDataIndex].Split('|');
 
-        string plugInfo = liveCountryInfoData.plugInfo[countryInfoDataIndex];
+        if(regions.Length == 0) {
+            regions = new string[1];
+            regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
+        }
+
+        currentDataIndex = 0;
+        NameInfoHeather.text = countryRegionName;
+        SetCountryRegionInfo();
+        #endregion
+
+        FillData();
+    }
+
+    private void FillData() {
+        #region Plug Info
+        voltageText.text = liveCountryInfoData.VoltageInfo[CheckString(liveCountryInfoData.VoltageInfo[regionInfoDataIndex])];
+        string plugInfo = liveCountryInfoData.plugInfo[CheckString(liveCountryInfoData.plugInfo[regionInfoDataIndex])];
         if(plugInfo.Length == 1) {
             plugLayoutGroup.cellSize = new Vector2(150, 150);
         } else if(plugInfo.Length > 3) {
@@ -226,42 +245,29 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         plugText.text = newPlugText;
         #endregion
 
-        #region Region/Continent Information
-        regions = liveCountryInfoData.countryRegions[countryInfoDataIndex].Split('|');
-
-        if(regions.Length == 0) {
-            regions = new string[1];
-            regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
-        }
-
-        currentDataIndex = 0;
-        NameInfoHeather.text = countryRegionName;
-        SetCountryRegionInfo();
-        #endregion
-
         #region TheGoodTheBadTheUgly
-        FillTextField(theGoodText, liveCountryInfoData.TheGood[countryInfoDataIndex], "Sadly nothing here.", false);
-        FillTextField(theBadText, liveCountryInfoData.TheBad[countryInfoDataIndex], "Luckily nothing here!", false);
-        FillTextField(theUglyText, liveCountryInfoData.TheUgly[countryInfoDataIndex], "Luckily nothing here!", false);
+        FillTextField(theGoodText, liveCountryInfoData.TheGood[CheckString(liveCountryInfoData.TheGood[regionInfoDataIndex])], "Sadly nothing here.", false);
+        FillTextField(theBadText, liveCountryInfoData.TheBad[CheckString(liveCountryInfoData.TheBad[regionInfoDataIndex])], "Luckily nothing here!", false);
+        FillTextField(theUglyText, liveCountryInfoData.TheUgly[CheckString(liveCountryInfoData.TheUgly[regionInfoDataIndex])], "Luckily nothing here!", false);
         #endregion
 
         #region Currenty Information
-        currencyText.text = liveCountryInfoData.currency[countryInfoDataIndex];
-        string currencyIcon = liveCountryInfoData.currencySymbol[countryInfoDataIndex];
+        currencyText.text = liveCountryInfoData.currency[CheckString(liveCountryInfoData.currency[regionInfoDataIndex])];
+        string currencyIcon = liveCountryInfoData.currencySymbol[CheckString(liveCountryInfoData.currencySymbol[regionInfoDataIndex])];
         currencyIconText.text = currencyIcon;
         #endregion
 
         #region National Dish
-        nationalDishText.text = liveCountryInfoData.nationalDish[countryInfoDataIndex];
+        nationalDishText.text = liveCountryInfoData.nationalDish[CheckString(liveCountryInfoData.nationalDish[regionInfoDataIndex])];
         nationalDishImage.sprite = Resources.Load<Sprite>("NationalDish/" + nationalDishText.text);
         #endregion
 
         string[] _dataSplit;
 
         #region ATMData
-        currencyInfo.text = liveCountryInfoData.currencyInfo[countryInfoDataIndex];
+        currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
 
-        _dataSplit = liveCountryInfoData.atmInformation[countryInfoDataIndex].Split('|');
+        _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
         if(_dataSplit.Length > 2) {
 
             for(int i = 0; i < _dataSplit.Length; i += 3) {
@@ -289,8 +295,11 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         SetMapGraph();
 
-        commonScams.text = liveCountryInfoData.commonScams[countryInfoDataIndex];
+        commonScams.text = liveCountryInfoData.commonScams[CheckString(liveCountryInfoData.commonScams[regionInfoDataIndex])];
+        ResetScrollRect();
+    }
 
+    public void ResetScrollRect() {
         ScrollRectRebuildLayout();
 
         myScrollRect.normalizedPosition = new Vector2(0, 1);
@@ -319,16 +328,15 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void SetCountryRegionInfo() {
-        int infoFromIndex = liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex]);
-        string continent = liveCountryInfoData.continentInfo[infoFromIndex];
+        regionInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex]);
 
         countryImage.sprite = Resources.Load<Sprite>("County Images/" + regions[currentDataIndex]);
         countryInfoHeather.text = regions[currentDataIndex];
-        infoText.text = liveCountryInfoData.regionDiscription[infoFromIndex];
-        continentText.text = liveCountryInfoData.continentInfo[infoFromIndex];
+        infoText.text = liveCountryInfoData.regionDiscription[CheckString(liveCountryInfoData.regionDiscription[regionInfoDataIndex])];
+        continentText.text = liveCountryInfoData.continentInfo[CheckString(liveCountryInfoData.continentInfo[regionInfoDataIndex])];
 
         for(int i = 0; i < continents.Length; i++) {
-            if(continents[i].continentName == liveCountryInfoData.continentInfo[countryInfoDataIndex]) {
+            if(continents[i].continentName == liveCountryInfoData.continentInfo[CheckString(liveCountryInfoData.continentInfo[regionInfoDataIndex])]) {
                 continentText.color = continents[i].color;
                 break;
             }
@@ -357,20 +365,29 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         flagHolder.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
     }
 
-    public void NextRegion(int toAdd) {
-        if(currentDataIndex == regions.Length - 1) {
-            currentDataIndex = 0;
-        } else {
+    public void NextRegion(bool toAdd) {
+        if(toAdd) {
             currentDataIndex++;
+        } else {
+            currentDataIndex--;
         }
 
-        string continent = liveCountryInfoData.continentInfo[liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex])];
+        if(currentDataIndex == regions.Length) {
+            currentDataIndex = 0;
+        } else if(currentDataIndex < 0) {
+            currentDataIndex = regions.Length - 1;
+        }
 
         SetCountryRegionInfo();
+        FillData();
     }
 
     public void SetMapGraph() {
-        Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
+        //Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
+
+        ClearMapGraph();
+        int index = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]) == -1 ? countryInfoDataIndex : regionInfoDataIndex;
+        Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[index].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {
             if(i == 0) {
@@ -392,7 +409,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private void FillEventAndHolidayData() {
         string[] _dataSplit;
 
-        _dataSplit = liveCountryInfoData.eventsAndHolidays[countryInfoDataIndex].Split('|');
+        _dataSplit = liveCountryInfoData.eventsAndHolidays[CheckString(liveCountryInfoData.eventsAndHolidays[regionInfoDataIndex])].Split('|');
         if(_dataSplit.Length <= 1) {
             return;
         }
@@ -554,6 +571,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         } else {
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
         }
+        GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
     }
 
 

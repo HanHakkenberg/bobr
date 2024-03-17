@@ -202,6 +202,8 @@ MonoBehaviour:
   - united arab emirates
   - united kingdom
   - united states
+  - united states mainland
+  - american samoa
   - uruguay
   - uzbekistan
   - vanuatu
@@ -400,6 +402,8 @@ MonoBehaviour:
   - G
   - G
   - AB
+  - AB
+  - 
   - CFL
   - CF
   - I
@@ -598,6 +602,8 @@ MonoBehaviour:
   - 230 V
   - 230 V
   - 120 V
+  - 120 V
+  - 
   - 220 V
   - 220 V
   - 230 V
@@ -804,6 +810,8 @@ MonoBehaviour:
   - United Arab Emirates Dirham
   - United Kingdom Pound
   - United States Dollar
+  - United States Dollar
+  - 
   - Uruguay Peso
   - Uzbekistan Som
   - Vanuatu Vatu
@@ -1006,6 +1014,8 @@ MonoBehaviour:
   - "\t\u062F.\u0625"
   - "\xA3"
   - $
+  - $
+  - 
   - $U
   - "\u043B\u0432"
   - VT
@@ -1148,13 +1158,15 @@ MonoBehaviour:
     Opting for pesos often results in lower costs, as local businesses typically
     offer unfavorable exchange rates.
 
+    
 
-
-    When using an ATM, decline the option
-    to have the conversion done by the machine. Avoid visiting ATMs on the 15th or
-    30th of the month, as these are payday periods and the machines may be busier.
-    Additionally, if you have Dollar bills, ensure they are in nearly perfect condition
-    for them to be accepted in Mexico.'
+    When using an ATM, decline the
+    option to have the conversion done by the machine. Avoid visiting ATMs on the
+    15th or 30th of the month, as these are payday periods and the machines may be
+    busier. Additionally, if you have Dollar bills, ensure they are in nearly perfect
+    condition for them to be accepted in Mexico.'
+  - 
+  - 
   - 
   - 
   - 
@@ -1432,6 +1444,8 @@ MonoBehaviour:
   - ' Asia'
   - Europe
   - North America
+  - North America
+  - Oceania
   - South America
   - ' Asia'
   - Oceania
@@ -1629,7 +1643,9 @@ MonoBehaviour:
   - Ukraine
   - United Arab Emirates
   - United Kingdom
-  - United States
+  - United States|United States Mainland|American Samoa
+  - United States Mainland
+  - American Samoa
   - Uruguay
   - Uzbekistan
   - Vanuatu
@@ -1656,7 +1672,10 @@ MonoBehaviour:
   - Barbados
   - Belarus
   - Belgium
-  - Belize
+  - Discover the captivating blend of Caribbean rhythms and ancient Mayan heritage
+    in Belize. Wander through bustling streets, dive into the Belize Barrier Reef,
+    explore ancient ruins, and savor the flavors of Belizean cuisine. Experience
+    the adventure and beauty of this Central American gem.
   - Benin
   - Bhutan
   - Bolivia
@@ -1820,17 +1839,49 @@ MonoBehaviour:
   - The Bahamas
   - The Gambia
   - Togo
-  - Tonga
-  - Trinidad and Tobago
-  - Tunisia
-  - Turkey
+  - Discover the tranquil paradise of Tonga, where turquoise waters meet pristine
+    beaches and lush jungles hide ancient secrets. Dive into vibrant coral reefs
+    or hike to hidden waterfalls. Embrace local hospitality with fresh seafood feasts.
+    Tonga offers an unforgettable escape.
+  - Experience the vibrant rhythms and tropical wonders of Trinidad and Tobago. Dance
+    to the pulsating beat of calypso music during Carnival in Port of Spain, or unwind
+    on the pristine beaches of Tobago. Explore lush rainforests teeming with exotic
+    wildlife and indulge in the spicy flavors of Caribbean cuisine. From colorful
+    street markets to serene coastal retreats, Trinidad and Tobago offers an unforgettable
+    blend of culture, nature, and relaxation.
+  - Explore the captivating blend of history, culture, and natural beauty in Tunisia.
+    Wander through ancient ruins in Carthage, get lost in the vibrant souks of Tunis,
+    and relax on the golden beaches of Hammamet. Indulge in the flavors of Tunisian
+    cuisine and venture into the surreal landscapes of the Sahara Desert. Tunisia
+    promises an unforgettable journey.
+  - Discover the captivating blend of history, culture, and natural beauty in Turkey.
+    Explore the ancient ruins of Ephesus and marvel at the stunning architecture
+    of Istanbul's Hagia Sophia. Indulge in the rich flavors of Turkish cuisine, from
+    savory kebabs to sweet baklava. Relax on the sun-kissed beaches of the Turquoise
+    Coast or trek through the otherworldly landscapes of Cappadocia. With its diverse
+    offerings, Turkey promises an unforgettable journey for every traveler.
   - Turkmenistan
   - Tuvalu
   - Uganda
   - Ukraine
   - United Arab Emirates
   - United Kingdom
-  - United States
+  - Embark on a journey across the diverse landscapes of the United States, from
+    the bustling streets of New York City to the tranquil shores of the Pacific Northwest.
+    Explore historic landmarks such as the Grand Canyon and the Statue of Liberty,
+    and sample the rich tapestry of American cuisine, from hearty Midwest BBQ to
+    fresh New England lobster.
+  - Embark on an adventure across the diverse landscapes of mainland USA, from the
+    iconic skylines of New York City to the majestic peaks of the Rocky Mountains.
+    Explore historic landmarks like the Grand Canyon and the Smithsonian museums,
+    and savor the eclectic flavors of American cuisine, from Southern BBQ to West
+    Coast sushi. Whether you're hiking through national parks or exploring vibrant
+    cities, mainland USA offers something for every traveler.
+  - Immerse yourself in the unique beauty of American Samoa, where vibrant coral
+    reefs meet lush rainforests. Explore traditional villages steeped in Polynesian
+    culture, hike through rugged volcanic landscapes, and relax on pristine beaches.
+    Dive into the rich flavors of Samoan cuisine, from fresh seafood to tropical
+    fruits, and experience the warmth and hospitality of the local community.
   - Uruguay
   - Uzbekistan
   - Vanuatu
@@ -2038,6 +2089,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   atmInformation:
   - 
   - 
@@ -2150,6 +2203,8 @@ MonoBehaviour:
   - 
   - Inbursa|22|Unknown|BanBajio|23|Unknown|Banca Mifel|27|Unknown|BanCoppel|29|Unknown|CitiBanamex|31|Unknown|Banco
     Azteca|35|Unknown|Santander|35|9000|HSBC|36|15000|Banregio|36|Unknown|Banorte|58|Unknown|Multiva|67|Unknown|BBVA|174|Unknown
+  - 
+  - 
   - 
   - 
   - 
@@ -2447,6 +2502,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   TransportLink:
   - 
   - 
@@ -2648,6 +2705,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   TheGood:
   - 
   - 
@@ -2759,6 +2818,8 @@ MonoBehaviour:
   - 
   - 'The value for money is amazing in mexico. From delishous food to amazing beaches
     and cultural cities. '
+  - 
+  - 
   - 
   - 
   - 
@@ -3054,6 +3115,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   TheUgly:
   - 
   - 
@@ -3260,6 +3323,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   SimcardInfo:
   - 
   - 
@@ -3370,6 +3435,8 @@ MonoBehaviour:
   - 
   - 
   - Turn on data roming if you use your home sim
+  - 
+  - 
   - 
   - 
   - 
@@ -3658,6 +3725,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  - 
   eventsAndHolidays:
   - 
   - 
@@ -3777,6 +3846,8 @@ MonoBehaviour:
     De La Virgen De Zapopan|Guadalajara Metropolitan Region|2024-10-12|\nFestival
     Internacional Cervantino|Guanajuato City|2024-10-15 ~ 2024-11-02|\nJanal Pix\xE1n|M\xE9rida|2024-10-31
     ~ 2024-11-02|\nLas Posadas|Celebrated across Mexico|2024-12-16 ~ 2024-12-24"
+  - 
+  - 
   - 
   - 
   - 
@@ -4083,6 +4154,8 @@ MonoBehaviour:
 
     Extra Fees: Extra fees after already renting
     a car online'
+  - 
+  - 
   - 
   - 
   - 
