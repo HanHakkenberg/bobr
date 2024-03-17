@@ -35758,11 +35758,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1deed508ffe0c8847bffa8f504aa9d1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rotationSpeed: 0.2
+  rotationSpeed: 5
   startRotationSpeed: 20
-  pcRotationSpeedMultiplier: 800
+  pcRotationSpeedMultiplier: 200
   pcZoomSpeedMultiplier: 20
-  zoomSpeed: 0.5
+  zoomSpeed: 1
   minZoomDistance: 3.5
   maxZoomDistance: 25
   startDistance: 20

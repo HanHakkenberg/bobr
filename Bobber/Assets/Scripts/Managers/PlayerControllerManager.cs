@@ -49,10 +49,9 @@ public class PlayerControllerManager : MonoBehaviour {
     private float longPressDuration = 0.1f;
 
     void Update() {
-        if(EventSystem.current.IsPointerOverGameObject() && !isDragging) {
+        if(IsPointerOverUIObject() && !isDragging) {
             mouseOverUI = true;
-        }
-        else if(isPointerDown == false) {
+        } else if(isPointerDown == false) {
             mouseOverUI = false;
         }
 
@@ -72,5 +71,19 @@ public class PlayerControllerManager : MonoBehaviour {
         if(isPointerDown && Time.time - pointerDownTime > longPressDuration) {
             isDragging = true;
         }
+    }
+
+    bool IsPointerOverUIObject() {
+#if UNITY_EDITOR || UNITY_PLAYMODE
+        return EventSystem.current.IsPointerOverGameObject();
+#else
+        if(Input.touchCount > 0) {
+            Touch touch = Input.GetTouch(0); // Consider the first touch
+            PointerEventData eventDataCurrentPosition = new PointerEventData(EventSystem.current);
+            eventDataCurrentPosition.position = new Vector2(touch.position.x, touch.position.y);
+            return EventSystem.current.IsPointerOverGameObject(touch.fingerId);
+        }
+        return false;
+#endif
     }
 }

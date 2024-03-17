@@ -24,8 +24,9 @@ public class CameraController : MonoBehaviour {
         parentTransform = transform.parent;
 
         // Set camera's initial position
-        transform.localPosition = new Vector3(0f, startHeight, -startDistance);
         currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
+        float normalizedValue = (currentZoomDistance - minZoomDistance) / (maxZoomDistance - minZoomDistance);
+        transform.localPosition = new Vector3(0f, startHeight * normalizedValue, -startDistance);
     }
 
     bool dragFromOutside;
@@ -57,6 +58,10 @@ public class CameraController : MonoBehaviour {
             return;
         }
 
+        normalizedDistance = Mathf.InverseLerp(minZoomDistance, maxZoomDistance, currentZoomDistance);
+        if(normalizedDistance < 0.02f) {
+            normalizedDistance = 0.02f;
+        }
 
 #if UNITY_EDITOR || UNITY_PLAYMODE
         if(Input.GetMouseButton(0)) {
@@ -76,15 +81,15 @@ public class CameraController : MonoBehaviour {
     void RotateCamera() {
 
 #if UNITY_EDITOR || UNITY_PLAYMODE
-        float swipeDistanceX = Input.GetAxis("Mouse X");
-        float swipeDistanceY = Input.GetAxis("Mouse Y");
+        float swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
+        float swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
 #else
    float swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
    float swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
 #endif
 
-        horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * pcRotationSpeedMultiplier;
-        verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * pcRotationSpeedMultiplier;
+        horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * normalizedDistance;
+        verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * normalizedDistance;
 
         verticalInput = Mathf.Clamp(verticalInput, -80, 80);
         parentTransform.rotation = Quaternion.Euler(verticalInput, horizontalInput, 0);
@@ -94,10 +99,12 @@ public class CameraController : MonoBehaviour {
         parentTransform.Rotate(Vector3.up, startRotationSpeed * Time.deltaTime);
     }
 
+    float normalizedDistance;
+
     void ZoomCamera() {
         float zoomInput = 0f;
 #if UNITY_EDITOR || UNITY_PLAYMODE
-        zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier;
+        zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier * normalizedDistance;
 #else
             if(Input.touchCount == 2) {
                 Touch touchZero = Input.GetTouch(0);
@@ -115,10 +122,9 @@ public class CameraController : MonoBehaviour {
                 float deltaMagnitudeDiff = prevTouchDeltaMag - touchDeltaMag;
 
                 // Calculate zoom input
-                zoomInput = deltaMagnitudeDiff * zoomSpeed * Time.deltaTime;
+                zoomInput = -(deltaMagnitudeDiff * zoomSpeed * Time.deltaTime * normalizedDistance);
             }
 #endif
-
         currentZoomDistance -= zoomInput;
         currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
 
