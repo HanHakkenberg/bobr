@@ -2,13 +2,15 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Tilemaps;
 using UnityEngine.UI;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private RectTransform panelRectTransform;
     private RectTransform canvasRectTransform;
+    public float topPanelRectPadding = 40f;
+    public float topInteractionPadding = 200f;
 
-    private bool isDragging = false;
     private Vector2 originalLocalPointerPosition;
     private Vector2 originalPanelLocalPosition;
 
@@ -26,8 +28,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI continentText;
     public TextMeshProUGUI infoText;
     public Image flagHolder;
+    public Image countryImage;
     public ContinentColor[] continents;
     private string[] regions;
+    private int currentDataIndex = 0;
 
     [Header("Map Graph")]
     public TextMeshProUGUI dateText;
@@ -37,17 +41,20 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI currencyIconText;
     public TextMeshProUGUI nationalDishText;
     public Image nationalDishImage;
-    [Space(10)]
+
+    [Header("Plug Info")]
+    public GridLayoutGroup plugLayoutGroup;
+    private int plugStartSize = 220;
+
+    public GameObject[] plugsImages;
     public TextMeshProUGUI voltageText;
     public TextMeshProUGUI plugText;
-    public GameObject[] plugsImages;
-    public GridLayoutGroup plugLayoutGroup;
-
-    private int plugStartSize = 220;
 
     [Header("Currency And ATM Info")]
     public TextMeshProUGUI currencyInfo;
+
     public GameObject[] atmDataDisplay;
+
     private TextMeshProUGUI[] atmBankNameDisplay;
     private TextMeshProUGUI[] atmWithdrawlFeeDisplay;
     private TextMeshProUGUI[] atmWithdrawlLimitDisplay;
@@ -59,25 +66,26 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI theBadText;
     public TextMeshProUGUI theUglyText;
 
-    [Header("Events and Holidays")]
+    [Header("Events Dates")]
+    public TextMeshProUGUI yearDisplayText;
+    public RectTransform dateGraphContainer;
+
     public GameObject[] eventDateDataDisplay;
+
     private TextMeshProUGUI[] eventDateNameDisplay;
     private TextMeshProUGUI[] eventDateDisplay;
     private TextMeshProUGUI[] eventLocationDisplay;
-    public TextMeshProUGUI yearDisplayText;
 
-    public RectTransform pointPrefab;
 
     [Header("Color Map Graph")]
     public RectTransform graphContainer;
-    public float padding = 5f;
-
-    [Header("Dates graph")]
-    public RectTransform dateGraphContainer;
-
 
     [Header("Common Scams")]
     public TextMeshProUGUI commonScams;
+
+
+    public float padding = 5f;
+    public RectTransform graphPointPrefab;
 
     void Start() {
         panelRectTransform = GetComponent<RectTransform>();
@@ -96,7 +104,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         DateManager.Instance.selectedCountryChanged += SelectedCountryChange;
         gameObject.SetActive(false);
 
-
+        GUIManager.Instance.screenRange.y = topInteractionPadding;
 
         eventDateNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
         eventDateDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
@@ -126,39 +134,59 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         GUIManager.Instance.scrollRectRebuildEvent += ScrollRectRebuildLayout;
     }
 
-    void OnDisable() {
-        ClearData();
-        GUIManager.Instance.ResetScreenRange();
-    }
-
     private void ScrollRectRebuildLayout() {
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
     }
 
-    Vector2 orginVolocity = new Vector2(0, 0);
+    public void DisableInfoPanel() {
+        ClearData();
+        GUIManager.Instance.ResetScreenRangeX();
+        GUIManager.Instance.screenRange.y = topInteractionPadding;
+
+        gameObject.SetActive(false);
+    }
+
+    public void EnebleInfoPanel() {
+        if(gameObject.activeSelf) {
+            ClearData();
+        } else {
+            gameObject.SetActive(true);
+        }
+
+        FillData();
+    }
+
     public void SelectedCountryChange() {
         if(DateManager.Instance.currentlySelectedCountry == null) {
-            gameObject.SetActive(false);
+            DisableInfoPanel();
             return;
         }
 
-        gameObject.SetActive(true);
-
-        FillData();
-        ScrollRectRebuildLayout();
-        myScrollRect.normalizedPosition = new Vector2(0, 1);
-        myScrollRect.velocity = new Vector2(0, 0);
+        EnebleInfoPanel();
     }
 
     private void ClearData() {
+        ClearMapGraph();
+        ClearEventDateGraph();
         for(int i = 0; i < atmDataDisplay.Length; i++) {
             atmDataDisplay[i].SetActive(false);
         }
     }
+
+    private void ClearEventDateGraph() {
+        foreach(Transform child in dateGraphContainer.transform) {
+            Destroy(child.gameObject);
+        }
+        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
+            eventDateDataDisplay[i].SetActive(false);
+        }
+    }
+
     CountryInfoData liveCountryInfoData;
+    string countryRegionName;
     private void FillData() {
-        string countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
+        countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
         liveCountryInfoData = DateManager.Instance.liveCountryInfoData;
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
 
@@ -198,42 +226,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         plugText.text = newPlugText;
         #endregion
 
-        #region Flag Image
-        flagHolder.sprite = Resources.Load<Sprite>("flags/" + countryRegionName);
-
-        float spriteWidth = flagHolder.sprite.rect.width;
-        float spriteHeight = flagHolder.sprite.rect.height;
-
-        float aspectRatio = spriteWidth / spriteHeight;
-
-        float currentWidth = flagHolder.rectTransform.rect.width;
-        float currentHeight = flagHolder.rectTransform.rect.height;
-
-        float newWidth = currentHeight * aspectRatio;
-
-        flagHolder.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, newWidth);
-
-        Vector2 currentPosition = flagHolder.rectTransform.localPosition;
-        flagHolder.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
-        #endregion
-
         #region Region/Continent Information
         regions = liveCountryInfoData.countryRegions[countryInfoDataIndex].Split('|');
+
         if(regions.Length == 0) {
             regions = new string[1];
             regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
         }
-        countryInfoHeather.text = regions[0];
-        infoText.text = liveCountryInfoData.regionDiscription[countryInfoDataIndex];
-        NameInfoHeather.text = countryRegionName;
 
-        continentText.text = liveCountryInfoData.continentInfo[countryInfoDataIndex];
-        for(int i = 0; i < continents.Length; i++) {
-            if(continents[i].continentName == liveCountryInfoData.continentInfo[countryInfoDataIndex]) {
-                continentText.color = continents[i].color;
-                break;
-            }
-        }
+        currentDataIndex = 0;
+        NameInfoHeather.text = countryRegionName;
+        SetCountryRegionInfo();
         #endregion
 
         #region TheGoodTheBadTheUgly
@@ -252,39 +255,121 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         nationalDishText.text = liveCountryInfoData.nationalDish[countryInfoDataIndex];
         nationalDishImage.sprite = Resources.Load<Sprite>("NationalDish/" + nationalDishText.text);
         #endregion
+
         string[] _dataSplit;
+
         #region ATMData
         currencyInfo.text = liveCountryInfoData.currencyInfo[countryInfoDataIndex];
 
         _dataSplit = liveCountryInfoData.atmInformation[countryInfoDataIndex].Split('|');
+        if(_dataSplit.Length > 2) {
 
-        for(int i = 0; i < _dataSplit.Length; i += 3) {
-            if(i > _dataSplit.Length) {
-                break;
+            for(int i = 0; i < _dataSplit.Length; i += 3) {
+                if(i > _dataSplit.Length) {
+                    break;
+                }
+
+                if(i == 0) {
+                    atmDataDisplay[i].SetActive(true);
+                    atmBankNameDisplay[i].text = _dataSplit[i];
+                    atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1];
+                    atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2];
+                } else {
+                    atmDataDisplay[i / 3].SetActive(true);
+                    atmBankNameDisplay[i / 3].text = _dataSplit[i];
+                    atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1];
+                    atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2];
+                }
+
             }
-
-            if(i == 0) {
-                atmDataDisplay[i].SetActive(true);
-                atmBankNameDisplay[i].text = _dataSplit[i] + currencyIcon;
-                atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1] + currencyIcon;
-                atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2] + currencyIcon;
-            } else {
-                atmDataDisplay[i / 3].SetActive(true);
-                atmBankNameDisplay[i / 3].text = _dataSplit[i] + currencyIcon;
-                atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1] + currencyIcon;
-                atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2] + currencyIcon;
-            }
-
         }
         #endregion
 
         FillEventAndHolidayData();
 
-        #region Make Graph
-        foreach(Transform child in graphContainer.transform) {
-            Destroy(child.gameObject);
+        SetMapGraph();
+
+        commonScams.text = liveCountryInfoData.commonScams[countryInfoDataIndex];
+
+        ScrollRectRebuildLayout();
+
+        myScrollRect.normalizedPosition = new Vector2(0, 1);
+        myScrollRect.velocity = new Vector2(0, 0);
+    }
+
+    private void OnEnable() {
+        DateManager.Instance.mapChanged += ClearMapGraph;
+        DateManager.Instance.mapChanged += SetMapGraph;
+    }
+    private void OnDisable() {
+        DateManager.Instance.mapChanged -= ClearMapGraph;
+        DateManager.Instance.mapChanged -= SetMapGraph;
+    }
+
+    public void SetCityMode() {
+        if(DateManager.Instance._currentlySelectedCountry == null) {
+            return;
         }
 
+        if(DateManager.Instance.cityModeEnebled) {
+            DateManager.Instance.cityModeEnebled = false;
+        } else {
+            DateManager.Instance.cityModeEnebled = true;
+        }
+    }
+
+    public void SetCountryRegionInfo() {
+        int infoFromIndex = liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex]);
+        string continent = liveCountryInfoData.continentInfo[infoFromIndex];
+
+        countryImage.sprite = Resources.Load<Sprite>("County Images/" + regions[currentDataIndex]);
+        countryInfoHeather.text = regions[currentDataIndex];
+        infoText.text = liveCountryInfoData.regionDiscription[infoFromIndex];
+        continentText.text = liveCountryInfoData.continentInfo[infoFromIndex];
+
+        for(int i = 0; i < continents.Length; i++) {
+            if(continents[i].continentName == liveCountryInfoData.continentInfo[countryInfoDataIndex]) {
+                continentText.color = continents[i].color;
+                break;
+            }
+        }
+
+
+        //Set flag image and size
+        Sprite toUse = Resources.Load<Sprite>("flags/" + regions[currentDataIndex]);
+        if(toUse == null) {
+            toUse = Resources.Load<Sprite>("flags/" + regions[0]);
+        }
+        flagHolder.sprite = toUse;
+        float spriteWidth = flagHolder.sprite.rect.width;
+        float spriteHeight = flagHolder.sprite.rect.height;
+
+        float aspectRatio = spriteWidth / spriteHeight;
+
+        float currentWidth = flagHolder.rectTransform.rect.width;
+        float currentHeight = flagHolder.rectTransform.rect.height;
+
+        float newWidth = currentHeight * aspectRatio;
+
+        flagHolder.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, newWidth);
+
+        Vector2 currentPosition = flagHolder.rectTransform.localPosition;
+        flagHolder.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
+    }
+
+    public void NextRegion(int toAdd) {
+        if(currentDataIndex == regions.Length - 1) {
+            currentDataIndex = 0;
+        } else {
+            currentDataIndex++;
+        }
+
+        string continent = liveCountryInfoData.continentInfo[liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex])];
+
+        SetCountryRegionInfo();
+    }
+
+    public void SetMapGraph() {
         Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {
@@ -296,19 +381,15 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
                 firstKey = _keyframes[i];
             }
         }
-        #endregion
-
-        commonScams.text = liveCountryInfoData.commonScams[countryInfoDataIndex];
     }
 
-
-    private void FillEventAndHolidayData() {
-        foreach(Transform child in dateGraphContainer.transform) {
+    public void ClearMapGraph() {
+        foreach(Transform child in graphContainer.transform) {
             Destroy(child.gameObject);
         }
-        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
-            eventDateDataDisplay[i].SetActive(false);
-        }
+    }
+
+    private void FillEventAndHolidayData() {
         string[] _dataSplit;
 
         _dataSplit = liveCountryInfoData.eventsAndHolidays[countryInfoDataIndex].Split('|');
@@ -420,7 +501,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private void CreatePoint(Vector2 _anchoredPosition, RectTransform _graphContainer) {
         // Instantiate point prefab
-        RectTransform point = Instantiate(pointPrefab, _graphContainer);
+        RectTransform point = Instantiate(graphPointPrefab, _graphContainer);
 
         // Set anchored position
         point.anchoredPosition = _anchoredPosition;
@@ -463,9 +544,18 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         if(!PlayerControllerManager.Instance.IsDragging) {
             RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRectTransform, eventData.position, eventData.pressEventCamera, out originalLocalPointerPosition);
             originalPanelLocalPosition = panelRectTransform.localPosition;
-            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y;
+            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
         }
     }
+
+    public void ColapsePanel() {
+        if(panelRectTransform.localPosition.y > bottomPadding + 100) {
+            panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
+        } else {
+            panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
+        }
+    }
+
 
     public void OnDrag(PointerEventData eventData) {
         if(!PlayerControllerManager.Instance.IsDragging) { return; }
@@ -483,14 +573,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             // Set the new local position with smoothing
             float smoothY = Mathf.Lerp(panelRectTransform.localPosition.y, newYClamped, dragSpeed * Time.deltaTime);
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, smoothY);
-            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y;
+            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
         }
     }
 
     public void ChangeYear(int _yearsToAdd) {
         DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
         yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
+
+        ClearEventDateGraph();
         FillEventAndHolidayData();
+
         ScrollRectRebuildLayout();
     }
 }

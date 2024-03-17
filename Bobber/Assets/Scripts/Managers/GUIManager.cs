@@ -38,18 +38,19 @@ public class GUIManager : MonoBehaviour {
 
     private void Awake() {
         AwakenManager();
+        ResetScreenRangeX();
+        ResetScreenRangeY();
     }
 
     public void ScrollRectRebuild() {
         scrollRectRebuildEvent.Invoke();
     }
 
-    private void Start() {
-        ResetScreenRange();
+    public void ResetScreenRangeX() {
+        screenRange.x = -Screen.height;
     }
 
-    public void ResetScreenRange() {
-        screenRange.x = -Screen.height;
+    public void ResetScreenRangeY() {
         screenRange.y = Screen.height;
     }
 
@@ -57,7 +58,8 @@ public class GUIManager : MonoBehaviour {
     public bool CursorOutsideUIArea() {
         Vector2 cursorPosition = Input.mousePosition;
         RectTransformUtility.ScreenPointToLocalPointInRectangle(mainCanvas.transform as RectTransform, cursorPosition, mainCanvas.worldCamera, out Vector2 localCursorPos);
-        if(localCursorPos.y > GUIManager.Instance.screenRange.x && localCursorPos.y < GUIManager.Instance.screenRange.y) {
+
+        if(localCursorPos.y > Instance.screenRange.x && localCursorPos.y < Instance.screenRange.y) {
             return true;
         } else {
             return false;

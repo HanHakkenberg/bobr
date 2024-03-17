@@ -1148,13 +1148,13 @@ MonoBehaviour:
     Opting for pesos often results in lower costs, as local businesses typically
     offer unfavorable exchange rates.
 
-    
 
-    When using an ATM, decline the
-    option to have the conversion done by the machine. Avoid visiting ATMs on the
-    15th or 30th of the month, as these are payday periods and the machines may be
-    busier. Additionally, if you have Dollar bills, ensure they are in nearly perfect
-    condition for them to be accepted in Mexico.'
+
+    When using an ATM, decline the option
+    to have the conversion done by the machine. Avoid visiting ATMs on the 15th or
+    30th of the month, as these are payday periods and the machines may be busier.
+    Additionally, if you have Dollar bills, ensure they are in nearly perfect condition
+    for them to be accepted in Mexico.'
   - 
   - 
   - 
@@ -1352,7 +1352,7 @@ MonoBehaviour:
   - Oceania
   - Africa
   - Africa
-  - South America
+  - North America
   - Oceania
   - Europe
   - Europe
@@ -1907,7 +1907,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - "Pepi\xE1n"
   - 
   - 
   - 
@@ -2305,7 +2305,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - Fly into Guatamala airpoirt or go by bus from mexico in the north or by bus from
+    Belize in the east
   - 
   - 
   - 

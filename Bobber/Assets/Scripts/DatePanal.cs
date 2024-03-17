@@ -9,6 +9,7 @@ public class DatePanal : MonoBehaviour {
     public TextMeshProUGUI monthdayText;
 
     void Start() {
+        DateManager.Instance.dateChanged += UpdateText;
         UpdateText();
     }
 

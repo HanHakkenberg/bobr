@@ -15,9 +15,9 @@ MonoBehaviour:
   myKey: 1jRaJHYfLG1lvjKvfpJVO4HsMa-FaaP7boUyqtJYA1sE
   gradient:
     serializedVersion: 2
-    key0: {r: 0.7735849, g: 0.21529014, b: 0.21529014, a: 1}
+    key0: {r: 0.17354932, g: 0.8514592, b: 0.9433962, a: 1}
     key1: {r: 1, g: 0.7156651, b: 0.11792451, a: 1}
-    key2: {r: 0.17354932, g: 0.8514592, b: 0.9433962, a: 0}
+    key2: {r: 0.7735849, g: 0.21529014, b: 0.21529014, a: 0}
     key3: {r: 0, g: 0, b: 0, a: 0}
     key4: {r: 0, g: 0, b: 0, a: 0}
     key5: {r: 0, g: 0, b: 0, a: 0}
@@ -55,15 +55,6 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 54.344208
-      value: 0.92118835
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
       time: 59
       value: 0
       inSlope: 0
@@ -73,16 +64,7 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 144.53625
-      value: 0.23399353
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 197.24622
+      time: 60
       value: 0.5
       inSlope: 0
       outSlope: 0
@@ -91,8 +73,8 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 207.44934
-      value: 0.12561417
+      time: 151
+      value: 0.5
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -100,8 +82,26 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 269.45105
-      value: 0.27093506
+      time: 152
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 243
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 244
+      value: 0.5
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -20311,6 +20311,29 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 365
+      value: 0.5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
   countryRegionName:
   - afghanistan
   - albania
@@ -20528,8 +20551,9 @@ MonoBehaviour:
   - yemen
   - zambia
   - zimbabwe
+  - antarctica
   colorNames:
-  - High Season
-  - Shoulder Season
   - Low Season
+  - Shoulder Season
+  - High Season
   defaultColor: {r: 0, g: 0, b: 1, a: 1}

@@ -7,20 +7,19 @@ using System.Text.RegularExpressions;
 
 public class DateSlider : MonoBehaviour {
     public Slider dateSlider;
-    public DatePanal datePanal;
     private float lastSliderValue;
-    public float interpolationSpeed = 1000f;
+    public float interpolationSpeed = 1f;
+
+    private DateManager myDateManager;
 
     void Start() {
+        myDateManager = DateManager.Instance;
+
         dateSlider = GetComponent<Slider>();
+        myDateManager.dateChanged += SliderChanged;
 
-        if(dateSlider == null) {
-            Debug.LogError("Slider component not found on this GameObject.");
-            return;
-        }
-
-        DateTime startDate = new DateTime(DateManager.Instance.CurrentDate.Year, 1, 1);
-        DateTime endDate = new DateTime(DateManager.Instance.CurrentDate.Year, 12, 31);
+        DateTime startDate = new DateTime(myDateManager.CurrentDate.Year, 1, 1);
+        DateTime endDate = new DateTime(myDateManager.CurrentDate.Year, 12, 31);
 
         int totalDays = (endDate - startDate).Days;
 
@@ -33,8 +32,8 @@ public class DateSlider : MonoBehaviour {
     }
 
     public void ValueChanged() {
-        DateTime startDate = new DateTime(DateManager.Instance.CurrentDate.Year, 1, 1);
-        DateTime endDate = new DateTime(DateManager.Instance.CurrentDate.Year, 12, 31);
+        DateTime startDate = new DateTime(myDateManager.CurrentDate.Year, 1, 1);
+        DateTime endDate = new DateTime(myDateManager.CurrentDate.Year, 12, 31);
 
         float t = Mathf.Clamp01(Time.deltaTime * interpolationSpeed);
 
@@ -45,17 +44,19 @@ public class DateSlider : MonoBehaviour {
         lastSliderValue = floatValue;
         dateSlider.value = floatValue;
 
-        int daysInYear = DateTime.IsLeapYear(DateManager.Instance.CurrentDate.Year) ? 366 : 365;
+        int daysInYear = DateTime.IsLeapYear(myDateManager.CurrentDate.Year) ? 366 : 365;
         int daysElapsed = Mathf.Clamp(Mathf.FloorToInt(floatValue * daysInYear), 0, daysInYear - 1);
-        DateTime interpolatedDate = new DateTime(DateManager.Instance.CurrentDate.Year, 1, 1).AddDays(daysElapsed);
+        DateTime interpolatedDate = new DateTime(myDateManager.CurrentDate.Year, 1, 1).AddDays(daysElapsed);
 
 
-        DateManager.Instance.CurrentDate = interpolatedDate;
+        myDateManager.dateSliderValue = dateSlider.value;
+        myDateManager.CurrentDate = interpolatedDate;
+
         DateManager.selectedDay = daysElapsed;
         CameraController.canTurn = false;
     }
-    public void ChangeYear(int _yearsToAdd) {
-        DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
-        datePanal.UpdateText();
+
+    public void SliderChanged() {
+        dateSlider.value = myDateManager.dateSliderValue;
     }
 }

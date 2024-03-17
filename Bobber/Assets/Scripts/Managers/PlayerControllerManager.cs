@@ -18,7 +18,7 @@ public class PlayerControllerManager : MonoBehaviour {
         }
     }
 
-    private bool isDragging = false;
+    public bool isDragging = false;
     public bool IsDragging {
         get { return isDragging; }
     }

@@ -109,7 +109,7 @@ public class CameraController : MonoBehaviour {
         // Check for mouse input on PC
         if(Application.platform == RuntimePlatform.WindowsEditor || Application.platform == RuntimePlatform.WindowsPlayer) {
             // Calculate zoom based on mouse scroll wheel input
-            float zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * (currentZoomDistance - minZoomDistance);
+            float zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * (currentZoomDistance - minZoomDistance - 0.5f);
 
             // Calculate the new zoom distance
             float newZoomDistance = currentZoomDistance - zoomInput;

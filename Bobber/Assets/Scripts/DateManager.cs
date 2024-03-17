@@ -6,20 +6,34 @@ using System;
 using Unity.Collections;
 using UnityEditor;
 using System.Linq;
+using static DateManager;
 
 public class DateManager : MonoBehaviour {
 
     private DateTime currentDate;
+
+    public delegate void DateChanged();
+    public DateChanged dateChanged;
+
+    public float dateSliderValue;
+
     public delegate void MapChanged();
-    public delegate void SelectedCountryChanged();
     public MapChanged mapChanged;
+
+    public delegate void SelectedCountryChanged();
     public SelectedCountryChanged selectedCountryChanged;
+
+    public delegate void SelectedCityyChanged();
+    public SelectedCityyChanged selectedCityyChanged;
+
     Loader myLoader;
+
+    public bool cityModeEnebled = false;
 
     public GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
         set {
-            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value) {
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
                 return;
             }
             _currentlySelectedCountry = value;
@@ -28,11 +42,25 @@ public class DateManager : MonoBehaviour {
         get { return _currentlySelectedCountry; }
     }
 
+    public GameObject _currentlySelectedCity;
+    public GameObject currentlySelectedCity {
+        set {
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCity == value || cityModeEnebled == false) {
+                return;
+            }
+            _currentlySelectedCity = value;
+            selectedCityyChanged.Invoke();
+        }
+        get { return _currentlySelectedCity; }
+    }
+
 
     public DateTime CurrentDate {
         set {
-            updateMap = true;
             currentDate = value;
+            if(dateChanged != null) {
+                dateChanged.Invoke();
+            }
         }
         get {
             return currentDate;
@@ -46,6 +74,7 @@ public class DateManager : MonoBehaviour {
             if(currentDataIndex != value) {
                 currentDataIndex = value;
                 mapChanged.Invoke();
+                dateChanged.Invoke();
             }
         }
         get {

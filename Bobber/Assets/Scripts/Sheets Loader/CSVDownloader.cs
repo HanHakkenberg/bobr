@@ -13,11 +13,11 @@ public static class CSVDownloader {
 
         string downloadData = null;
         using(UnityWebRequest webRequest = UnityWebRequest.Get(urlStart + key + urlEnd)) {
-            Debug.Log("Starting Download...");
+            //Debug.Log("Starting Download...");
             yield return webRequest.SendWebRequest();
             int equalsIndex = ExtractEqualsIndex(webRequest.downloadHandler);
             if(webRequest.isNetworkError || (-1 == equalsIndex)) {
-                Debug.Log("...Download Error: " + webRequest.error);
+                //Debug.Log("...Download Error: " + webRequest.error);
                 downloadData = PlayerPrefs.GetString("LastDataDownloaded", null);
                 string versionText = PlayerPrefs.GetString("LastDataDownloadedVersion", null);
                 Debug.Log("Using stale data version: " + versionText);
@@ -37,7 +37,7 @@ public static class CSVDownloader {
     internal static void InstantDownloadData(System.Action<string> onCompleted, string key) {
         string downloadData = null;
         using(UnityWebRequest webRequest = UnityWebRequest.Get(urlStart + key + urlEnd)) {
-            Debug.Log("Starting Download...");
+            //Debug.Log("Starting Download...");
             webRequest.SendWebRequest();
 
             while(!webRequest.isDone) {

@@ -9,14 +9,9 @@ public class ChangeColor : MonoBehaviour {
 
     void Start() {
         DateManager.Instance.mapChanged += SetCountryRegion;
+        DateManager.Instance.dateChanged += ChangeObjectColorS;
         SetCountryRegion();
-    }
-
-    void Update() {
-        if(DateManager.Instance.updateMap) {
-            ChangeObjectColorS();
-            DateManager.Instance.updateMap = false;
-        }
+        ChangeObjectColorS();
     }
 
     void SetCountryRegion() {
