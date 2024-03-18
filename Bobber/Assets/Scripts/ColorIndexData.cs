@@ -4,6 +4,7 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "ColorIndexData", menuName = "ScriptableObjects/ColorIndexData", order = 1)]
 public class ColorIndexData : ScriptableObject {
     public string myKey;
+    public string mapName;
     public Gradient gradient;
     public List<AnimationCurve> animationCurves = new List<AnimationCurve>();
     public List<string> countryRegionName = new List<string>();

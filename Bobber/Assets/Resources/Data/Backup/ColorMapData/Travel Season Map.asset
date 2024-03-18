@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Travel Season Map
   m_EditorClassIdentifier: 
   myKey: 1jRaJHYfLG1lvjKvfpJVO4HsMa-FaaP7boUyqtJYA1sE
+  mapName: Travel Season Map
   gradient:
     serializedVersion: 2
     key0: {r: 0.17354932, g: 0.8514592, b: 0.9433962, a: 1}

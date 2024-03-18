@@ -10,6 +10,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public RectTransform panelRectTransform;
     private RectTransform canvasRectTransform;
     public GameObject regionButtons;
+    public TextMeshProUGUI MapName;
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
 
@@ -131,6 +132,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
         GUIManager.Instance.scrollRectRebuildEvent += ScrollRectRebuildLayout;
+
+        SetMapName();
     }
 
     private void ScrollRectRebuildLayout() {
@@ -187,8 +190,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     int countryInfoDataIndex;
     int regionInfoDataIndex;
-    int SelectedCountryInfoDataIndex;
     int CheckString(string inputString) => string.IsNullOrEmpty(inputString) ? countryInfoDataIndex : regionInfoDataIndex;
+
+    int startCountryIndex;
 
     private void StartFillData() {
         countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
@@ -202,6 +206,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             regions = new string[1];
             regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
         }
+
+        startCountryIndex = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName);
         currentDataIndex = 0;
         NameInfoHeather.text = countryRegionName;
         SetCountryRegionInfo();
@@ -211,7 +217,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     private void FillData() {
-       
+
         #region Plug Info
         voltageText.text = liveCountryInfoData.VoltageInfo[CheckString(liveCountryInfoData.VoltageInfo[regionInfoDataIndex])];
         string plugInfo = liveCountryInfoData.plugInfo[CheckString(liveCountryInfoData.plugInfo[regionInfoDataIndex])];
@@ -310,11 +316,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private void OnEnable() {
         DateManager.Instance.mapChanged += ClearMapGraph;
+        DateManager.Instance.mapChanged += SetMapName;
         DateManager.Instance.mapChanged += SetMapGraph;
     }
+
     private void OnDisable() {
         DateManager.Instance.mapChanged -= ClearMapGraph;
         DateManager.Instance.mapChanged -= SetMapGraph;
+    }
+
+    public void SetMapName() {
+        MapName.text = DateManager.Instance._currentData.mapName;
     }
 
     public void SetCityMode() {
@@ -397,7 +409,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         ClearMapGraph();
         int newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
 
-        int index = newIndex == -1 ? countryInfoDataIndex : newIndex;
+        int index = newIndex == -1 ? startCountryIndex : newIndex;
         Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[index].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {

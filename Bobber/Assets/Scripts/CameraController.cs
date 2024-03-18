@@ -80,16 +80,11 @@ public class CameraController : MonoBehaviour {
         if(Input.GetMouseButton(0)) {
             swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
             swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
-        } else if(swipeDistanceX + swipeDistanceY < 0.01f) {
-            return;
         }
 #else
        if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
    swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
    swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
-          }
-          else if(swipeDistanceX + swipeDistanceY < 0.1f){   
-            return;
           }
 #endif
 

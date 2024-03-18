@@ -90,7 +90,6 @@ public class DateManager : MonoBehaviour {
             }
         }
     }
-    public bool updateMap = false;
     public ColorIndexData[] liveData;
     public CountryInfoData liveCountryInfoData;
 
@@ -111,7 +110,6 @@ public class DateManager : MonoBehaviour {
     }
 
     public void NextMap() {
-        updateMap = true;
         if(_currentDataIndex == liveData.Length - 1) {
             _currentDataIndex = 0;
         } else {
@@ -155,6 +153,7 @@ public class DateManager : MonoBehaviour {
             newColorData.colorNames = liveData[i].colorNames;
             newColorData.gradient = liveData[i].gradient;
             newColorData.defaultColor = liveData[i].defaultColor;
+            newColorData.mapName = liveData[i].mapName;
 
             while(!Loader.loadComplete) {
                 yield return null;

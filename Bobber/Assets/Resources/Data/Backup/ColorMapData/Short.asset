@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Short
   m_EditorClassIdentifier: 
   myKey: 1tWUQxF7nm81mt44YsIIv7vy_M7uiiPGgIAsFTljBjkM
+  mapName: Short Map Test
   gradient:
     serializedVersion: 2
     key0: {r: 0.7735849, g: 0.21529014, b: 0.21529014, a: 1}
