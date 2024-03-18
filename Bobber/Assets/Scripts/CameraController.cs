@@ -15,6 +15,7 @@ public class CameraController : MonoBehaviour {
 
     public float currentZoomDistance = 20f; // Current distance from camera to target
     public static bool canTurn = true;
+    public float decelerationFactor = 0.95f;
 
     private bool hasStartedRotating = false;
 
@@ -63,33 +64,41 @@ public class CameraController : MonoBehaviour {
             normalizedDistance = 0.02f;
         }
 
-#if UNITY_EDITOR || UNITY_PLAYMODE
-        if(Input.GetMouseButton(0)) {
-            RotateCamera();
-        }
-#else
-       if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
-            RotateCamera();
-       }
-#endif
+        RotateCamera();
 
 
         ZoomCamera();
     }
     float verticalInput;
     float horizontalInput;
+    float swipeDistanceX;
+    float swipeDistanceY;
+
     void RotateCamera() {
 
 #if UNITY_EDITOR || UNITY_PLAYMODE
-        float swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
-        float swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
+        if(Input.GetMouseButton(0)) {
+            swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
+            swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
+        } else if(swipeDistanceX + swipeDistanceY < 0.01f) {
+            return;
+        }
 #else
-   float swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
-   float swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
+       if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
+   swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
+   swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
+          }
+          else if(swipeDistanceX + swipeDistanceY < 0.1f){   
+            return;
+          }
 #endif
 
         horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * normalizedDistance;
         verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * normalizedDistance;
+
+        // Decelerate swipe distances
+        swipeDistanceX *= decelerationFactor;
+        swipeDistanceY *= decelerationFactor;
 
         verticalInput = Mathf.Clamp(verticalInput, -80, 80);
         parentTransform.rotation = Quaternion.Euler(verticalInput, horizontalInput, 0);

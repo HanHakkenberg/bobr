@@ -3,19 +3,22 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.Tilemaps;
+using System.Collections;
 using UnityEngine.UI;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
-    private RectTransform panelRectTransform;
+    public RectTransform panelRectTransform;
     private RectTransform canvasRectTransform;
+    public GameObject regionButtons;
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
 
     private Vector2 originalLocalPointerPosition;
     private Vector2 originalPanelLocalPosition;
 
-    private float topPadding;
-    private float bottomPadding;
+    public float topPadding;
+    public float bottomPadding;
+    public float collapseToBottom = 200;
 
     private float dragSpeed = 10f;
     private ScrollRect myScrollRect;
@@ -96,8 +99,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         Vector2 sizeDelta = panelRectTransform.sizeDelta;
         sizeDelta.y = canvasRectTransform.rect.height * 0.8f;
         panelRectTransform.sizeDelta = sizeDelta;
-        topPadding = canvasRectTransform.rect.height * 0.3f;
-        bottomPadding = -canvasRectTransform.rect.height * 0.42f;
 
         DateManager.Instance.selectedCountryChanged += SelectedCountryChange;
         gameObject.SetActive(false);
@@ -186,6 +187,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     int countryInfoDataIndex;
     int regionInfoDataIndex;
+    int SelectedCountryInfoDataIndex;
     int CheckString(string inputString) => string.IsNullOrEmpty(inputString) ? countryInfoDataIndex : regionInfoDataIndex;
 
     private void StartFillData() {
@@ -200,7 +202,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             regions = new string[1];
             regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
         }
-
         currentDataIndex = 0;
         NameInfoHeather.text = countryRegionName;
         SetCountryRegionInfo();
@@ -210,6 +211,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     private void FillData() {
+       
         #region Plug Info
         voltageText.text = liveCountryInfoData.VoltageInfo[CheckString(liveCountryInfoData.VoltageInfo[regionInfoDataIndex])];
         string plugInfo = liveCountryInfoData.plugInfo[CheckString(liveCountryInfoData.plugInfo[regionInfoDataIndex])];
@@ -363,6 +365,12 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         Vector2 currentPosition = flagHolder.rectTransform.localPosition;
         flagHolder.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
+
+        if(regions.Length <= 1) {
+            regionButtons.SetActive(false);
+        } else {
+            regionButtons.SetActive(true);
+        }
     }
 
     public void NextRegion(bool toAdd) {
@@ -378,6 +386,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             currentDataIndex = regions.Length - 1;
         }
 
+        ClearData();
         SetCountryRegionInfo();
         FillData();
     }
@@ -386,7 +395,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         //Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
 
         ClearMapGraph();
-        int index = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]) == -1 ? countryInfoDataIndex : regionInfoDataIndex;
+        int newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
+
+        int index = newIndex == -1 ? countryInfoDataIndex : newIndex;
         Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[index].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {
@@ -566,7 +577,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void ColapsePanel() {
-        if(panelRectTransform.localPosition.y > bottomPadding + 100) {
+        if(panelRectTransform.localPosition.y > bottomPadding + collapseToBottom) {
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
         } else {
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
@@ -603,6 +614,28 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         FillEventAndHolidayData();
 
         ScrollRectRebuildLayout();
+    }
+    private bool coroutineRunning = false;
+    public void ScrollRectOnChange() {
+        if(Mathf.Abs(myScrollRect.velocity.y) > 0.1f && myScrollRect.verticalNormalizedPosition <= 0) {
+            if(coroutineRunning == false) {
+                StartCoroutine(ScrollCoroutine());
+            }
+        }
+    }
+
+    IEnumerator ScrollCoroutine() {
+        coroutineRunning = true;
+
+        while(panelRectTransform.localPosition.y < topPadding - 0.1) {
+            float smoothY = Mathf.Lerp(panelRectTransform.localPosition.y, topPadding, dragSpeed * Time.deltaTime);
+            panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, smoothY);
+            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPadding;
+
+            yield return null;
+        }
+
+        coroutineRunning = false;
     }
 }
 
