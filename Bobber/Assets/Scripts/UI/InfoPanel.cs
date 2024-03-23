@@ -46,6 +46,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI nationalDishText;
     public Image nationalDishImage;
 
+    [Header("Transport Info")]
+    public TextEditor transportInfoText;
+
     [Header("Plug Info")]
     public GridLayoutGroup plugLayoutGroup;
     private int plugStartSize = 220;
@@ -83,7 +86,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public RectTransform graphContainer;
 
     [Header("Common Scams")]
-    public TextMeshProUGUI commonScams;
+    public TextEditor commonScams;
 
 
     public float padding = 5f;
@@ -253,10 +256,14 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         plugText.text = newPlugText;
         #endregion
 
-        #region TheGoodTheBadTheUgly
+        #region The Good The Bad The Ugly
         FillTextField(theGoodText, liveCountryInfoData.TheGood[CheckString(liveCountryInfoData.TheGood[regionInfoDataIndex])], "Sadly nothing here.", false);
         FillTextField(theBadText, liveCountryInfoData.TheBad[CheckString(liveCountryInfoData.TheBad[regionInfoDataIndex])], "Luckily nothing here!", false);
         FillTextField(theUglyText, liveCountryInfoData.TheUgly[CheckString(liveCountryInfoData.TheUgly[regionInfoDataIndex])], "Luckily nothing here!", false);
+        #endregion
+
+        #region transport Info
+        transportInfoText.SetText(liveCountryInfoData.TransportInfo[CheckString(liveCountryInfoData.TransportInfo[regionInfoDataIndex])]);
         #endregion
 
         #region Currenty Information
@@ -303,7 +310,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         SetMapGraph();
 
-        commonScams.text = liveCountryInfoData.commonScams[CheckString(liveCountryInfoData.commonScams[regionInfoDataIndex])];
+        commonScams.SetText(liveCountryInfoData.commonScams[CheckString(liveCountryInfoData.commonScams[regionInfoDataIndex])]);
         ResetScrollRect();
     }
 
