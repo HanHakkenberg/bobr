@@ -6,6 +6,7 @@ using UnityEngine.Tilemaps;
 using System.Collections;
 using UnityEngine.UI;
 using UnityEngine.XR;
+using System.Xml.Linq;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public RectTransform panelRectTransform;
@@ -14,6 +15,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI MapName;
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
+    public float canvasHeight;
+
+    public Sprite questionMark;
 
     private Vector2 originalLocalPointerPosition;
     private Vector2 originalPanelLocalPosition;
@@ -24,6 +28,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private float dragSpeed = 10f;
     private ScrollRect myScrollRect;
+    private RectTransform myScrollRectTransform;
+    public float bottomOffsetPercentage = 0.3f;
+    public float panelHeightPercent = 0.8f;
 
     [Header("Main Header")]
     public TextMeshProUGUI NameInfoHeather;
@@ -100,12 +107,16 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         panelRectTransform = GetComponent<RectTransform>();
         GUIManager.Instance.mainCanvas = GetComponentInParent<Canvas>();
         canvasRectTransform = GUIManager.Instance.mainCanvas.GetComponent<RectTransform>();
+
         myScrollRect = GetComponentInChildren<ScrollRect>();
         GetComponentInChildren<RectMask2D>().enabled = true;
 
+        canvasHeight = canvasRectTransform.rect.height;
+        bottomPadding = -(canvasHeight / 2) + bottomPadding;
+        topPadding = topPadding * canvasHeight;
 
         Vector2 sizeDelta = panelRectTransform.sizeDelta;
-        sizeDelta.y = canvasRectTransform.rect.height * 0.8f;
+        sizeDelta.y = canvasHeight * panelHeightPercent;
         panelRectTransform.sizeDelta = sizeDelta;
 
         DateManager.Instance.selectedCountryChanged += SelectedCountryChange;
@@ -139,6 +150,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
         GUIManager.Instance.scrollRectRebuildEvent += ScrollRectRebuildLayout;
+        panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
         SetMapName();
     }
@@ -294,6 +306,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         #region National Dish
         nationalDishText.text = liveCountryInfoData.nationalDish[CheckString(liveCountryInfoData.nationalDish[regionInfoDataIndex])];
         nationalDishImage.sprite = Resources.Load<Sprite>("NationalDish/" + nationalDishText.text);
+        if(nationalDishImage.sprite == null) {
+            nationalDishImage.sprite = questionMark;
+        }
         #endregion
 
         string[] _dataSplit;
@@ -302,33 +317,29 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
 
         _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
-        if(_dataSplit.Length % 3 > 0) {
-            string[] newArray = new string[_dataSplit.Length - 1];
+        if(_dataSplit.Length % 3 == 0) {
+            if(_dataSplit.Length > 2) {
+                for(int i = 0; i < _dataSplit.Length; i += 3) {
+                    if(i > _dataSplit.Length) {
+                        break;
+                    }
 
-            Array.Copy(_dataSplit, newArray, _dataSplit.Length - 1);
-            _dataSplit = newArray;
-            Debug.Log("Too many | in ATM's");
-        }
-        if(_dataSplit.Length > 2) {
+                    if(i == 0) {
+                        atmDataDisplay[i].SetActive(true);
+                        atmBankNameDisplay[i].text = _dataSplit[i];
+                        atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1];
+                        atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2];
+                    } else {
+                        atmDataDisplay[i / 3].SetActive(true);
+                        atmBankNameDisplay[i / 3].text = _dataSplit[i];
+                        atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1];
+                        atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2];
+                    }
 
-            for(int i = 0; i < _dataSplit.Length; i += 3) {
-                if(i > _dataSplit.Length) {
-                    break;
                 }
-
-                if(i == 0) {
-                    atmDataDisplay[i].SetActive(true);
-                    atmBankNameDisplay[i].text = _dataSplit[i];
-                    atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1];
-                    atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2];
-                } else {
-                    atmDataDisplay[i / 3].SetActive(true);
-                    atmBankNameDisplay[i / 3].text = _dataSplit[i];
-                    atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1];
-                    atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2];
-                }
-
             }
+        } else {
+            Debug.Log("Atm's are incorrectly filled in");
         }
         #endregion
 
@@ -371,6 +382,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         regionInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex]);
 
         countryImage.sprite = Resources.Load<Sprite>("County Images/" + regions[currentDataIndex]);
+        if(countryImage.sprite == null) {
+            countryImage.sprite = questionMark;
+        }
         countryInfoHeather.text = regions[currentDataIndex];
         infoText.text = liveCountryInfoData.regionDiscription[CheckString(liveCountryInfoData.regionDiscription[regionInfoDataIndex])];
         continentText.text = liveCountryInfoData.continentInfo[CheckString(liveCountryInfoData.continentInfo[regionInfoDataIndex])];
@@ -387,6 +401,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         Sprite toUse = Resources.Load<Sprite>("flags/" + regions[currentDataIndex]);
         if(toUse == null) {
             toUse = Resources.Load<Sprite>("flags/" + regions[0]);
+        }
+
+        if(toUse == null) {
+            toUse = questionMark;
         }
         flagHolder.sprite = toUse;
         float spriteWidth = flagHolder.sprite.rect.width;
@@ -434,6 +452,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         ClearMapGraph();
         int newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
+        if(newIndex == -1) {
+            return;
+        }
 
         int index = newIndex == -1 ? startCountryIndex : newIndex;
         Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[index].keys;
@@ -479,6 +500,11 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             randomL = UnityEngine.Random.Range(0f, 1.0f);
 
             dateParts = _dataSplit[i + 2].Split('~');
+            _dataSplit[i + 2] = dateParts[0].Substring(5);
+
+            if(dateParts.Length > 1) {
+                _dataSplit[i + 2] += " ~ " + dateParts[1].Substring(5);
+            }
 
             if(!dateParts[0].Contains(currentYear.ToString())) {
                 break;

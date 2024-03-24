@@ -3,8 +3,14 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class CountrySelector : MonoBehaviour {
+    public bool useParent;
+
     public void SelectCountry() {
-        DateManager.Instance.currentlySelectedCountry = transform.parent.gameObject;
+        if(useParent) {
+            DateManager.Instance.currentlySelectedCountry = transform.parent.gameObject;
+        } else {
+        DateManager.Instance.currentlySelectedCountry = gameObject;
+        }
     }
 
     private void OnMouseUp() {

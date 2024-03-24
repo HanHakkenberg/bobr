@@ -213,6 +213,7 @@ MonoBehaviour:
   - yemen
   - zambia
   - zimbabwe
+  - antarctica
   plugInfo:
   - CF
   - CF
@@ -402,7 +403,7 @@ MonoBehaviour:
   - G
   - G
   - AB
-  - AB
+  - 
   - 
   - CFL
   - CF
@@ -413,6 +414,7 @@ MonoBehaviour:
   - ADG
   - CDG
   - DG
+  - CG
   VoltageInfo:
   - 220 V
   - 230 V
@@ -602,7 +604,7 @@ MonoBehaviour:
   - 230 V
   - 230 V
   - 120 V
-  - 120 V
+  - 
   - 
   - 220 V
   - 220 V
@@ -613,6 +615,7 @@ MonoBehaviour:
   - 230 V
   - 230 V
   - 240 V
+  - 230 V
   currency:
   - Afghan Afghani
   - Albanian Lek
@@ -630,7 +633,9 @@ MonoBehaviour:
   - Barbadian Dollar
   - Belarusian Ruble
   - Euro
-  - Belize Dollar|US Dollar
+  - '(Official) Belize Dollar
+
+    (De facto) US Dollar'
   - West African CFA franc
   - Bhutanese Ngultrum
   - "Bolivia Bol\xEDviano"
@@ -665,7 +670,7 @@ MonoBehaviour:
   - United States Dollar
   - United States Dollar
   - Egypt Pound
-  - El Salvador Colon
+  - United States Dollar|Bitcoin
   - West African CFA franc
   - Eritrean Nakfa
   - Euro
@@ -705,7 +710,9 @@ MonoBehaviour:
   - Kazakhstan Tenge
   - Kenyan Shilling
   - Kiribati Dollar
-  - Euro|Dinar
+  - '(Official)Euro
+
+    (Serbian parts)Dinar'
   - Kuwaiti Dinar
   - Kyrgyzstan Som
   - Laos Kip
@@ -810,7 +817,7 @@ MonoBehaviour:
   - United Arab Emirates Dirham
   - United Kingdom Pound
   - United States Dollar
-  - United States Dollar
+  - 
   - 
   - Uruguay Peso
   - Uzbekistan Som
@@ -821,6 +828,9 @@ MonoBehaviour:
   - Yemen Rial
   - Zambian Kwacha
   - Zimbabwe Dollar
+  - 'Euro
+
+    United States Dollar'
   currencySymbol:
   - "\u060B"
   - Lek
@@ -838,7 +848,9 @@ MonoBehaviour:
   - BB$
   - Rbl
   - "\u20AC"
-  - BZ$|$
+  - 'BZ$
+
+    $'
   - F.CFA
   - Nu.
   - $b
@@ -877,7 +889,7 @@ MonoBehaviour:
   - $
   - $
   - "E\xA3"
-  - "\u20A1"
+  - "$|\u20BF"
   - F.CFA
   - Nfk
   - "\u20AC"
@@ -913,7 +925,7 @@ MonoBehaviour:
   - "\u043B\u0432"
   - KSh
   - KI
-  - "\u20AC|\u0434\u0438\u043D"
+  - "\u20AC\n\u0434\u0438\u043D"
   - "\u062F.\u0643"
   - "\u043B\u0432"
   - "\u20AD"
@@ -1014,7 +1026,7 @@ MonoBehaviour:
   - "\t\u062F.\u0625"
   - "\xA3"
   - $
-  - $
+  - 
   - 
   - $U
   - "\u043B\u0432"
@@ -1025,236 +1037,1853 @@ MonoBehaviour:
   - "\uFDFC"
   - ZK
   - Z$
+  - "\u20AC\n$"
   currencyInfo:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - '14th payday Belmopan and 15th rest of the country
+  - '<b>General information</b>
 
-    frydays buzzy
-
-    ATMs
-    Are rare
-
-    Cash heavy country
-
-    you can pay with us dollars
-
-    Paying
-    in cash might be cheaper for tours since some oporators wont include the tax
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
 
-    Heritage
-    Bank can only be used by specific cards'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - The Euro is the main currency of Kosovo but because there are also ethnic Serbian
-    Majorities inside of Kosovo. These areas mostly at the north and east of Kosovo
-    is where they sometimes use Serbian Dinar
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 'Mexico relies heavily on cash transactions. In many instances, cash is the primary
-    method of payment at restaurants, shops, and other daily establishments. It''s
-    advisable to use pesos rather than dollars, even if both currencies are accepted.
-    Opting for pesos often results in lower costs, as local businesses typically
-    offer unfavorable exchange rates.
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
 
     
 
-    When using an ATM, decline the
-    option to have the conversion done by the machine. Avoid visiting ATMs on the
-    15th or 30th of the month, as these are payday periods and the machines may be
-    busier. Additionally, if you have Dollar bills, ensure they are in nearly perfect
-    condition for them to be accepted in Mexico.'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    <b>Belize information</b>
+
+    The
+    official currency of Belize is the Belize Dollar but since this is pegged to
+    the United States Dollar at BZ$ 2 to $1 you can almost always pay with United
+    States Dollars aswel.
+
+
+    Belize is a cash heavy country. Card is not always
+    accepted. Paying in cash might be cheaper for tours, as some operators may exclude
+    taxes.
+
+
+    Payday is on the 14th in Belmopanwhile and on the 15th, it''s for
+    the rest of the country. These days ATM''s are buziest. Fridays are typically
+    also buzzier than orhter days. ATMs are not readily available especially on the
+    islands. There is only one ATM on Caye Caulker which accepts foreign cards and
+    only four in San Pedro.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.
+
+
+    ATM fees might differ depending
+    on the bank card used.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.
+
+
+    Local people use Colones but
+    a lot of things migth also be priced in Unites States Dollar since costa rica
+    recieves a lot of tourist from the United States.
+
+
+    Some merchant will ask
+    an extra 3-5% charge for using card.
+
+
+    Some ATM''s also offer USD withdrawl'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.
+
+
+    Customers of Erste Group Bank
+    AG free of charge'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+
+    If an ATM suggests converting currency using their rate, it''s better
+    to refuse. Your bank typically offers a more favorable exchange rate, helping
+    you save money in most instances.
+
+
+    Banco Hipotecario only accepts VISA'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+
+    If an ATM suggests converting currency using their rate, it''s better
+    to refuse. Your bank typically offers a more favorable exchange rate, helping
+    you save money in most instances.
+
+
+    Guatemala relies heavily on cash payments.
+    When paying with card a transactions fee might apply and they can be as high
+    as 8%.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+
+    If an ATM suggests converting currency using their rate, it''s better
+    to refuse. Your bank typically offers a more favorable exchange rate, helping
+    you save money in most instances.
+
+
+    Certain local establishments might not
+    accept large bills or may lack change for them.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - The Euro is the main currency of Kosovo but because there are also ethnic Serbian
+    Majorities inside of Kosovo. These areas mostly at the north and east of Kosovo
+    is where they sometimes use Serbian Dinar
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'In Mexico, cash is widely used, especially at restaurants and shops. It''s better
+    to pay with pesos instead of dollars to save on exchange rates. When using ATMs,
+    say no to the machine''s conversion offer.
+
+
+    Avoid busy times like the 15th
+    and 30th of the month because it''s payday, and machines may be busier or even
+    run out of cash. Also, make sure your dollar bills are in good condition otherwise
+    they might be refused.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.
+
+
+    BAC bank only accepts Mastercard
+
+
+    Not
+    all atms will give dollars'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
+    placed on top of the machine that can copy your card information when you insert
+    it.
+
+    
+
+    If an ATM suggests converting currency using their rate, it''s
+    better to refuse. Your bank typically offers a more favorable exchange rate,
+    helping you save money in most instances.'
+  - Since Antartica doesnt have an an official currency the Euro and Dollar usually
+    get used as legal tender.
   continentInfo:
   - ' Asia'
   - Europe
@@ -1455,6 +3084,7 @@ MonoBehaviour:
   - ' Asia'
   - Africa
   - Africa
+  - Antarctica
   countryRegions:
   - Afghanistan
   - Albania
@@ -1655,83 +3285,346 @@ MonoBehaviour:
   - Yemen
   - Zambia
   - Zimbabwe
+  - Antarctica
   regionDiscription:
-  - Afghanistan
-  - Albania
-  - Algeria
-  - Andorra
-  - Angola
-  - Antigua and Barbuda
-  - Argentina
-  - Armenia
-  - Australia
-  - Austria
-  - Azerbaijan
-  - Bahrain
-  - Bangladesh
-  - Barbados
-  - Belarus
-  - Belgium
-  - Discover the captivating blend of Caribbean rhythms and ancient Mayan heritage
-    in Belize. Wander through bustling streets, dive into the Belize Barrier Reef,
-    explore ancient ruins, and savor the flavors of Belizean cuisine. Experience
-    the adventure and beauty of this Central American gem.
-  - Benin
-  - Bhutan
-  - Bolivia
-  - Bosnia and Herzegovina
-  - Botswana
-  - Brazil
-  - Brunei
-  - Bulgaria
-  - Burkina Faso
-  - Burundi
-  - Cambodia
-  - Cameroon
-  - Canada
-  - Cape Verde
-  - Central African Republic
-  - Chad
-  - Chile
-  - China
-  - Colombia
-  - Comoros
-  - Costa Rica
-  - "C\xF4te d'Ivoire"
-  - Croatia
-  - Cuba
-  - Cyprus
-  - Czech Republic
-  - Democratic Republic of the Congo
-  - Denmark
-  - Djibouti
-  - Dominica
-  - Dominican Republic
-  - Timor-Leste
-  - Ecuador
-  - Egypt
-  - El Salvador
-  - Equatorial Guinea
-  - Eritrea
-  - Estonia
-  - Eswatini
-  - Ethiopia
-  - Fiji
-  - Finland
-  - France
-  - Gabon
-  - Georgia
-  - Germany
-  - Ghana
-  - Greece
-  - Grenada
-  - Guatemala
-  - Guinea
+  - Welcome to Afghanistan, where breathtaking mountain ranges, ancient cities, and
+    rich cultural traditions await. Explore the historic wonders of Kabul's old bazaars,
+    trek through the rugged beauty of the Hindu Kush, or immerse yourself in the
+    hospitality of local communities. Afghanistan invites you to discover its storied
+    past and resilient spirit amidst stunning landscapes!
+  - Welcome to Albania, where rugged mountains, pristine beaches, and ancient history
+    intertwine. Explore the medieval streets of Berat's Old Town, bask in the sun
+    along the Albanian Riviera, or discover the archaeological wonders of Butrint.
+    With its rich culture and natural beauty, Albania offers a unique and unforgettable
+    experience for travelers!
+  - Welcome to Algeria, where vast deserts, ancient Roman ruins, and vibrant cities
+    await. Explore the majestic dunes of the Sahara, wander through the ancient streets
+    of Algiers' Casbah, or marvel at the Roman ruins of Timgad. With its rich history
+    and diverse landscapes, Algeria offers a journey of discovery and intrigue!
+  - Welcome to Andorra, where stunning mountain scenery, charming villages, and outdoor
+    adventures await. Explore the picturesque streets of Andorra la Vella, hike through
+    the rugged Pyrenees, or ski in world-class resorts. With its blend of natural
+    beauty and outdoor activities, Andorra offers a delightful escape for adventurers
+    and nature lovers alike!
+  - Welcome to Angola, where diverse landscapes, rich cultural heritage, and vibrant
+    cities await exploration. Discover the natural wonders of Kalandula Falls, explore
+    the colonial architecture of Luanda, or immerse yourself in traditional Angolan
+    music and dance. With its fascinating history and warm hospitality, Angola offers
+    a journey of discovery and adventure!
+  - Welcome to Antigua and Barbuda, where pristine beaches, turquoise waters, and
+    colonial history await. Explore historic sites like Nelson's Dockyard, snorkel
+    in coral reefs teeming with marine life, or simply relax on secluded shores.
+    With its blend of natural beauty and cultural charm, Antigua and Barbuda offers
+    a tranquil paradise for every traveler.
+  - "Welcome to Argentina, where diverse landscapes, vibrant culture, and rich history
+    await. Explore the majestic beauty of Patagonia, wander through the bustling
+    streets of Buenos Aires, or marvel at the natural wonder of Iguaz\xFA Falls.
+    With its passionate tango, world-class cuisine, and stunning scenery, Argentina
+    offers an unforgettable experience for travelers seeking adventure and culture
+    alike!"
+  - Welcome to Armenia, where ancient history, breathtaking landscapes, and warm
+    hospitality await. Explore the centuries-old monasteries of Geghard and Tatev,
+    wander through the charming streets of Yerevan, or hike in the stunning mountains
+    of the Caucasus. With its rich cultural heritage and stunning natural beauty,
+    Armenia offers a journey of discovery and serenity.
+  - Welcome to Australia, where vast landscapes, unique wildlife, and vibrant cities
+    await. Explore the iconic landmarks of Sydney, marvel at the natural wonders
+    of the Great Barrier Reef, or embark on an outback adventure in the Red Centre.
+    With its diverse culture, stunning beaches, and endless opportunities for exploration,
+    Australia offers an unforgettable experience for travelers from around the globe!
+  - Welcome to Austria, where Alpine scenery, historic cities, and cultural delights
+    await. Explore the imperial grandeur of Vienna, ski in the Tyrolean Alps, or
+    visit the fairy-tale village of Hallstatt. With its rich musical heritage and
+    charming villages, Austria offers a quintessential European experience.
+  - Welcome to Azerbaijan, where ancient history, modern architecture, and diverse
+    landscapes converge. Explore the historic streets of Baku's Old City, marvel
+    at the natural beauty of the Caucasus Mountains, or relax by the shores of the
+    Caspian Sea. With its blend of Eastern and Western influences, Azerbaijan offers
+    a fascinating journey for travelers.
+  - Welcome to Bahrain, where ancient history, modern development, and Arabian hospitality
+    await. Explore the historic sites of Bahrain Fort, indulge in shopping and dining
+    at Manama Souq, or unwind on the beaches of the island nation. With its rich
+    cultural heritage and vibrant urban life, Bahrain offers a dynamic experience
+    for visitors.
+  - Welcome to Bangladesh, where lush landscapes, vibrant cities, and rich cultural
+    heritage await. Explore the historic mosques and monuments of Dhaka, cruise through
+    the Sundarbans mangrove forest, or relax on the serene beaches of Cox's Bazar.
+    With its bustling markets and warm hospitality, Bangladesh offers a memorable
+    journey for travelers.
+  - Welcome to Barbados, where pristine beaches, vibrant culture, and tropical beauty
+    await. Explore the colonial architecture of Bridgetown, relax on the white sands
+    of Crane Beach, or snorkel in the crystal-clear waters of Carlisle Bay. With
+    its lively festivals and friendly locals, Barbados offers a slice of paradise
+    in the Caribbean.
+  - Welcome to Belarus, where ancient castles, lush forests, and Soviet-era architecture
+    await. Explore the historic streets of Minsk, visit the UNESCO-listed Mir Castle,
+    or wander through the primeval forests of Belovezhskaya Pushcha. With its rich
+    history and unspoiled natural beauty, Belarus offers a unique travel experience
+    in Eastern Europe.
+  - Welcome to Belgium, where medieval cities, delicious cuisine, and artistic treasures
+    await. Explore the charming canals of Bruges, marvel at the Gothic architecture
+    of Brussels' Grand Place, or indulge in world-renowned chocolates and waffles.
+    With its rich history, diverse culture, and picturesque landscapes, Belgium offers
+    a delightful experience for travelers.
+  - Welcome to Belize, where lush jungles, pristine beaches, and ancient ruins await.
+    Dive into the crystal-clear waters of the Belize Barrier Reef, explore Mayan
+    archaeological sites, and immerse in the vibrant Caribbean culture. Belize offers
+    a paradise for adventure and relaxation!
+  - Welcome to Benin, where ancient kingdoms await. Explore the historic city of
+    Ouidah, discover the royal palaces of Abomey, or immerse yourself in traditional
+    Vodun ceremonies. With its rich history and lively atmosphere, Benin offers a
+    captivating journey for travelers.
+  - Welcome to Bhutan, where majestic mountains, ancient monasteries, and Gross National
+    Happiness await. Explore the stunning landscapes of the Himalayas, visit sacred
+    sites like Tiger's Nest Monastery, or experience the vibrant culture during a
+    festival. With its focus on sustainability and spirituality, Bhutan offers a
+    unique and enriching travel experience.
+  - Welcome to Bolivia, where diverse landscapes, indigenous cultures, and colonial
+    heritage await. Explore the otherworldly landscapes of the Salar de Uyuni, discover
+    the ancient ruins of Tiwanaku, or trek through the Amazon rainforest. With its
+    vibrant markets, traditional festivals, and rich history, Bolivia offers a journey
+    of discovery and adventure.
+  - Welcome to Bosnia and Herzegovina, where Ottoman architecture, scenic landscapes,
+    and cultural diversity await. Explore the historic streets of Sarajevo, marvel
+    at the beauty of Mostar's Stari Most bridge, or hike in the picturesque countryside
+    of the Dinaric Alps. With its blend of Eastern and Western influences, Bosnia
+    and Herzegovina offers a fascinating travel experience.
+  - Welcome to Botswana, where vast wilderness, diverse wildlife, and traditional
+    cultures await. Explore the Okavango Delta by mokoro, embark on a safari in Chobe
+    National Park, or meet the San Bushmen of the Kalahari Desert. With its commitment
+    to conservation and ecotourism, Botswana offers an unforgettable safari experience
+    in the heart of Africa.
+  - Welcome to Brazil, where vibrant cities, stunning beaches, and lush rainforests
+    await. Explore the rhythm of Rio de Janeiro's Carnival, relax on the golden sands
+    of Copacabana Beach, or venture into the Amazon Jungle. With its rich culture,
+    diverse landscapes, and warm hospitality, Brazil offers an exhilarating journey
+    for travelers.
+  - Welcome to Brunei, where opulent mosques, lush rainforests, and royal heritage
+    await. Explore the majestic splendor of Omar Ali Saifuddien Mosque, cruise along
+    the Temburong River, or immerse yourself in the culture of Kampong Ayer water
+    village. With its blend of modernity and tradition, Brunei offers a captivating
+    travel experience in Southeast Asia.
+  - Welcome to Bulgaria, where ancient ruins, scenic mountains, and Black Sea beaches
+    await. Explore the historic streets of Sofia, discover the medieval charm of
+    Veliko Tarnovo, or relax in the resort town of Varna. With its rich history,
+    vibrant culture, and natural beauty, Bulgaria offers a diverse and rewarding
+    travel experience.
+  - Welcome to Burkina Faso, where vibrant markets, traditional music, and Sahelian
+    landscapes await. Explore the colorful markets of Ouagadougou, visit the mud-brick
+    mosques of Bobo-Dioulasso, or experience the Mask Festival in Banfora. With its
+    rich cultural heritage and warm hospitality, Burkina Faso offers a unique and
+    authentic travel experience in West Africa.
+  - Welcome to Burundi, where the heartbeat of Africa pulses through verdant landscapes
+    and ancient traditions. Explore the bustling markets of Bujumbura, trek the misty
+    trails of Kibira National Park, or discover the secrets of Lake Tanganyika's
+    shores. With its rich cultural tapestry and untouched beauty, Burundi invites
+    you to embark on a journey unlike any other.
+  - Welcome to Cambodia, where the mystical allure of ancient temples and the tranquility
+    of rural landscapes intertwine. Explore the majestic wonders of Angkor Wat, cruise
+    along the floating villages of Tonle Sap Lake, or uncover the hidden treasures
+    of the Cardamom Mountains. With its rich history, vibrant culture, and warm hospitality,
+    Cambodia promises a journey filled with enchantment and discovery.
+  - Welcome to Cameroon, where the vibrant beats of makossa music mingle with the
+    aroma of freshly roasted coffee beans. Explore the bustling streets of Bamenda,
+    trek through the dense jungles of Korup National Park, or immerse yourself in
+    the rich traditions of the Fulani people. With its diverse landscapes, colorful
+    festivals, and warm hospitality, Cameroon invites you to embark on a journey
+    that dances to the rhythm of its own unique melody.
+  - Welcome to Canada, where the wilderness whispers secrets of the Great North and
+    the pulse of multicultural cities beats in harmony. Explore the rugged beauty
+    of Banff National Park, stroll through the historic streets of Quebec City's
+    Old Town, or immerse yourself in the vibrant cultural tapestry of Toronto. From
+    the majestic Rockies to the coastal wonders of Newfoundland. Canada is ready
+    to be explored.
+  - "Welcome to Cape Verde, where the rhythm of morna melodies blends with the Atlantic
+    breeze, and volcanic landscapes offer a tapestry of contrasts. Explore the colorful
+    streets of Mindelo, hike the rugged trails of Santo Ant\xE3o, or unwind on the
+    pristine beaches of Sal. A unique place with its fusion of African and Portuguese
+    influences."
+  - 'Welcome to the Central African Republic, where the heartbeat of the Congo Basin
+    pulses through dense rainforests, and the whispers of ancient civilizations echo
+    across the savannah. Explore the mystical ruins of Zinga, encounter majestic
+    wildlife in Dzanga-Sangha National Park, or immerse yourself in the vibrant culture
+    of Bangui''s markets. '
+  - Welcome to Chad, where the Sahara's golden dunes meet vibrant rhythms and ancient
+    rock art tells stories of the past. Explore the diverse landscapes of the Tibesti
+    Mountains, encounter nomadic communities in the Sahel, or witness the breathtaking
+    spectacle of the Guelta d'Archei oasis.
+  - "Welcome to Chile, and it's stunning landscapes. Explore the otherworldly beauty
+    of the Atacama Desert, marvel at the towering peaks of Patagonia, or wander through
+    the colorful streets of Valpara\xEDso. With its diverse geography, delicious
+    cuisine, and welcoming people, Chile offers an unforgettable journey for travelers."
+  - Welcome to China, where ancient wonders and modern marvels converge in a symphony
+    of culture and innovation. Explore the iconic Great Wall, wander through the
+    historic alleyways of Beijing's hutongs, or marvel at the futuristic skyline
+    of Shanghai. With its rich history, diverse landscapes, and dynamic cities.
+  - Welcome to Colombia, with lush jungles, and Caribbean beaches. Explore the colonial
+    charm of Cartagena's Old Town, trek through the biodiverse landscapes of the
+    Amazon rainforest, or salsa the night away in the streets of Cali. Colombia offers
+    an exhilarating adventure for travelers.
+  - Welcome to Comoros, where the scent of ylang-ylang perfumes the air and volcanic
+    peaks rise from turquoise waters. Explore the maze-like streets of Moroni, dive
+    into the kaleidoscopic coral reefs of Moheli, or hike through the lush jungles
+    of Grande Comore. With its fusion of Swahili, Arabic, and French cultures in
+    the heart of the Indian Ocean.
+  - Welcome to Costa Rica, and the abundent wildlife. Explore the biodiversity of
+    Corcovado National Park, surf the waves of Tamarindo Beach, or zip line through
+    the canopy in Monteverde Cloud Forest. With its commitment to conservation and
+    ecotourism you will have an amazing time exploring this country!
+  - "Welcome to C\xF4te d'Ivoire, where vibrant colors dance and the aroma of spicy
+    cuisine fills the air. Explore the bustling markets of Abidjan, wander through
+    the lush forests of Tai National Park, or relax on the palm-fringed beaches of
+    Grand-Bassam."
+  - Welcome to Croatia, where the Adriatic Sea sparkles against ancient walls and
+    a tapestry of cultures unfolds in historic cities. Explore the cobbled streets
+    of Dubrovnik's Old Town, island-hop along the Dalmatian coast, or wander through
+    the cascading waterfalls of Plitvice Lakes. With its rich history, stunning landscapes,
+    and it's Mediterranean charm. It's worth a visit!
+  - "Welcome to Cuba, where time seems to stand still amidst vintage cars, colorful
+    streets, and revolutionary spirit. Explore the historic streets of Havana's Old
+    Town, where every corner holds a story from the past. Indulge in the nation's
+    unique fusion of Spanish, African, and Caribbean influences through its music,
+    art, and cuisine. From the tobacco fields of Vi\xF1ales to the untouched beauty
+    of Baracoa, Cuba offers a journey unlike any other, where every moment is filled
+    with passion and authenticity.\r\n\r\n\r\n\r\n\r\n"
+  - Welcome to Cyprus, where ancient ruins whisper tales of civilizations past amidst
+    azure seas and sun-drenched landscapes. Explore the winding streets of Nicosia's
+    Old Town, bask in the golden sands of Ayia Napa, or wander through the tranquil
+    villages of the Troodos Mountains. Indulge in the flavors of Cypriot cuisine,
+    from savory souvlaki to sweet loukoumades.
+  - "Welcome to the Czech Republic, where fairytale castles dot the landscape and
+    cobblestone streets lead to hidden treasures. Explore the enchanting alleys of
+    Prague's Old Town, marvel at the Gothic splendor of \u010Cesk\xFD Krumlov, or
+    unwind in the thermal spas of Karlovy Vary. With its rich history, architectural
+    wonders, and Bohemian allure waiting to be seen"
+  - Welcome to the Democratic Republic of the Congo. Explore the untamed beauty of
+    Virunga National Park, witness the thundering waters of the Congo River, or immerse
+    yourself in the vibrant cultures of Kinshasa.
+  - "Welcome to Denmark, where fairy tales come to life amidst picturesque landscapes.
+    Explore the colorful houses of Nyhavn in Copenhagen, cycle along the scenic coastline
+    of Bornholm, or indulge in the culinary delights of Aarhus. Immerse yourself
+    in the cozy concept of hygge, whether sipping coffee in a quaint caf\xE9 or strolling
+    through lush gardens."
+  - Welcome to Djibouti, where the shimmering waters of the Red Sea meet rugged desert
+    landscapes, and ancient cultures thrive in the heart of the Horn of Africa. Explore
+    the bustling markets of Djibouti City, dive into the vibrant coral reefs of the
+    Gulf of Tadjoura, or trek through the otherworldly landscapes of Lake Assal.
+  - Welcome to Dominica, where emerald forests cloak towering mountains and pristine
+    rivers cascade into the Caribbean Sea. Explore the lush trails of Morne Trois
+    Pitons National Park, dive into the vibrant underwater world of Scotts Head Marine
+    Reserve, or unwind on the secluded beaches of Secret Bay. Immerse yourself in
+    the vibrant culture of Kalinago villages, where traditions endure amidst natural
+    wonders.
+  - "Welcome to the Dominican Republic, where white-sand beaches stretch as far as
+    the eye can see. Explore the historic streets of Santo Domingo's Colonial Zone,
+    hike to the cascading waters of El Lim\xF3n waterfall, or lounge beneath swaying
+    palms in Punta Cana."
+  - Welcome to Timor-Leste, where rugged landscapes meet pristine beaches and ancient
+    traditions thrive in a land of contrasts. Explore the historic streets of Dili,
+    dive into the waters of Atauro Island, or trek through the lush jungles of the
+    interior. Immerse yourself in the vibrant culture of the Tetum and Portuguese
+    heritage, where rituals and customs echo centuries of history.
+  - Welcome to Ecuador, where the wonders of the Andes, the mysteries of the Amazon,
+    and the enchantment of the Galapagos await. Explore the bustling markets of Otavalo,
+    hike through the lush cloud forests of Mindo, or marvel at the wildlife of the
+    Galapagos Islands. With its diverse landscapes, rich indigenous cultures, and
+    warm-hearted people, Ecuador offers an adventure that transcends the ordinary.
+  - Welcome to Egypt, where the whispers of pharaohs echo through time, and the Nile
+    weaves tales of ancient glory. Explore the enigmatic pyramids of Giza, lose yourself
+    in the labyrinthine streets of Cairo, or dive into the vibrant chaos of Khan
+    El Khalili bazaar. With its blend of ancient wonders and modern marvels, Egypt
+    promises an unforgettable journey into history.
+  - Welcome to El Salvador, where the beating heart of Central America pulses with
+    resilience and beauty. Explore the dramatic landscapes of volcanoes and beaches,
+    uncover the secrets of Mayan ruins, or savor the flavors of pupusas in colorful
+    markets. With its fusion of indigenous culture and Spanish heritage, El Salvador
+    offers a captivating journey off the beaten path.
+  - "Welcome to Equatorial Guinea, where lush rainforests harbor rare wildlife and
+    colonial architecture whispers of a complex past. Explore the bustling markets
+    of Malabo, trek through the dense jungles of Bioko Island, or unwind on the pristine
+    beaches of Annob\xF3n. Immerse yourself in the vibrant cultures of Fang and Bubi
+    peoples, where traditions blend with modern influences."
+  - Welcome to Eritrea, where ancient ruins stand testament to a storied past amid
+    the Red Sea's shores. Explore the winding streets of Asmara's Art Deco district,
+    dive into the colorful coral reefs of the Dahlak Archipelago, or trek through
+    the rugged beauty of the Dankalia region. Immerse yourself in the rich cultures
+    of Tigrinya, Tigre, and other ethnic groups, where traditions thrive amidst breathtaking
+    landscapes.
+  - 'Welcome to Estonia, where medieval charm meets the rich cultural heritage of
+    song and dance festivals. Explore the cobbled streets of Tallinn''s Old Town,
+    wander through the picturesque landscapes of Lahemaa National Park, or relax
+    on the sandy shores of Saaremaa. '
+  - Welcome to Eswatini, where the proud traditions of Swazi culture stands strong.
+    Explore the royal history of the Ezulwini Valley, trek through the majestic peaks
+    of the Malolotja Nature Reserve, or unwind in the tranquil beauty of Mlilwane
+    Wildlife Sanctuary. Immerse yourself in the vibrant festivals and ceremonies
+    that celebrate the rich heritage of the Swazi people.
+  - Welcome to Ethiopia, where ancient civilizations converge in the horn of Africa.
+    Explore the historic streets of Addis Ababa, trek through the rugged landscapes
+    of the Simien Mountains, or discover the rock-hewn churches of Lalibela. Immerse
+    yourself in the rich traditions of Ethiopian coffee ceremonies and the rhythmic
+    sounds of traditional music.
+  - Welcome to Fiji, where pristine beaches, lush rainforests, and vibrant coral
+    reefs create a paradise in the South Pacific. Explore the bustling markets of
+    Suva, dive into the kaleidoscopic underwater world of the Yasawa Islands, or
+    trek through the verdant interior of Viti Levu. Immerse yourself in the rich
+    traditions of Fijian culture.
+  - Welcome to Finland. Explore the vibrant streets of Helsinki, wander through the
+    pristine forests of Lapland, or relax in a traditional sauna by a tranquil lake.
+    Immerse yourself in the rich Finnish culture, from the iconic design of Alvar
+    Aalto to the exhilarating experience of ice swimming.
+  - Welcome to France, where timeless elegance meets vibrant culture amidst iconic
+    landmarks and picturesque landscapes. Explore the charming streets of Paris,
+    savor the culinary delights of Provence, or wander through the vineyards of Bordeaux.
+    Immerse yourself in the rich artistic heritage, from the masterpieces of the
+    Louvre to the enchanting gardens of Versailles.
+  - Welcome to Gabon. Discover the vibrant biodiversity of Loango National Park,
+    relax on the sandy shores of Libreville, or encounter majestic gorillas in the
+    depths of the jungle.
+  - Welcome to Georgia, where ancient traditions blend with stunning landscapes.
+    Explore the cobblestone streets of Tbilisi's Old Town, trek through the rugged
+    mountains of the Caucasus, or relax in the vineyards of Kakheti. Immerse yourself
+    in the rich history and warm hospitality of Georgian culture, from traditional
+    supra feasts to the haunting polyphonic music.
+  - Welcome to Germany, where historic castles stand amid modern cities. Explore
+    the charming streets of Munich, wander through the fairytale landscapes of the
+    Black Forest, or cruise along the Rhine. Immerse yourself in the rich cultural
+    heritage, from the classical music of Beethoven to the contemporary art scene
+    of Berlin.
+  - Welcome to Ghana. Explore the bustling markets of Accra, delve into the ancient
+    history of the Ashanti Kingdom in Kumasi, or unwind on the golden shores of Cape
+    Coast.
+  - Welcome to Greece, where ancient history, stunning landscapes, and vibrant culture
+    intertwine to create a timeless destination. Explore the iconic ruins of Athens,
+    wander through the whitewashed villages of Santorini, or relax on the pristine
+    beaches of Mykonos. Immerse yourself in the rich mythology and traditions of
+    Greece, from the Acropolis to the olive groves of Crete. With its azure seas,
+    sun-drenched islands, and warm hospitality, Greece offers a journey of discovery
+    and enchantment in the cradle of Western civilization.
+  - Welcome to Grenada. See the historic streets of St. George's, dive into the crystal-clear
+    waters of Grand Anse Beach, or hike through the verdant interior of the island.
+    Immerse yourself in the vibrant rhythms of calypso music and the flavors of local
+    spices.
+  - "Welcome to Guatemala, where the soul of the Maya civilization dances amidst
+    ancient ruins and vibrant markets. Explore misty highlands, dive into Lake Atitl\xE1n,
+    and marvel at Tikal's ruins. Embrace indigenous cultures, savor traditional cuisine,
+    and discover a land of magic and mystery."
+  - "Welcome to Guinea, where vibrant markets, rich traditions, and diverse landscapes
+    paint a vivid picture of West African culture. Explore the bustling streets of
+    Conakry, trek through the lush forests of Fouta Djallon, or discover the remote
+    beauty of the \xCEles de Los archipelago. Immerse yourself in the rhythms of
+    traditional music and dance, and savor the flavors of authentic Guinean cuisine."
   - Guinea-Bissau
   - Guyana
   - Haiti
-  - Honduras
-  - Hungary
+  - "Welcome to Honduras, where ancient ruins echo the tales of Mayan civilizations
+    and pristine beaches beckon with their turquoise waters. Explore the mysteries
+    of Cop\xE1n's archaeological site, dive into the vibrant coral reefs of the Bay
+    Islands, or trek through the lush jungles of La Mosquitia."
+  - Welcome to Hungary, where the spirit of Budapest enchants with its majestic architecture
+    and vibrant culture. Explore historic castles, unwind in thermal baths, or savor
+    traditional dishes like goulash. With its rich heritage and scenic landscapes
+    along the Danube, Hungary offers a journey steeped in romance and charm.
   - Iceland
   - India
   - Indonesia
@@ -1780,11 +3673,26 @@ MonoBehaviour:
   - Mozambique
   - Myanmar
   - Namibia
-  - Nauru
-  - Nepal
-  - Netherlands
+  - Welcome to Nauru, a serene island nation in the Pacific Ocean. Explore pristine
+    beaches, coral reefs, and remnants of WWII history. Immerse in the unique culture
+    and warm hospitality of this hidden gem. Nauru invites you to discover its natural
+    beauty and rich heritage!
+  - Welcome to Nepal, where majestic mountains, ancient temples, and vibrant cultures
+    await. Explore the Himalayas, immerse in spiritual sites like Kathmandu's Durbar
+    Square, and discover the warmth of Nepali hospitality. Nepal offers a journey
+    of breathtaking beauty and cultural richness!
+  - Welcome to the Netherlands, where vibrant tulip fields, iconic windmills, and
+    charming canal cities create a stunning scene. From cycling through scenic countryside
+    to savoring Dutch treats like stroopwafels and pancakes, visitors find plenty
+    to enjoy. With rich artistic heritage and captivating maritime history, adventure
+    and discovery await!
   - New Zealand
-  - Nicaragua
+  - "Welcome to Nicaragua, a land of undiscovered beauty and endless adventure. Explore
+    the colonial splendor of Granada, where historic churches and colorful architecture
+    line the streets. Journey to the remote wilderness of Indio Ma\xEDz Biological
+    Reserve or relax on Lake Nicaragua's tranquil shores. From the vibrant Garifuna
+    culture to the breathtaking Apoyo Lagoon vistas, Nicaragua promises surprises
+    at every turn!"
   - Niger
   - Nigeria
   - North Korea
@@ -1794,10 +3702,25 @@ MonoBehaviour:
   - Pakistan
   - Palau
   - Palestine
-  - Panama
-  - Papua New Guinea
-  - Paraguay
-  - Peru
+  - Welcome to Panama, where lush rainforests, historic ruins, and modern cities
+    converge. Explore the Panama Canal, stroll through Casco Viejo's colonial streets,
+    or relax on the stunning beaches. With vibrant culture and diverse landscapes,
+    Panama offers endless adventures!
+  - Welcome to Papua New Guinea, a land of rugged mountains, dense rainforests, and
+    vibrant tribal cultures. Explore ancient traditions, dive into coral reefs teeming
+    with marine life, and trek through remote wilderness. Papua New Guinea invites
+    you to uncover its natural wonders and rich cultural heritage!
+  - "Welcome to Paraguay, where the spirit of Guarani legends weaves through lush
+    landscapes and colonial towns. Explore Asunci\xF3n's historic streets, delve
+    into the mysteries of the Gran Chaco, or unwind along the Paran\xE1 River's tranquil
+    shores. With its vibrant culture and untamed wilderness, Paraguay invites you
+    to embark on a journey of discovery and adventure."
+  - Welcome to Peru, where ancient civilizations whisper through the winds of the
+    Andes, and the Amazon rainforest teems with life. Explore the mystical ruins
+    of Machu Picchu, navigate the depths of the Colca Canyon, or embark on a culinary
+    adventure through Lima's bustling markets. With its rich cultural heritage, diverse
+    landscapes, and warm-hearted people, Peru promises a journey of discovery and
+    wonder.
   - Philippines
   - Poland
   - Portugal
@@ -1839,258 +3762,282 @@ MonoBehaviour:
   - The Bahamas
   - The Gambia
   - Togo
-  - Discover the tranquil paradise of Tonga, where turquoise waters meet pristine
-    beaches and lush jungles hide ancient secrets. Dive into vibrant coral reefs
-    or hike to hidden waterfalls. Embrace local hospitality with fresh seafood feasts.
-    Tonga offers an unforgettable escape.
-  - Experience the vibrant rhythms and tropical wonders of Trinidad and Tobago. Dance
-    to the pulsating beat of calypso music during Carnival in Port of Spain, or unwind
-    on the pristine beaches of Tobago. Explore lush rainforests teeming with exotic
-    wildlife and indulge in the spicy flavors of Caribbean cuisine. From colorful
-    street markets to serene coastal retreats, Trinidad and Tobago offers an unforgettable
-    blend of culture, nature, and relaxation.
-  - Explore the captivating blend of history, culture, and natural beauty in Tunisia.
-    Wander through ancient ruins in Carthage, get lost in the vibrant souks of Tunis,
-    and relax on the golden beaches of Hammamet. Indulge in the flavors of Tunisian
-    cuisine and venture into the surreal landscapes of the Sahara Desert. Tunisia
-    promises an unforgettable journey.
-  - Discover the captivating blend of history, culture, and natural beauty in Turkey.
-    Explore the ancient ruins of Ephesus and marvel at the stunning architecture
-    of Istanbul's Hagia Sophia. Indulge in the rich flavors of Turkish cuisine, from
-    savory kebabs to sweet baklava. Relax on the sun-kissed beaches of the Turquoise
-    Coast or trek through the otherworldly landscapes of Cappadocia. With its diverse
-    offerings, Turkey promises an unforgettable journey for every traveler.
+  - 
+  - 
+  - 
+  - 
   - Turkmenistan
   - Tuvalu
   - Uganda
   - Ukraine
   - United Arab Emirates
   - United Kingdom
-  - Embark on a journey across the diverse landscapes of the United States, from
-    the bustling streets of New York City to the tranquil shores of the Pacific Northwest.
-    Explore historic landmarks such as the Grand Canyon and the Statue of Liberty,
-    and sample the rich tapestry of American cuisine, from hearty Midwest BBQ to
-    fresh New England lobster.
-  - Embark on an adventure across the diverse landscapes of mainland USA, from the
-    iconic skylines of New York City to the majestic peaks of the Rocky Mountains.
-    Explore historic landmarks like the Grand Canyon and the Smithsonian museums,
-    and savor the eclectic flavors of American cuisine, from Southern BBQ to West
-    Coast sushi. Whether you're hiking through national parks or exploring vibrant
-    cities, mainland USA offers something for every traveler.
-  - Immerse yourself in the unique beauty of American Samoa, where vibrant coral
-    reefs meet lush rainforests. Explore traditional villages steeped in Polynesian
-    culture, hike through rugged volcanic landscapes, and relax on pristine beaches.
-    Dive into the rich flavors of Samoan cuisine, from fresh seafood to tropical
-    fruits, and experience the warmth and hospitality of the local community.
-  - Uruguay
-  - Uzbekistan
-  - Vanuatu
-  - Vatican City
-  - Venezuela
-  - Vietnam
-  - Yemen
-  - Zambia
-  - Zimbabwe
+  - Welcome to the USA, from coast to coast, including Alaska and Hawaii. Discover
+    diverse landscapes, from the Rockies to tropical Hawaii. Taste culinary delights
+    like Tex-Mex and New England seafood. Explore iconic landmarks like the Statue
+    of Liberty and the Grand Canyon, making the USA a land of endless adventure and
+    discovery across its states and territories!
+  - Welcome to the mainland USA, where diverse landscapes, iconic landmarks, and
+    vibrant cities offer a captivating experience. From majestic peaks to bustling
+    streets, there's exploration everywhere. Indulge in regional cuisines from Southern
+    comfort food to West Coast fusion. With rich history and culture, the mainland
+    invites discovery and adventure!
+  - Welcome to American Samoa, a tropical paradise in the South Pacific. With lush
+    rainforests, pristine beaches, and vibrant coral reefs, this U.S. territory offers
+    a tranquil escape. Immerse yourself in Polynesian culture, explore the National
+    Park of American Samoa, and enjoy snorkeling, hiking, and relaxation in this
+    unforgettable island getaway. Welcome to paradise!
+  - Welcome to Uruguay, where the rhythm of tango fills the air and the shores of
+    the Rio de la Plata call out to you. Explore the charming streets of Montevideo,
+    relax on the pristine beaches of Punta del Este, or savor the flavors of traditional
+    asado. With its blend of colonial charm, natural beauty, and laid-back lifestyle,
+    Uruguay offers a unique and enchanting escape.
+  - Welcome to Uzbekistan, where the Silk Road weaves tales of trade and cultural
+    exchange. Explore the historic streets of Samarkand, marvel at the turquoise
+    domes of Bukhara, or wander through the winding alleys of Khiva's old town. Immerse
+    yourself in Uzbek culture, from traditional music and dance to the art of silk
+    weaving.
+  - Welcome to Vanuatu, where azure waters lap against palm-fringed shores and lush
+    rainforests hide cascading waterfalls and volcanic wonders. Explore the vibrant
+    markets of Port Vila, dive into the vibrant underwater world of Espiritu Santo,
+    or trek through the dense jungles of Tanna. Immerse yourself in the rich cultural
+    traditions of the Ni-Vanuatu people, from ancient ceremonies to mesmerizing dances.
+  - Welcome to Vatican City, the smallest sovereign state in the world, where history,
+    art, and spirituality converge within its sacred walls. Explore the iconic St.
+    Peter's Basilica, admire the breathtaking artwork of the Sistine Chapel, or stroll
+    through the tranquil Vatican Gardens. Immerse yourself in the spiritual atmosphere
+    of this holy city, where pilgrims from around the globe gather to experience
+    the heart of Christianity.
+  - Welcome to Venezuela, where the majestic beauty of Angel Falls meets the vibrant
+    rhythms of Caribbean culture. Explore the dramatic landscapes of Canaima National
+    Park, relax on the pristine beaches of Los Roques archipelago, or hike through
+    the dense jungles of the Amazon.
+  - Welcome to Vietnam, where the vibrant hustle and bustle of city life blend seamlessly
+    with serene countryside landscapes and rich cultural traditions. Explore the
+    charming streets of Hanoi's Old Quarter, cruise through the serene waters of
+    the Mekong Delta, or wander through the terraced rice fields of Sapa. Immerse
+    yourself in the flavors of Vietnamese cuisine, from savory pho to crispy banh
+    mi. Or visit Hoi An, where ancient architecture and lantern-lit streets offer
+    a glimpse into Vietnam's past.
+  - Welcome to Yemen, where ancient history and Arabian hospitality intertwine amidst
+    stunning landscapes and architectural wonders. Explore the labyrinthine streets
+    of Sana'a's Old City, marvel at the towering cliffs of Socotra Island, or wander
+    through the ancient ruins of Shibam.
+  - Welcome to Zambia, where the mighty Victoria Falls cascades into the Zambezi
+    River and vast wilderness combines with the adventurous spirit. Explore the pristine
+    landscapes of South Luangwa National Park, cruise along the Zambezi River, or
+    witness the thundering power of the Victoria Falls.
+  - Welcome to Zimbabwe, where majestic wildlife roams vast savannahs. Explore the
+    awe-inspiring wonder of Victoria Falls, embark on a safari in Hwange National
+    Park, or journey through the mystical ruins of Great Zimbabwe. Immerse yourself
+    in the rich cultural heritage of the Shona and Ndebele peoples, and experience
+    the warmth of Zimbabwean hospitality.
+  - Welcome to Antarctica, where the icy wilderness of the southernmost continent
+    awaits your exploration. Traverse vast glaciers, encounter majestic icebergs,
+    and witness the serene beauty of untouched landscapes. From encounters with unique
+    wildlife to the mesmerizing spectacle of the aurora australis, Antarctica offers
+    an unforgettable journey into the heart of the frozen world.
   nationalDish:
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Kabuli pulao
+  - "Tav\xEB kosi"
+  - couscous
+  - Escudella
+  - Moambe chicken
+  - fungie
+  - 'asado '
+  - Harissa
+  - Roast lamb
+  - Vienna Schnitzel
+  - Plov
+  - Machboos
+  - Hilsa
+  - Cou-cou and flying fish
+  - Draniki
+  - Moules-frites
   - Rice and Beans
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - "P\xE2te de Ma\xEFs"
+  - Ema Datshi
+  - "Salte\xF1as"
+  - "\u0107evapi"
+  - Seswaa
+  - Feijoada
+  - Ambuyat
+  - Shopska Salad
+  - "T\xF4"
+  - Boko book harees
+  - samlor korkor
+  - "Ndol\xE9 "
+  - 'poutine '
+  - Cachupa Rica
+  - poulet moambe
+  - Boule
+  - Cazuela
+  - Peking Duck
+  - bandeja paisa
+  - "Langouste \xE0 la vanille"
+  - Gallo pinto
+  - Fufu
+  - Istrian Yota
+  - Ropa Vieja
+  - Fasolada
+  - "vep\u0159o knedlo zelo"
+  - Moambe chicken
+  - "stegt fl\xE6sk"
+  - Skudahkharis
+  - Callaloo
+  - La Bandera
+  - Ikan Pepes
+  - Bolon de verde
+  - koshari
+  - Pupusas
+  - Succotash
+  - ZIGNI
+  - verivorst
+  - roast ostrich steak
+  - Doro wat
+  - Kokoda
+  - 'Karjalanpiirakka '
+  - pot-au-feu
+  - Poulet Nyembwe
+  - Khachapuri
+  - 'Sauerbraten '
+  - 'Fufu '
+  - Moussaka
+  - oildown
   - "Pepi\xE1n"
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Poulet Yassa
+  - soups and stews
+  - Pepper pot
+  - Soupe joumou
+  - "plato t\xEDpico"
+  - goulash
+  - "H\xE1karl"
+  - Khichdi
+  - Nasi goreng
+  - chelow kabab
+  - Masgouf
+  - Irish Stew
+  - Falafel
+  - Ragu alla Bolognese
+  - Ackee and saltfish
+  - Curry with rice
+  - Mansaf
+  - besbarmaq
+  - Ugali
+  - 'Palusami '
+  - Flija
+  - Machboos Laham
+  - Beshbarmak
+  - Larb
+  - "Pel\u0113kie zir\u0146i ar spe\u0137i"
+  - Kibbeh
+  - Pap-pap
+  - 'Dumboy '
+  - 'Couscous '
+  - "K\xE4skn\xF6pfle"
+  - 'Cepelinai '
+  - Judd mat Gaardebounen
+  - 'Romazava '
+  - Nsima
+  - Nasi Lemak
+  - 'Huni '
+  - Tiguadege Na
+  - Stuffatt tal-fenek
+  - Barramundi cod
+  - Thieboudienne
+  - dholl puri
   - Mole poblano
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - '?'
+  - "M\u0103m\u0103lig\u0103 "
+  - Barbajuan
+  - Buuz
+  - Njegusi prosciutto
+  - Couscous
+  - 'Xima '
+  - Mohinga
+  - braai
+  - Coconut fish
+  - Dal bhat
+  - stamppot
+  - pavlova
+  - gallo pinto
+  - Djerma Stew
+  - Jollof rice
+  - Kimchi
+  - "Tav\u010De grav\u010De"
+  - "f\xE5rik\xE5l"
+  - 'Shuwa '
+  - Nihari
+  - '?'
+  - Musakhan
+  - sancocho
+  - Mumu
+  - Sopa paraguaya
+  - Ceviche
+  - adobo
+  - Bigos stew
+  - Bacalhau
+  - Majboos
+  - Moambe chicken
+  - Sarmale
+  - Pelmeni
+  - Ibihaza
+  - jackfish and breadfruit
+  - 'Panipopo '
+  - Torta Tre Monti
+  - Calulu
+  - Kabsa
+  - Thieboudienne
+  - sarma
+  - '?'
+  - Stews
+  - Hainanese chicken rice
+  - "Bryndzov\xE9 halu\u0161ky"
+  - Veal and buckwheat dumplings
+  - Poi
+  - '?'
+  - Bobotie
+  - Kimchi
+  - Ful medames
+  - rice paella
+  - 'Kottu '
+  - Stewed saltfish
+  - "green figs and salt fish\r"
+  - Ful medames
+  - Pom
+  - meatballs and lingonberries
+  - Rosti
+  - Kibbeh
+  - Beef Noodle Soup
+  - Plov
+  - ugali
+  - Pad thai
+  - Conch
+  - Domoda
+  - fufu
+  - "\u02BBOta \u02BBika"
+  - Callaloo
+  - Couscous
+  - Kuru fasulye
+  - Turkmen Shepherd's Pie (Ishleki)
+  - Pulaka
+  - Matoke
+  - red borscht
+  - Khuzi
+  - chicken tikka masala
   - Apple pie
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Luau Palusami
+  - Chivito
+  - Plov
+  - lap lap
+  - N/A
+  - "Pabell\xF3n criollo"
+  - 'Pho '
+  - 'Saltah '
+  - Nshima
+  - Sadza
+  - N/A
   atmInformation:
   - 
   - 
@@ -2108,11 +4055,15 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Atlantic Bank|Free|No Max|Scotiabank|BZ $16.00|BZ $1500|Belize Bank|BZ $7.00
-    +1%|BZ $1,000|Heritage Bank|BZ $6.00|BZ $1000.00
+  - Atlantic Bank|Free|No Limit|Scotiabank|BZ $16|BZ $ 1,500|Belize Bank|BZ $7 +1%|BZ
+    $ 1,000|Heritage Bank|BZ $ 6|BZ $ 1,000
   - 
   - 
+  - Banco Mercantil Santa Cruz|$b 48|Unknown|BCP||$b 48|Unknown|BNB||$b 35|Unknown|Banco
+    Sol||$b 17|Unknown|Banco Fassil|5%|Unknown
+  - UniCredit Bank|No Fee|Unknown|ATOS banka|No Fee|Unknown|Nova bankNo Fee|Unknown
   - 
+  - Banco Bradesco|No Fee|Unknown
   - 
   - 
   - 
@@ -2125,8 +4076,15 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Davivienda|No Fee|Unknown|Caja Social|No Fee|Unknown|Colpatria|No Fee|Unknown|
   - 
+  - The Banco Nacional|No Fee|Unknown|Banco de Costa Rica(BCR)|No Fee|2 X 50,000
+    Per Day
   - 
+  - "Orsz\xE1gos Takar\xE9k P\xE9nzt\xE1r(OTP)|No Fee|Unknown|Hrvatska po\u0161tanska
+    banka(HPB)|No Fee|Unknown|Istarska Kreditna Banka|No Fee|Unknown|Raiffeisen Bank
+    International|\u20AC 4.65|Unknown|Erste Group Bank|\u20AC 4.75 |Unknown|Privredna
+    banka Zagreb(PBZ)|\u20AC 4.75|Unknown|Zagreba\u010Dka banka|\u20AC 5,31|Unknown"
   - 
   - 
   - 
@@ -2136,7 +4094,12 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Banco Pichincha|$ 4.85|Unknown|Banco Internacional|No Fee|Unknown|Banco del Austro|No
+    Fee|Unknown|Banco del Pacifico|$ 3|Unknown|Banco de Guayaquil|$ 1.50|Unknown|Produbanco|No
+    Fee|Unknown|
   - 
+  - Banco Hipotecario|Free|Unknown|Banco Cuscatlan|Unknown|Unknown|Scotia Bank|Free|Unknown|Banco
+    Atlantida|Unknown|Unknown
   - 
   - 
   - 
@@ -2151,10 +4114,13 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Banco de Guatemala|Unknown|Unknown|5B|Q 45|Q 2000|BAC|Q 25|Q 3000|BI|No Fee|Q
+    2000
   - 
   - 
   - 
   - 
+  - Banco Atlantida|Free|Unknown
   - 
   - 
   - 
@@ -2191,6 +4157,10 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Inbursa|M$ 22|Unknown|BanBajio|M$ 23|M$ 10,000|Banca Mifel|M$ 27|Unknown|BanCoppel|M$
+    29|Unknown|CitiBanamex|M$ 31|Unknown|Banco Azteca|M$ 35|Unknown|Santander|M$
+    35|M$ 9,000|HSBC|M$ 36|M$ 15,000|Banregio|M$ 36|Unknown|Banorte|M$ 58|M$  20,000
+    |Multiva|M$ 67|M$  8,000|ScotiaBank|M$ 100|M$ 20,000|BBVA|M$ 174|Unknown
   - 
   - 
   - 
@@ -2201,11 +4171,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Inbursa|22|Unknown|BanBajio|23|Unknown|Banca Mifel|27|Unknown|BanCoppel|29|Unknown|CitiBanamex|31|Unknown|Banco
-    Azteca|35|Unknown|Santander|35|9000|HSBC|36|15000|Banregio|36|Unknown|Banorte|58|Unknown|Multiva|67|Unknown|BBVA|174|Unknown
   - 
   - 
   - 
+  - BAC|Free|Unknown|BDF|Free|Unknown|Banpro|$ 4|Unknown|Lafise|C$ 146|Unknown
   - 
   - 
   - 
@@ -2218,6 +4187,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Scotiabank|S/. 25|Unknown|Caja Arequipa|S/. 15|Unknown|Banco de la Nacion|No
+    Fee|Unknown
   - 
   - 
   - 
@@ -2237,6 +4208,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - SKB bank|No Fee|Unknown|UniCredit bank|No Fee|Unknown
   - 
   - 
   - 
@@ -2281,6 +4253,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  transportInfo:
   - 
   - 
   - 
@@ -2293,7 +4266,6 @@ MonoBehaviour:
   - 
   - 
   - 
-  TransportInfo:
   - 
   - 
   - 
@@ -2348,25 +4320,28 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'Fly into Guatemala airpoirt or go by bus from mexico in the north or by bus
+    from Belize in the east
+
+
+    Chicken busses Q10 price
+
+
+    airport departure
+    tax of 30 US dollars or the same in GTQ
+
+
+    Transport takes longer because
+    of the windy roads.
+
+
+    might get car sickness or altitude sickness'
   - 
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Fly into Guatamala airpoirt or go by bus from mexico in the north or by bus from
-    Belize in the east
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Adresses might be different than what youre used to especially in non touristic
+    areas.
   - 
   - 
   - 
@@ -2504,7 +4479,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  TransportLink:
+  - 
+  transportLink:
   - 
   - 
   - 
@@ -2707,6 +4683,229 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 
+  carAndRentalInfo:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'Rent a big car because the raods are bad.
+
+
+    A lot of speed checks across
+    the country'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Ruta de las Flores Driving Route. Flowers Along the road. November to Februari
+    best time. also waterfalls cute towns and coffe plantations
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'keep the immigration card they give you.bathrooms. not a lot of public bathrooms.
+
+    5-10
+    pesos. usually you pay extra for toilet paper
+
+    doesn''t flush toilet paper
+    down the toilet
+
+    M = for ladies bathroom. mexico city car plates not all
+    allowed all the time. emission zone Mexico city
+
+    Watchout with driving at
+    night. unmarked speedbumps can damage the car.
+
+
+
+    Toll Roads'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   TheGood:
   - 
   - 
@@ -2724,6 +4923,7 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Belize has the second biggest coral reef in the world.
   - 
   - 
   - 
@@ -2744,6 +4944,18 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'One of the most biodiverse countries in the world.
+
+
+    over 25% of Costa Rica
+    is protected inside national parks.
+
+
+    The Osa peninsula is considered the
+    most biodiverse place on earth.
+
+
+    Lots of coffee plantations'
   - 
   - 
   - 
@@ -2757,6 +4969,11 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'Small country so its easy to go anywhere in a short amount of time.
+
+
+    main
+    roads are in good condition'
   - 
   - 
   - 
@@ -2771,10 +4988,20 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'Lots of active volcanoes waiting to be exploration!
+
+
+    Guatemala is the birthplace
+    of the ancient Maya civilization and its majestic temples!'
   - 
   - 
   - 
   - 
+  - 'An amazing place to find Mayan ruins, beautiful beaches and absolutely stunning
+    wildlife!
+
+
+    Amazing diving locations!'
   - 
   - 
   - 
@@ -2811,13 +5038,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - The value for money is amazing in mexico.
   - 
-  - 
-  - 
-  - 
-  - 
-  - 'The value for money is amazing in mexico. From delishous food to amazing beaches
-    and cultural cities. '
   - 
   - 
   - 
@@ -2927,106 +5149,144 @@ MonoBehaviour:
   - 
   - 'You can''t flush the toilet paper!
 
-    Island time
 
-    Lots of muskitos'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 'Poor infrastructure and improper waste disposal damage marine life and ecosystems,
-    letting excessive waste, like plastic and sewage, into the sea.
+    Lots of muskitos and sand flies.
 
 
-    Popular
-    tourist destinations are often targeted by scams and deception.'
+    There
+    might be seawead and seagrass on the beaches.
+
+
+    There is a lot of corruption
+    in Belize.'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'It''s very hot and humid all year around.
+
+
+    Bad roads with lots of potholes.
+
+
+    Travel
+    could take long.
+
+
+    Kind of expensive compared to the coutries around it.
+
+
+    Sun
+    Screen and bug spray can be quite expensive in costa rica'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'You can''t flush the toilet paper!
+
+
+    The torist infrastructure isnt the
+    best.'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'You can''t flush the toilet paper!
+
+
+    A lot of ATM''s will not work or have
+    no money left.
+
+
+    It''s not recomended to pet animals they might bite you
+    and watch out on the road because they cross without watching.
+
+
+    It''s not
+    recomended to go out alone after dark.'
+  - 
+  - 
+  - 
+  - 
+  - Mainland Honduras can be quite dangerous.
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'Poor infrastructure and improper waste disposal damage marine life and ecosystems.
+    The excessive waste like plastic and sewage get let into the sea.
+
+
+    Toerists
+    in popular tourist destinations are often targeted by scams and deception.'
+  - 
   - 
   - 
   - 
@@ -3184,7 +5444,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - almost 80% of indigenous Guatemalans live in poverty.
   - 
   - 
   - 
@@ -3233,8 +5493,8 @@ MonoBehaviour:
 
 
     Express
-    kidnappings are a genuine risk for travelers, where gangs abduct individuals
-    and demand large withdrawals from their accounts.'
+    kidnappings are a risk for travelers, where gangs abduct individuals and demand
+    large withdrawals from their accounts.'
   - 
   - 
   - 
@@ -3325,7 +5585,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  SimcardInfo:
+  - 
+  simcardInfo:
   - 
   - 
   - 
@@ -3392,7 +5653,24 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - "You can basically buy a prepaid sim card for Guatemala in every phone shop,
+    pharmacies as well as convenience stores. Though I recommend tourists to get
+    their sim card for Guatemala in an official Claro or Tigo store. That is where
+    you get the best service and information.\n\n\nClaro sim card anywhere and they
+    cost 25 GTQ exept for the most expensive one its included\nAll Claro prepaid
+    sim card plans include unlimited calling/texting in Guatemala and the USA.\n\nTigo
+    prepaid sim card costs 50 GTQ\n\nPrices for prepaid sim cards in Guatemala are
+    pretty much the same, but the 4G/5G network coverage of Claro and Tigo are different.
+    Claro has a much better 5G network than Tigo.\r\n\r\nUnfortunately there are
+    not that many e-sim cards for Guatemala available yet, the choice is limited.
+    I hope in the future there will be more Guatemala e-sim card available.\r\n\r\nIf
+    you combine a trip to Guatemala with visiting Honduras and El Salvador then I
+    would recommend you getting a Claro sim card as they have free roaming included.
+    I tried it out myself but ended up buying a sim card in Honduras and El Salvador
+    as well.\n\nBuy a Tigo prepaid SIM card \u2013 it has the best and fastest coverage
+    around the country.\n\nYes, you need to have your passport with you to buy a
+    SIM card in Guatemala.\n\nClaro is in el salvador and hondures and you can also
+    use it there with the bundle"
   - 
   - 
   - 
@@ -3525,7 +5803,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  SimcardCompanies:
+  - 
+  simcardCompanies:
   - 
   - 
   - 
@@ -3594,7 +5873,19 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - 'Tigo|10 GB data + free social media apps + 200 minutes & sms for 30 days|Q99|
+
+    Claro|4
+    GB data + free social media apps for 7 days|Q30|
+
+    Claro|6 GB data + free
+    social media apps for 15 days|Q50|
+
+    Claro|10 GB data + free social media
+    apps for 30 days|Q100|
+
+    Claro|15 GB data + free social media apps for 30
+    days|Q199'
   - 
   - 
   - 
@@ -3637,6 +5928,7 @@ MonoBehaviour:
   - 
   - 
   - _______
+  - 
   - 
   - 
   - 
@@ -3836,16 +6128,17 @@ MonoBehaviour:
   - 
   - 
   - 
-  - "La Fiesta Grande De Enero(Parachico Race)|Chiapa de Corzo|2024-01-08|\nLa Fiesta
-    Grande De Enero(performances)|Chiapa de Corzo|2024-01-15 ~ 2024-01-23|\nCarnaval
-    De Mazatl\xE1n|Celebrated across Mexico|2024-02-08 ~ 2024-02-13|\nFestival De
-    San Jos\xE9|San Jos\xE9 del Cabo|2024-03-19 ~ 2024-03-26|\nSemana Santa|Celebrated
-    across Mexico|2024-03-24 ~ 2024-03-30|\nTantra Festival Tulum|Tulum|2024-03-13
-    ~ 2024-03-17|\nDia De Los Locos|San Miguel de Allende|2024-06-16|\nGuelaguetza
-    Festival|Oaxaca City and surrounding villages|2024-07-19 ~ 2024-07-25|\nRomer\xEDa
-    De La Virgen De Zapopan|Guadalajara Metropolitan Region|2024-10-12|\nFestival
-    Internacional Cervantino|Guanajuato City|2024-10-15 ~ 2024-11-02|\nJanal Pix\xE1n|M\xE9rida|2024-10-31
-    ~ 2024-11-02|\nLas Posadas|Celebrated across Mexico|2024-12-16 ~ 2024-12-24"
+  - "La Fiesta Grande De Enero(Parachico Race)|Chiapa de Corzo|2024-01-08|La Fiesta
+    Grande De Enero(performances)|Chiapa de Corzo|2024-01-15 ~ 2024-01-23|Carnaval
+    De Mazatl\xE1n|Celebrated across Mexico|2024-02-08 ~ 2024-02-13|Festival De San
+    Jos\xE9|San Jos\xE9 del Cabo|2024-03-19 ~ 2024-03-26|Semana Santa|Celebrated
+    across Mexico|2024-03-24 ~ 2024-03-30|Tantra Festival Tulum|Tulum|2024-03-13
+    ~ 2024-03-17|Dia De Los Locos|San Miguel de Allende|2024-06-16|Guelaguetza Festival|Oaxaca
+    City and surrounding villages|2024-07-19 ~ 2024-07-25|Romer\xEDa De La Virgen
+    De Zapopan|Guadalajara Metropolitan Region|2024-10-12|Festival Internacional
+    Cervantino|Guanajuato City|2024-10-15 ~ 2024-11-02|Janal Pix\xE1n|M\xE9rida|2024-10-31
+    ~ 2024-11-02|Las Posadas|Celebrated across Mexico|2024-12-16 ~ 2024-12-24"
+  - 
   - 
   - 
   - 
@@ -3974,6 +6267,12 @@ MonoBehaviour:
   - 
   - 
   - 
+  - "Restaurants:\nSome restaurants may add unrequested items to your bill. Always
+    review your bill carefully before paying to avoid overcharges.\n\nCar Fees: \nSome
+    car rentals will add extra fees after you've already rented the car online for
+    a lower price.\n\nFake Guards:\nAt national parks there might be \"\"Guards\"\".
+    They will try and make you stop and park at thier parking lot. Especially at
+    Manuel Antonio national park."
   - 
   - 
   - 
@@ -3987,6 +6286,8 @@ MonoBehaviour:
   - 
   - 
   - 
+  - 'Paint Tattoo: A guy on the street will paint your arm with paint. At the end
+    he will ask you to pay for it.'
   - 
   - 
   - 
@@ -4001,159 +6302,114 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 'Customs:
+  - 'Uber: Some Uber drivers may ask for more money than what''s shown on the app.
 
-    When flying into Mexico, you might encounter customs officials
-    who accuse you of bringing in too many cigarettes and demand a fine.
+    
 
+    Buses:
+    Some sellers might give wrong info and sell the wrong buses.
 
-    Services:
+    
 
-    In
-    various situations, you may pay for a service only to find it incomplete or not
-    done at all. This could happen on the street or even in restaurants, where the
-    final bill may exceed your initial expectation.
+    Fake
+    Bookings: Sometimes the people you book with aren''t the ones you actually travel
+    with, and there''s no one to hold accountable.'
+  - 
+  - 
+  - 
+  - 
+  - 'Fake cops:
 
-
-    Restaurants:
-
-    Some
-    restaurants may add unrequested items to your bill. Always review your bill carefully
-    before paying to avoid overcharges.
-
-
-    Menu:
-
-    Be aware that the prices
-    on the menu might differ from what''s on your final bill. Feel free to ask to
-    see the menu again, as some restaurants might have multiple menus with varying
-    prices.
-
-
-    Card Payment:
-
-    When paying by card, ensure the establishment
-    brings a card reader to your table. Be cautious of establishments claiming your
-    card didn''t work and requesting cash payment, as this could result in double
-    payment.
-
-
-    Currency:
-
-    Verify that you''re paying in pesos, not dollars,
-    especially when using a card. Some dishonest shop owners may attempt to charge
-    in dollars to overcharge you.
-
-
-    Change:
-
-    Incorrect change is a common
-    issue. Always double-check the change you receive, particularly when using large
-    bills, to avoid being shortchanged.
-
-
-    Accidents:
-
-    In the event of an
-    accident, be cautious as it could be a setup for robbery. Prioritize knowing
-    the location of your valuables in such situations.
-
-
-    Taxis:
-
-    Taxi drivers
-    on the street may overcharge. It''s preferable to use a taxi app or official
-    taxi stand. If using street taxis, agree on the fare before getting in.
-
-
-    Valuables:
-
-    Beware
-    of scams involving fake diamonds and gold. Deals may seem enticing, but they''re
-    often fraudulent.
-
-
-    Airbnb:
-
-    Watch out for fake property listings or
-    misleading images. Ensure the property matches the description and images provided.
-
-
-    Gas
-    Stations:
-
-    Check that the gas pump starts at zero to avoid overcharging.
-    Stay focused until you''ve paid the correct amount.
-
-
-    Bills:
-
-    Be cautious
-    of bill switching. Confirm the denominations of bills you hand over to prevent
-    being cheated.
-
-
-    ATMs:
-
-    Always decline ATM conversion rates. Check that
-    all cash dispenses properly, and use ATMs from reputable banks rather than standalone
-    machines.
-
-
-    Toll: In some parts of mexico watch out for fake toll stops
+    These ""cops"" may ask for ID or search your bags, but they''re
+    scammers trying to get money.
 
 
     Taxi:
-    If any Taxi diver tells you your bus or shuttle is not going its probrably a
-    lie to get you to take his taxi
+
+    Watch out for taxi drivers who
+    take longer routes or overcharge. Agree on the price before getting in.
 
 
-    Extra Fees: Extra fees after already renting
-    a car online'
+    No
+    Servie:
+
+    Be wary of tour operators offering cheap deals but providing no
+    service.
+
+
+    volunteering:
+
+    Some volunteering opportunities might require
+    large fees upfront with little actual volunteering work.'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - "Customs:\nWhen flying into Mexico, you might encounter customs officials who
+    accuse you of bringing in too many cigarettes and demand a fine.\n\nServices:\nIn
+    various situations, you may pay for a service only to find it incomplete or not
+    done at all. This could happen on the street or even in restaurants, where the
+    final bill may exceed your initial expectation.\n\nRestaurants:\nSome restaurants
+    may add unrequested items to your bill. Always review your bill carefully before
+    paying to avoid overcharges.\n\nMenu:\nBe aware that the prices on the menu might
+    differ from what's on your final bill. Feel free to ask to see the menu again,
+    as some restaurants might have multiple menus with varying prices.\n\nCard Payment:\nWhen
+    paying by card, ensure the establishment brings a card reader to your table.
+    Be cautious of establishments claiming your card didn't work and requesting cash
+    payment, as this could result in double payment.\n\nCurrency:\nVerify that you're
+    paying in pesos, not dollars, especially when using a card. Some dishonest shop
+    owners may attempt to charge in dollars to overcharge you.\n\nChange:\nIncorrect
+    change is a common issue. Always double-check the change you receive, particularly
+    when using large bills, to avoid being shortchanged.\n\nAccidents:\nIn the event
+    of an accident, be cautious as it could be a setup for robbery. Prioritize knowing
+    the location of your valuables in such situations.\n\nTaxis:\nTaxi drivers on
+    the street may overcharge. It's preferable to use a taxi app or official taxi
+    stand. If using street taxis, agree on the fare before getting in.\n\nValuables:\nBeware
+    of scams involving fake diamonds and gold. Deals may seem enticing, but they're
+    often fraudulent.\n\nAirbnb:\nWatch out for fake property listings or misleading
+    images. Ensure the property matches the description and images provided.\n\nGas
+    Stations:\nCheck that the gas pump starts at zero to avoid overcharging. Stay
+    focused until you've paid the correct amount.\n\nBills:\nBe cautious of bill
+    switching. Confirm the denominations of bills you hand over to prevent being
+    cheated.\n\nATMs:\nAlways decline ATM conversion rates. Check that all cash dispenses
+    properly, and use ATMs from reputable banks rather than standalone machines.\n\nToll:
+    \nIn some parts of mexico watch out for fake toll stops.\n\nTaxi: \nIf any Taxi
+    diver tells you your bus or shuttle is not going its probrably a lie to get you
+    to take his taxi.\n\nCar Fees: \r\nSome car rentals will add extra fees after
+    you've already rented the car online for a lower price."
+  - 
   - 
   - 
   - 

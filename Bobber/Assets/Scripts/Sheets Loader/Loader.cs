@@ -375,9 +375,9 @@ public class Loader : MonoBehaviour {
                         break;
 
                         case (int)KindOfInfo.ATMInformation:
-                        string newString = currLineElements[columnIndex];
-                        newString = newString.Replace(Utils.NewLineString(), "");
-                        currentEdditCountryInfo.atmInformation.Add(newString);
+                        string newATMString = currLineElements[columnIndex];
+                        newATMString = newATMString.Replace(Utils.NewLineString(), "");
+                        currentEdditCountryInfo.atmInformation.Add(newATMString);
                         break;
 
                         case (int)KindOfInfo.CurrencyIcon:
@@ -421,7 +421,9 @@ public class Loader : MonoBehaviour {
                         break;
 
                         case (int)KindOfInfo.EventsAndHolidays:
-                        currentEdditCountryInfo.eventsAndHolidays.Add(currLineElements[columnIndex]);
+                        string newEventString = currLineElements[columnIndex];
+                        newEventString = newEventString.Replace(Utils.NewLineString(), "");
+                        currentEdditCountryInfo.eventsAndHolidays.Add(newEventString);
                         break;
 
                         case (int)KindOfInfo.Commonscams:
