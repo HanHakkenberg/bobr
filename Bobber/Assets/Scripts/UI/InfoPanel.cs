@@ -5,6 +5,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.Tilemaps;
 using System.Collections;
 using UnityEngine.UI;
+using UnityEngine.XR;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public RectTransform panelRectTransform;
@@ -48,6 +49,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     [Header("Transport Info")]
     public TextEditor transportInfoText;
+
+    [Header("Car And Rentals Info")]
+    public TextEditor carAndRentalsInfoText;
 
     [Header("Plug Info")]
     public GridLayoutGroup plugLayoutGroup;
@@ -138,10 +142,21 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         SetMapName();
     }
-
     private void ScrollRectRebuildLayout() {
+        StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
+    }
+
+    IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+
+        yield return new WaitForEndOfFrame();
+
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+
+        if(resetScroll == true) {
+            myScrollRect.normalizedPosition = new Vector2(0, 1);
+            myScrollRect.velocity = new Vector2(0, 0);
+        }
     }
 
     public void DisableInfoPanel() {
@@ -263,7 +278,11 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         #endregion
 
         #region transport Info
-        transportInfoText.SetText(liveCountryInfoData.TransportInfo[CheckString(liveCountryInfoData.TransportInfo[regionInfoDataIndex])]);
+        transportInfoText.SetText(liveCountryInfoData.transportInfo[CheckString(liveCountryInfoData.transportInfo[regionInfoDataIndex])]);
+        #endregion
+
+        #region Car And Rentals Info
+        carAndRentalsInfoText.SetText(liveCountryInfoData.carAndRentalInfo[CheckString(liveCountryInfoData.transportInfo[regionInfoDataIndex])]);
         #endregion
 
         #region Currenty Information
@@ -283,6 +302,13 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
 
         _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
+        if(_dataSplit.Length % 3 > 0) {
+            string[] newArray = new string[_dataSplit.Length - 1];
+
+            Array.Copy(_dataSplit, newArray, _dataSplit.Length - 1);
+            _dataSplit = newArray;
+            Debug.Log("Too many | in ATM's");
+        }
         if(_dataSplit.Length > 2) {
 
             for(int i = 0; i < _dataSplit.Length; i += 3) {
@@ -311,14 +337,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         SetMapGraph();
 
         commonScams.SetText(liveCountryInfoData.commonScams[CheckString(liveCountryInfoData.commonScams[regionInfoDataIndex])]);
-        ResetScrollRect();
-    }
-
-    public void ResetScrollRect() {
-        ScrollRectRebuildLayout();
-
-        myScrollRect.normalizedPosition = new Vector2(0, 1);
-        myScrollRect.velocity = new Vector2(0, 0);
+        StartCoroutine(ScrollRectRebuildLayoutCoroutine(true));
     }
 
     private void OnEnable() {

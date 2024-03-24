@@ -397,19 +397,19 @@ public class Loader : MonoBehaviour {
                         break;
 
                         case (int)KindOfInfo.TransportInfo:
-                        currentEdditCountryInfo.TransportInfo.Add(currLineElements[columnIndex]);
+                        currentEdditCountryInfo.transportInfo.Add(currLineElements[columnIndex]);
                         break;
 
                         case (int)KindOfInfo.TransportLink:
-                        currentEdditCountryInfo.TransportLink.Add(currLineElements[columnIndex]);
+                        currentEdditCountryInfo.transportLink.Add(currLineElements[columnIndex]);
                         break;
 
                         case (int)KindOfInfo.SimcardInfo:
-                        currentEdditCountryInfo.SimcardInfo.Add(currLineElements[columnIndex]);
+                        currentEdditCountryInfo.simcardInfo.Add(currLineElements[columnIndex]);
                         break;
 
                         case (int)KindOfInfo.SimcardCompanies:
-                        currentEdditCountryInfo.SimcardCompanies.Add(currLineElements[columnIndex]);
+                        currentEdditCountryInfo.simcardCompanies.Add(currLineElements[columnIndex]);
                         break;
 
                         case (int)KindOfInfo.CurrencyInfo:
@@ -426,6 +426,10 @@ public class Loader : MonoBehaviour {
 
                         case (int)KindOfInfo.Commonscams:
                         currentEdditCountryInfo.commonScams.Add(currLineElements[columnIndex]);
+                        break;
+                        
+                        case (int)KindOfInfo.DrivingInformation:
+                        currentEdditCountryInfo.carAndRentalInfo.Add(currLineElements[columnIndex]);
                         break;
 
                         // to config
@@ -456,9 +460,7 @@ public class Loader : MonoBehaviour {
                         currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
                         break;
 
-                        case (int)KindOfInfo.DrivingInformation:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;*/
+*/
                     }
                 }
                 currentEdditCountryInfo.countryRegionName.Add(currentCountyRegion.ToLower());

@@ -23,15 +23,17 @@ public class CountryInfoData : ScriptableObject {
 
     public List<string> atmInformation = new List<string>();
 
-    public List<string> TransportInfo = new List<string>(); 
-    public List<string> TransportLink = new List<string>();
+    public List<string> transportInfo = new List<string>(); 
+    public List<string> transportLink = new List<string>();
+
+    public List<string> carAndRentalInfo = new List<string>();
 
     public List<string> TheGood = new List<string>();
     public List<string> TheBad = new List<string>();
     public List<string> TheUgly = new List<string>();
 
-    public List<string> SimcardInfo = new List<string>();
-    public List<string> SimcardCompanies = new List<string>();
+    public List<string> simcardInfo = new List<string>();
+    public List<string> simcardCompanies = new List<string>();
 
     public List<string> eventsAndHolidays = new List<string>();
 
