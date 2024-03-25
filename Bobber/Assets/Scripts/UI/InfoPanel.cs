@@ -9,6 +9,9 @@ using UnityEngine.XR;
 using System.Xml.Linq;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
+    private DateManager dateManager;
+    private GUIManager guiManager;
+
     public RectTransform panelRectTransform;
     private RectTransform canvasRectTransform;
     public GameObject regionButtons;
@@ -71,11 +74,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     [Header("Currency And ATM Info")]
     public TextMeshProUGUI currencyInfo;
 
-    public GameObject[] atmDataDisplay;
-
-    private TextMeshProUGUI[] atmBankNameDisplay;
-    private TextMeshProUGUI[] atmWithdrawlFeeDisplay;
-    private TextMeshProUGUI[] atmWithdrawlLimitDisplay;
+    [SerializeField]  private ATMUIHolder[] atmUIHolder;
 
     [Header("Good Bad Ugly")]
     public TextMeshProUGUI theGoodText;
@@ -103,10 +102,15 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public float padding = 5f;
     public RectTransform graphPointPrefab;
 
+    void Awake() {
+        dateManager = DateManager.Instance;
+        guiManager = GUIManager.Instance;
+    }
+
     void Start() {
         panelRectTransform = GetComponent<RectTransform>();
-        GUIManager.Instance.mainCanvas = GetComponentInParent<Canvas>();
-        canvasRectTransform = GUIManager.Instance.mainCanvas.GetComponent<RectTransform>();
+        guiManager.mainCanvas = GetComponentInParent<Canvas>();
+        canvasRectTransform = guiManager.mainCanvas.GetComponent<RectTransform>();
 
         myScrollRect = GetComponentInChildren<ScrollRect>();
         GetComponentInChildren<RectMask2D>().enabled = true;
@@ -119,14 +123,14 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         sizeDelta.y = canvasHeight * panelHeightPercent;
         panelRectTransform.sizeDelta = sizeDelta;
 
-        DateManager.Instance.selectedCountryChanged += SelectedCountryChange;
+        dateManager.selectedCountryChanged += SelectedCountryChange;
         gameObject.SetActive(false);
 
-        GUIManager.Instance.screenRange.y = topInteractionPadding;
+        guiManager.screenRange.y = topInteractionPadding;
 
-        eventDateNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
-        eventDateDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
-        eventLocationDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
+        eventDateNameDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
+        eventDateDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
+        eventLocationDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
 
         for(int i = 0; i < eventDateDataDisplay.Length; i++) {
             Transform[] children = eventDateDataDisplay[i].GetComponentsInChildren<Transform>();
@@ -136,20 +140,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             eventDateDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
         }
 
-        atmBankNameDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
-        atmWithdrawlFeeDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
-        atmWithdrawlLimitDisplay = new TextMeshProUGUI[atmDataDisplay.Length];
-
-        for(int i = 0; i < atmDataDisplay.Length; i++) {
-            Transform[] children = atmDataDisplay[i].GetComponentsInChildren<Transform>();
-
-            atmBankNameDisplay[i] = children[1].GetComponent<TextMeshProUGUI>();
-            atmWithdrawlFeeDisplay[i] = children[2].GetComponent<TextMeshProUGUI>();
-            atmWithdrawlLimitDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
-        }
-
-        yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
-        GUIManager.Instance.scrollRectRebuildEvent += ScrollRectRebuildLayout;
+        yearDisplayText.text = dateManager.CurrentDate.Year.ToString();
+        guiManager.scrollRectRebuildEvent += ScrollRectRebuildLayout;
         panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
         SetMapName();
@@ -190,7 +182,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void SelectedCountryChange() {
-        if(DateManager.Instance.currentlySelectedCountry == null) {
+        if(dateManager.currentlySelectedCountry == null) {
             DisableInfoPanel();
             return;
         }
@@ -201,8 +193,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private void ClearData() {
         ClearMapGraph();
         ClearEventDateGraph();
-        for(int i = 0; i < atmDataDisplay.Length; i++) {
-            atmDataDisplay[i].SetActive(false);
+
+        for(int i = 0; i < atmUIHolder.Length; i++) {
+            atmUIHolder[i].DisableHolder();
         }
     }
 
@@ -225,8 +218,8 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     int startCountryIndex;
 
     private void StartFillData() {
-        countryRegionName = DateManager.Instance.currentlySelectedCountry.name;
-        liveCountryInfoData = DateManager.Instance.liveCountryInfoData;
+        countryRegionName = dateManager.currentlySelectedCountry.name;
+        liveCountryInfoData = dateManager.liveCountryInfoData;
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
 
         #region Region/Continent Information
@@ -237,7 +230,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
         }
 
-        startCountryIndex = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName);
+        startCountryIndex = dateManager._currentData.GetCountryRegionIndex(countryRegionName);
         currentDataIndex = 0;
         NameInfoHeather.text = countryRegionName;
         SetCountryRegionInfo();
@@ -317,23 +310,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
 
         _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
-        if(_dataSplit.Length % 3 == 0) {
+        if(_dataSplit.Length % 4 == 0) {
             if(_dataSplit.Length > 2) {
-                for(int i = 0; i < _dataSplit.Length; i += 3) {
+                for(int i = 0; i < _dataSplit.Length; i += 4) {
                     if(i > _dataSplit.Length) {
                         break;
                     }
 
                     if(i == 0) {
-                        atmDataDisplay[i].SetActive(true);
-                        atmBankNameDisplay[i].text = _dataSplit[i];
-                        atmWithdrawlFeeDisplay[i].text = _dataSplit[i + 1];
-                        atmWithdrawlLimitDisplay[i].text = _dataSplit[i + 2];
+                        atmUIHolder[i].SetHolderData(_dataSplit[i], _dataSplit[i + 1],_dataSplit[i + 2], _dataSplit[i + 3]);
                     } else {
-                        atmDataDisplay[i / 3].SetActive(true);
-                        atmBankNameDisplay[i / 3].text = _dataSplit[i];
-                        atmWithdrawlFeeDisplay[i / 3].text = _dataSplit[i + 1];
-                        atmWithdrawlLimitDisplay[i / 3].text = _dataSplit[i + 2];
+                        atmUIHolder[i / 4].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
                     }
 
                 }
@@ -352,29 +339,29 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     private void OnEnable() {
-        DateManager.Instance.mapChanged += ClearMapGraph;
-        DateManager.Instance.mapChanged += SetMapName;
-        DateManager.Instance.mapChanged += SetMapGraph;
+        dateManager.mapChanged += ClearMapGraph;
+        dateManager.mapChanged += SetMapName;
+        dateManager.mapChanged += SetMapGraph;
     }
 
     private void OnDisable() {
-        DateManager.Instance.mapChanged -= ClearMapGraph;
-        DateManager.Instance.mapChanged -= SetMapGraph;
+        dateManager.mapChanged -= ClearMapGraph;
+        dateManager.mapChanged -= SetMapGraph;
     }
 
     public void SetMapName() {
-        MapName.text = DateManager.Instance._currentData.mapName;
+        MapName.text = dateManager._currentData.mapName;
     }
 
     public void SetCityMode() {
-        if(DateManager.Instance._currentlySelectedCountry == null) {
+        if(dateManager._currentlySelectedCountry == null) {
             return;
         }
 
-        if(DateManager.Instance.cityModeEnebled) {
-            DateManager.Instance.cityModeEnebled = false;
+        if(dateManager.cityModeEnebled) {
+            dateManager.cityModeEnebled = false;
         } else {
-            DateManager.Instance.cityModeEnebled = true;
+            dateManager.cityModeEnebled = true;
         }
     }
 
@@ -451,13 +438,13 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         //Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
 
         ClearMapGraph();
-        int newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
+        int newIndex = dateManager._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
         if(newIndex == -1) {
             return;
         }
 
         int index = newIndex == -1 ? startCountryIndex : newIndex;
-        Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[index].keys;
+        Keyframe[] _keyframes = dateManager._currentData.animationCurves[index].keys;
         Keyframe firstKey = new Keyframe();
         for(int i = 0; i < _keyframes.Length; i++) {
             if(i == 0) {
@@ -483,7 +470,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         if(_dataSplit.Length <= 1) {
             return;
         }
-        int currentYear = DateManager.Instance.CurrentDate.Year;
+        int currentYear = dateManager.CurrentDate.Year;
         DateTime startDate = new DateTime(currentYear, 1, 1);
 
         DateTime currentDate;
@@ -646,7 +633,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         } else {
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
         }
-        GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
+        guiManager.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
     }
 
 
@@ -666,7 +653,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             // Set the new local position with smoothing
             float smoothY = Mathf.Lerp(panelRectTransform.localPosition.y, newYClamped, dragSpeed * Time.deltaTime);
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, smoothY);
-            GUIManager.Instance.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
+            guiManager.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
         }
     }
 
