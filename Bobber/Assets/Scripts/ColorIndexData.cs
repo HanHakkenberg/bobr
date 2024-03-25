@@ -7,6 +7,7 @@ public class ColorIndexData : ScriptableObject {
     public string mapName;
     public Gradient gradient;
     public List<AnimationCurve> animationCurves = new List<AnimationCurve>();
+    public List<string> reasoning = new List<string>();
     public List<string> countryRegionName = new List<string>();
     public string[] colorNames;
 

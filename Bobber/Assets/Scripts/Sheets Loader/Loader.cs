@@ -312,15 +312,19 @@ public class Loader : MonoBehaviour {
                     key = new Keyframe(366, line);
                     curve.AddKey(key);
 
+                    currentEddit.reasoning.Add(currLineElements[currLineElements.Count - 1]);
+
                     currentEddit.animationCurves.Add(curve);
                     currentEddit.countryRegionName.Add(currentCountyRegion.ToLower());
                     currentEddit.SetDirty();
                 } else {
                     string currentCountyRegion = currLineElements[0];
                     List<float> lines = new List<float>();
-                    for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
+                    for(int columnIndex = 1; columnIndex < currLineElements.Count - 1; columnIndex++) {
                         lines.Add(float.Parse(currLineElements[columnIndex]));
                     }
+
+                    currentEddit.reasoning.Add(currLineElements[currLineElements.Count - 1]);
 
                     AnimationCurve curve = new AnimationCurve();
 
