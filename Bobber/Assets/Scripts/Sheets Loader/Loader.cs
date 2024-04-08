@@ -15,6 +15,21 @@ public class Loader : MonoBehaviour {
     private ColorIndexData currentEddit;
     private CountryInfoData currentEdditCountryInfo;
 
+    int[] monthSteps = new int[] {
+    0, 15, 23, 31,
+    31, 38, 45, 60,
+    60, 68, 76, 91,
+    91, 99, 106, 121,
+    121, 129, 137, 152,
+    152, 160, 168, 182,
+    182, 189, 196, 213,
+    213, 221, 229, 244,
+    244, 252, 260, 274,
+    274, 282, 290, 305,
+    305, 313, 321, 335,
+    335, 343, 351, 366
+};
+
     public enum KindOfInfo {
         Continent = 1,
         Regions = 2,
@@ -333,11 +348,11 @@ public class Loader : MonoBehaviour {
                     for(int i = 0; i < lines.Count; i++) {
                         if(lastValue != lines[i] || i == 0 || i == lines.Count - 1) {
                             Keyframe key;
-                            if(i != 0 && i != lines.Count - 1) {
-                                key = new Keyframe(i - 1, (lastValue));
+                            if(i != 0 && i != lines.Count - 1 || i != 0 && i == lines.Count - 1 && lastValue != lines[i]) {
+                                key = new Keyframe(monthSteps[i] - 1, lastValue);
                                 curve.AddKey(key);
                             }
-                            key = new Keyframe(i, (lines[i]));
+                            key = new Keyframe(monthSteps[i], lines[i]);
 
 
                             curve.AddKey(key);

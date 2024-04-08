@@ -38,7 +38,7 @@ public class SetMapColors : MonoBehaviour
         GradientColorKey[] colorToSet = DateManager.Instance._currentData.gradient.colorKeys;
         string[] nameToSet = DateManager.Instance._currentData.colorNames;
 
-        for(int i = 0; i < colorToSet.Length; i++) {
+        for(int i = 0; i < nameToSet.Length; i++) {
             colorDisplayTexts[i].text = nameToSet[i];
             colorDisplayImages[i].color = colorToSet[i].color;
             colorDisplays[i].gameObject.SetActive(true);

@@ -57,7 +57,7 @@ MonoBehaviour:
   - cuba
   - cyprus
   - czech republic
-  - democratic republic of the congo
+  - democratic republic congo
   - denmark
   - djibouti
   - dominica
@@ -760,7 +760,11 @@ MonoBehaviour:
   - Oman Rial
   - Pakistan Rupee
   - United States Dollar
-  - Palestine Pound
+  - 'shekels
+
+    United States dollars
+
+    Jordanian dinars'
   - Panama Balboa
   - Australian Dollar
   - Paraguay Guarani
@@ -854,9 +858,7 @@ MonoBehaviour:
   - F.CFA
   - Nu.
   - $b
-  - '
-
-    KM'
+  - KM
   - P
   - '
 
@@ -969,7 +971,7 @@ MonoBehaviour:
   - "\uFDFC"
   - "\u20A8"
   - $
-  - "\xA3P"
+  - "\u20AA\n$\n\u062F.\u0623"
   - B/.
   - A$
   - Gs
@@ -1041,6 +1043,214 @@ MonoBehaviour:
   currencyInfo:
   - '<b>General information</b>
 
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+
+    Before using an ATM, it''s wise to inspect
+    for skimming devices, small gadgets placed on top of the machine that can copy
+    your card information when you insert it.
+
+
+    If an ATM suggests converting
+    currency using their rate, it''s better to refuse. Your bank typically offers
+    a more favorable exchange rate, helping you save money in most instances.
+
+
+    <b>Belize
+    information</b>
+
+
+    The official currency of Belize is the Belize Dollar but
+    since this is pegged to the United States Dollar at BZ$ 2 to $1 you can almost
+    always pay with United States Dollars aswel.
+
+
+    Belize is a cash heavy country.
+    Card is not always accepted. Paying in cash might be cheaper for tours, as some
+    operators may exclude taxes.
+
+
+    Payday is on the 14th in Belmopanwhile and
+    on the 15th, it''s for the rest of the country. These days ATM''s are buziest.
+    Fridays are typically also buzzier than orhter days. ATMs are not readily available
+    especially on the islands. There is only one ATM on Caye Caulker which accepts
+    foreign cards and only four in San Pedro.'
+  - '<b>General information</b>
+
     Before using an ATM, it''s wise to inspect for
     skimming devices, small gadgets placed on top of the machine that can copy your
     card information when you insert it.
@@ -1049,141 +1259,196 @@ MonoBehaviour:
     If an ATM suggests converting currency
     using their rate, it''s better to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+  - '<b>General information</b>
 
-    
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
-    
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -1196,867 +1461,750 @@ MonoBehaviour:
     exchange rate, helping you save money in most instances.
 
 
-    <b>Belize information</b>
-
-    The
-    official currency of Belize is the Belize Dollar but since this is pegged to
-    the United States Dollar at BZ$ 2 to $1 you can almost always pay with United
-    States Dollars aswel.
-
-
-    Belize is a cash heavy country. Card is not always
-    accepted. Paying in cash might be cheaper for tours, as some operators may exclude
-    taxes.
-
-
-    Payday is on the 14th in Belmopanwhile and on the 15th, it''s for
-    the rest of the country. These days ATM''s are buziest. Fridays are typically
-    also buzzier than orhter days. ATMs are not readily available especially on the
-    islands. There is only one ATM on Caye Caulker which accepts foreign cards and
-    only four in San Pedro.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.
-
-
-    ATM fees might differ depending
-    on the bank card used.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
+    Local people use
+    Colones but a lot of things migth also be priced in Unites States Dollar since
+    costa rica recieves a lot of tourist from the United States.
 
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
 
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+    Some merchant
+    will ask an extra 3-5% charge for using card.
 
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.
-
-
-    Local people use Colones but
-    a lot of things migth also be priced in Unites States Dollar since costa rica
-    recieves a lot of tourist from the United States.
-
-
-    Some merchant will ask
-    an extra 3-5% charge for using card.
-
-
-    Some ATM''s also offer USD withdrawl'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.
-
-
-    Customers of Erste Group Bank
-    AG free of charge'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-
-    If an ATM suggests converting currency using their rate, it''s better
-    to refuse. Your bank typically offers a more favorable exchange rate, helping
-    you save money in most instances.
-
-
-    Banco Hipotecario only accepts VISA'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-
-    If an ATM suggests converting currency using their rate, it''s better
-    to refuse. Your bank typically offers a more favorable exchange rate, helping
-    you save money in most instances.
-
-
-    Guatemala relies heavily on cash payments.
-    When paying with card a transactions fee might apply and they can be as high
-    as 8%.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-
-    If an ATM suggests converting currency using their rate, it''s better
-    to refuse. Your bank typically offers a more favorable exchange rate, helping
-    you save money in most instances.
-
-
-    Certain local establishments might not
-    accept large bills or may lack change for them.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - The Euro is the main currency of Kosovo but because there are also ethnic Serbian
-    Majorities inside of Kosovo. These areas mostly at the north and east of Kosovo
-    is where they sometimes use Serbian Dinar
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'In Mexico, cash is widely used, especially at restaurants and shops. It''s better
+
+    Some ATM''s also offer USD
+    withdrawl'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    Customers of Erste
+    Group Bank AG free of charge'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    Banco Hipotecario
+    only accepts VISA'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    Guatemala relies
+    heavily on cash payments. When paying with card a transactions fee might apply
+    and they can be as high as 8%.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    Certain local
+    establishments might not accept large bills or may lack change for them.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    <b>Mexico information</b>
+
+    In
+    Mexico, cash is widely used, especially at restaurants and shops. It''s better
     to pay with pesos instead of dollars to save on exchange rates. When using ATMs,
     say no to the machine''s conversion offer.
 
@@ -2065,823 +2213,912 @@ MonoBehaviour:
     and 30th of the month because it''s payday, and machines may be busier or even
     run out of cash. Also, make sure your dollar bills are in good condition otherwise
     they might be refused.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
+  - '<b>General information</b>
 
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
 
 
-    BAC bank only accepts Mastercard
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
 
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.
+
+
+    <b>Nicaragua information</b>
 
     Not
     all atms will give dollars'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
-  - 'Before using an ATM, it''s wise to inspect for skimming devices, small gadgets
-    placed on top of the machine that can copy your card information when you insert
-    it.
-
-    
-
-    If an ATM suggests converting currency using their rate, it''s
-    better to refuse. Your bank typically offers a more favorable exchange rate,
-    helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
+  - '<b>General information</b>
+
+    Before using an ATM, it''s wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.
+
+
+    If an ATM suggests converting currency
+    using their rate, it''s better to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances.'
   - Since Antartica doesnt have an an official currency the Euro and Dollar usually
     get used as legal tender.
   continentInfo:
@@ -3129,7 +3366,7 @@ MonoBehaviour:
   - Cuba
   - Cyprus
   - Czech Republic
-  - Democratic Republic of the Congo
+  - Democratic Republic Congo
   - Denmark
   - Djibouti
   - Dominica
@@ -4055,36 +4292,17 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Atlantic Bank|Free|No Limit|Scotiabank|BZ $16|BZ $ 1,500|Belize Bank|BZ $7 +1%|BZ
-    $ 1,000|Heritage Bank|BZ $ 6|BZ $ 1,000
+  - Atlantic Bank|Free|No Limit||Scotiabank|BZ $16|BZ $ 1,500||Belize Bank|BZ $7
+    +1%|BZ $ 1,000||Heritage Bank|BZ $ 6|BZ $ 1,000|
   - 
   - 
-  - Banco Mercantil Santa Cruz|$b 48|Unknown|BCP||$b 48|Unknown|BNB||$b 35|Unknown|Banco
-    Sol||$b 17|Unknown|Banco Fassil|5%|Unknown
-  - UniCredit Bank|No Fee|Unknown|ATOS banka|No Fee|Unknown|Nova bankNo Fee|Unknown
+  - Banco Mercantil Santa Cruz|$b 48|Unknown||BCP||$b 48|Unknown||BNB||$b 35|Unknown||Banco
+    Sol||$b 17|Unknown||Banco Fassil|5%|Unknown|
+  - UniCredit Bank|No Fee|Unknown||ATOS banka|No Fee|Unknown||Nova bank|No Fee|Unknown||Sberbank|No
+    Fee|Unknown||ZiraatBank|No Fee|Unknown||Addiko Bank|No Fee|Unknown||Intesa Sanpaolo|KM
+    6.00|Unknown||Sparkasse|KM 7.00|Unknown||Raiffeisenbank|KM 8.00|Unknown|
   - 
-  - Banco Bradesco|No Fee|Unknown
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Davivienda|No Fee|Unknown|Caja Social|No Fee|Unknown|Colpatria|No Fee|Unknown|
-  - 
-  - The Banco Nacional|No Fee|Unknown|Banco de Costa Rica(BCR)|No Fee|2 X 50,000
-    Per Day
-  - 
-  - "Orsz\xE1gos Takar\xE9k P\xE9nzt\xE1r(OTP)|No Fee|Unknown|Hrvatska po\u0161tanska
-    banka(HPB)|No Fee|Unknown|Istarska Kreditna Banka|No Fee|Unknown|Raiffeisen Bank
-    International|\u20AC 4.65|Unknown|Erste Group Bank|\u20AC 4.75 |Unknown|Privredna
-    banka Zagreb(PBZ)|\u20AC 4.75|Unknown|Zagreba\u010Dka banka|\u20AC 5,31|Unknown"
+  - Banco Bradesco|No Fee|Unknown|
   - 
   - 
   - 
@@ -4094,12 +4312,127 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Banco Pichincha|$ 4.85|Unknown|Banco Internacional|No Fee|Unknown|Banco del Austro|No
-    Fee|Unknown|Banco del Pacifico|$ 3|Unknown|Banco de Guayaquil|$ 1.50|Unknown|Produbanco|No
+  - 
+  - 
+  - 
+  - Davivienda|No Fee|Unknown||Caja Social|No Fee|Unknown||Colpatria|No Fee|Unknown|
+  - 
+  - "The Banco Nacional|No Fee|Unknown||Banco de Costa Rica(BCR)|No Fee|\u20A1 50,000|"
+  - 
+  - "Orsz\xE1gos Takar\xE9k P\xE9nzt\xE1r(OTP)|No Fee|Unknown||Hrvatska po\u0161tanska
+    banka(HPB)|No Fee|Unknown||Istarska Kreditna Banka|No Fee|Unknown||Raiffeisen
+    Bank International|\u20AC 4.65|Unknown||Erste Group Bank|\u20AC 4.75 |Unknown||Privredna
+    banka Zagreb(PBZ)|\u20AC 4.75|Unknown||Zagreba\u010Dka banka|\u20AC 5,31|Unknown|"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Produbanco|No Fee|Unknown||Banco del Austro|No Fee|Unknown||Banco Internacional|No
+    Fee|Unknown||Banco de Guayaquil|$ 1.50|Unknown||Banco del Pacifico|$ 3.00|Unknown||Banco
+    Pichincha|$ 4.85|Unknown|
+  - 
+  - Banco Hipotecario|No Fee|Unknown||Banco Cuscatlan|Unknown|Unknown||Scotia Bank|No
+    Fee|Unknown||Banco Atlantida|Unknown|Unknown|
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Banco de Guatemala|Unknown|Unknown||5B|Q 45|Q 2000||BAC|Q 25|Q 3000||BI|No Fee|Q
+    2000|
+  - 
+  - 
+  - 
+  - 
+  - Banco Atlantida|No Fee|Unknown|
+  - otpbank|No Fee|Unknown|When closed the door can still be opned by swiping your
+    card|Raiffeisen Bank|No Fee|Unknown||Sberbank|No Fee|Unknown||BUDAPEST BANK|No
+    Fee|Unknown||MKB|No Fee|Unknown||CIB Bank|No Fee|Unknown||Unicreditbank|No Fee|Unknown||Erste
+    Bank|Ft 1,200|Ft 1500,000||Euronet|Ft 1280|Unknown|Usually the worst bank
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'Inbursa|M$ 22|Unknown| |BanBajio|M$ 23|M$ 10,000| |Banca Mifel|M$ 27|Unknown|
+    |BanCoppel|M$ 29|Unknown| |CitiBanamex|M$ 31|Unknown| |Banco Azteca|M$ 35|Unknown|
+    |Santander|M$ 35|M$ 9,000| |HSBC|M$ 36|M$ 15,000| |Banregio|M$ 36|Unknown| |Banorte|M$
+    58|M$  20,000| |Multiva|M$ 67|M$  8,000| |ScotiaBank|M$ 100|M$ 20,000| |BBVA|M$
+    174|Unknown| '
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - BAC|Free|Unknown|Only accepts Mastercard|BDF|Free|Unknown||Banpro|$ 4|Unknown||Lafise|C$
+    146|Unknown|
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Scotiabank|S/. 25|Unknown||Caja Arequipa|S/. 15|Unknown||Banco de la Nacion|No
     Fee|Unknown|
   - 
-  - Banco Hipotecario|Free|Unknown|Banco Cuscatlan|Unknown|Unknown|Scotia Bank|Free|Unknown|Banco
-    Atlantida|Unknown|Unknown
   - 
   - 
   - 
@@ -4114,101 +4447,11 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Banco de Guatemala|Unknown|Unknown|5B|Q 45|Q 2000|BAC|Q 25|Q 3000|BI|No Fee|Q
-    2000
   - 
   - 
   - 
   - 
-  - Banco Atlantida|Free|Unknown
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Inbursa|M$ 22|Unknown|BanBajio|M$ 23|M$ 10,000|Banca Mifel|M$ 27|Unknown|BanCoppel|M$
-    29|Unknown|CitiBanamex|M$ 31|Unknown|Banco Azteca|M$ 35|Unknown|Santander|M$
-    35|M$ 9,000|HSBC|M$ 36|M$ 15,000|Banregio|M$ 36|Unknown|Banorte|M$ 58|M$  20,000
-    |Multiva|M$ 67|M$  8,000|ScotiaBank|M$ 100|M$ 20,000|BBVA|M$ 174|Unknown
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - BAC|Free|Unknown|BDF|Free|Unknown|Banpro|$ 4|Unknown|Lafise|C$ 146|Unknown
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Scotiabank|S/. 25|Unknown|Caja Arequipa|S/. 15|Unknown|Banco de la Nacion|No
-    Fee|Unknown
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - SKB bank|No Fee|Unknown|UniCredit bank|No Fee|Unknown
+  - SKB bank|No Fee|Unknown||UniCredit bank|No Fee|Unknown|
   - 
   - 
   - 
@@ -5002,7 +5245,7 @@ MonoBehaviour:
 
 
     Amazing diving locations!'
-  - 
+  - Cheap alchohol!
   - 
   - 
   - 
@@ -5132,7 +5375,7 @@ MonoBehaviour:
   - 
   TheBad:
   - 
-  - 
+  - Public transport in albania is till quite basic.
   - 
   - 
   - 
@@ -5244,7 +5487,7 @@ MonoBehaviour:
   - 
   - 
   - Mainland Honduras can be quite dangerous.
-  - 
+  - Corruption is quite high.
   - 
   - 
   - 
@@ -6071,7 +6314,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - "Balls of Fire|Nejapa|0000-08-31|Independence Day|Celebrated across El Salvador|0000-09-15|Carnaval
+    de San Miguel|San Miguel|2024-11-30|Santa Ana\u2019s Fiestas Julias|Santa Ana|2024-07-17
+    ~ 2024-07-26"
   - 
   - 
   - 
