@@ -15,7 +15,9 @@ public class LookAtCenter : MonoBehaviour {
 
     void LookAtCenterInEditor() {
         if(SceneView.lastActiveSceneView != null) {
-            gameObject.transform.LookAt(Vector3.zero);
+            Vector3 centerPosition = Vector3.zero;
+            centerPosition.z = transform.position.z; // Maintain the z position
+            gameObject.transform.LookAt(centerPosition);
         }
     }
 #endif

@@ -15,11 +15,11 @@ D:/Unity/Projects/Bobber/bobr/Bobber
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-60807
+63862
 Successfully changed project path to: D:/Unity/Projects/Bobber/bobr/Bobber
 D:/Unity/Projects/Bobber/bobr/Bobber
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 46.60 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 51.49 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.7f1 (dd97f2c94397)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Resources/UnitySubsystems
@@ -35,16 +35,733 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56300
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56352
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004448 seconds.
+Registered in 0.003747 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 43.89 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 52.58 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  6.675 seconds
+- Completed reload, in  3.232 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
+Registered in 0.000875 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 44.52 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.179 seconds
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Refreshing native plugins compatible for Editor in 0.54 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1340 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 67.4 MB.
+System memory in use after: 67.5 MB.
+
+Unloading 22 unused Assets to reduce memory usage. Loaded Objects now: 1773.
+Total: 3.321200 ms (FindLiveObjects: 0.515900 ms CreateObjectMapping: 0.220500 ms MarkObjects: 2.442300 ms  DeleteObjects: 0.141300 ms)
+
+========================================================================
+Received Import Request.
+  path: Assets/Resources/County Images/Ecuador.png
+  artifactKey: Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Ecuador.png using Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a5a8d58514836820c291abfefdc1fad') in 0.144465 seconds
+  Import took 0.148477 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000307 seconds.
+  path: Assets/Resources/County Images/Galápagos Islands.png
+  artifactKey: Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Galápagos Islands.png using Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1004be08b9e2a1986fa791f2538919fa') in 0.025966 seconds
+  Import took 0.030927 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.521853 seconds.
+  path: Assets/Resources/County Images/Ecuador.png
+  artifactKey: Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Ecuador.png using Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96acd9a56251afbed487522f51dded2a') in 0.096269 seconds
+  Import took 0.099974 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000413 seconds.
+  path: Assets/Resources/County Images/Galápagos Islands.png
+  artifactKey: Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Galápagos Islands.png using Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7bbe990a7b24924ae7d7a18acb621fa0') in 0.029886 seconds
+  Import took 0.033145 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.778492 seconds.
+  path: Assets/Resources/County Images/Ecuador.png
+  artifactKey: Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Ecuador.png using Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a989cd683598892ddcc145f96aa31ae9') in 0.023249 seconds
+  Import took 0.037682 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000440 seconds.
+  path: Assets/Resources/County Images/Galápagos Islands.png
+  artifactKey: Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Galápagos Islands.png using Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2983451b1efc97b5f4975f5ac6693aa3') in 0.025834 seconds
+  Import took 0.049227 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001437 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.049 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.70 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1782.
+Total: 2.986700 ms (FindLiveObjects: 0.316200 ms CreateObjectMapping: 0.103200 ms MarkObjects: 2.542200 ms  DeleteObjects: 0.023000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000854 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.509 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.51 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1785.
+Total: 2.180300 ms (FindLiveObjects: 0.196000 ms CreateObjectMapping: 0.113800 ms MarkObjects: 1.847400 ms  DeleteObjects: 0.021500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
 Registered in 0.001033 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.036 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1788.
+Total: 2.605600 ms (FindLiveObjects: 0.242900 ms CreateObjectMapping: 0.149300 ms MarkObjects: 2.128600 ms  DeleteObjects: 0.082400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1633.939445 seconds.
+  path: Assets/Resources/County Images/santa catalina.png
+  artifactKey: Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/santa catalina.png using Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '275eb8271e263d3171a03445f21d67bf') in 0.062318 seconds
+  Import took 0.065319 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000260 seconds.
+  path: Assets/Resources/County Images/San Andres.png
+  artifactKey: Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/San Andres.png using Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bfef5e44ee942c2492fe9f1d8f7c163c') in 0.021105 seconds
+  Import took 0.023928 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000326 seconds.
+  path: Assets/Resources/County Images/colombia.png
+  artifactKey: Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/colombia.png using Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73b1d84952b3c7dcec81662787978b17') in 0.021114 seconds
+  Import took 0.024704 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.889953 seconds.
+  path: Assets/Resources/County Images/colombia.png
+  artifactKey: Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/colombia.png using Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c57d87b9f89477c3369a483f8d8fdec3') in 0.061305 seconds
+  Import took 0.067200 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000375 seconds.
+  path: Assets/Resources/County Images/santa catalina.png
+  artifactKey: Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/santa catalina.png using Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb8815aba2bb3e317cd7571a01a43dc1') in 0.028802 seconds
+  Import took 0.034967 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000454 seconds.
+  path: Assets/Resources/County Images/San Andres.png
+  artifactKey: Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/San Andres.png using Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f025147c33df5225d61c43c140b905e') in 0.038414 seconds
+  Import took 0.042264 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.026420 seconds.
+  path: Assets/Resources/County Images/San Andres.png
+  artifactKey: Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/San Andres.png using Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f025147c33df5225d61c43c140b905e') in 0.024410 seconds
+  Import took 0.028754 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.019355 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.633 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1792.
+Total: 2.275100 ms (FindLiveObjects: 0.453200 ms CreateObjectMapping: 0.102300 ms MarkObjects: 1.671000 ms  DeleteObjects: 0.045800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1295.612909 seconds.
+  path: Assets/Resources/County Images/Paraguay.png
+  artifactKey: Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Paraguay.png using Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e46ba21c9fe0d73f72be12a173f3292f') in 0.097101 seconds
+  Import took 0.128573 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000828 seconds.
+  path: Assets/Resources/County Images/Uruguay.png
+  artifactKey: Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Uruguay.png using Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '80f87c3c0a406249c36c722ab64ba011') in 0.033799 seconds
+  Import took 0.063786 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.638604 seconds.
+  path: Assets/Resources/County Images/Paraguay.png
+  artifactKey: Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Paraguay.png using Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '115c2bff17a7fd475fa0ba82f05cb090') in 0.063738 seconds
+  Import took 0.090882 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000345 seconds.
+  path: Assets/Resources/County Images/Uruguay.png
+  artifactKey: Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Uruguay.png using Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57c3a9d6377684e04a0e6e183aba26ae') in 0.034356 seconds
+  Import took 0.049008 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001371 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.68 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.138 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.5 MB.
+System memory in use after: 68.6 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1796.
+Total: 2.390700 ms (FindLiveObjects: 0.262900 ms CreateObjectMapping: 0.098200 ms MarkObjects: 1.983600 ms  DeleteObjects: 0.044300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 58.690655 seconds.
+  path: Assets/Resources/County Images/Providencia and Santa Catalina.png
+  artifactKey: Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Providencia and Santa Catalina.png using Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0202d42fdb2690cd897133bf36784003') in 0.079371 seconds
+  Import took 0.096545 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001256 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.181 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.97 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1800.
+Total: 2.622900 ms (FindLiveObjects: 0.232200 ms CreateObjectMapping: 0.055800 ms MarkObjects: 2.301800 ms  DeleteObjects: 0.031100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 193.579808 seconds.
+  path: Assets/Resources/Flags/GG.png
+  artifactKey: Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/GG.png using Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ae013ce88eee71228052f004835d4c58') in 0.085112 seconds
+  Import took 0.100509 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.355371 seconds.
+  path: Assets/Resources/Flags/Galápagos Islands.png
+  artifactKey: Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Galápagos Islands.png using Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '837021b1667bc83dd83b71a67bd0e3d3') in 0.030824 seconds
+  Import took 0.049426 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.045187 seconds.
+  path: Assets/Resources/Flags/Galápagos Islands.png
+  artifactKey: Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Galápagos Islands.png using Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '59197580eb1c9388d3576f26ad36d5c6') in 0.042431 seconds
+  Import took 0.068275 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001742 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.135 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.72 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1807.
+Total: 2.418900 ms (FindLiveObjects: 0.308000 ms CreateObjectMapping: 0.074400 ms MarkObjects: 2.015000 ms  DeleteObjects: 0.020200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 151.596408 seconds.
+  path: Assets/Resources/Flags/Providencia and Santa Catalina.png
+  artifactKey: Guid(76b9536d4ea9fc1499bdd1f1097a084a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Providencia and Santa Catalina.png using Guid(76b9536d4ea9fc1499bdd1f1097a084a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '083a8eb74d77809640dd34c7920c842f') in 0.066336 seconds
+  Import took 0.107954 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000469 seconds.
+  path: Assets/Resources/Flags/San Andrés.png
+  artifactKey: Guid(bdb3650451439af4181f8c236f52c714) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/San Andrés.png using Guid(bdb3650451439af4181f8c236f52c714) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '696f9f2c8bf65a817f7f6808e1c2a9bb') in 0.036676 seconds
+  Import took 0.092986 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.947890 seconds.
+  path: Assets/Resources/Flags/Providencia and Santa Catalina.png
+  artifactKey: Guid(76b9536d4ea9fc1499bdd1f1097a084a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Providencia and Santa Catalina.png using Guid(76b9536d4ea9fc1499bdd1f1097a084a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37904897025f95cf3393da7be540c877') in 0.047401 seconds
+  Import took 0.060004 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000431 seconds.
+  path: Assets/Resources/Flags/San Andrés.png
+  artifactKey: Guid(bdb3650451439af4181f8c236f52c714) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/San Andrés.png using Guid(bdb3650451439af4181f8c236f52c714) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0ee94c4c9cb1de0f94683049e11a4923') in 0.014447 seconds
+  Import took 0.017869 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002644 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.90 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.542 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1811.
+Total: 2.831600 ms (FindLiveObjects: 0.239800 ms CreateObjectMapping: 0.071400 ms MarkObjects: 2.487200 ms  DeleteObjects: 0.030600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1607.096673 seconds.
+  path: Assets/Resources/County Images/Argentina.png
+  artifactKey: Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Argentina.png using Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb93b628be74b2fe630f3e3863989a8a') in 0.078667 seconds
+  Import took 0.115342 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000479 seconds.
+  path: Assets/Resources/County Images/Chile.png
+  artifactKey: Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Chile.png using Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1ec711fdd4893b6ab83b7301196bce0a') in 0.081289 seconds
+  Import took 0.103439 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000467 seconds.
+  path: Assets/Resources/County Images/Easter Island.png
+  artifactKey: Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Easter Island.png using Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1a65d466d2d0612092c5a645fe1f6ab5') in 0.022706 seconds
+  Import took 0.042450 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.578478 seconds.
+  path: Assets/Resources/County Images/Easter Island.png
+  artifactKey: Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Easter Island.png using Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '083f6f87deaa42ed9b663841d6603a2f') in 0.056780 seconds
+  Import took 0.059971 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.024192 seconds.
+  path: Assets/Resources/County Images/Argentina.png
+  artifactKey: Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Argentina.png using Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '893431ceba73e900ad06a6ed02ad3ee6') in 0.029146 seconds
+  Import took 0.061999 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000360 seconds.
+  path: Assets/Resources/County Images/Chile.png
+  artifactKey: Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Chile.png using Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6430ef38b36fa0ea9808265167edbda8') in 0.030597 seconds
+  Import took 0.036807 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001286 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.233 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.62 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1815.
+Total: 3.293300 ms (FindLiveObjects: 0.347200 ms CreateObjectMapping: 0.061300 ms MarkObjects: 2.817200 ms  DeleteObjects: 0.065700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 125.369674 seconds.
+  path: Assets/Resources/County Images/Argentina.png
+  artifactKey: Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Argentina.png using Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6b6f2bfebe0a704f41cc1b5becc5bc85') in 0.083039 seconds
+  Import took 0.094927 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001058 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.300 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.47 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1819.
+Total: 2.761900 ms (FindLiveObjects: 0.325900 ms CreateObjectMapping: 0.051400 ms MarkObjects: 2.331800 ms  DeleteObjects: 0.051700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 51.730167 seconds.
+  path: Assets/Resources/County Images/Argentina.png
+  artifactKey: Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Argentina.png using Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f83f8c0842adf61e8e8ed3d703b6b9ad') in 0.071410 seconds
+  Import took 0.170190 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001123 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.099 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.52 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1823.
+Total: 2.177200 ms (FindLiveObjects: 0.247500 ms CreateObjectMapping: 0.048400 ms MarkObjects: 1.841500 ms  DeleteObjects: 0.038500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001111 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.266 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.92 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1826.
+Total: 2.843600 ms (FindLiveObjects: 0.324700 ms CreateObjectMapping: 0.054100 ms MarkObjects: 2.430900 ms  DeleteObjects: 0.031400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 798.002304 seconds.
+  path: Assets/Resources/County Images/Peru.png
+  artifactKey: Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Peru.png using Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '18a7d3deb1497b079bf8f755c2a2d2c8') in 0.113281 seconds
+  Import took 0.132888 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000313 seconds.
+  path: Assets/Resources/County Images/Bolivia.png
+  artifactKey: Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Bolivia.png using Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88166d27bf80ba6fab8a824c0c1cfe93') in 0.046219 seconds
+  Import took 0.062949 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.211266 seconds.
+  path: Assets/Resources/County Images/Peru.png
+  artifactKey: Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Peru.png using Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '073f86026ea3469765ea511a1f1f1c72') in 0.056276 seconds
+  Import took 0.075571 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000937 seconds.
+  path: Assets/Resources/County Images/Bolivia.png
+  artifactKey: Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Bolivia.png using Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '741748321845aa7574983f645b31c214') in 0.027296 seconds
+  Import took 0.041256 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 256.592813 seconds.
+  path: Assets/Resources/County Images/Brazil.png
+  artifactKey: Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Brazil.png using Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da1c3ba008a388b7e4ba356dc25bbac4') in 0.046502 seconds
+  Import took 0.068635 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.445677 seconds.
+  path: Assets/Resources/County Images/Brazil.png
+  artifactKey: Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Brazil.png using Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e7e8812f17eeab29fba653aaac74c96f') in 0.026683 seconds
+  Import took 0.044296 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001382 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.515 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.63 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1830.
+Total: 2.878300 ms (FindLiveObjects: 0.246700 ms CreateObjectMapping: 0.058400 ms MarkObjects: 2.512800 ms  DeleteObjects: 0.058700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1006.605027 seconds.
+  path: Assets/Resources/County Images/French Guiana.png
+  artifactKey: Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/French Guiana.png using Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb7cef63b643eb539edab437baaed293') in 0.108542 seconds
+  Import took 0.130226 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000340 seconds.
+  path: Assets/Resources/County Images/Venezuela.png
+  artifactKey: Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Venezuela.png using Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aa450e50e135a2e077b654dceae8ccd9') in 0.039716 seconds
+  Import took 0.062824 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000323 seconds.
+  path: Assets/Resources/County Images/Suriname.png
+  artifactKey: Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Suriname.png using Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '355a096edc5aaaf0e0079fb89b93bb41') in 0.033151 seconds
+  Import took 0.060988 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000318 seconds.
+  path: Assets/Resources/County Images/Guyana.png
+  artifactKey: Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Guyana.png using Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea4f76c104d0500862530ce7b4944a7e') in 0.028159 seconds
+  Import took 0.044724 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.913725 seconds.
+  path: Assets/Resources/County Images/French Guiana.png
+  artifactKey: Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/French Guiana.png using Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6f2653fe355709c5ca6ef24df4df262') in 0.050997 seconds
+  Import took 0.073950 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000327 seconds.
+  path: Assets/Resources/County Images/Venezuela.png
+  artifactKey: Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Venezuela.png using Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '24114c7a6d4a3ed29d8532e9c690b091') in 0.039890 seconds
+  Import took 0.061378 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000417 seconds.
+  path: Assets/Resources/County Images/Suriname.png
+  artifactKey: Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Suriname.png using Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b24771e380e8e0dff57d8ff38b103c0') in 0.026835 seconds
+  Import took 0.052203 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000288 seconds.
+  path: Assets/Resources/County Images/Guyana.png
+  artifactKey: Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Guyana.png using Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f36f4a504d9df52c289c40a453829c6') in 0.032141 seconds
+  Import took 0.035788 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001219 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.232 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.98 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1321 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.6 MB.
+System memory in use after: 68.7 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1834.
+Total: 2.619100 ms (FindLiveObjects: 0.252300 ms CreateObjectMapping: 0.057800 ms MarkObjects: 2.198500 ms  DeleteObjects: 0.108800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
