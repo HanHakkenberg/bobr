@@ -7,6 +7,7 @@ using System.Collections;
 using UnityEngine.UI;
 using UnityEngine.XR;
 using System.Xml.Linq;
+using System.Linq;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private DateManager dateManager;
@@ -74,7 +75,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     [Header("Currency And ATM Info")]
     public TextMeshProUGUI currencyInfo;
 
-    [SerializeField]  private ATMUIHolder[] atmUIHolder;
+    [SerializeField] private ATMUIHolder[] atmUIHolder;
 
     [Header("Good Bad Ugly")]
     public TextMeshProUGUI theGoodText;
@@ -318,7 +319,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
                     }
 
                     if(i == 0) {
-                        atmUIHolder[i].SetHolderData(_dataSplit[i], _dataSplit[i + 1],_dataSplit[i + 2], _dataSplit[i + 3]);
+                        atmUIHolder[i].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
                     } else {
                         atmUIHolder[i / 4].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
                     }
@@ -492,12 +493,18 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             if(dateParts.Length > 1) {
                 _dataSplit[i + 2] += " ~ " + dateParts[1].Substring(5);
             }
-
-            if(!dateParts[0].Contains(currentYear.ToString())) {
+            if(dateParts[0].Contains("0000")) {
+                dateParts[0] = currentYear.ToString() + dateParts[0].Substring(4);
+            }
+            else if(!dateParts[0].Contains(currentYear.ToString())) {
                 break;
             }
 
             for(int c = 0; c < dateParts.Length; c++) {
+                if(dateParts[c].Contains("0000")) {
+                    dateParts[c] = currentYear.ToString() + dateParts[c].Substring(4);
+                }
+
                 currentDate = DateTime.Parse(dateParts[c]);
                 daysPassed = (currentDate - startDate).Days;
                 key = new Keyframe(daysPassed, randomL);
