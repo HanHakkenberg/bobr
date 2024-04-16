@@ -23,7 +23,7 @@ public class LocationPointEditor : Editor {
             int index = (int)locationPoint.placeType; // Enums are zero-based in arrays
             if(index >= 0 && index < locationPoint.placeSprites.Length) {
                 // Get the Image component attached to the same GameObject
-                Image image = locationPoint.GetComponent<Image>();
+                SpriteRenderer image = locationPoint.GetComponent<SpriteRenderer>();
                 if(image == null) {
                     Debug.LogWarning("Image component not found on " + locationPoint.gameObject.name);
                     return;

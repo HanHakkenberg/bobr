@@ -16,10 +16,11 @@ public class LocationPoint : MonoBehaviour
     public enum PlaceType {
         Capital = 0,
         Sight = 1,
-        City = 2
+        City = 2,
+        NationalPark = 3
     }
 
     void Start() {
-        GetComponent<Image>().sprite = placeSprites[(int)placeType];
+        GetComponent<SpriteRenderer>().sprite = placeSprites[(int)placeType];
     }
 }
