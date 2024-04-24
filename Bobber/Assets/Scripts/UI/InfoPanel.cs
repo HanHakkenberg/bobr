@@ -311,9 +311,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
 
         _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
-        if(_dataSplit.Length % 4 == 0) {
+        if(_dataSplit.Length % 4 == 1) {
             if(_dataSplit.Length > 2) {
-                for(int i = 0; i < _dataSplit.Length; i += 4) {
+                for(int i = 0; i < _dataSplit.Length - 1; i += 4) {
                     if(i > _dataSplit.Length) {
                         break;
                     }
