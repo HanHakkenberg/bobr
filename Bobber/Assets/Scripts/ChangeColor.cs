@@ -3,9 +3,8 @@ using System.Linq;
 using UnityEngine;
 
 public class ChangeColor : MonoBehaviour {
-    private Renderer[] countryRegionRenderers;
-    private string[] countryRegionNames;
-    private int[] countryRegionIndexes;
+    private RegionNameHolder[] countryRegionRenderers;
+    public float outlineLightenFactor = 1.5f; // Adjust this factor for the lighter outline color
 
     void Start() {
         DateManager.Instance.mapChanged += SetCountryRegion;
@@ -15,36 +14,37 @@ public class ChangeColor : MonoBehaviour {
     }
 
     void SetCountryRegion() {
-        countryRegionRenderers = gameObject.GetComponentsInChildren<Renderer>();
-        countryRegionNames = new string[countryRegionRenderers.Length];
-        countryRegionIndexes = new int[countryRegionRenderers.Length];
+        countryRegionRenderers = gameObject.GetComponentsInChildren<RegionNameHolder>();
         for(int i = 0; i < countryRegionRenderers.Length; i++) {
-            countryRegionNames[i] = countryRegionRenderers[i].name;
-            int newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionNames[i]);
-            if(newIndex == -1) {
-                string parentName = countryRegionRenderers[i].gameObject.transform.parent.name;
-                if(parentName != "World County Cut") {
-                    newIndex = DateManager.Instance._currentData.GetCountryRegionIndex(parentName);
+            for(int j = 0; countryRegionRenderers[i].regions.Length > j; j++) {
+                countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].regions[j]);
+                if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                    if(j == 0) {
+                        string parentName = countryRegionRenderers[i].gameObject.transform.parent.name;
+                        if(parentName != "World County Cut") {
+                            countryRegionRenderers[i].regionIndex[0] = DateManager.Instance._currentData.GetCountryRegionIndex(parentName);
+                        }
+                    } else {
+                        countryRegionRenderers[i].regionIndex[j] = countryRegionRenderers[i].regionIndex[0];
+                    }
                 }
             }
-            countryRegionIndexes[i] = newIndex;
         }
     }
 
     void ChangeObjectColorS() {
         int _currentDay = DateManager.selectedDay;
-        for(int i = 0; i < countryRegionRenderers.Length; i++) {
-            string _currentCountryRegion = countryRegionNames[i];
 
-            if(countryRegionIndexes[i] != -1) {
-                countryRegionRenderers[i].material.color = DateManager.Instance._currentData.GetColor(countryRegionIndexes[i], _currentDay);
-            } else {
-                Debug.Log("NoKey" + _currentCountryRegion);
+        for(int i = 0; i < countryRegionRenderers.Length; i++) {
+            for(int q = 0; q < countryRegionRenderers[i].regions.Length; q++) {
+                if(countryRegionRenderers[i].regionIndex[q] != -1) {
+                    countryRegionRenderers[i].myRenderer.materials[q].color = DateManager.Instance._currentData.GetColor(countryRegionRenderers[i].regionIndex[q], _currentDay);
+                    //Color outlineColor = countryRegionRenderers[i].myRenderer.materials[q].color * outlineLightenFactor;
+                    //countryRegionRenderers[i].myRenderer.materials[q].SetColor("_ColorOutline", outlineColor);
+                } else {
+                    Debug.Log("NoKey" + countryRegionRenderers[0]);
+                }
             }
         }
-    }
-
-    int GetCurrentDayOfYear() {
-        return System.DateTime.Now.DayOfYear;
     }
 }
