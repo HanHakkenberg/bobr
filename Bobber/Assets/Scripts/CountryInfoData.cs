@@ -40,6 +40,10 @@ public class CountryInfoData : ScriptableObject {
     public List<string> commonScams = new List<string>();
 
 
+    public List<string> dataCollomName = new List<string>();
+    public List<string> data = new List<string>();
+    public int amountOfRows = 0;
+
     public int GetCountryRegionIndex(string _countryRegion) {
         return FindStringIndex(_countryRegion.ToLower());
     }

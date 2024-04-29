@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Reflection;
 using UnityEditor;
@@ -30,56 +31,12 @@ public class Loader : MonoBehaviour {
     335, 343, 351, 366
 };
 
-    public enum KindOfInfo {
-        Continent = 1,
-        Regions = 2,
-        RegionsDescription = 3,
-        Plug = 4,
-        Voltage = 5,
-        Currency = 6,
-        CurrencyIcon = 7,
-        CurrencyInfo = 8,
-        ATMInformation = 9,
-        TheGood = 10,
-        TheBad = 11,
-        TheUgly = 12,
-        SimcardInfo = 13,
-        SimcardCompanies = 14,
-        NationalDish = 15,
-        localCuisine = 16,
-        TaxiAndFoodApps = 17,
-        TippingCulture = 18,
-        TransportInfo = 19,
-        TransportLink = 20,
-        DrivingInformation = 21,
-        Commonscams = 22,
-        Heathcare = 23,
-        Clothing = 24,
-        TapWater = 25,
-        SoloFemaleTraveler = 26,
-        EventsAndHolidays = 27,
-    }
-
-    public KindOfInfo kindOfInfo;
-
     public enum DataType {
         ColorIndexData,
         CountryInfoData
     }
 
     public DataType currentDataType;
-
-
-
-    public void AfterDownload(string data) {
-        if(null == data) {
-            Debug.LogError("Was not able to download data or retrieve stale data.");
-            // TODO: Display a notification that this is likely due to poor internet connectivity
-            //       Maybe ask them about if they want to report a bug over this, though if there's no internet I guess they can't
-        } else {
-            StartCoroutine(ProcessData(data, AfterProcessData));
-        }
-    }
 
     public void LoadColorIndexDataInstantly(string key, ColorIndexData currentColorIndexData) {
         currentDataType = DataType.ColorIndexData;
@@ -122,6 +79,9 @@ public class Loader : MonoBehaviour {
         } else {
             if(Application.isPlaying) {
                 StartCoroutine(StartProcessData(data, AfterProcessData));
+                if(DateManager.Instance.loadedNewData != null) {
+                    DateManager.Instance.loadedNewData.Invoke();
+                }
             } else {
                 ProcessDataInstantly(data, AfterProcessData);
             }
@@ -139,87 +99,6 @@ public class Loader : MonoBehaviour {
                 currentEdditCountryInfo.SetDirty();
             }
         }
-    }
-
-    public IEnumerator ProcessData(string data, System.Action<string> onCompleted) {
-        yield return new WaitForEndOfFrame();
-        yield return new WaitForEndOfFrame();
-        yield return new WaitForEndOfFrame();
-
-        //Manager.instance.translator.termData = new TermData.Terms();
-
-        // Line level
-        int currLineIndex = 0;
-        bool inQuote = false;
-        int linesSinceUpdate = 0;
-        int kLinesBetweenUpdate = 15;
-
-        // Entry level
-        string currEntry = "";
-        int currCharIndex = 0;
-        bool currEntryContainedQuote = false;
-        List<string> currLineEntries = new List<string>();
-
-        // "\r\n" means end of line and should be only occurence of '\r' (unless on macOS/iOS in which case lines ends with just \n)
-        char lineEnding = Utils.NewLineCharacter();
-        int lineEndingLength = Utils.IsIOS() ? 1 : 2;
-
-        while(currCharIndex < data.Length) {
-            if(!inQuote && (data[currCharIndex] == lineEnding)) {
-                // Skip the line ending
-                currCharIndex += lineEndingLength;
-
-                // Wrap up the last entry
-                // If we were in a quote, trim bordering quotation marks
-                if(currEntryContainedQuote) {
-                    currEntry = currEntry.Substring(1, currEntry.Length - 2);
-                }
-
-                currLineEntries.Add(currEntry);
-                currEntry = "";
-                currEntryContainedQuote = false;
-
-                // Line ended
-                ProcessLineFromCSV(currLineEntries, currLineIndex, currentDataType);
-                currLineIndex++;
-                currLineEntries = new List<string>();
-
-                linesSinceUpdate++;
-                if(linesSinceUpdate > kLinesBetweenUpdate) {
-                    linesSinceUpdate = 0;
-                    yield return new WaitForEndOfFrame();
-                }
-            } else {
-                if(data[currCharIndex] == '"') {
-                    inQuote = !inQuote;
-                    currEntryContainedQuote = true;
-                }
-
-                // Entry level stuff
-                if(data[currCharIndex] == ',') {
-                    if(inQuote) {
-                        currEntry += data[currCharIndex];
-                    } else {
-                        // If we were in a quote, trim bordering quotation marks
-                        if(currEntryContainedQuote) {
-                            currEntry = currEntry.Substring(1, currEntry.Length - 2);
-                        }
-
-                        currLineEntries.Add(currEntry);
-                        currEntry = "";
-                        currEntryContainedQuote = false;
-                    }
-                } else {
-                    currEntry += data[currCharIndex];
-                }
-
-                currCharIndex++;
-            }
-
-            progress = (int)((float)currCharIndex / data.Length * 100.0f);
-        }
-        loadComplete = true;
-        onCompleted(null);
     }
 
     public IEnumerator StartProcessData(string data, System.Action<string> onCompleted) {
@@ -367,126 +246,18 @@ public class Loader : MonoBehaviour {
                 string currentCountyRegion = currLineElements[0];
                 List<string> lines = new List<string>();
                 for(int columnIndex = 1; columnIndex < currLineElements.Count; columnIndex++) {
-                    switch(columnIndex) {
-
-                        case (int)KindOfInfo.Plug:
-                        currentEdditCountryInfo.plugInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Currency:
-                        currentEdditCountryInfo.currency.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Voltage:
-                        currentEdditCountryInfo.VoltageInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Continent:
-                        currentEdditCountryInfo.continentInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Regions:
-                        currentEdditCountryInfo.countryRegions.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.RegionsDescription:
-                        currentEdditCountryInfo.regionDiscription.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.ATMInformation:
-                        string newATMString = currLineElements[columnIndex];
-                        newATMString = newATMString.Replace(Utils.NewLineString(), "");
-                        currentEdditCountryInfo.atmInformation.Add(newATMString);
-                        break;
-
-                        case (int)KindOfInfo.CurrencyIcon:
-                        currentEdditCountryInfo.currencySymbol.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TheBad:
-                        currentEdditCountryInfo.TheBad.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TheGood:
-                        currentEdditCountryInfo.TheGood.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TheUgly:
-                        currentEdditCountryInfo.TheUgly.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TransportInfo:
-                        currentEdditCountryInfo.transportInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TransportLink:
-                        currentEdditCountryInfo.transportLink.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.SimcardInfo:
-                        currentEdditCountryInfo.simcardInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.SimcardCompanies:
-                        currentEdditCountryInfo.simcardCompanies.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.CurrencyInfo:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.NationalDish:
-                        currentEdditCountryInfo.nationalDish.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.EventsAndHolidays:
-                        string newEventString = currLineElements[columnIndex];
-                        newEventString = newEventString.Replace(Utils.NewLineString(), "");
-                        currentEdditCountryInfo.eventsAndHolidays.Add(newEventString);
-                        break;
-
-                        case (int)KindOfInfo.Commonscams:
-                        currentEdditCountryInfo.commonScams.Add(currLineElements[columnIndex]);
-                        break;
-                        
-                        case (int)KindOfInfo.DrivingInformation:
-                        currentEdditCountryInfo.carAndRentalInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        // to config
-                        /*case (int)KindOfInfo.Heathcare:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.Clothing:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-                        case (int)KindOfInfo.localCuisine:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TapWater:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TaxiAndFoodApps:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.TippingCulture:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-                        case (int)KindOfInfo.SoloFemaleTraveler:
-                        currentEdditCountryInfo.currencyInfo.Add(currLineElements[columnIndex]);
-                        break;
-
-*/
-                    }
+                    currentEdditCountryInfo.data.Add(currLineElements[columnIndex]);
                 }
+
                 currentEdditCountryInfo.countryRegionName.Add(currentCountyRegion.ToLower());
                 currentEdditCountryInfo.SetDirty();
             }
+        } else if(dataType == DataType.CountryInfoData) {
+            for(int i = 1; i < currLineElements.Count; i++) {
+                currentEdditCountryInfo.dataCollomName.Add(currLineElements[i].Replace(" ", ""));
+            }
+            currentEdditCountryInfo.amountOfRows = currentEdditCountryInfo.dataCollomName.Count;
+            Debug.Log(currentEdditCountryInfo.amountOfRows);
         }
     }
 }

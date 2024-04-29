@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class TextDateSetter : MonoBehaviour {
     private TextMeshProUGUI dateText;
     private RectTransform rectTransform;
+    public int dataIndex;
 
     void Start() {
         dateText = GetComponent<TextMeshProUGUI>();

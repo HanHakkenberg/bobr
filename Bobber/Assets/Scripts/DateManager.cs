@@ -7,6 +7,7 @@ using Unity.Collections;
 using UnityEditor;
 using System.Linq;
 using static DateManager;
+using UnityEditor.XR;
 
 public class DateManager : MonoBehaviour {
 
@@ -20,15 +21,53 @@ public class DateManager : MonoBehaviour {
     public delegate void MapChanged();
     public MapChanged mapChanged;
 
-    public delegate void SelectedCountryChanged();
-    public SelectedCountryChanged selectedCountryChanged;
 
-    public delegate void SelectedCityyChanged();
-    public SelectedCityyChanged selectedCityyChanged;
+    public delegate void LoadedNewData();
+    public LoadedNewData loadedNewData;
 
     Loader myLoader;
 
     public bool cityModeEnebled = false;
+
+    public delegate void SelectedCountryChanged();
+    public SelectedCountryChanged selectedCountryChanged;
+
+    public int _currentlySelectedCountryIndex;
+    public int currentlySelectedCountryIndex {
+        set {
+            _currentlySelectedCountryIndex = value;
+            if(selectedCountryChanged != null) {
+                Debug.Log("Country Changed");
+                selectedCountryChanged.Invoke();
+            }
+        }
+
+        get { return _currentlySelectedCountryIndex; }
+    }
+
+    public delegate void SelectedRegionChanged();
+    public SelectedRegionChanged selectedRegionChanged;
+    public int _currentlySelectedRegionIndex;
+    public int currentlySelectedRegionIndex {
+        set {
+            _currentlySelectedRegionIndex = value;
+            if(selectedRegionChanged != null) {
+                Debug.Log("Region Changed");
+                selectedRegionChanged.Invoke();
+            }
+        }
+
+        get { return _currentlySelectedRegionIndex; }
+    }
+    public bool CountrySelected {
+        get {
+            if(_currentlySelectedCountry == null) {
+                return false;
+            } else {
+                return true;
+            }
+        }
+    }
 
     public GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
@@ -37,23 +76,12 @@ public class DateManager : MonoBehaviour {
                 return;
             }
             _currentlySelectedCountry = value;
-            selectedCountryChanged.Invoke();
+            if(_currentlySelectedCountry != null) {
+                currentlySelectedCountryIndex = liveCountryInfoData.GetCountryRegionIndex(_currentlySelectedCountry.name);
+            }
         }
         get { return _currentlySelectedCountry; }
     }
-
-    public GameObject _currentlySelectedCity;
-    public GameObject currentlySelectedCity {
-        set {
-            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCity == value || cityModeEnebled == false) {
-                return;
-            }
-            _currentlySelectedCity = value;
-            selectedCityyChanged.Invoke();
-        }
-        get { return _currentlySelectedCity; }
-    }
-
 
     public DateTime CurrentDate {
         set {

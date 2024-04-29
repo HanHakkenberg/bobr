@@ -1,69 +1,54 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
+using UnityEngine.UIElements;
 
-public class TextEditor : MonoBehaviour {
-    [SerializeField] private TextMeshProUGUI[] textProTextGUI;
-    [SerializeField] private GameObject toDiable;
-    [SerializeField] private RectTransform toDiableRect;
-    [SerializeField] private bool disableIfEmpty = false;
-    [SerializeField] private bool disableIfAllEmpty = false;
+public class TextEditor : BaseEditor {
+    private TextMeshProUGUI textProTextGUI;
+    public string replaceText;
 
-    private void Start() {
-        toDiableRect = toDiable.GetComponent<RectTransform>();
-    }
+    public override void Initialize() {
+        textProTextGUI = GetComponent<TextMeshProUGUI>();
 
-    public void SetText(string toSet, int index) {
-        textProTextGUI[index].text = toSet;
-
-        if(toSet == "") {
-            if(disableIfEmpty == true) {
-                toDiable.SetActive(false);
-                LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
-                return;
-            }
-
-
-            if(disableIfAllEmpty) {
-                for(int i = 0; i < textProTextGUI.Length; i++) {
-                    if(textProTextGUI[i].text == "") {
-                        toDiable.SetActive(false);
-                        LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
-                        return;
-                    }
-                }
-            }
+        if(textProTextGUI == null) {
+            Debug.LogError("I'm Empty!");
         }
 
-        toDiable.SetActive(true);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
+
+        base.Initialize();
+    }
+
+    public override void CountryChanged() {
+        base.CountryChanged();
+        textProTextGUI.text = myCountryInfoData.data[myCountryIndex];
+
+        LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
+
+
+        hasChanged.Invoke();
+    }
+
+    public override void RegionChanged() {
+        base.RegionChanged();
+        if(myCountryInfoData.data[myRegionIndex] != "") {
+            textProTextGUI.text = myCountryInfoData.data[myRegionIndex];
+        } else if(myCountryInfoData.data[myCountryIndex] != "" && useCountyIfEmpty) {
+            textProTextGUI.text = myCountryInfoData.data[myCountryIndex];
+        } else{
+            textProTextGUI.text = replaceText;
+        }
+
+        hasChanged.Invoke();
+        LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
     }
 
     public void SetText(string toSet) {
-        textProTextGUI[0].text = toSet;
+        textProTextGUI.text = toSet;
 
-        if(toSet == "") {
-            if(disableIfEmpty == true) {
-                toDiable.SetActive(false);
-                LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
-                return;
-            }
-
-
-            if(disableIfAllEmpty) {
-                for(int i = 0; i < textProTextGUI.Length; i++) {
-                    if(textProTextGUI[i].text == "") {
-                        toDiable.SetActive(false);
-                        LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
-                        return;
-                    }
-                }
-            }
-        }
-
-        toDiable.SetActive(true);
-        LayoutRebuilder.ForceRebuildLayoutImmediate(toDiableRect);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
     }
 }

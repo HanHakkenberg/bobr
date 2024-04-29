@@ -77,11 +77,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     [SerializeField] private ATMUIHolder[] atmUIHolder;
 
-    [Header("Good Bad Ugly")]
-    public TextMeshProUGUI theGoodText;
-    public TextMeshProUGUI theBadText;
-    public TextMeshProUGUI theUglyText;
-
     [Header("Events Dates")]
     public TextMeshProUGUI yearDisplayText;
     public RectTransform dateGraphContainer;
@@ -145,6 +140,9 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         guiManager.scrollRectRebuildEvent += ScrollRectRebuildLayout;
         panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
+        dateManager.selectedCountryChanged += ScrollRectRebuildLayout;
+        dateManager.selectedRegionChanged += ScrollRectRebuildLayout;
+
         SetMapName();
     }
     private void ScrollRectRebuildLayout() {
@@ -165,7 +163,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void DisableInfoPanel() {
-        ClearData();
+        //ClearData();
         GUIManager.Instance.ResetScreenRangeX();
         GUIManager.Instance.screenRange.y = topInteractionPadding;
 
@@ -174,12 +172,12 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     public void EnebleInfoPanel() {
         if(gameObject.activeSelf) {
-            ClearData();
+            //ClearData();
         } else {
             gameObject.SetActive(true);
         }
 
-        StartFillData();
+        //StartFillData();
     }
 
     public void SelectedCountryChange() {
@@ -241,6 +239,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     private void FillData() {
+        return;
 
         #region Plug Info
         voltageText.text = liveCountryInfoData.VoltageInfo[CheckString(liveCountryInfoData.VoltageInfo[regionInfoDataIndex])];
@@ -275,12 +274,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             }
         }
         plugText.text = newPlugText;
-        #endregion
-
-        #region The Good The Bad The Ugly
-        FillTextField(theGoodText, liveCountryInfoData.TheGood[CheckString(liveCountryInfoData.TheGood[regionInfoDataIndex])], "Sadly nothing here.", false);
-        FillTextField(theBadText, liveCountryInfoData.TheBad[CheckString(liveCountryInfoData.TheBad[regionInfoDataIndex])], "Luckily nothing here!", false);
-        FillTextField(theUglyText, liveCountryInfoData.TheUgly[CheckString(liveCountryInfoData.TheUgly[regionInfoDataIndex])], "Luckily nothing here!", false);
         #endregion
 
         #region transport Info
@@ -385,54 +378,11 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         }
 
 
-        //Set flag image and size
-        Sprite toUse = Resources.Load<Sprite>("flags/" + regions[currentDataIndex]);
-        if(toUse == null) {
-            toUse = Resources.Load<Sprite>("flags/" + regions[0]);
-        }
-
-        if(toUse == null) {
-            toUse = questionMark;
-        }
-        flagHolder.sprite = toUse;
-        float spriteWidth = flagHolder.sprite.rect.width;
-        float spriteHeight = flagHolder.sprite.rect.height;
-
-        float aspectRatio = spriteWidth / spriteHeight;
-
-        float currentWidth = flagHolder.rectTransform.rect.width;
-        float currentHeight = flagHolder.rectTransform.rect.height;
-
-        float newWidth = currentHeight * aspectRatio;
-
-        flagHolder.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, newWidth);
-
-        Vector2 currentPosition = flagHolder.rectTransform.localPosition;
-        flagHolder.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
-
         if(regions.Length <= 1) {
             regionButtons.SetActive(false);
         } else {
             regionButtons.SetActive(true);
         }
-    }
-
-    public void NextRegion(bool toAdd) {
-        if(toAdd) {
-            currentDataIndex++;
-        } else {
-            currentDataIndex--;
-        }
-
-        if(currentDataIndex == regions.Length) {
-            currentDataIndex = 0;
-        } else if(currentDataIndex < 0) {
-            currentDataIndex = regions.Length - 1;
-        }
-
-        ClearData();
-        SetCountryRegionInfo();
-        FillData();
     }
 
     public void SetMapGraph() {
@@ -695,10 +645,4 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         coroutineRunning = false;
     }
-}
-
-[System.Serializable]
-public class ContinentColor {
-    public string continentName;
-    public Color color;
 }
