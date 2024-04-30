@@ -12,9 +12,10 @@ public class RegionSelector : BaseEditor {
 
         regions = myCountryInfoData.data[myCountryIndex].Split('|');
 
-        if(regions.Length == 0) {
-            regions = new string[1];
-            regions[0] = myCountryInfoData.countryRegions[myCountryIndex];
+        if(regions.Length <= 1) {
+            gameObject.SetActive(false);
+        } else {
+            gameObject.SetActive(true);
         }
     }
 

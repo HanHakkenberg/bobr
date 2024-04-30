@@ -276,54 +276,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         plugText.text = newPlugText;
         #endregion
 
-        #region transport Info
-        transportInfoText.SetText(liveCountryInfoData.transportInfo[CheckString(liveCountryInfoData.transportInfo[regionInfoDataIndex])]);
-        #endregion
-
-        #region Car And Rentals Info
-        carAndRentalsInfoText.SetText(liveCountryInfoData.carAndRentalInfo[CheckString(liveCountryInfoData.transportInfo[regionInfoDataIndex])]);
-        #endregion
-
-        #region Currenty Information
-        currencyText.text = liveCountryInfoData.currency[CheckString(liveCountryInfoData.currency[regionInfoDataIndex])];
-        string currencyIcon = liveCountryInfoData.currencySymbol[CheckString(liveCountryInfoData.currencySymbol[regionInfoDataIndex])];
-        currencyIconText.text = currencyIcon;
-        #endregion
-
-        #region National Dish
-        nationalDishText.text = liveCountryInfoData.nationalDish[CheckString(liveCountryInfoData.nationalDish[regionInfoDataIndex])];
-        nationalDishImage.sprite = Resources.Load<Sprite>("NationalDish/" + nationalDishText.text);
-        if(nationalDishImage.sprite == null) {
-            nationalDishImage.sprite = questionMark;
-        }
-        #endregion
-
-        string[] _dataSplit;
-
-        #region ATMData
-        currencyInfo.text = liveCountryInfoData.currencyInfo[CheckString(liveCountryInfoData.currencyInfo[regionInfoDataIndex])];
-
-        _dataSplit = liveCountryInfoData.atmInformation[CheckString(liveCountryInfoData.atmInformation[regionInfoDataIndex])].Split('|');
-        if(_dataSplit.Length % 4 == 1) {
-            if(_dataSplit.Length > 2) {
-                for(int i = 0; i < _dataSplit.Length - 1; i += 4) {
-                    if(i > _dataSplit.Length) {
-                        break;
-                    }
-
-                    if(i == 0) {
-                        atmUIHolder[i].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
-                    } else {
-                        atmUIHolder[i / 4].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
-                    }
-
-                }
-            }
-        } else {
-            Debug.Log("Atm's are incorrectly filled in");
-        }
-        #endregion
-
         FillEventAndHolidayData();
 
         SetMapGraph();

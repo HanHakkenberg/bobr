@@ -13,6 +13,7 @@ public class ATMUIHolder : MonoBehaviour {
     }
 
     public void SetHolderData(string _atmName, string _withdrawlFee, string _withdrawlLimit, string _atmInfo) {
+        gameObject.SetActive(true);
         withdrawlFee.text = _withdrawlFee;
         withdrawlLimit.text = _withdrawlLimit;
         atmName.text = _atmName;
@@ -24,6 +25,5 @@ public class ATMUIHolder : MonoBehaviour {
             atmInfoObject.SetActive(true);
         }
 
-        gameObject.SetActive(true);
     }
 }

@@ -4,7 +4,6 @@ Shader "Custom/CountryEdge"
         _MainTex ("Albedo (RGB)", 2D) = "white" {}
         _Color ("Albedo Color", Color) = (1,1,1,1)
         _ColorOutline ("Outline", Color) = (1,1,1,1)
-        _PulseRateMod ("Pulse Rate Modifier", Float) = 4.0
         _OutlineWidth ("Outline Pixel Width", Float) = 1.0
     }
     Subshader {
@@ -60,9 +59,6 @@ Shader "Custom/CountryEdge"
                 return o;
             }
 
-            float _PulseRateMod;
-            fixed4 pulse(fixed4 a, fixed4 b) { return lerp(a, b, saturate(sin(_Time.y * _PulseRateMod) * 0.5 + 0.5)); }
-
             fixed4 _ColorOutline;
             fixed4 _Color;
 
@@ -86,7 +82,7 @@ Shader "Custom/CountryEdge"
             {
                 fixed4 col = tex2D(_MainTex, i.uv);
                 col *= _Color; // Modulate color with albedo color
-                return pulse(col, col);
+                return col;
             }
             ENDCG
         }

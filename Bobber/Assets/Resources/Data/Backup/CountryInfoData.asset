@@ -247,7 +247,7 @@ MonoBehaviour:
   - Plug
   - Voltage
   - Currency
-  - currencyIcon
+  - CurrencyIcon
   - CurrencyInfo
   - ATMInformation
   - TheGood
@@ -262,7 +262,7 @@ MonoBehaviour:
   - TransportInfo
   - TransportLinks
   - DrivingInformation
-  - commonscamsandcrimes
+  - CommonScams
   - healthcare
   - clothing
   - tapwater
@@ -2189,7 +2189,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
+  - Oceania
   - Easter island
   - Easter island
   - 

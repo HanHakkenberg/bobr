@@ -26,7 +26,7 @@ public class BaseEditor : MonoBehaviour {
         TransportInfo,
         TransportLink,
         DrivingInformation,
-        Commonscams,
+        CommonScams,
         Heathcare,
         Clothing,
         TapWater,
