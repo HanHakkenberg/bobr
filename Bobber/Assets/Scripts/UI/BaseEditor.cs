@@ -39,6 +39,8 @@ public class BaseEditor : MonoBehaviour {
     public int myRegionIndex;
     public int myCountryIndex;
     public UnityEvent hasChanged;
+    public UnityEvent isEmpty;
+    public UnityEvent isNotEmpty;
     internal CountryInfoData myCountryInfoData;
 
     public bool changeOnRegionChange;
@@ -95,4 +97,7 @@ public class BaseEditor : MonoBehaviour {
         Debug.LogError(myDataType.ToString() + " Does not exist!");
     }
 
+    public virtual void CheckIfEmpty() {
+
+    }
 }

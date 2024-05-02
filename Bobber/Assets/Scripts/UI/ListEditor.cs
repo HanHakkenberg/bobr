@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
+using UnityEditor.VersionControl;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -12,6 +13,7 @@ public class ListEditor : BaseEditor {
     public int splitAmount = 4;
     public GameObject listRowPrefab;
     private List<ATMUIHolder> listRows = new List<ATMUIHolder>();
+    public bool hasExtraInfo;
 
     public override void Initialize() {
         for(int i = 0; i < startAmount; i++) {
@@ -24,25 +26,37 @@ public class ListEditor : BaseEditor {
     public override void CountryChanged() {
         ResetList();
         base.CountryChanged();
-        string[] _dataSplit = myCountryInfoData.data[myCountryIndex].Split('|');
+        string[] _dataSplit = myCountryInfoData.data[myCountryIndex].Replace(Utils.NewLineString(), "").Split('|');
+        SetList(_dataSplit);
+
+
+        hasChanged.Invoke();
+    }
+
+    public void SetList(string[] _dataSplit) {
         if(_dataSplit.Length % splitAmount == 1 && _dataSplit.Length > 2) {
-            for(int i = 0; i < _dataSplit.Length - 1; i += 4) {
-                if((i % splitAmount) - listRows.Count > 0) {
+            for(int i = 0; i < _dataSplit.Length - 1; i += splitAmount) {
+                if((_dataSplit.Length / splitAmount) - listRows.Count > 0) {
                     CreateRow();
                     Debug.Log("Had To Add One To List:" + myDataType);
                 }
                 if(i > _dataSplit.Length) {
                     break;
                 }
-
-                listRows[i / 4].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
+                if(hasExtraInfo == true) {
+                    for(int plus = 0; plus < splitAmount - 1; plus++) {
+                        listRows[i / splitAmount].SetHolderData(plus, _dataSplit[i + plus], false);
+                    }
+                    listRows[i / splitAmount].SetHolderData(splitAmount - 1, _dataSplit[i + splitAmount - 1], true);
+                } else {
+                    for(int plus = 0; plus < splitAmount; plus++) {
+                        listRows[i / splitAmount].SetHolderData(plus, _dataSplit[i + plus], false);
+                    }
+                }
             }
         } else {
             Debug.Log("Atm's are incorrectly filled in");
         }
-
-
-        hasChanged.Invoke();
     }
 
     public override void RegionChanged() {
@@ -54,22 +68,8 @@ public class ListEditor : BaseEditor {
             _listData = myCountryInfoData.data[myCountryIndex];
         }
 
-        string[] _dataSplit = myCountryInfoData.data[myRegionIndex].Split('|');
-        if(_dataSplit.Length % splitAmount == 1 && _dataSplit.Length > 2) {
-            for(int i = 0; i < _dataSplit.Length - 1; i += 4) {
-                if((i % splitAmount) - listRows.Count > 0) {
-                    CreateRow();
-                    Debug.Log("Had To Add One To List:" + myDataType);
-                }
-                if(i > _dataSplit.Length) {
-                    break;
-                }
-
-                listRows[i / 4].SetHolderData(_dataSplit[i], _dataSplit[i + 1], _dataSplit[i + 2], _dataSplit[i + 3]);
-            }
-        } else {
-            Debug.Log("Atm's are incorrectly filled in");
-        }
+        string[] _dataSplit = myCountryInfoData.data[myRegionIndex].Replace(Utils.NewLineString(), "").Split('|');
+        SetList(_dataSplit);
 
         hasChanged.Invoke();
     }

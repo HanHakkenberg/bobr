@@ -2,12 +2,9 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.Tilemaps;
 using System.Collections;
 using UnityEngine.UI;
-using UnityEngine.XR;
-using System.Xml.Linq;
-using System.Linq;
+using UnityEngine.UIElements;
 
 public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private DateManager dateManager;
@@ -15,13 +12,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     public RectTransform panelRectTransform;
     private RectTransform canvasRectTransform;
-    public GameObject regionButtons;
     public TextMeshProUGUI MapName;
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
     public float canvasHeight;
-
-    public Sprite questionMark;
 
     private Vector2 originalLocalPointerPosition;
     private Vector2 originalPanelLocalPosition;
@@ -32,71 +26,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private float dragSpeed = 10f;
     private ScrollRect myScrollRect;
+    private Vector2 previousScrollPosition;
     private RectTransform myScrollRectTransform;
     public float bottomOffsetPercentage = 0.3f;
     public float panelHeightPercent = 0.8f;
-
-    [Header("Main Header")]
-    public TextMeshProUGUI NameInfoHeather;
-
-    [Header("Country Info")]
-    public TextMeshProUGUI countryInfoHeather;
-    public TextMeshProUGUI continentText;
-    public TextMeshProUGUI infoText;
-    public Image flagHolder;
-    public Image countryImage;
-    public ContinentColor[] continents;
-    private string[] regions;
-    private int currentDataIndex = 0;
-
-    [Header("Map Graph")]
-    public TextMeshProUGUI dateText;
-
-    [Header("Basic Info")]
-    public TextMeshProUGUI currencyText;
-    public TextMeshProUGUI currencyIconText;
-    public TextMeshProUGUI nationalDishText;
-    public Image nationalDishImage;
-
-    [Header("Transport Info")]
-    public TextEditor transportInfoText;
-
-    [Header("Car And Rentals Info")]
-    public TextEditor carAndRentalsInfoText;
-
-    [Header("Plug Info")]
-    public GridLayoutGroup plugLayoutGroup;
-    private int plugStartSize = 220;
-
-    public GameObject[] plugsImages;
-    public TextMeshProUGUI voltageText;
-    public TextMeshProUGUI plugText;
-
-    [Header("Currency And ATM Info")]
-    public TextMeshProUGUI currencyInfo;
-
-    [SerializeField] private ATMUIHolder[] atmUIHolder;
-
-    [Header("Events Dates")]
-    public TextMeshProUGUI yearDisplayText;
-    public RectTransform dateGraphContainer;
-
-    public GameObject[] eventDateDataDisplay;
-
-    private TextMeshProUGUI[] eventDateNameDisplay;
-    private TextMeshProUGUI[] eventDateDisplay;
-    private TextMeshProUGUI[] eventLocationDisplay;
-
-
-    [Header("Color Map Graph")]
-    public RectTransform graphContainer;
-
-    [Header("Common Scams")]
-    public TextEditor commonScams;
-
-
-    public float padding = 5f;
-    public RectTransform graphPointPrefab;
 
     void Awake() {
         dateManager = DateManager.Instance;
@@ -119,92 +52,50 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         sizeDelta.y = canvasHeight * panelHeightPercent;
         panelRectTransform.sizeDelta = sizeDelta;
 
-        dateManager.selectedCountryChanged += SelectedCountryChange;
+        dateManager.eneblePanel += EneblePanel;
+        dateManager.disablePanel += DisablePanel;
         gameObject.SetActive(false);
 
         guiManager.screenRange.y = topInteractionPadding;
 
-        eventDateNameDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
-        eventDateDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
-        eventLocationDisplay = new TextMeshProUGUI[eventDateDataDisplay.Length];
-
-        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
-            Transform[] children = eventDateDataDisplay[i].GetComponentsInChildren<Transform>();
-
-            eventDateNameDisplay[i] = children[1].GetComponent<TextMeshProUGUI>();
-            eventLocationDisplay[i] = children[2].GetComponent<TextMeshProUGUI>();
-            eventDateDisplay[i] = children[3].GetComponent<TextMeshProUGUI>();
-        }
-
-        yearDisplayText.text = dateManager.CurrentDate.Year.ToString();
-        guiManager.scrollRectRebuildEvent += ScrollRectRebuildLayout;
         panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
-        dateManager.selectedCountryChanged += ScrollRectRebuildLayout;
-        dateManager.selectedRegionChanged += ScrollRectRebuildLayout;
+        dateManager.resetScrollRect += ScrollRectRebuildLayout;
 
         SetMapName();
     }
     private void ScrollRectRebuildLayout() {
-        StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        myScrollRect.normalizedPosition = new Vector2(0, 1);
     }
 
     IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
+        myScrollRect.velocity = new Vector2(0, 0);
+
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
 
         yield return new WaitForEndOfFrame();
+        myScrollRect.velocity = new Vector2(0, 0);
 
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
-
-        if(resetScroll == true) {
-            myScrollRect.normalizedPosition = new Vector2(0, 1);
-            myScrollRect.velocity = new Vector2(0, 0);
-        }
     }
 
-    public void DisableInfoPanel() {
-        //ClearData();
+    private void ReAlignScrollRectLayout() {
+        previousScrollPosition = myScrollRect.normalizedPosition;
+        StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
+        myScrollRect.normalizedPosition = previousScrollPosition;
+    }
+
+
+    public void EneblePanel() {
+            gameObject.SetActive(true);
+    }
+
+    public void DisablePanel() {
         GUIManager.Instance.ResetScreenRangeX();
         GUIManager.Instance.screenRange.y = topInteractionPadding;
 
         gameObject.SetActive(false);
-    }
-
-    public void EnebleInfoPanel() {
-        if(gameObject.activeSelf) {
-            //ClearData();
-        } else {
-            gameObject.SetActive(true);
-        }
-
-        //StartFillData();
-    }
-
-    public void SelectedCountryChange() {
-        if(dateManager.currentlySelectedCountry == null) {
-            DisableInfoPanel();
-            return;
-        }
-
-        EnebleInfoPanel();
-    }
-
-    private void ClearData() {
-        ClearMapGraph();
-        ClearEventDateGraph();
-
-        for(int i = 0; i < atmUIHolder.Length; i++) {
-            atmUIHolder[i].DisableHolder();
-        }
-    }
-
-    private void ClearEventDateGraph() {
-        foreach(Transform child in dateGraphContainer.transform) {
-            Destroy(child.gameObject);
-        }
-        for(int i = 0; i < eventDateDataDisplay.Length; i++) {
-            eventDateDataDisplay[i].SetActive(false);
-        }
     }
 
     CountryInfoData liveCountryInfoData;
@@ -220,312 +111,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         countryRegionName = dateManager.currentlySelectedCountry.name;
         liveCountryInfoData = dateManager.liveCountryInfoData;
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
-
-        #region Region/Continent Information
-        regions = liveCountryInfoData.countryRegions[countryInfoDataIndex].Split('|');
-
-        if(regions.Length == 0) {
-            regions = new string[1];
-            regions[0] = liveCountryInfoData.countryRegions[countryInfoDataIndex];
-        }
-
-        startCountryIndex = dateManager._currentData.GetCountryRegionIndex(countryRegionName);
-        currentDataIndex = 0;
-        NameInfoHeather.text = countryRegionName;
-        SetCountryRegionInfo();
-        #endregion
-
-        FillData();
-    }
-
-    private void FillData() {
-        return;
-
-        #region Plug Info
-        voltageText.text = liveCountryInfoData.VoltageInfo[CheckString(liveCountryInfoData.VoltageInfo[regionInfoDataIndex])];
-        string plugInfo = liveCountryInfoData.plugInfo[CheckString(liveCountryInfoData.plugInfo[regionInfoDataIndex])];
-        if(plugInfo.Length == 1) {
-            plugLayoutGroup.cellSize = new Vector2(150, 150);
-        } else if(plugInfo.Length > 3) {
-            plugLayoutGroup.cellSize = new Vector2(plugStartSize / 3, plugStartSize / 3);
-        } else {
-            plugLayoutGroup.cellSize = new Vector2(plugStartSize / plugInfo.Length, plugStartSize / plugInfo.Length);
-        }
-
-        for(int i = 0; i < plugsImages.Length; i++) {
-            plugsImages[i].gameObject.SetActive(false);
-        }
-
-        string newPlugText = "Type ";
-        for(int i = 0; i < plugInfo.Length; i++) {
-            char character = plugInfo[i];
-            if(i < plugInfo.Length - 1) {
-                newPlugText += character + ", ";
-            } else {
-                newPlugText += character;
-            }
-
-            for(int j = 0; j < plugsImages.Length; j++) {
-                GameObject obj = plugsImages[j];
-                if(obj.name.Equals(character.ToString(), System.StringComparison.OrdinalIgnoreCase)) {
-                    obj.SetActive(true);
-                    break;
-                }
-            }
-        }
-        plugText.text = newPlugText;
-        #endregion
-
-        FillEventAndHolidayData();
-
-        SetMapGraph();
-
-        commonScams.SetText(liveCountryInfoData.commonScams[CheckString(liveCountryInfoData.commonScams[regionInfoDataIndex])]);
-        StartCoroutine(ScrollRectRebuildLayoutCoroutine(true));
-    }
-
-    private void OnEnable() {
-        dateManager.mapChanged += ClearMapGraph;
-        dateManager.mapChanged += SetMapName;
-        dateManager.mapChanged += SetMapGraph;
-    }
-
-    private void OnDisable() {
-        dateManager.mapChanged -= ClearMapGraph;
-        dateManager.mapChanged -= SetMapGraph;
     }
 
     public void SetMapName() {
         MapName.text = dateManager._currentData.mapName;
-    }
-
-    public void SetCityMode() {
-        if(dateManager._currentlySelectedCountry == null) {
-            return;
-        }
-
-        if(dateManager.cityModeEnebled) {
-            dateManager.cityModeEnebled = false;
-        } else {
-            dateManager.cityModeEnebled = true;
-        }
-    }
-
-    public void SetCountryRegionInfo() {
-        regionInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(regions[currentDataIndex]);
-
-        countryImage.sprite = Resources.Load<Sprite>("County Images/" + regions[currentDataIndex]);
-        if(countryImage.sprite == null) {
-            countryImage.sprite = questionMark;
-        }
-        countryInfoHeather.text = regions[currentDataIndex];
-        infoText.text = liveCountryInfoData.regionDiscription[CheckString(liveCountryInfoData.regionDiscription[regionInfoDataIndex])];
-        continentText.text = liveCountryInfoData.continentInfo[CheckString(liveCountryInfoData.continentInfo[regionInfoDataIndex])];
-
-        for(int i = 0; i < continents.Length; i++) {
-            if(continents[i].continentName == liveCountryInfoData.continentInfo[CheckString(liveCountryInfoData.continentInfo[regionInfoDataIndex])]) {
-                continentText.color = continents[i].color;
-                break;
-            }
-        }
-
-
-        if(regions.Length <= 1) {
-            regionButtons.SetActive(false);
-        } else {
-            regionButtons.SetActive(true);
-        }
-    }
-
-    public void SetMapGraph() {
-        //Keyframe[] _keyframes = DateManager.Instance._currentData.animationCurves[DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionName)].keys;
-
-        ClearMapGraph();
-        int newIndex = dateManager._currentData.GetCountryRegionIndex(regions[currentDataIndex]);
-        if(newIndex == -1) {
-            return;
-        }
-
-        int index = newIndex == -1 ? startCountryIndex : newIndex;
-        Keyframe[] _keyframes = dateManager._currentData.animationCurves[index].keys;
-        Keyframe firstKey = new Keyframe();
-        for(int i = 0; i < _keyframes.Length; i++) {
-            if(i == 0) {
-                CreateGraph(graphContainer, _keyframes[i], firstKey, false);
-                firstKey = _keyframes[i];
-            } else {
-                CreateGraph(graphContainer, _keyframes[i], firstKey, true);
-                firstKey = _keyframes[i];
-            }
-        }
-    }
-
-    public void ClearMapGraph() {
-        foreach(Transform child in graphContainer.transform) {
-            Destroy(child.gameObject);
-        }
-    }
-
-    private void FillEventAndHolidayData() {
-        string[] _dataSplit;
-
-        _dataSplit = liveCountryInfoData.eventsAndHolidays[CheckString(liveCountryInfoData.eventsAndHolidays[regionInfoDataIndex])].Split('|');
-        if(_dataSplit.Length <= 1) {
-            return;
-        }
-        int currentYear = dateManager.CurrentDate.Year;
-        DateTime startDate = new DateTime(currentYear, 1, 1);
-
-        DateTime currentDate;
-        int daysPassed;
-        Keyframe key;
-        Keyframe firstKey = new Keyframe();
-        float randomL;
-        string[] dateParts = null;
-
-        for(int i = 0; i < _dataSplit.Length; i += 3) {
-            if(i > _dataSplit.Length) {
-                break;
-            }
-            randomL = UnityEngine.Random.Range(0f, 1.0f);
-
-            dateParts = _dataSplit[i + 2].Split('~');
-            _dataSplit[i + 2] = dateParts[0].Substring(5);
-
-            if(dateParts.Length > 1) {
-                _dataSplit[i + 2] += " ~ " + dateParts[1].Substring(5);
-            }
-            if(dateParts[0].Contains("0000")) {
-                dateParts[0] = currentYear.ToString() + dateParts[0].Substring(4);
-            }
-            else if(!dateParts[0].Contains(currentYear.ToString())) {
-                break;
-            }
-
-            for(int c = 0; c < dateParts.Length; c++) {
-                if(dateParts[c].Contains("0000")) {
-                    dateParts[c] = currentYear.ToString() + dateParts[c].Substring(4);
-                }
-
-                currentDate = DateTime.Parse(dateParts[c]);
-                daysPassed = (currentDate - startDate).Days;
-                key = new Keyframe(daysPassed, randomL);
-
-                if(c == 1) {
-                    CreateGraph(dateGraphContainer, key, firstKey, true);
-                } else {
-                    firstKey = key;
-                    CreateGraph(dateGraphContainer, key, firstKey, false);
-                }
-            }
-
-
-            if(i == 0) {
-                eventDateDataDisplay[i].SetActive(true);
-                eventDateNameDisplay[i].text = _dataSplit[i];
-                eventDateDisplay[i].text = _dataSplit[i + 1];
-                eventLocationDisplay[i].text = _dataSplit[i + 2];
-            } else {
-                eventDateDataDisplay[i / 3].SetActive(true);
-                eventDateNameDisplay[i / 3].text = _dataSplit[i];
-                eventDateDisplay[i / 3].text = _dataSplit[i + 1];
-                eventLocationDisplay[i / 3].text = _dataSplit[i + 2];
-            }
-        }
-    }
-
-    float maxTime = 365f;
-    float maxValue = 1;
-
-    public void CreateGraph(RectTransform _graphContainer, Keyframe[] _keyframes, bool[] connectPoints) {
-        // Create points at keyframe positions
-        for(int i = 0; i < _keyframes.Length; i++) {
-            // Normalize time and value
-            float normalizedTime = _keyframes[i].time / maxTime;
-            float normalizedValue = _keyframes[i].value / maxValue;
-
-            // Calculate anchored position relative to the graph container size
-            float x = normalizedTime * (_graphContainer.rect.width);
-            float y = normalizedValue * (_graphContainer.rect.height);
-
-            CreatePoint(new Vector2(x - padding, y - padding), _graphContainer);
-
-            // Draw line
-            if(i > 0) {
-                if(connectPoints == null || connectPoints[i]) {
-
-                    Vector2 previousPosition = new Vector2(
-                        _keyframes[i - 1].time / maxTime * (_graphContainer.rect.width),
-                        _keyframes[i - 1].value / maxValue * (_graphContainer.rect.height)
-                    );
-
-                    DrawLine(previousPosition, new Vector2(x, y), _graphContainer);
-                }
-            }
-        }
-    }
-
-    public void CreateGraph(RectTransform _graphContainer, Keyframe _keyframe, Keyframe _previousKeyframe, bool connectPoints) {
-        // Normalize time and value for the current keyframe
-        float normalizedTime = _keyframe.time / maxTime;
-        float normalizedValue = _keyframe.value / maxValue;
-
-        // Calculate anchored position relative to the graph container size for the current keyframe
-        float x = normalizedTime * (_graphContainer.rect.width);
-        float y = normalizedValue * (_graphContainer.rect.height);
-
-        CreatePoint(new Vector2(x - padding, y - padding), _graphContainer);
-
-        // Draw line if previous keyframe exists and connectPoints is true
-        if(connectPoints) { // Check if _previousKeyframe is not null
-            Vector2 previousPosition = new Vector2(
-                _previousKeyframe.time / maxTime * (_graphContainer.rect.width),
-                _previousKeyframe.value / maxValue * (_graphContainer.rect.height)
-            );
-
-            DrawLine(previousPosition, new Vector2(x, y), _graphContainer);
-        }
-    }
-
-    private void CreatePoint(Vector2 _anchoredPosition, RectTransform _graphContainer) {
-        // Instantiate point prefab
-        RectTransform point = Instantiate(graphPointPrefab, _graphContainer);
-
-        // Set anchored position
-        point.anchoredPosition = _anchoredPosition;
-    }
-
-    private void DrawLine(Vector2 startPos, Vector2 endPos, RectTransform _graphContainer) {
-        GameObject line = new GameObject("Line", typeof(Image));
-        line.transform.SetParent(_graphContainer, false);
-        Image lineImage = line.GetComponent<Image>();
-        lineImage.color = Color.black;
-
-        RectTransform lineRect = line.GetComponent<RectTransform>();
-        lineRect.SetAsFirstSibling();
-
-        // Calculate direction and distance
-        Vector2 direction = (endPos - startPos).normalized;
-        float distance = Vector2.Distance(startPos, endPos);
-
-        // Set line size and position
-        lineRect.sizeDelta = new Vector2(distance, 2f);
-        lineRect.anchoredPosition = startPos + direction * distance * 0.5f;
-        lineRect.localEulerAngles = new Vector3(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
-
-        // Adjust position to start from the bottom left
-        lineRect.anchorMin = Vector2.zero;
-        lineRect.anchorMax = Vector2.zero;
-        lineRect.pivot = Vector2.zero;
-        lineRect.anchoredPosition = startPos;
-    }
-
-    private void FillTextField(TextMeshProUGUI _toFill, string _newText, string _emptyReplacement, bool _disableIfEmpty) {
-        if(_newText == "") {
-            _toFill.text = _emptyReplacement;
-        } else {
-            _toFill.text = _newText;
-        }
     }
 
     public void OnPointerDown(PointerEventData eventData) {
@@ -566,15 +155,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         }
     }
 
-    public void ChangeYear(int _yearsToAdd) {
-        DateManager.Instance.CurrentDate = DateManager.Instance.CurrentDate.AddYears(_yearsToAdd);
-        yearDisplayText.text = DateManager.Instance.CurrentDate.Year.ToString();
-
-        ClearEventDateGraph();
-        FillEventAndHolidayData();
-
-        ScrollRectRebuildLayout();
-    }
     private bool coroutineRunning = false;
     public void ScrollRectOnChange() {
         if(Mathf.Abs(myScrollRect.velocity.y) > 0.1f && myScrollRect.verticalNormalizedPosition <= 0) {

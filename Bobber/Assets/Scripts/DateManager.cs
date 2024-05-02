@@ -16,6 +16,9 @@ public class DateManager : MonoBehaviour {
     public delegate void DateChanged();
     public DateChanged dateChanged;
 
+    public delegate void YearChanged();
+    public YearChanged yearChanged;
+
     public float dateSliderValue;
 
     public delegate void MapChanged();
@@ -29,16 +32,26 @@ public class DateManager : MonoBehaviour {
 
     public bool cityModeEnebled = false;
 
+    public delegate void ResetScrollRect();
+    public ResetScrollRect resetScrollRect;
+
     public delegate void SelectedCountryChanged();
     public SelectedCountryChanged selectedCountryChanged;
 
-    public int _currentlySelectedCountryIndex;
+    public delegate void EneblePanel();
+    public EneblePanel eneblePanel;
+
+    public delegate void DisablePanel();
+    public DisablePanel disablePanel;
+
+    private int _currentlySelectedCountryIndex;
     public int currentlySelectedCountryIndex {
         set {
             _currentlySelectedCountryIndex = value;
             if(selectedCountryChanged != null) {
                 Debug.Log("Country Changed");
                 selectedCountryChanged.Invoke();
+                resetScrollRect.Invoke();
             }
         }
 
@@ -47,13 +60,14 @@ public class DateManager : MonoBehaviour {
 
     public delegate void SelectedRegionChanged();
     public SelectedRegionChanged selectedRegionChanged;
-    public int _currentlySelectedRegionIndex;
+    private int _currentlySelectedRegionIndex;
     public int currentlySelectedRegionIndex {
         set {
             _currentlySelectedRegionIndex = value;
             if(selectedRegionChanged != null) {
                 Debug.Log("Region Changed");
                 selectedRegionChanged.Invoke();
+                resetScrollRect.Invoke();
             }
         }
 
@@ -69,7 +83,7 @@ public class DateManager : MonoBehaviour {
         }
     }
 
-    public GameObject _currentlySelectedCountry;
+    private GameObject _currentlySelectedCountry;
     public GameObject currentlySelectedCountry {
         set {
             if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
@@ -77,7 +91,10 @@ public class DateManager : MonoBehaviour {
             }
             _currentlySelectedCountry = value;
             if(_currentlySelectedCountry != null) {
+                eneblePanel.Invoke();
                 currentlySelectedCountryIndex = liveCountryInfoData.GetCountryRegionIndex(_currentlySelectedCountry.name);
+            } else {
+                disablePanel.Invoke();
             }
         }
         get { return _currentlySelectedCountry; }

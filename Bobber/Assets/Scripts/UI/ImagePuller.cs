@@ -31,9 +31,12 @@ public class ImagePuller : BaseEditor {
 
         if(posibleImmages.ContainsKey(myCountryInfoData.data[myRegionIndex].ToLower())) {
             toEddit.sprite = posibleImmages[myCountryInfoData.data[myRegionIndex].ToLower()];
+        } else if(posibleImmages.ContainsKey(myCountryInfoData.data[myCountryIndex].ToLower()) && useCountyIfEmpty) {
+            toEddit.sprite = posibleImmages[myCountryInfoData.data[myCountryIndex].ToLower()];
         } else {
-            CountryChanged();
+            toEddit.sprite = BackupSprite;
         }
+        CheckIfEmpty();
 
         hasChanged.Invoke();
     }
@@ -43,12 +46,18 @@ public class ImagePuller : BaseEditor {
         if(posibleImmages.ContainsKey(myCountryInfoData.data[myCountryIndex].ToLower())) {
             toEddit.sprite = posibleImmages[myCountryInfoData.data[myCountryIndex].ToLower()];
         } else {
-            if(BackupSprite != null) {
-                toEddit.sprite = BackupSprite;
-            }
-            Debug.Log("No image for " + myCountryInfoData.data[myCountryIndex].ToLower());
+            toEddit.sprite = BackupSprite;
         }
+        CheckIfEmpty();
 
         hasChanged.Invoke();
+    }
+
+    public override void CheckIfEmpty() {
+        if(toEddit.sprite == BackupSprite) {
+            isEmpty.Invoke();
+        } else {
+            isNotEmpty.Invoke();
+        }
     }
 }

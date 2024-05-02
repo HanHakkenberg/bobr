@@ -37,7 +37,6 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
                 hiderObject.SetActive(false);
                 hiddenObject.gameObject.SetActive(true);
                 LayoutRebuilder.ForceRebuildLayoutImmediate(hiddenObject);
-                GUIManager.Instance.ScrollRectRebuild();
                 yield break;
             }
             yield return null;

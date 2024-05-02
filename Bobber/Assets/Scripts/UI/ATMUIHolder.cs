@@ -2,28 +2,22 @@ using TMPro;
 using UnityEngine;
 
 public class ATMUIHolder : MonoBehaviour {
-    [SerializeField] private TextMeshProUGUI withdrawlFee;
-    [SerializeField] private TextMeshProUGUI withdrawlLimit;
-    [SerializeField] private TextMeshProUGUI atmName;
-    [SerializeField] private TextMeshProUGUI atmInfo;
+    [SerializeField] private TextMeshProUGUI[] textSlots;
     [SerializeField] private GameObject atmInfoObject;
 
-    public void DisableHolder() {
-        gameObject.SetActive(false);
-    }
-
-    public void SetHolderData(string _atmName, string _withdrawlFee, string _withdrawlLimit, string _atmInfo) {
+    public void SetHolderData(int index, string toSet, bool lastInex) {
         gameObject.SetActive(true);
-        withdrawlFee.text = _withdrawlFee;
-        withdrawlLimit.text = _withdrawlLimit;
-        atmName.text = _atmName;
 
-        if(string.IsNullOrEmpty(_atmInfo) || _atmInfo == " ") {
-            atmInfoObject.SetActive(false);
+        if(lastInex == true) {
+            if(string.IsNullOrEmpty(toSet) || toSet == " ") {
+                atmInfoObject.SetActive(false);
+            } else {
+                textSlots[index].text = toSet;
+                atmInfoObject.SetActive(true);
+            }
         } else {
-            atmInfo.text = _atmInfo;
-            atmInfoObject.SetActive(true);
+            textSlots[index].text = toSet;
+            atmInfoObject.SetActive(false);
         }
-
-    }
+    } 
 }

@@ -8,23 +8,30 @@ using UnityEngine.UI;
 using UnityEngine.UIElements;
 
 public class TextEditor : BaseEditor {
-    private TextMeshProUGUI textProTextGUI;
+    public TextMeshProUGUI textProTextGUI;
     public string replaceText;
 
-    public override void Initialize() {
+    void Awake() {
         textProTextGUI = GetComponent<TextMeshProUGUI>();
 
         if(textProTextGUI == null) {
             Debug.LogError("I'm Empty!");
         }
+    }
 
-
+    public override void Initialize() {
         base.Initialize();
     }
 
     public override void CountryChanged() {
         base.CountryChanged();
-        textProTextGUI.text = myCountryInfoData.data[myCountryIndex];
+        if(myCountryInfoData.data[myCountryIndex] != "") {
+            textProTextGUI.text = myCountryInfoData.data[myCountryIndex];
+        } else {
+            textProTextGUI.text = replaceText;
+        }
+        CheckIfEmpty();
+
 
         LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
 
@@ -38,9 +45,10 @@ public class TextEditor : BaseEditor {
             textProTextGUI.text = myCountryInfoData.data[myRegionIndex];
         } else if(myCountryInfoData.data[myCountryIndex] != "" && useCountyIfEmpty) {
             textProTextGUI.text = myCountryInfoData.data[myCountryIndex];
-        } else{
+        } else {
             textProTextGUI.text = replaceText;
         }
+        CheckIfEmpty();
 
         hasChanged.Invoke();
         LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
@@ -50,5 +58,13 @@ public class TextEditor : BaseEditor {
         textProTextGUI.text = toSet;
 
         LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
+    }
+
+    public override void CheckIfEmpty() {
+            if(textProTextGUI.text == replaceText) {
+                isEmpty.Invoke();
+            } else {
+                isNotEmpty.Invoke();
+            }
     }
 }

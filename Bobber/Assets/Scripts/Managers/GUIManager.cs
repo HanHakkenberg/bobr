@@ -32,7 +32,6 @@ public class GUIManager : MonoBehaviour {
     }
     #endregion
     public delegate void ScrollRectRebuildEvent();
-    public event ScrollRectRebuildEvent scrollRectRebuildEvent;
     public Vector2 screenRange;
     public Canvas mainCanvas;
 
@@ -42,9 +41,6 @@ public class GUIManager : MonoBehaviour {
         ResetScreenRangeY();
     }
 
-    public void ScrollRectRebuild() {
-        scrollRectRebuildEvent.Invoke();
-    }
 
     public void ResetScreenRangeX() {
         screenRange.x = -Screen.height;

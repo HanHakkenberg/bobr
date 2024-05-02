@@ -1,11 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Diagnostics;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 
 public class EmptyTextReplacer : MonoBehaviour {
-    public TextMeshProUGUI[] toChange;
+    public TextEditor[] toChange;
     public bool onlyIfAllEmpty;
 
     public UnityEvent notEmptyEvent;
@@ -13,32 +14,33 @@ public class EmptyTextReplacer : MonoBehaviour {
 
 
     void Start() {
-        if(toChange.Length == 0) {
-            toChange = new TextMeshProUGUI[1];
-            toChange[0] = GetComponent<TextMeshProUGUI>();
+        if(toChange == null) {
+            //Debug.LogError("No Textmesh");
+            return;
         }
 
-        if(toChange == null) {
-            Debug.LogError("No Textmesh");
+        for(int i = 0; i < toChange.Length; i++) {
+            toChange[i].hasChanged.AddListener(CheckIfEmpty);
         }
     }
 
     public void CheckIfEmpty() {
         if(onlyIfAllEmpty) {
             for(int i = 0; i < toChange.Length; i++) {
-                if(toChange[i].text != "") {
+                if(toChange[i].textProTextGUI.text != toChange[i].replaceText) {
                     notEmptyEvent.Invoke();
                     return;
                 }
             }
+            emptyEvent.Invoke();
         } else {
             for(int i = 0; i < toChange.Length; i++) {
-                if(toChange[i].text == "") {
-                    emptyEvent.Invoke();
+                if(toChange[i].textProTextGUI.text == toChange[i].replaceText) {
                     return;
                 }
             }
+            notEmptyEvent.Invoke();
+            return;
         }
-        notEmptyEvent.Invoke();
     }
 }
