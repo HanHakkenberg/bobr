@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Best time map
   m_EditorClassIdentifier: 
   myKey: 12HoPkTZQx5mzHKuIOiy0cGIjwzt64vrFByfWSY0xwUc
-  mapName: 
+  mapName: Ideal Travel Dates
   gradient:
     serializedVersion: 2
     key0: {r: 0.16470589, g: 0.64705884, b: 0.9098039, a: 1}

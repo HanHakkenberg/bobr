@@ -18,7 +18,7 @@ public class SetMapColors : MonoBehaviour
         colorDisplayTexts = new TextMeshProUGUI[colorDisplays.Length];
 
         for (int i = 0; i < colorDisplays.Length; i++) {
-            colorDisplayImages[i] = colorDisplays[i].GetComponentInChildren<Image>();
+            colorDisplayImages[i] = colorDisplays[i].GetComponent<Image>();
             colorDisplayTexts[i] = colorDisplays[i].GetComponentInChildren<TextMeshProUGUI>();
         }
 

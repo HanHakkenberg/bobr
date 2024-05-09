@@ -18,7 +18,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public float canvasHeight;
 
     private Vector2 originalLocalPointerPosition;
-    private Vector2 originalPanelLocalPosition;
+    public Vector2 originalPanelLocalPosition;
 
     public float topPadding;
     public float bottomPadding;
@@ -61,10 +61,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
         dateManager.resetScrollRect += ScrollRectRebuildLayout;
-
-        SetMapName();
     }
+
     private void ScrollRectRebuildLayout() {
+        Debug.Log("EE");
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
         myScrollRect.normalizedPosition = new Vector2(0, 1);
     }
@@ -113,10 +113,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         countryInfoDataIndex = liveCountryInfoData.GetCountryRegionIndex(countryRegionName);
     }
 
-    public void SetMapName() {
-        MapName.text = dateManager._currentData.mapName;
-    }
-
     public void OnPointerDown(PointerEventData eventData) {
         if(!PlayerControllerManager.Instance.IsDragging) {
             RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRectTransform, eventData.position, eventData.pressEventCamera, out originalLocalPointerPosition);
@@ -131,6 +127,24 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         } else {
             panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
         }
+        guiManager.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
+    }
+
+    public void PanelToggle() {
+        if(panelRectTransform.localPosition.y > bottomPadding + collapseToBottom) {
+            ClosePanel();
+        } else {
+            OpenPanel();
+        }
+    }
+
+    public void OpenPanel() {
+        panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
+        guiManager.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
+    }
+
+    public void ClosePanel() {
+        panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
         guiManager.screenRange.x = panelRectTransform.localPosition.y + topPanelRectPadding;
     }
 
