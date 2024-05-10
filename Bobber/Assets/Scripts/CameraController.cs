@@ -50,10 +50,6 @@ public class CameraController : MonoBehaviour {
             }
         }
 
-        if(PlayerControllerManager.Instance.MouseOverUI) {
-            return;
-        }
-
         if(!canTurn) {
             canTurn = true;
             return;
@@ -75,7 +71,7 @@ public class CameraController : MonoBehaviour {
     float swipeDistanceY;
 
     void RotateCamera() {
-
+        if(!PlayerControllerManager.Instance.MouseOverUI) {
 #if UNITY_EDITOR || UNITY_PLAYMODE
         if(Input.GetMouseButton(0)) {
             swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
@@ -87,6 +83,7 @@ public class CameraController : MonoBehaviour {
    swipeDistanceY = Input.GetTouch(0).deltaPosition.y;
           }
 #endif
+        }
 
         horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * normalizedDistance;
         verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * normalizedDistance;
@@ -107,8 +104,10 @@ public class CameraController : MonoBehaviour {
 
     void ZoomCamera() {
         float zoomInput = 0f;
+        if(!PlayerControllerManager.Instance.MouseOverUI) {
+
 #if UNITY_EDITOR || UNITY_PLAYMODE
-        zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier * normalizedDistance;
+            zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier * normalizedDistance;
 #else
             if(Input.touchCount == 2) {
                 Touch touchZero = Input.GetTouch(0);
@@ -129,6 +128,7 @@ public class CameraController : MonoBehaviour {
                 zoomInput = -(deltaMagnitudeDiff * zoomSpeed * Time.deltaTime * normalizedDistance);
             }
 #endif
+        }
         currentZoomDistance -= zoomInput;
         currentZoomDistance = Mathf.Clamp(currentZoomDistance, minZoomDistance, maxZoomDistance);
 

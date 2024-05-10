@@ -26,9 +26,26 @@ public class ListEditor : BaseEditor {
     public override void CountryChanged() {
         ResetList();
         base.CountryChanged();
+
         string[] _dataSplit = myCountryInfoData.data[myCountryIndex].Replace(Utils.NewLineString(), "").Split('|');
         SetList(_dataSplit);
 
+
+        hasChanged.Invoke();
+    }
+
+    public override void RegionChanged() {
+        ResetList();
+        base.RegionChanged();
+
+        string _listData = myCountryInfoData.data[myRegionIndex];
+
+        if(_listData == "") {
+            _listData = myCountryInfoData.data[myCountryIndex];
+        }
+
+        string[] _dataSplit = _listData.Replace(Utils.NewLineString(), "").Split('|');
+        SetList(_dataSplit);
 
         hasChanged.Invoke();
     }
@@ -55,23 +72,9 @@ public class ListEditor : BaseEditor {
                 }
             }
         } else {
+            Debug.Log(_dataSplit.Length);
             Debug.Log("Atm's are incorrectly filled in");
         }
-    }
-
-    public override void RegionChanged() {
-        ResetList();
-        base.RegionChanged();
-        string _listData = myCountryInfoData.data[myRegionIndex];
-
-        if(_listData == "") {
-            _listData = myCountryInfoData.data[myCountryIndex];
-        }
-
-        string[] _dataSplit = myCountryInfoData.data[myRegionIndex].Replace(Utils.NewLineString(), "").Split('|');
-        SetList(_dataSplit);
-
-        hasChanged.Invoke();
     }
 
     private void ResetList() {

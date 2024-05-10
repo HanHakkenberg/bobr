@@ -31,7 +31,7 @@ public class BaseEditor : MonoBehaviour {
         Clothing,
         TapWater,
         SoloFemaleTraveler,
-        EventsAndHolidays,
+        Events,
         CountryName
     }
     public DataType myDataType;

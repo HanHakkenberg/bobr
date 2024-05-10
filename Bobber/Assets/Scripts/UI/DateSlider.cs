@@ -16,7 +16,7 @@ public class DateSlider : MonoBehaviour {
         myDateManager = DateManager.Instance;
 
         dateSlider = GetComponent<Slider>();
-        myDateManager.dateChanged += SliderChanged;
+        myDateManager.nonYearChange += SliderChanged;
 
         DateTime startDate = new DateTime(myDateManager.CurrentDate.Year, 1, 1);
         DateTime endDate = new DateTime(myDateManager.CurrentDate.Year, 12, 31);

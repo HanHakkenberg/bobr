@@ -37,7 +37,7 @@ public class SetMapColors : MonoBehaviour
     public void SetColorHolders() {
         DisableColorHolders();
         GradientColorKey[] colorToSet = DateManager.Instance._currentData.gradient.colorKeys;
-        string[] nameToSet = DateManager.Instance._currentData.colorNames;
+        string[] nameToSet = DateManager.Instance._currentData.GetColorName();
 
         for(int i = 0; i < nameToSet.Length; i++) {
             colorDisplayTexts[i].text = nameToSet[i];

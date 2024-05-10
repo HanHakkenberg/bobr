@@ -14,7 +14,7 @@ public class DateManager : MonoBehaviour {
     private DateTime currentDate;
 
     public delegate void DateChanged();
-    public DateChanged dateChanged;
+    public DateChanged nonYearChange;
 
     public delegate void YearChanged();
     public YearChanged yearChanged;
@@ -34,6 +34,9 @@ public class DateManager : MonoBehaviour {
 
     public delegate void ResetScrollRect();
     public ResetScrollRect resetScrollRect;
+
+    public delegate void RebuildScrollRect();
+    public RebuildScrollRect rebuildScrollRect;
 
     public delegate void SelectedCountryChanged();
     public SelectedCountryChanged selectedCountryChanged;
@@ -67,7 +70,7 @@ public class DateManager : MonoBehaviour {
             if(selectedRegionChanged != null) {
                 Debug.Log("Region Changed");
                 selectedRegionChanged.Invoke();
-                resetScrollRect.Invoke();
+                rebuildScrollRect.Invoke();
             }
         }
 
@@ -102,9 +105,22 @@ public class DateManager : MonoBehaviour {
 
     public DateTime CurrentDate {
         set {
+            DateTime _oldDateTime = currentDate;
             currentDate = value;
-            if(dateChanged != null) {
-                dateChanged.Invoke();
+
+            if(_oldDateTime.Year != value.Year) {
+                if(value.Month != _oldDateTime.Month || value.Day != _oldDateTime.Day) {
+                    if(nonYearChange != null) {
+                        nonYearChange.Invoke();
+                    }
+                }
+                if(yearChanged != null) {
+                    yearChanged.Invoke();
+                }
+            } else if(value.Month != _oldDateTime.Month || value.Day != _oldDateTime.Day) {
+                if(nonYearChange != null) {
+                    nonYearChange.Invoke();
+                }
             }
         }
         get {
@@ -119,7 +135,7 @@ public class DateManager : MonoBehaviour {
             if(currentDataIndex != value) {
                 currentDataIndex = value;
                 mapChanged.Invoke();
-                dateChanged.Invoke();
+                nonYearChange.Invoke();
             }
         }
         get {
@@ -195,7 +211,7 @@ public class DateManager : MonoBehaviour {
             newColorData = ScriptableObject.CreateInstance<ColorIndexData>();
 
             myLoader.LoadColorIndexData(liveData[i].myKey, newColorData);
-            newColorData.colorNames = liveData[i].colorNames;
+            newColorData.colorInfo = liveData[i].colorInfo;
             newColorData.gradient = liveData[i].gradient;
             newColorData.defaultColor = liveData[i].defaultColor;
             newColorData.mapName = liveData[i].mapName;

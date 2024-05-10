@@ -17,7 +17,9 @@ public class ATMUIHolder : MonoBehaviour {
             }
         } else {
             textSlots[index].text = toSet;
-            atmInfoObject.SetActive(false);
+            if(atmInfoObject != null) {
+                atmInfoObject.SetActive(false);
+            }
         }
-    } 
+    }
 }

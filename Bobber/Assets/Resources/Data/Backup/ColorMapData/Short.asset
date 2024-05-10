@@ -5230,8 +5230,11 @@ MonoBehaviour:
   - yemen
   - zambia
   - zimbabwe
-  colorNames:
-  - Test 1
-  - Test 2
-  - Test 3
+  colorInfo:
+  - collorName: Spagetty
+    collorInfo: 
+  - collorName: for
+    collorInfo: 
+  - collorName: you
+    collorInfo: 
   defaultColor: {r: 0, g: 0, b: 1, a: 1}

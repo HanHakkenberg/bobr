@@ -267,7 +267,7 @@ MonoBehaviour:
   - clothing
   - tapwater
   - SoloFemaleTraveler
-  - EventsandHolidays
+  - Events
   - ImportantLaws
   - Prices
   - Placestogo
@@ -283,7 +283,7 @@ MonoBehaviour:
     trek through the rugged beauty of the Hindu Kush, or immerse yourself in the
     hospitality of local communities. Afghanistan invites you to discover its storied
     past and resilient spirit amidst stunning landscapes!
-  - CF
+  - Type C, F
   - 220 V
   - Afghan Afghani
   - "\u060B"
@@ -332,7 +332,7 @@ MonoBehaviour:
     along the Albanian Riviera, or discover the archaeological wonders of Butrint.
     With its rich culture and natural beauty, Albania offers a unique and unforgettable
     experience for travelers!
-  - CF
+  - Type C, F
   - 230 V
   - Albanian Lek
   - Lek
@@ -393,7 +393,7 @@ MonoBehaviour:
     await. Explore the majestic dunes of the Sahara, wander through the ancient streets
     of Algiers' Casbah, or marvel at the Roman ruins of Timgad. With its rich history
     and diverse landscapes, Algeria offers a journey of discovery and intrigue!
-  - CF
+  - Type C, F
   - 230 V
   - Algerian Dinar
   - DA
@@ -442,7 +442,7 @@ MonoBehaviour:
     the rugged Pyrenees, or ski in world-class resorts. With its blend of natural
     beauty and outdoor activities, Andorra offers a delightful escape for adventurers
     and nature lovers alike!
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -491,7 +491,7 @@ MonoBehaviour:
     the colonial architecture of Luanda, or immerse yourself in traditional Angolan
     music and dance. With its fascinating history and warm hospitality, Angola offers
     a journey of discovery and adventure!
-  - C
+  - Type C
   - 220 V
   - Angolan Kwanza
   - Kz
@@ -540,7 +540,7 @@ MonoBehaviour:
     in coral reefs teeming with marine life, or simply relax on secluded shores.
     With its blend of natural beauty and cultural charm, Antigua and Barbuda offers
     a tranquil paradise for every traveler.
-  - AB
+  - Type A, B
   - 230 V
   - Eastern Caribbean Dollar
   - EC$
@@ -592,7 +592,7 @@ MonoBehaviour:
     With its passionate tango, world-class cuisine, and stunning scenery, Argentina
     offers an unforgettable experience for travelers seeking adventure and culture
     alike!"
-  - CI
+  - Type C, I
   - 220 V
   - Argentina Peso
   - ARS$
@@ -655,7 +655,7 @@ MonoBehaviour:
     wander through the charming streets of Yerevan, or hike in the stunning mountains
     of the Caucasus. With its rich cultural heritage and stunning natural beauty,
     Armenia offers a journey of discovery and serenity.
-  - CF
+  - Type C, F
   - 230 V
   - Armenian Dram
   - "\u058F"
@@ -704,7 +704,7 @@ MonoBehaviour:
     of the Great Barrier Reef, or embark on an outback adventure in the Red Centre.
     With its diverse culture, stunning beaches, and endless opportunities for exploration,
     Australia offers an unforgettable experience for travelers from around the globe!
-  - I
+  - Type I
   - 230 V
   - Australian Dollar
   - A$
@@ -761,7 +761,7 @@ MonoBehaviour:
     await. Explore the imperial grandeur of Vienna, ski in the Tyrolean Alps, or
     visit the fairy-tale village of Hallstatt. With its rich musical heritage and
     charming villages, Austria offers a quintessential European experience.
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -810,7 +810,7 @@ MonoBehaviour:
     at the natural beauty of the Caucasus Mountains, or relax by the shores of the
     Caspian Sea. With its blend of Eastern and Western influences, Azerbaijan offers
     a fascinating journey for travelers.
-  - CF
+  - Type C, F
   - 220 V
   - Azerbaijan Manat
   - "\u20BC"
@@ -859,7 +859,7 @@ MonoBehaviour:
     at Manama Souq, or unwind on the beaches of the island nation. With its rich
     cultural heritage and vibrant urban life, Bahrain offers a dynamic experience
     for visitors.
-  - G
+  - Type G
   - 230 V
   - Bahraini Dinar
   - ".\u062F.\u0628"
@@ -908,7 +908,7 @@ MonoBehaviour:
     the Sundarbans mangrove forest, or relax on the serene beaches of Cox's Bazar.
     With its bustling markets and warm hospitality, Bangladesh offers a memorable
     journey for travelers.
-  - ACDGK
+  - Type A, C, D, G, K
   - 220 V
   - Bangladeshi Taka
   - "\u09F3"
@@ -1006,7 +1006,7 @@ MonoBehaviour:
     or wander through the primeval forests of Belovezhskaya Pushcha. With its rich
     history and unspoiled natural beauty, Belarus offers a unique travel experience
     in Eastern Europe.
-  - CF
+  - Type C, F
   - 220 V
   - Belarusian Ruble
   - Rbl
@@ -1055,7 +1055,7 @@ MonoBehaviour:
     of Brussels' Grand Place, or indulge in world-renowned chocolates and waffles.
     With its rich history, diverse culture, and picturesque landscapes, Belgium offers
     a delightful experience for travelers.
-  - CE
+  - Type C, E
   - 230 V
   - Euro
   - "\u20AC"
@@ -1105,7 +1105,7 @@ MonoBehaviour:
     Dive into the crystal-clear waters of the Belize Barrier Reef, explore Mayan
     archaeological sites, and immerse in the vibrant Caribbean culture. Belize offers
     a paradise for adventure and relaxation!
-  - ABG
+  - Type A, B, G
   - 110 V / 220 V
   - '(Official) Belize Dollar
 
@@ -1202,7 +1202,7 @@ MonoBehaviour:
     Ouidah, discover the royal palaces of Abomey, or immerse yourself in traditional
     Vodun ceremonies. With its rich history and lively atmosphere, Benin offers a
     captivating journey for travelers.
-  - CE
+  - Type C, E
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -1250,7 +1250,7 @@ MonoBehaviour:
     sites like Tiger's Nest Monastery, or experience the vibrant culture during a
     festival. With its focus on sustainability and spirituality, Bhutan offers a
     unique and enriching travel experience.
-  - CDG
+  - Type C, D, G
   - 230 V
   - Bhutanese Ngultrum
   - Nu.
@@ -1298,7 +1298,7 @@ MonoBehaviour:
     the ancient ruins of Tiwanaku, or trek through the Amazon rainforest. With its
     vibrant markets, traditional festivals, and rich history, Bolivia offers a journey
     of discovery and adventure.
-  - AC
+  - Type A, C
   - 230 V
   - "Bolivia Bol\xEDviano"
   - $b
@@ -1400,7 +1400,7 @@ MonoBehaviour:
     at the beauty of Mostar's Stari Most bridge, or hike in the picturesque countryside
     of the Dinaric Alps. With its blend of Eastern and Western influences, Bosnia
     and Herzegovina offers a fascinating travel experience.
-  - CF
+  - Type C, F
   - 230 V
   - Bosnia and Herzegovina Convertible Mark
   - KM
@@ -1467,7 +1467,7 @@ MonoBehaviour:
     National Park, or meet the San Bushmen of the Kalahari Desert. With its commitment
     to conservation and ecotourism, Botswana offers an unforgettable safari experience
     in the heart of Africa.
-  - DG
+  - Type D, G
   - 230 V
   - Botswana Pula
   - P
@@ -1515,7 +1515,7 @@ MonoBehaviour:
     of Copacabana Beach, or venture into the Amazon Jungle. With its rich culture,
     diverse landscapes, and warm hospitality, Brazil offers an exhilarating journey
     for travelers.
-  - CN
+  - Type C, N
   - 127 V / 220 V
   - Brazil Real
   - R$
@@ -1583,7 +1583,7 @@ MonoBehaviour:
     the Temburong River, or immerse yourself in the culture of Kampong Ayer water
     village. With its blend of modernity and tradition, Brunei offers a captivating
     travel experience in Southeast Asia.
-  - G
+  - Type G
   - 240 V
   - Brunei Darussalam Dollar
   - B$
@@ -1631,7 +1631,7 @@ MonoBehaviour:
     Veliko Tarnovo, or relax in the resort town of Varna. With its rich history,
     vibrant culture, and natural beauty, Bulgaria offers a diverse and rewarding
     travel experience.
-  - CF
+  - Type C, F
   - 230 V
   - Bulgaria Lev
   - "\u043B\u0432"
@@ -1679,7 +1679,7 @@ MonoBehaviour:
     mosques of Bobo-Dioulasso, or experience the Mask Festival in Banfora. With its
     rich cultural heritage and warm hospitality, Burkina Faso offers a unique and
     authentic travel experience in West Africa.
-  - CE
+  - Type C, E
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -1727,7 +1727,7 @@ MonoBehaviour:
     trails of Kibira National Park, or discover the secrets of Lake Tanganyika's
     shores. With its rich cultural tapestry and untouched beauty, Burundi invites
     you to embark on a journey unlike any other.
-  - CE
+  - Type C, E
   - 220 V
   - Burundian Franc
   - FBu
@@ -1861,7 +1861,7 @@ MonoBehaviour:
     the rich traditions of the Fulani people. With its diverse landscapes, colorful
     festivals, and warm hospitality, Cameroon invites you to embark on a journey
     that dances to the rhythm of its own unique melody.
-  - CE
+  - Type C, E
   - 220 V
   - Central African CFA franc
   - F.CFA
@@ -1910,7 +1910,7 @@ MonoBehaviour:
     Old Town, or immerse yourself in the vibrant cultural tapestry of Toronto. From
     the majestic Rockies to the coastal wonders of Newfoundland. Canada is ready
     to be explored.
-  - AB
+  - Type A, B
   - 120 V
   - Canada Dollar
   - C$
@@ -1973,7 +1973,7 @@ MonoBehaviour:
     streets of Mindelo, hike the rugged trails of Santo Ant\xE3o, or unwind on the
     pristine beaches of Sal. A unique place with its fusion of African and Portuguese
     influences."
-  - CF
+  - Type C, F
   - 230 V
   - Cape Verdean escudo
   - Esc
@@ -2021,7 +2021,7 @@ MonoBehaviour:
     across the savannah. Explore the mystical ruins of Zinga, encounter majestic
     wildlife in Dzanga-Sangha National Park, or immerse yourself in the vibrant culture
     of Bangui''s markets. '
-  - CE
+  - Type C, E
   - 220 V
   - Central African CFA franc
   - F.CFA
@@ -2068,7 +2068,7 @@ MonoBehaviour:
     rock art tells stories of the past. Explore the diverse landscapes of the Tibesti
     Mountains, encounter nomadic communities in the Sahel, or witness the breathtaking
     spectacle of the Guelta d'Archei oasis.
-  - CDEF
+  - Type C, D, E, F
   - 220 V
   - Central African CFA franc
   - F.CFA
@@ -2115,7 +2115,7 @@ MonoBehaviour:
     of the Atacama Desert, marvel at the towering peaks of Patagonia, or wander through
     the colorful streets of Valpara\xEDso. With its diverse geography, delicious
     cuisine, and welcoming people, Chile offers an unforgettable journey for travelers."
-  - CL
+  - Type C, L
   - 220 V
   - Chile Peso
   - CL$
@@ -2192,7 +2192,10 @@ MonoBehaviour:
   - Oceania
   - Easter island
   - Easter island
-  - 
+  - Welcome to Easter Island, where ancient mysteries and stunning landscapes await.
+    Explore iconic moai statues, witness volcanic craters, and relax on Breathtaking
+    beaches. Immerse yourself in Rapa Nui culture, from traditional dances to delicious
+    cuisine. Discover the magic of this remote island in the South Pacific.
   - 
   - 
   - 
@@ -2230,7 +2233,7 @@ MonoBehaviour:
     of culture and innovation. Explore the iconic Great Wall, wander through the
     historic alleyways of Beijing's hutongs, or marvel at the futuristic skyline
     of Shanghai. With its rich history, diverse landscapes, and dynamic cities.
-  - ACI
+  - Type A, C, I
   - 220 V
   - China Yuan Renminbi
   - "\r\n\xA5"
@@ -2277,7 +2280,7 @@ MonoBehaviour:
     charm of Cartagena's Old Town, trek through the biodiverse landscapes of the
     Amazon rainforest, or salsa the night away in the streets of Cali. Colombia offers
     an exhilarating adventure for travelers.
-  - AB
+  - Type A, B
   - 110 V
   - Colombia Peso
   - Col$
@@ -2367,7 +2370,10 @@ MonoBehaviour:
   - North America
   - Providencia and Santa Catalina
   - Providencia and Santa Catalina
-  - 
+  - Welcome to Providencia and Santa Catalina, where Caribbean charm meets natural
+    beauty. Dive into turquoise waters with vibrant marine life, explore pristine
+    beaches and lush rainforests, and indulge in fresh seafood cuisine. Whether relaxing
+    in hammocks or diving into local culture, discover an unforgettable island escape.
   - 
   - 
   - 
@@ -2401,7 +2407,10 @@ MonoBehaviour:
   - North America
   - "San Andr\xE9s"
   - San Andres
-  - 
+  - "Welcome to San Andr\xE9s, where turquoise waters merge with white sandy beaches
+    and lush forests. Indulge in seafood cuisine, sway to reggae and calypso rhythms,
+    and immerse yourself in the laid-back island vibe\u2014a unique blend of Colombian
+    and Caribbean cultures awaits your unforgettable escape into paradise."
   - 
   - 
   - 
@@ -2440,7 +2449,7 @@ MonoBehaviour:
     into the kaleidoscopic coral reefs of Moheli, or hike through the lush jungles
     of Grande Comore. With its fusion of Swahili, Arabic, and French cultures in
     the heart of the Indian Ocean.
-  - CE
+  - Type C, E
   - 220 V
   - Comorian Franc
   - FC
@@ -2487,7 +2496,7 @@ MonoBehaviour:
     Corcovado National Park, surf the waves of Tamarindo Beach, or zip line through
     the canopy in Monteverde Cloud Forest. With its commitment to conservation and
     ecotourism you will have an amazing time exploring this country!
-  - AB
+  - Type A, B
   - 120 V
   - Costa Rica Colon
   - "\u20A1"
@@ -2646,7 +2655,7 @@ MonoBehaviour:
     of Dubrovnik's Old Town, island-hop along the Dalmatian coast, or wander through
     the cascading waterfalls of Plitvice Lakes. With its rich history, stunning landscapes,
     and it's Mediterranean charm. It's worth a visit!
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -2702,7 +2711,7 @@ MonoBehaviour:
     art, and cuisine. From the tobacco fields of Vi\xF1ales to the untouched beauty
     of Baracoa, Cuba offers a journey unlike any other, where every moment is filled
     with passion and authenticity.\r\n\r\n\r\n\r\n\r\n"
-  - ABCL
+  - Type A, B, C, L
   - 110 V / 220 V
   - Cuba Peso
   - "\r\n\u20B1"
@@ -2750,7 +2759,7 @@ MonoBehaviour:
     Old Town, bask in the golden sands of Ayia Napa, or wander through the tranquil
     villages of the Troodos Mountains. Indulge in the flavors of Cypriot cuisine,
     from savory souvlaki to sweet loukoumades.
-  - G
+  - Type G
   - 230 V
   - Euro
   - "\u20AC"
@@ -2798,7 +2807,7 @@ MonoBehaviour:
     Prague's Old Town, marvel at the Gothic splendor of \u010Cesk\xFD Krumlov, or
     unwind in the thermal spas of Karlovy Vary. With its rich history, architectural
     wonders, and Bohemian allure waiting to be seen"
-  - CE
+  - Type C, E
   - 230 V
   - Czech Republic Koruna
   - "K\u010D\u200E"
@@ -2848,7 +2857,7 @@ MonoBehaviour:
   - Welcome to the Democratic Republic of the Congo. Explore the untamed beauty of
     Virunga National Park, witness the thundering waters of the Congo River, or immerse
     yourself in the vibrant cultures of Kinshasa.
-  - CEF
+  - Type C, E, F
   - 220 V
   - Congolese Franc
   - FC
@@ -2896,7 +2905,7 @@ MonoBehaviour:
     of Bornholm, or indulge in the culinary delights of Aarhus. Immerse yourself
     in the cozy concept of hygge, whether sipping coffee in a quaint caf\xE9 or strolling
     through lush gardens."
-  - CEFK
+  - Type C, E, F, K
   - 230 V
   - Denmark Krone
   - kr
@@ -2943,7 +2952,7 @@ MonoBehaviour:
     landscapes, and ancient cultures thrive in the heart of the Horn of Africa. Explore
     the bustling markets of Djibouti City, dive into the vibrant coral reefs of the
     Gulf of Tadjoura, or trek through the otherworldly landscapes of Lake Assal.
-  - CEFK
+  - Type C, E, F, K
   - 220 V
   - Djiboutian Franc
   - Fdj
@@ -2992,7 +3001,7 @@ MonoBehaviour:
     Reserve, or unwind on the secluded beaches of Secret Bay. Immerse yourself in
     the vibrant culture of Kalinago villages, where traditions endure amidst natural
     wonders.
-  - DG
+  - Type D, G
   - 230 V
   - Dominican Peso
   - RD$
@@ -3039,7 +3048,7 @@ MonoBehaviour:
     the eye can see. Explore the historic streets of Santo Domingo's Colonial Zone,
     hike to the cascading waters of El Lim\xF3n waterfall, or lounge beneath swaying
     palms in Punta Cana."
-  - AB
+  - Type A, B
   - 120 V
   - "Dominican Republic Peso\r"
   - RD$
@@ -3087,7 +3096,7 @@ MonoBehaviour:
     dive into the waters of Atauro Island, or trek through the lush jungles of the
     interior. Immerse yourself in the vibrant culture of the Tetum and Portuguese
     heritage, where rituals and customs echo centuries of history.
-  - CEFI
+  - Type C, E, F, I
   - 220 V
   - United States Dollar
   - $
@@ -3130,12 +3139,12 @@ MonoBehaviour:
   - South America
   - Ecuador
   - "Ecuador|Gal\xE1pagos Islands"
-  - Welcome to Ecuador, where the wonders of the Andes, the mysteries of the Amazon,
-    and the enchantment of the Galapagos await. Explore the bustling markets of Otavalo,
-    hike through the lush cloud forests of Mindo, or marvel at the wildlife of the
-    Galapagos Islands. With its diverse landscapes, rich indigenous cultures, and
-    warm-hearted people, Ecuador offers an adventure that transcends the ordinary.
-  - AB
+  - Welcome to the Galapagos Islands, where nature's wonders and unique biodiversity
+    await. Dive into crystal-clear waters to witness the marine life. Encounter giant
+    tortoises, blue-footed boobies, and marine iguanas found nowhere else on Earth.
+    Whether snorkeling with playful sea lions or trekking through lava fields, the
+    Galapagos offer an adventure immersed in the wonders of the natural world.
+  - Type A, B
   - 120 V
   - United States Dollar
   - $
@@ -3225,7 +3234,13 @@ MonoBehaviour:
   - South America
   - "Gal\xE1pagos Islands"
   - 
-  - 
+  - Welcome to the Galapagos Islands, where nature's marvels and unique biodiversity
+    await. Dive into the crystal-clear waters to witness the enchanting marine life
+    that inspired Charles Darwin's theory of evolution. Explore the volcanic landscapes
+    and encounter giant tortoises, blue-footed boobies, and marine iguanas found
+    nowhere else on Earth. Whether you're snorkeling alongside playful sea lions
+    or trekking through ancient lava fields, the Galapagos Islands offer an adventure
+    that immerses you in the wonders of the natural world.
   - 
   - 
   - 
@@ -3271,7 +3286,7 @@ MonoBehaviour:
     in the labyrinthine streets of Cairo, or dive into the vibrant chaos of Khan
     El Khalili bazaar. With its blend of ancient wonders and modern marvels, Egypt
     promises an unforgettable journey into history.
-  - CF
+  - Type C, F
   - 220 V
   - Egypt Pound
   - "E\xA3"
@@ -3319,7 +3334,7 @@ MonoBehaviour:
     uncover the secrets of Mayan ruins, or savor the flavors of pupusas in colorful
     markets. With its fusion of indigenous culture and Spanish heritage, El Salvador
     offers a captivating journey off the beaten path.
-  - AB
+  - Type A, B
   - 120 V
   - United States Dollar|Bitcoin
   - "$|\u20BF"
@@ -3397,7 +3412,7 @@ MonoBehaviour:
     of Malabo, trek through the dense jungles of Bioko Island, or unwind on the pristine
     beaches of Annob\xF3n. Immerse yourself in the vibrant cultures of Fang and Bubi
     peoples, where traditions blend with modern influences."
-  - CE
+  - Type C, E
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -3446,7 +3461,7 @@ MonoBehaviour:
     the rugged beauty of the Dankalia region. Immerse yourself in the rich cultures
     of Tigrinya, Tigre, and other ethnic groups, where traditions thrive amidst breathtaking
     landscapes.
-  - CL
+  - Type C, L
   - 230 V
   - Eritrean Nakfa
   - Nfk
@@ -3493,7 +3508,7 @@ MonoBehaviour:
     song and dance festivals. Explore the cobbled streets of Tallinn''s Old Town,
     wander through the picturesque landscapes of Lahemaa National Park, or relax
     on the sandy shores of Saaremaa. '
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -3541,7 +3556,7 @@ MonoBehaviour:
     of the Malolotja Nature Reserve, or unwind in the tranquil beauty of Mlilwane
     Wildlife Sanctuary. Immerse yourself in the vibrant festivals and ceremonies
     that celebrate the rich heritage of the Swazi people.
-  - M
+  - Type M
   - 230 V
   - Swazi Lilangeni
   - L
@@ -3589,7 +3604,7 @@ MonoBehaviour:
     of the Simien Mountains, or discover the rock-hewn churches of Lalibela. Immerse
     yourself in the rich traditions of Ethiopian coffee ceremonies and the rhythmic
     sounds of traditional music.
-  - CF
+  - Type C, F
   - 220 V
   - Ethiopian Birr
   - "\u1265\u122D"
@@ -3637,7 +3652,7 @@ MonoBehaviour:
     Suva, dive into the kaleidoscopic underwater world of the Yasawa Islands, or
     trek through the verdant interior of Viti Levu. Immerse yourself in the rich
     traditions of Fijian culture.
-  - I
+  - Type I
   - 240 V
   - '
 
@@ -3686,7 +3701,7 @@ MonoBehaviour:
     pristine forests of Lapland, or relax in a traditional sauna by a tranquil lake.
     Immerse yourself in the rich Finnish culture, from the iconic design of Alvar
     Aalto to the exhilarating experience of ice swimming.
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -3734,7 +3749,7 @@ MonoBehaviour:
     savor the culinary delights of Provence, or wander through the vineyards of Bordeaux.
     Immerse yourself in the rich artistic heritage, from the masterpieces of the
     Louvre to the enchanting gardens of Versailles.
-  - CE
+  - Type C, E
   - 230 V
   - Euro
   - "\u20AC"
@@ -3785,7 +3800,7 @@ MonoBehaviour:
   - Welcome to Gabon. Discover the vibrant biodiversity of Loango National Park,
     relax on the sandy shores of Libreville, or encounter majestic gorillas in the
     depths of the jungle.
-  - C
+  - Type C
   - 220 V
   - Central African CFA franc
   - F.CFA
@@ -3833,7 +3848,7 @@ MonoBehaviour:
     mountains of the Caucasus, or relax in the vineyards of Kakheti. Immerse yourself
     in the rich history and warm hospitality of Georgian culture, from traditional
     supra feasts to the haunting polyphonic music.
-  - CF
+  - Type C, F
   - 220 V
   - Georgian Lari
   - "\u20BE"
@@ -3881,7 +3896,7 @@ MonoBehaviour:
     Black Forest, or cruise along the Rhine. Immerse yourself in the rich cultural
     heritage, from the classical music of Beethoven to the contemporary art scene
     of Berlin.
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -3931,7 +3946,7 @@ MonoBehaviour:
   - Welcome to Ghana. Explore the bustling markets of Accra, delve into the ancient
     history of the Ashanti Kingdom in Kumasi, or unwind on the golden shores of Cape
     Coast.
-  - DG
+  - Type D, G
   - 230 V
   - Ghana Cedi
   - "GH\u20B5"
@@ -3981,7 +3996,7 @@ MonoBehaviour:
     Greece, from the Acropolis to the olive groves of Crete. With its azure seas,
     sun-drenched islands, and warm hospitality, Greece offers a journey of discovery
     and enchantment in the cradle of Western civilization.
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -4030,7 +4045,7 @@ MonoBehaviour:
     waters of Grand Anse Beach, or hike through the verdant interior of the island.
     Immerse yourself in the vibrant rhythms of calypso music and the flavors of local
     spices.
-  - G
+  - Type G
   - 230 V
   - Eastern Caribbean dollar
   - EC$
@@ -4077,7 +4092,7 @@ MonoBehaviour:
     ancient ruins and vibrant markets. Explore misty highlands, dive into Lake Atitl\xE1n,
     and marvel at Tikal's ruins. Embrace indigenous cultures, savor traditional cuisine,
     and discover a land of magic and mystery."
-  - AB
+  - Type A, B
   - 120 V
   - Guatemala Quetzal
   - Q
@@ -4237,7 +4252,7 @@ MonoBehaviour:
     Conakry, trek through the lush forests of Fouta Djallon, or discover the remote
     beauty of the \xCEles de Los archipelago. Immerse yourself in the rhythms of
     traditional music and dance, and savor the flavors of authentic Guinean cuisine."
-  - CFK
+  - Type C, F, K
   - 220 V
   - Guinean Franc
   - FG
@@ -4281,7 +4296,7 @@ MonoBehaviour:
   - Guinea-Bissau
   - Guinea-Bissau
   - Guinea-Bissau
-  - C
+  - Type C
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -4369,10 +4384,10 @@ MonoBehaviour:
   - Haiti
   - Haiti
   - Haiti
-  - AB
+  - Type A, B
   - 110 V
   - Haitian Gourde
-  - G
+  - Type G
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -4416,7 +4431,7 @@ MonoBehaviour:
     and pristine beaches beckon with their turquoise waters. Explore the mysteries
     of Cop\xE1n's archaeological site, dive into the vibrant coral reefs of the Bay
     Islands, or trek through the lush jungles of La Mosquitia."
-  - AB
+  - Type A, B
   - 120 V
   - Honduras Lempira
   - L
@@ -4497,7 +4512,7 @@ MonoBehaviour:
     and vibrant culture. Explore historic castles, unwind in thermal baths, or savor
     traditional dishes like goulash. With its rich heritage and scenic landscapes
     along the Danube, Hungary offers a journey steeped in romance and charm.
-  - CF
+  - Type C, F
   - 230 V
   - 'Hungary Forint
 
@@ -4567,7 +4582,7 @@ MonoBehaviour:
   - Iceland
   - Iceland
   - Iceland
-  - CF
+  - Type C, F
   - 230 V
   - Iceland Krona
   - kr
@@ -4619,7 +4634,7 @@ MonoBehaviour:
   - India
   - India
   - India
-  - CDM
+  - Type C, D, M
   - 230 V
   - India Rupee
   - "\u20B9"
@@ -4670,7 +4685,7 @@ MonoBehaviour:
   - Indonesia
   - Indonesia
   - Indonesia
-  - CF
+  - Type C, F
   - 230 V
   - Indonesia Rupiah
   - Rp
@@ -4741,7 +4756,7 @@ MonoBehaviour:
   - Iran
   - Iran
   - Iran
-  - CF
+  - Type C, F
   - 230 V
   - Iran Rial
   - "\uFDFC"
@@ -4785,7 +4800,7 @@ MonoBehaviour:
   - Iraq
   - Iraq
   - Iraq
-  - CDG
+  - Type C, D, G
   - 230 V
   - Iraqi Dinar
   - "\u062F.\u0639"
@@ -4829,7 +4844,7 @@ MonoBehaviour:
   - Ireland
   - Ireland
   - Ireland
-  - G
+  - Type G
   - 230 V
   - Euro
   - "\u20AC"
@@ -4877,7 +4892,7 @@ MonoBehaviour:
   - Israel
   - Israel
   - Israel
-  - CH
+  - Type C, H
   - 230 V
   - Israel Shekel
   - "\u20AA"
@@ -4921,7 +4936,7 @@ MonoBehaviour:
   - Italy
   - Italy
   - Italy
-  - CFL
+  - Type C, F, L
   - 230 V
   - Euro
   - "\u20AC"
@@ -4972,7 +4987,7 @@ MonoBehaviour:
   - Jamaica
   - Jamaica
   - Jamaica
-  - AB
+  - Type A, B
   - 110 V
   - Jamaica Dollar
   - J$
@@ -5016,7 +5031,7 @@ MonoBehaviour:
   - Japan
   - Japan
   - Japan
-  - AB
+  - Type A, B
   - 100 V
   - Japan Yen
   - "\xA5"
@@ -5108,7 +5123,7 @@ MonoBehaviour:
   - Kazakhstan
   - Kazakhstan
   - Kazakhstan
-  - CF
+  - Type C, F
   - 220 V
   - Kazakhstan Tenge
   - "\u043B\u0432"
@@ -5152,7 +5167,7 @@ MonoBehaviour:
   - Kenya
   - Kenya
   - Kenya
-  - G
+  - Type G
   - 240 V
   - Kenyan Shilling
   - KSh
@@ -5225,7 +5240,7 @@ MonoBehaviour:
   - Kiribati
   - Kiribati
   - Kiribati
-  - I
+  - Type I
   - 240 V
   - Kiribati Dollar
   - KI
@@ -5269,7 +5284,7 @@ MonoBehaviour:
   - Kosovo
   - Kosovo
   - Kosovo
-  - CF
+  - Type C, F
   - 230 V
   - '(Official)Euro
 
@@ -5315,7 +5330,7 @@ MonoBehaviour:
   - Kuwait
   - Kuwait
   - Kuwait
-  - G
+  - Type G
   - 240 V
   - Kuwaiti Dinar
   - "\u062F.\u0643"
@@ -5359,7 +5374,7 @@ MonoBehaviour:
   - Kyrgyzstan
   - Kyrgyzstan
   - Kyrgyzstan
-  - CF
+  - Type C, F
   - 220 V
   - Kyrgyzstan Som
   - "\u043B\u0432"
@@ -5403,7 +5418,7 @@ MonoBehaviour:
   - Laos
   - Laos
   - Laos
-  - ABCDEF
+  - Type A, B, C, D, E, F
   - 230 V
   - Laos Kip
   - "\u20AD"
@@ -5449,7 +5464,7 @@ MonoBehaviour:
   - Latvia
   - Latvia
   - Latvia
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -5493,7 +5508,7 @@ MonoBehaviour:
   - Lebanon
   - Lebanon
   - Lebanon
-  - CDG
+  - Type C, D, G
   - 230 V
   - 'Lebanon Pound
 
@@ -5539,7 +5554,7 @@ MonoBehaviour:
   - Lesotho
   - Lesotho
   - Lesotho
-  - M
+  - Type M
   - 220 V
   - Lesotho Loti
   - L
@@ -5583,7 +5598,7 @@ MonoBehaviour:
   - Liberia
   - Liberia
   - Liberia
-  - AB
+  - Type A, B
   - 120 V
   - Liberia Dollar
   - L$
@@ -5627,7 +5642,7 @@ MonoBehaviour:
   - Libya
   - Libya
   - Libya
-  - CL
+  - Type C, L
   - 230 V
   - Libyan Dinar
   - "\u0644.\u062F"
@@ -5671,7 +5686,7 @@ MonoBehaviour:
   - Liechtenstein
   - Liechtenstein
   - Liechtenstein
-  - CJ
+  - Type C, J
   - 230 V
   - Swiss franc
   - "\u20A3"
@@ -5715,7 +5730,7 @@ MonoBehaviour:
   - Lithuania
   - Lithuania
   - Lithuania
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -5759,7 +5774,7 @@ MonoBehaviour:
   - Luxembourg
   - Luxembourg
   - Luxembourg
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -5803,7 +5818,7 @@ MonoBehaviour:
   - Madagascar
   - Madagascar
   - Madagascar
-  - CE
+  - Type C, E
   - 230 V
   - Malagasy Ariary
   - Ar
@@ -5847,7 +5862,7 @@ MonoBehaviour:
   - Malawi
   - Malawi
   - Malawi
-  - G
+  - Type G
   - 230 V
   - Malawian Kwacha
   - K
@@ -5891,7 +5906,7 @@ MonoBehaviour:
   - Malaysia
   - Malaysia
   - Malaysia
-  - G
+  - Type G
   - 240 V
   - Malaysia Ringgit
   - RM
@@ -5961,7 +5976,7 @@ MonoBehaviour:
   - Maldives
   - Maldives
   - Maldives
-  - CDGJKL
+  - Type C, D, G, J, K, L
   - 230 V
   - Maldivian Rufiyaa
   - "\u0783"
@@ -6007,7 +6022,7 @@ MonoBehaviour:
   - Mali
   - Mali
   - Mali
-  - CE
+  - Type C, E
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -6051,7 +6066,7 @@ MonoBehaviour:
   - Malta
   - Malta
   - Malta
-  - G
+  - Type G
   - 230 V
   - Euro
   - "\u20AC"
@@ -6099,7 +6114,7 @@ MonoBehaviour:
   - Marshall Islands
   - Marshall Islands
   - Marshall Islands
-  - AB
+  - Type A, B
   - 120 V
   - United States Dollar
   - $
@@ -6143,7 +6158,7 @@ MonoBehaviour:
   - Mauritania
   - Mauritania
   - Mauritania
-  - C
+  - Type C
   - 220 V
   - Mauritanian Ouguiya
   - UM
@@ -6187,7 +6202,7 @@ MonoBehaviour:
   - Mauritius
   - Mauritius
   - Mauritius
-  - CG
+  - Type C, G
   - 230 V
   - Mauritius Rupee
   - "\u20A8"
@@ -6234,7 +6249,7 @@ MonoBehaviour:
     and Guanajuato, and bask in the sun-kissed beaches of the Riviera Maya. Explore
     ancient civilizations at iconic sites like Chichen Itza, and tantalize your taste
     buds with the diverse flavors of Mexican cuisine, from street tacos to mole.
-  - AB
+  - Type A, B
   - 127V
   - Mexican peso
   - Mex$
@@ -6483,7 +6498,7 @@ MonoBehaviour:
   - Micronesia
   - Micronesia
   - Micronesia
-  - AB
+  - Type A, B
   - 120 V
   - United States Dollar
   - $
@@ -6527,7 +6542,7 @@ MonoBehaviour:
   - Moldova
   - Moldova
   - Moldova
-  - CF
+  - Type C, F
   - 230 V
   - Moldovan Leu
   - L
@@ -6571,7 +6586,7 @@ MonoBehaviour:
   - Monaco
   - Monaco
   - Monaco
-  - CEF
+  - Type C, E, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -6615,7 +6630,7 @@ MonoBehaviour:
   - Mongolia
   - Mongolia
   - Mongolia
-  - CE
+  - Type C, E
   - 230 V
   - Mongolia Tughrik
   - "\u20AE"
@@ -6659,7 +6674,7 @@ MonoBehaviour:
   - Montenegro
   - Montenegro
   - Montenegro
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -6703,7 +6718,7 @@ MonoBehaviour:
   - Morocco
   - Morocco
   - Morocco
-  - CE
+  - Type C, E
   - 220 V
   - Moroccan Dirham
   - "\u062F.\u0645."
@@ -6747,7 +6762,7 @@ MonoBehaviour:
   - Mozambique
   - Mozambique
   - Mozambique
-  - CFM
+  - Type C, F, M
   - 220 V
   - Mozambique Metical
   - MT
@@ -6791,7 +6806,7 @@ MonoBehaviour:
   - Myanmar
   - Myanmar
   - Myanmar
-  - ACDFGI
+  - Type A, C, D, F, G, I
   - 230 V
   - Myanmar Kyat
   - "K\u200E"
@@ -6835,7 +6850,7 @@ MonoBehaviour:
   - Namibia
   - Namibia
   - Namibia
-  - DM
+  - Type D, M
   - 220 V
   - Namibia Dollar
   - N$
@@ -6882,7 +6897,7 @@ MonoBehaviour:
     beaches, coral reefs, and remnants of WWII history. Immerse in the unique culture
     and warm hospitality of this hidden gem. Nauru invites you to discover its natural
     beauty and rich heritage!
-  - I
+  - Type I
   - 240 V
   - Australian Dollar
   - A$
@@ -6929,7 +6944,7 @@ MonoBehaviour:
     await. Explore the Himalayas, immerse in spiritual sites like Kathmandu's Durbar
     Square, and discover the warmth of Nepali hospitality. Nepal offers a journey
     of breathtaking beauty and cultural richness!
-  - CDM
+  - Type C, D, M
   - 230 V
   - Nepal Rupee
   - "\u0930\u0941"
@@ -6982,7 +6997,7 @@ MonoBehaviour:
     to savoring Dutch treats like stroopwafels and pancakes, visitors find plenty
     to enjoy. With rich artistic heritage and captivating maritime history, adventure
     and discovery await!
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -7038,7 +7053,7 @@ MonoBehaviour:
   - New Zealand
   - New Zealand
   - New Zealand
-  - I
+  - Type I
   - 230 V
   - '
 
@@ -7098,7 +7113,7 @@ MonoBehaviour:
     Reserve or relax on Lake Nicaragua's tranquil shores. From the vibrant Garifuna
     culture to the breathtaking Apoyo Lagoon vistas, Nicaragua promises surprises
     at every turn!"
-  - A
+  - Type A
   - 120 V
   - "Nicaragua C\xF3rdoba"
   - C$
@@ -7155,7 +7170,7 @@ MonoBehaviour:
   - Niger
   - Niger
   - Niger
-  - CDEF
+  - Type C, D, E, F
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -7199,7 +7214,7 @@ MonoBehaviour:
   - Nigeria
   - Nigeria
   - Nigeria
-  - DG
+  - Type D, G
   - 230 V
   - Nigeria Naira
   - "\u20A6"
@@ -7243,7 +7258,7 @@ MonoBehaviour:
   - North Korea
   - North Korea
   - North Korea
-  - C
+  - Type C
   - 220 V
   - North Korea Won
   - "\u20A9"
@@ -7287,7 +7302,7 @@ MonoBehaviour:
   - North Macedonia
   - North Macedonia
   - North Macedonia
-  - CF
+  - Type C, F
   - 230 V
   - Macedonia Denar
   - "\u0434\u0435\u043D"
@@ -7331,7 +7346,7 @@ MonoBehaviour:
   - Norway
   - Norway
   - Norway
-  - CF
+  - Type C, F
   - 230 V
   - Norway Krone
   - kr
@@ -7375,7 +7390,7 @@ MonoBehaviour:
   - Oman
   - Oman
   - Oman
-  - G
+  - Type G
   - 240 V
   - Oman Rial
   - "\uFDFC"
@@ -7419,7 +7434,7 @@ MonoBehaviour:
   - Pakistan
   - Pakistan
   - Pakistan
-  - CD
+  - Type C, D
   - 230 V
   - Pakistan Rupee
   - "\u20A8"
@@ -7466,7 +7481,7 @@ MonoBehaviour:
   - Palau
   - Palau
   - Palau
-  - AB
+  - Type A, B
   - 120 V
   - United States Dollar
   - $
@@ -7510,7 +7525,7 @@ MonoBehaviour:
   - Palestine
   - Palestine
   - Palestine
-  - CH
+  - Type C, H
   - 230 V
   - 'shekels
 
@@ -7561,7 +7576,7 @@ MonoBehaviour:
     converge. Explore the Panama Canal, stroll through Casco Viejo's colonial streets,
     or relax on the stunning beaches. With vibrant culture and diverse landscapes,
     Panama offers endless adventures!
-  - AB
+  - Type A, B
   - 120 V
   - Panama Balboa
   - B/.
@@ -7608,7 +7623,7 @@ MonoBehaviour:
     vibrant tribal cultures. Explore ancient traditions, dive into coral reefs teeming
     with marine life, and trek through remote wilderness. Papua New Guinea invites
     you to uncover its natural wonders and rich cultural heritage!
-  - I
+  - Type I
   - 240 V
   - Australian Dollar
   - A$
@@ -7656,7 +7671,7 @@ MonoBehaviour:
     into the mysteries of the Gran Chaco, or unwind along the Paran\xE1 River's tranquil
     shores. With its vibrant culture and untamed wilderness, Paraguay invites you
     to embark on a journey of discovery and adventure."
-  - C
+  - Type C
   - 220 V
   - Paraguay Guarani
   - Gs
@@ -7708,7 +7723,7 @@ MonoBehaviour:
     adventure through Lima's bustling markets. With its rich cultural heritage, diverse
     landscapes, and warm-hearted people, Peru promises a journey of discovery and
     wonder.
-  - AC
+  - Type A, C
   - 220 V
   - Peru Sol
   - S/.
@@ -7788,7 +7803,7 @@ MonoBehaviour:
   - Philippines
   - Philippines
   - Philippines
-  - ABC
+  - Type A, B, C
   - 220 V
   - Philippines Peso
   - "\u20B1"
@@ -7837,7 +7852,7 @@ MonoBehaviour:
   - Poland
   - Poland
   - Poland
-  - CE
+  - Type C, E
   - 230 V
   - "Polish z\u0142oty"
   - "z\u0142"
@@ -7881,7 +7896,7 @@ MonoBehaviour:
   - Portugal
   - Portugal
   - Portugal
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -7929,7 +7944,7 @@ MonoBehaviour:
   - Qatar
   - Qatar
   - Qatar
-  - G
+  - Type G
   - 240 V
   - Qatar Riyal
   - "\uFDFC"
@@ -7973,7 +7988,7 @@ MonoBehaviour:
   - Republic of the Congo
   - Republic of the Congo
   - Republic of the Congo
-  - CE
+  - Type C, E
   - 230 V
   - Congolese Franc
   - FC
@@ -8017,7 +8032,7 @@ MonoBehaviour:
   - Romania
   - Romania
   - Romania
-  - CF
+  - Type C, F
   - 230 V
   - Romania Leu
   - lei
@@ -8093,7 +8108,7 @@ MonoBehaviour:
   - Russia
   - Russia
   - Russia
-  - CF
+  - Type C, F
   - 220 V
   - Russia Ruble
   - "\u20BD"
@@ -8137,7 +8152,7 @@ MonoBehaviour:
   - Rwanda
   - Rwanda
   - Rwanda
-  - CJ
+  - Type C, J
   - 230 V
   - Rwandan Franc
   - "R\u20A3"
@@ -8181,7 +8196,7 @@ MonoBehaviour:
   - Saint Vincent and the Grenadines
   - Saint Vincent and the Grenadines
   - Saint Vincent and the Grenadines
-  - ABG
+  - Type A, B, G
   - 110 V / 230 V
   - Eastern Caribbean Dollar
   - EC$
@@ -8225,7 +8240,7 @@ MonoBehaviour:
   - Samoa
   - Samoa
   - Samoa
-  - I
+  - Type I
   - 230 V
   - "Samoan T\u0101l\u0101"
   - WS$
@@ -8269,7 +8284,7 @@ MonoBehaviour:
   - San Marino
   - San Marino
   - San Marino
-  - CFL
+  - Type C, F, L
   - 230 V
   - Euro
   - "\u20AC"
@@ -8313,7 +8328,7 @@ MonoBehaviour:
   - "S\xE3o Tom\xE9 and Pr\xEDncipe"
   - "S\xE3o Tom\xE9 and Pr\xEDncipe"
   - "S\xE3o Tom\xE9 and Pr\xEDncipe"
-  - CF
+  - Type C, F
   - 230 V
   - "S\xE3o Tom\xE9 and Pr\xEDncipe Dobra"
   - Db
@@ -8357,7 +8372,7 @@ MonoBehaviour:
   - Saudi Arabia
   - Saudi Arabia
   - Saudi Arabia
-  - G
+  - Type G
   - 230 V
   - Saudi Arabia Riyal
   - "\uFDFC"
@@ -8445,7 +8460,7 @@ MonoBehaviour:
   - Serbia
   - Serbia
   - Serbia
-  - CF
+  - Type C, F
   - 230 V
   - Serbia Dinar
   - "\u0434\u0438\u043D"
@@ -8489,7 +8504,7 @@ MonoBehaviour:
   - Seychelles
   - Seychelles
   - Seychelles
-  - G
+  - Type G
   - 240 V
   - Seychelles Rupee
   - "\u20A8"
@@ -8533,7 +8548,7 @@ MonoBehaviour:
   - Sierra Leone
   - Sierra Leone
   - Sierra Leone
-  - DG
+  - Type D, G
   - 230 V
   - Sierra Leonean Leone
   - Le
@@ -8577,7 +8592,7 @@ MonoBehaviour:
   - Singapore
   - Singapore
   - Singapore
-  - G
+  - Type G
   - 230 V
   - Singapore Dollar
   - S$
@@ -8635,7 +8650,7 @@ MonoBehaviour:
   - Slovakia
   - Slovakia
   - Slovakia
-  - CE
+  - Type C, E
   - 230 V
   - Euro
   - "\u20AC"
@@ -8679,7 +8694,7 @@ MonoBehaviour:
   - Slovenia
   - Slovenia
   - Slovenia
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -8728,7 +8743,7 @@ MonoBehaviour:
   - Solomon Islands
   - Solomon Islands
   - Solomon Islands
-  - GI
+  - Type G, I
   - 230 V
   - Solomon Islands Dollar
   - SI$
@@ -8772,7 +8787,7 @@ MonoBehaviour:
   - Somalia
   - Somalia
   - Somalia
-  - C
+  - Type C
   - 220 V
   - Somalia Shilling
   - S
@@ -8816,7 +8831,7 @@ MonoBehaviour:
   - South Africa
   - South Africa
   - South Africa
-  - 'Belize: '
+  - Type D, M, N
   - 230 V
   - South Africa Rand
   - R
@@ -8860,7 +8875,7 @@ MonoBehaviour:
   - South Korea
   - South Korea
   - South Korea
-  - CF
+  - Type C, F
   - 220 V
   - Eastern Caribbean Dollar
   - EC$
@@ -8904,7 +8919,7 @@ MonoBehaviour:
   - South Sudan
   - South Sudan
   - South Sudan
-  - CD
+  - Type C, D
   - 230 V
   - South Sudanese pound
   - "SS\xA3"
@@ -8948,7 +8963,7 @@ MonoBehaviour:
   - Spain
   - Spain
   - Spain
-  - CF
+  - Type C, F
   - 230 V
   - Euro
   - "\u20AC"
@@ -9002,7 +9017,7 @@ MonoBehaviour:
   - Sri Lanka
   - Sri Lanka
   - Sri Lanka
-  - DG
+  - Type D, G
   - 230 V
   - Sri Lanka Rupee
   - "\u20A8"
@@ -9054,7 +9069,7 @@ MonoBehaviour:
   - Saint Kitts and Nevis
   - Saint Kitts and Nevis
   - Saint Kitts and Nevis
-  - DG
+  - Type D, G
   - 230 V
   - Eastern Caribbean Dollar
   - EC$
@@ -9098,7 +9113,7 @@ MonoBehaviour:
   - Saint Lucia
   - Saint Lucia
   - Saint Lucia
-  - G
+  - Type G
   - 230 V
   - Eastern Caribbean Dollar
   - EC$
@@ -9142,7 +9157,7 @@ MonoBehaviour:
   - Sudan
   - Sudan
   - Sudan
-  - CD
+  - Type C, D
   - 230 V
   - Sudanese Pound
   - "\u062C.\u0633"
@@ -9230,7 +9245,7 @@ MonoBehaviour:
   - Sweden
   - Sweden
   - Sweden
-  - CF
+  - Type C, F
   - 230 V
   - Swedish Krona
   - Kr
@@ -9291,7 +9306,7 @@ MonoBehaviour:
   - Switzerland
   - Switzerland
   - Switzerland
-  - CJ
+  - Type C, J
   - 230 V
   - Swiss franc
   - "\u20A3"
@@ -9379,7 +9394,7 @@ MonoBehaviour:
   - Taiwan
   - Taiwan
   - Taiwan
-  - AB
+  - Type A, B
   - 110 V
   - Taiwan New Dollar
   - NT$
@@ -9454,7 +9469,7 @@ MonoBehaviour:
   - Tajikistan
   - Tajikistan
   - Tajikistan
-  - CF
+  - Type C, F
   - 220 V
   - Tajikistani Somoni
   - SM
@@ -9498,7 +9513,7 @@ MonoBehaviour:
   - Tanzania
   - Tanzania
   - Tanzania
-  - DG
+  - Type D, G
   - 230 V
   - Tanzanian shilling
   - TZS
@@ -9612,7 +9627,7 @@ MonoBehaviour:
   - The Bahamas
   - The Bahamas
   - The Bahamas
-  - AB
+  - Type A, B
   - 115 V
   - Bahamian Dollar
   - B$
@@ -9656,7 +9671,7 @@ MonoBehaviour:
   - The Gambia
   - The Gambia
   - The Gambia
-  - G
+  - Type G
   - 230 V
   - Gambian Dalasi
   - D
@@ -9700,7 +9715,7 @@ MonoBehaviour:
   - Togo
   - Togo
   - Togo
-  - C
+  - Type C
   - 220 V
   - West African CFA franc
   - F.CFA
@@ -9744,7 +9759,7 @@ MonoBehaviour:
   - Tonga
   - Tonga
   - 
-  - I
+  - Type I
   - 240 V
   - "Tongan pa\u02BBanga"
   - T$
@@ -9788,7 +9803,7 @@ MonoBehaviour:
   - Trinidad and Tobago
   - Trinidad and Tobago
   - 
-  - AB
+  - Type A, B
   - 115 V
   - Trinidad and Tobago Dollar
   - TT$
@@ -9832,7 +9847,7 @@ MonoBehaviour:
   - Tunisia
   - Tunisia
   - 
-  - CE
+  - Type C, E
   - 230 V
   - Tunisian Dinar
   - "\u062F.\u062A"
@@ -9876,7 +9891,7 @@ MonoBehaviour:
   - Turkey
   - Turkey
   - 
-  - CF
+  - Type C, F
   - 230 V
   - Turkey Lira
   - "\u20BA"
@@ -9928,10 +9943,10 @@ MonoBehaviour:
   - Turkmenistan
   - Turkmenistan
   - Turkmenistan
-  - CF
+  - Type C, F
   - 220 V
   - Turkmenistan Manat
-  - m
+  - Type M
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -9972,7 +9987,7 @@ MonoBehaviour:
   - Tuvalu
   - Tuvalu
   - Tuvalu
-  - I
+  - Type I
   - 230 V
   - Tuvalu Dollar
   - $T
@@ -10016,7 +10031,7 @@ MonoBehaviour:
   - Uganda
   - Uganda
   - Uganda
-  - G
+  - Type G
   - 240 V
   - Ugandan Shilling
   - UGX
@@ -10060,7 +10075,7 @@ MonoBehaviour:
   - Ukraine
   - Ukraine
   - Ukraine
-  - CF
+  - Type C, F
   - 230 V
   - Ukraine Hryvnia
   - "\u20B4"
@@ -10104,7 +10119,7 @@ MonoBehaviour:
   - United Arab Emirates
   - United Arab Emirates
   - United Arab Emirates
-  - G
+  - Type G
   - 230 V
   - United Arab Emirates Dirham
   - "\u062F.\u0625"
@@ -10164,7 +10179,7 @@ MonoBehaviour:
   - United Kingdom
   - United Kingdom
   - United Kingdom
-  - G
+  - Type G
   - 230 V
   - United Kingdom Pound
   - "\xA3"
@@ -10252,7 +10267,7 @@ MonoBehaviour:
     like Tex-Mex and New England seafood. Explore iconic landmarks like the Statue
     of Liberty and the Grand Canyon, making the USA a land of endless adventure and
     discovery across its states and territories!
-  - AB
+  - Type A, B
   - 120 V
   - United States Dollar
   - $
@@ -10410,7 +10425,7 @@ MonoBehaviour:
     relax on the pristine beaches of Punta del Este, or savor the flavors of traditional
     asado. With its blend of colonial charm, natural beauty, and laid-back lifestyle,
     Uruguay offers a unique and enchanting escape.
-  - CFL
+  - Type C, F, L
   - 220 V
   - Uruguay Peso
   - $U
@@ -10470,7 +10485,7 @@ MonoBehaviour:
     domes of Bukhara, or wander through the winding alleys of Khiva's old town. Immerse
     yourself in Uzbek culture, from traditional music and dance to the art of silk
     weaving.
-  - CF
+  - Type C, F
   - 220 V
   - Uzbekistan Som
   - "\u043B\u0432"
@@ -10518,7 +10533,7 @@ MonoBehaviour:
     markets of Port Vila, dive into the vibrant underwater world of Espiritu Santo,
     or trek through the dense jungles of Tanna. Immerse yourself in the rich cultural
     traditions of the Ni-Vanuatu people, from ancient ceremonies to mesmerizing dances.
-  - I
+  - Type I
   - 230 V
   - Vanuatu Vatu
   - VT
@@ -10567,7 +10582,7 @@ MonoBehaviour:
     through the tranquil Vatican Gardens. Immerse yourself in the spiritual atmosphere
     of this holy city, where pilgrims from around the globe gather to experience
     the heart of Christianity.
-  - CFL
+  - Type C, F, L
   - 230 V
   - Euro
   - "\u20AC"
@@ -10614,7 +10629,7 @@ MonoBehaviour:
     rhythms of Caribbean culture. Explore the dramatic landscapes of Canaima National
     Park, relax on the pristine beaches of Los Roques archipelago, or hike through
     the dense jungles of the Amazon.
-  - AB
+  - Type A, B
   - 120 V
   - "(Official) Venezuela Bol\xEDvar\n(De facto) US Dollar"
   - Bs
@@ -10664,7 +10679,7 @@ MonoBehaviour:
     yourself in the flavors of Vietnamese cuisine, from savory pho to crispy banh
     mi. Or visit Hoi An, where ancient architecture and lantern-lit streets offer
     a glimpse into Vietnam's past.
-  - ABCD
+  - Type A, B, C, D
   - 220 V
   - "Viet Nam Dong\r"
   - "\u20AB"
@@ -10718,7 +10733,7 @@ MonoBehaviour:
     stunning landscapes and architectural wonders. Explore the labyrinthine streets
     of Sana'a's Old City, marvel at the towering cliffs of Socotra Island, or wander
     through the ancient ruins of Shibam.
-  - ADG
+  - Type A, D, G
   - 230 V
   - Yemen Rial
   - "\uFDFC"
@@ -10765,7 +10780,7 @@ MonoBehaviour:
     River and vast wilderness combines with the adventurous spirit. Explore the pristine
     landscapes of South Luangwa National Park, cruise along the Zambezi River, or
     witness the thundering power of the Victoria Falls.
-  - CDG
+  - Type C, D, G
   - 230 V
   - Zambian Kwacha
   - ZK
@@ -10813,7 +10828,7 @@ MonoBehaviour:
     Park, or journey through the mystical ruins of Great Zimbabwe. Immerse yourself
     in the rich cultural heritage of the Shona and Ndebele peoples, and experience
     the warmth of Zimbabwean hospitality.
-  - DG
+  - Type D, G
   - 240 V
   - Zimbabwe Dollar
   - Z$
@@ -10861,7 +10876,7 @@ MonoBehaviour:
     and witness the serene beauty of untouched landscapes. From encounters with unique
     wildlife to the mesmerizing spectacle of the aurora australis, Antarctica offers
     an unforgettable journey into the heart of the frozen world.
-  - CG
+  - Type C, G
   - 230 V
   - 'Euro
 

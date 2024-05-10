@@ -60,13 +60,17 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, bottomPadding);
 
-        dateManager.resetScrollRect += ScrollRectRebuildLayout;
+        dateManager.resetScrollRect += ScrollRectResetLayout;
+        dateManager.rebuildScrollRect += ScrollRectRebuildLayout;
+    }
+
+    private void ScrollRectResetLayout() {
+        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        myScrollRect.normalizedPosition = new Vector2(0, 1);
     }
 
     private void ScrollRectRebuildLayout() {
-        Debug.Log("EE");
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
-        myScrollRect.normalizedPosition = new Vector2(0, 1);
     }
 
     IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {

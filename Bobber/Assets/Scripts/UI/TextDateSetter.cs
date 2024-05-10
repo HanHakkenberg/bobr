@@ -11,7 +11,7 @@ public class TextDateSetter : MonoBehaviour {
     void Start() {
         dateText = GetComponent<TextMeshProUGUI>();
         rectTransform = GetComponent<RectTransform>();
-        DateManager.Instance.dateChanged += SetText;
+        DateManager.Instance.nonYearChange += SetText;
         SetText();
     }
 

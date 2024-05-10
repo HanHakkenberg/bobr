@@ -8,7 +8,7 @@ public class ChangeColor : MonoBehaviour {
 
     void Start() {
         DateManager.Instance.mapChanged += SetCountryRegion;
-        DateManager.Instance.dateChanged += ChangeObjectColorS;
+        DateManager.Instance.nonYearChange += ChangeObjectColorS;
         SetCountryRegion();
         ChangeObjectColorS();
     }

@@ -5,18 +5,16 @@ using System;
 using TMPro;
 
 public class DatePanal : MonoBehaviour {
-    public TextMeshProUGUI yearText;
-    public TextMeshProUGUI monthdayText;
+    private TextMeshProUGUI monthdayText;
 
     void Start() {
-        DateManager.Instance.dateChanged += UpdateText;
+        monthdayText = GetComponent<TextMeshProUGUI>();
+        DateManager.Instance.nonYearChange += UpdateText;
         UpdateText();
     }
 
     public void UpdateText() {
         DateTime currentDate = DateManager.Instance.CurrentDate;
-
-        yearText.text = currentDate.Year.ToString();
 
         string monthAbbreviation = currentDate.ToString("MMM");
         int dayOfMonth = currentDate.Day;

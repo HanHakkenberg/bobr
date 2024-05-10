@@ -9,7 +9,7 @@ public class ColorIndexData : ScriptableObject {
     public List<AnimationCurve> animationCurves = new List<AnimationCurve>();
     public List<string> reasoning = new List<string>();
     public List<string> countryRegionName = new List<string>();
-    public string[] colorNames;
+    public CollorInfo[] colorInfo;
 
     public Color defaultColor = Color.blue;
 
@@ -41,4 +41,19 @@ public class ColorIndexData : ScriptableObject {
         // Return -1 if the string is not found
         return -1;
     }
+
+    public string[] GetColorName() {
+        string[] _colorNames = new string[colorInfo.Length];
+
+        for(int i = 0; i < colorInfo.Length; i++) {
+            _colorNames[i] = colorInfo[i].collorName;
+        }
+        return _colorNames;
+    }
+}
+
+[System.Serializable]
+public class CollorInfo{
+    public string collorName;
+    public string collorInfo;
 }
