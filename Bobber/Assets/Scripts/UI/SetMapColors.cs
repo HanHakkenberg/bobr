@@ -9,6 +9,7 @@ public class SetMapColors : MonoBehaviour
     public RectTransform[] colorDisplays;
     private Image[] colorDisplayImages;
     private TextMeshProUGUI[] colorDisplayTexts;
+    public RectTransform topUI;
 
     void Start()
     {
@@ -43,5 +44,6 @@ public class SetMapColors : MonoBehaviour
             colorDisplayImages[i].color = colorToSet[i].color;
             colorDisplays[i].gameObject.SetActive(true);
         }
+        LayoutRebuilder.ForceRebuildLayoutImmediate(topUI);
     }
 }
