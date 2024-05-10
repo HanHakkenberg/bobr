@@ -21,8 +21,8 @@ MonoBehaviour:
     y: 30
     width: 1920
     height: 947
-  m_MinSize: {x: 780, y: 592}
-  m_MaxSize: {x: 16005, y: 18042}
+  m_MinSize: {x: 781, y: 613}
+  m_MaxSize: {x: 16006, y: 18063}
   vertical: 0
   controlID: -1
 --- !u!114 &2
@@ -136,8 +136,8 @@ MonoBehaviour:
     y: 0
     width: 1368
     height: 947
-  m_MinSize: {x: 504, y: 592}
-  m_MaxSize: {x: 12004, y: 18042}
+  m_MinSize: {x: 505, y: 613}
+  m_MaxSize: {x: 12005, y: 18063}
   vertical: 1
   controlID: -1
 --- !u!114 &4
@@ -162,8 +162,8 @@ MonoBehaviour:
     y: 0
     width: 1368
     height: 676
-  m_MinSize: {x: 504, y: 321}
-  m_MaxSize: {x: 12004, y: 8021}
+  m_MinSize: {x: 505, y: 342}
+  m_MaxSize: {x: 12005, y: 8042}
   vertical: 0
   controlID: -1
 --- !u!114 &5
@@ -185,8 +185,8 @@ MonoBehaviour:
     y: 0
     width: 351
     height: 676
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 221}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 6}
   m_Panes:
   - {fileID: 6}
@@ -220,10 +220,10 @@ MonoBehaviour:
   m_ViewDataDictionary: {fileID: 0}
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 112}
-      m_SelectedIDs: 12530000
-      m_LastClickedID: 21266
-      m_ExpandedIDs: e4f4ffffeef4ffff52fbffff803d0000043e0000364100006a410000624c0000344d0000644d00008c4d0000c64d0000ee4d00007e4e00004e4f0000d64f00003c51000066510000ea51000058520000c4520000ec52000026530000b653000066560000
+      scrollPos: {x: 0, y: 0}
+      m_SelectedIDs: 7e4e0000
+      m_LastClickedID: 20094
+      m_ExpandedIDs: e4f4ffff52fbffff903c0000803d0000a43e0000c63e00006c40000078400000364100006a41000094410000684200008e420000ee420000f8420000fe4200001643000028430000324300008e430000c4430000da430000e6430000fe43000002440000624c0000bc4c0000344d0000644d00008c4d00009e4d0000ee4d0000644e00007e4e0000d44e00004e4f0000d64f0000d450000066510000ea51000058520000c4520000ec5200000053000026530000ae530000b653000066560000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -268,10 +268,10 @@ MonoBehaviour:
     y: 0
     width: 661
     height: 676
-  m_MinSize: {x: 202, y: 321}
-  m_MaxSize: {x: 4002, y: 8021}
+  m_MinSize: {x: 202, y: 342}
+  m_MaxSize: {x: 4002, y: 8042}
   vertical: 1
-  controlID: 8350
+  controlID: 58100
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -336,9 +336,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: 767.492, y: -609.4698, z: 133.67299}
+    m_Target: {x: 606.4257, y: 2426.3948, z: -622.12573}
     speed: 2
-    m_Value: {x: 767.492, y: -609.4698, z: 133.67299}
+    m_Value: {x: 606.4257, y: 2426.3948, z: -622.12573}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -385,13 +385,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.025185006, y: -0.010869895, z: -0.00047133345, w: 0.99971306}
+    m_Target: {x: 0.032682262, y: -0.024522776, z: -0.00056861155, w: -0.99925506}
     speed: 2
-    m_Value: {x: -0.025182754, y: -0.010868924, z: -0.0004712913, w: 0.9996237}
+    m_Value: {x: 0.032679312, y: -0.024520563, z: -0.00056856027, w: -0.9991649}
   m_Size:
-    m_Target: 617.1659
+    m_Target: 47.731533
     speed: 2
-    m_Value: 617.1659
+    m_Value: 47.731533
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -461,8 +461,8 @@ MonoBehaviour:
     y: 465
     width: 661
     height: 211
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 102, y: 121}
+  m_MaxSize: {x: 4002, y: 4021}
   m_ActualView: {fileID: 12}
   m_Panes:
   - {fileID: 12}
@@ -523,7 +523,7 @@ MonoBehaviour:
   m_ViewDataDictionary: {fileID: 0}
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: 19812
+  m_LastSelectedObjectID: 16050
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -646,22 +646,22 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts
+    - Assets/Prefab
     m_Globs: []
     m_OriginalText: 
   m_ViewMode: 1
   m_StartGridSize: 83
   m_LastFolders:
-  - Assets/Scripts
+  - Assets/Prefab
   m_LastFoldersGridSize: 83
   m_LastProjectPath: D:\Unity\Projects\Bobber\bobr\Bobber
   m_LockTracker:
     m_IsLocked: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 58}
-    m_SelectedIDs: 7c670000
-    m_LastClickedID: 26492
-    m_ExpandedIDs: 000000007a6700007c6700007e6700008067000094670000
+    scrollPos: {x: 0, y: 31}
+    m_SelectedIDs: 8e670000
+    m_LastClickedID: 26510
+    m_ExpandedIDs: 000000007a6700007c6700007e67000080670000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -714,9 +714,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: 12530000
-    m_LastClickedInstanceID: 21266
-    m_HadKeyboardFocusLastEvent: 1
+    m_SelectedInstanceIDs: 7e4e0000
+    m_LastClickedInstanceID: 20094
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: c6230000a23c0000be3e0000183d0000c23b00003a4d00002c4f0000cece03002865000044410800306e0000fc6d0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -807,7 +807,7 @@ MonoBehaviour:
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectInstanceID: -1
-  m_LastVerticalScrollValue: 414
+  m_LastVerticalScrollValue: 544
   m_GlobalObjectId: 
   m_LockTracker:
     m_IsLocked: 0
