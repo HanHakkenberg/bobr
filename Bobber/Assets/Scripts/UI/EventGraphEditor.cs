@@ -1,7 +1,4 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 
 public class EventGraphEditor : GraphEditor {
@@ -80,9 +77,8 @@ public class EventGraphEditor : GraphEditor {
             if(dateParts.Length > 1) {
                 _dataSplit[i + 2] += " ~ " + dateParts[1].Substring(5);
             }
-            if(dateParts[0].Contains("0000")) {
-                dateParts[0] = currentYear.ToString() + dateParts[0].Substring(4);
-            } else if(!dateParts[0].Contains(currentYear.ToString())) {
+
+            if(!dateParts[0].Contains(currentYear.ToString()) && !dateParts[0].Contains("0000")) {
                 break;
             }
 
@@ -91,6 +87,7 @@ public class EventGraphEditor : GraphEditor {
                     dateParts[c] = currentYear.ToString() + dateParts[c].Substring(4);
                 }
 
+                Debug.Log(dateParts[c]);
                 currentDate = DateTime.Parse(dateParts[c]);
                 daysPassed = (currentDate - startDate).Days;
                 key = new Keyframe(daysPassed, randomL);

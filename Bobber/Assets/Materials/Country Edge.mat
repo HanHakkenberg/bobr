@@ -7,8 +7,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Only Edge Material
-  m_Shader: {fileID: 4800000, guid: 4e0135a9eb883e343bcf3f06fe71e5f2, type: 3}
+  m_Name: Country Edge
+  m_Shader: {fileID: 10755, guid: 0000000000000000f000000000000000, type: 0}
   m_ShaderKeywords: _GLOSSYREFLECTIONS_OFF _SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A _SPECULARHIGHLIGHTS_OFF
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -66,10 +66,11 @@ Material:
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1
-    - _OutlineWidth: 1.1
+    - _OutlineWidth: 2
     - _OutlneWidth: 1
     - _Parallax: 0.02
     - _PulseRateMod: 4
+    - _Shininess: 0.078125
     - _SmoothnessTextureChannel: 1
     - _SpecularHighlights: 0
     - _SrcBlend: 1
@@ -77,12 +78,12 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - _Albedo: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.084905684, g: 0.084905684, b: 0.084905684, a: 1}
     - _ColorInterior: {r: 0, g: 0, b: 0, a: 0.25}
     - _ColorInteriorFaded: {r: 0.09999997, g: 0.09999997, b: 0.09999997, a: 0.1}
     - _ColorInteriorOcc: {r: 1, g: 0, b: 0, a: 0.15}
     - _ColorInteriorOccFaded: {r: 1, g: 0, b: 0, a: 0.05}
     - _ColorOutline: {r: 0, g: 0, b: 0, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _OutlineColor: {r: 0.16981131, g: 0.16981131, b: 0.16981131, a: 1}
+    - _OutlineColor: {r: 0.8301887, g: 0.29369882, b: 0.29369882, a: 1}
   m_BuildTextureStacks: []
