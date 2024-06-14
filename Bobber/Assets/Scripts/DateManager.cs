@@ -7,7 +7,6 @@ using Unity.Collections;
 using UnityEditor;
 using System.Linq;
 using static DateManager;
-using UnityEditor.XR;
 
 public class DateManager : MonoBehaviour {
 

@@ -23,6 +23,8 @@ public class ChangeColor : MonoBehaviour {
                         string parentName = countryRegionRenderers[i].gameObject.transform.parent.name;
                         if(parentName != "World County Cut") {
                             countryRegionRenderers[i].regionIndex[0] = DateManager.Instance._currentData.GetCountryRegionIndex(parentName);
+                        } else {
+                            countryRegionRenderers[i].regionIndex[0] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].gameObject.name);
                         }
                     } else {
                         countryRegionRenderers[i].regionIndex[j] = countryRegionRenderers[i].regionIndex[0];
@@ -38,7 +40,7 @@ public class ChangeColor : MonoBehaviour {
         for(int i = 0; i < countryRegionRenderers.Length; i++) {
             for(int q = 0; q < countryRegionRenderers[i].regions.Length; q++) {
                 if(countryRegionRenderers[i].regionIndex[q] != -1) {
-                    countryRegionRenderers[i].myRenderer.materials[q].color = DateManager.Instance._currentData.GetColor(countryRegionRenderers[i].regionIndex[q], _currentDay);
+                    countryRegionRenderers[i].myRenderer.materials[q + countryRegionRenderers[i].defaultIndex].color = DateManager.Instance._currentData.GetColor(countryRegionRenderers[i].regionIndex[q], _currentDay);
                     //Color outlineColor = countryRegionRenderers[i].myRenderer.materials[q].color * outlineLightenFactor;
                     //countryRegionRenderers[i].myRenderer.materials[q].SetColor("_ColorOutline", outlineColor);
                 } else {
