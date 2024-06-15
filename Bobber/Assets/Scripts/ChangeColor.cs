@@ -40,7 +40,11 @@ public class ChangeColor : MonoBehaviour {
         for(int i = 0; i < countryRegionRenderers.Length; i++) {
             for(int q = 0; q < countryRegionRenderers[i].regions.Length; q++) {
                 if(countryRegionRenderers[i].regionIndex[q] != -1) {
-                    countryRegionRenderers[i].myRenderer.materials[q + countryRegionRenderers[i].defaultIndex].color = DateManager.Instance._currentData.GetColor(countryRegionRenderers[i].regionIndex[q], _currentDay);
+                    if(countryRegionRenderers[i].myRenderer.materials.Length > q + countryRegionRenderers[i].defaultIndex) {
+                        countryRegionRenderers[i].myRenderer.materials[q + countryRegionRenderers[i].defaultIndex].color = DateManager.Instance._currentData.GetColor(countryRegionRenderers[i].regionIndex[q], _currentDay);
+                    } else {
+                        Debug.LogError(countryRegionRenderers[i].name);
+                    }
                     //Color outlineColor = countryRegionRenderers[i].myRenderer.materials[q].color * outlineLightenFactor;
                     //countryRegionRenderers[i].myRenderer.materials[q].SetColor("_ColorOutline", outlineColor);
                 } else {
