@@ -46,9 +46,9 @@ MonoBehaviour:
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 964
+    x: 933
     y: 73
-    width: 324
+    width: 354
     height: 582
   m_ViewDataDictionary: {fileID: 0}
   m_SerializedViewNames: []
@@ -93,23 +93,23 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 324
+      width: 354
       height: 561
     m_Scale: {x: 0.43828124, y: 0.43828124}
-    m_Translation: {x: 162, y: 280.5}
+    m_Translation: {x: 177, y: 280.5}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -369.62567
+      x: -403.85028
       y: -640
-      width: 739.25134
+      width: 807.70056
       height: 1280
     m_MinimalGUI: 1
   m_defaultScale: 0.43828124
-  m_LastWindowPixelSize: {x: 324, y: 582}
+  m_LastWindowPixelSize: {x: 354, y: 582}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000001000000000000
@@ -134,7 +134,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1290
+    width: 1289
     height: 947
   m_MinSize: {x: 505, y: 613}
   m_MaxSize: {x: 12005, y: 18063}
@@ -160,7 +160,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1290
+    width: 1289
     height: 603
   m_MinSize: {x: 505, y: 342}
   m_MaxSize: {x: 12005, y: 8042}
@@ -183,7 +183,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 348
+    width: 347
     height: 603
   m_MinSize: {x: 201, y: 221}
   m_MaxSize: {x: 4001, y: 4021}
@@ -215,15 +215,15 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 73
-    width: 347
+    width: 346
     height: 582
   m_ViewDataDictionary: {fileID: 0}
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 2239}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-      m_ExpandedIDs: fac2fdff30b8ffffc0f4ffffe6f4ffff52fbffff9a3c0000d63c0000bc3d0000c03d0000ce3d0000143e00006a3e0000c43e00001040000096400000c6400000d8400000e64000002a410000ce410000e44a00002c4b0000324b0000484b0000924b0000984b0000d64b0000104c0000484c00004e4c0000704c0000e04c0000fe4c0000184d0000364d0000664d0000c04d0000d84d0000164e0000044f0000624f0000784f0000b44f00000e5000001c50000068500000785000008450000090500000a4500000ae500000c25000003e51000042510000f4510000fc5200004653000066530000e0530000
+      scrollPos: {x: 0, y: 2175}
+      m_SelectedIDs: e8410000
+      m_LastClickedID: 16872
+      m_ExpandedIDs: 52fbffff724c000018500000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -264,14 +264,14 @@ MonoBehaviour:
   - {fileID: 11}
   m_Position:
     serializedVersion: 2
-    x: 348
+    x: 347
     y: 0
-    width: 616
+    width: 586
     height: 603
   m_MinSize: {x: 202, y: 342}
   m_MaxSize: {x: 4002, y: 8042}
   vertical: 1
-  controlID: 106860
+  controlID: 2170
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -289,10 +289,10 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 616
-    height: 448
-  m_MinSize: {x: 202, y: 221}
-  m_MaxSize: {x: 4002, y: 4021}
+    width: 586
+    height: 482
+  m_MinSize: {x: 201, y: 221}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 9}
   m_Panes:
   - {fileID: 9}
@@ -320,10 +320,10 @@ MonoBehaviour:
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 348
+    x: 347
     y: 73
-    width: 614
-    height: 427
+    width: 584
+    height: 461
   m_ViewDataDictionary: {fileID: 0}
   m_ShowContextualTools: 0
   m_WindowGUID: cc27987af1a868c49b0894db9c0f5429
@@ -336,9 +336,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -67.12863, y: 10.2535305, z: -6.4225054}
+    m_Target: {x: -16.045078, y: -8.023258, z: -28.314331}
     speed: 2
-    m_Value: {x: -67.12863, y: 10.2535305, z: -6.4225054}
+    m_Value: {x: -16.045078, y: -8.023258, z: -28.314331}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -385,13 +385,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.054304264, y: 0.934423, z: -0.31225276, w: 0.16251202}
+    m_Target: {x: -0.2148545, y: 0.23945563, z: 0.054446008, w: 0.94527674}
     speed: 2
-    m_Value: {x: 0.05430407, y: 0.9344197, z: -0.31225166, w: 0.16251144}
+    m_Value: {x: 0.2148545, y: -0.23945563, z: -0.05444601, w: -0.9452768}
   m_Size:
-    m_Target: 13.708905
+    m_Target: 3.5583663
     speed: 2
-    m_Value: 13.708905
+    m_Value: 3.5583663
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -458,11 +458,11 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 448
-    width: 616
-    height: 155
-  m_MinSize: {x: 102, y: 121}
-  m_MaxSize: {x: 4002, y: 4021}
+    y: 482
+    width: 586
+    height: 121
+  m_MinSize: {x: 101, y: 121}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 12}
   m_Panes:
   - {fileID: 12}
@@ -490,10 +490,10 @@ MonoBehaviour:
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 348
-    y: 521
-    width: 614
-    height: 134
+    x: 347
+    y: 555
+    width: 584
+    height: 100
   m_ViewDataDictionary: {fileID: 0}
 --- !u!114 &13
 MonoBehaviour:
@@ -523,7 +523,7 @@ MonoBehaviour:
   m_ViewDataDictionary: {fileID: 0}
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: 17180
+  m_LastSelectedObjectID: 16872
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -539,9 +539,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 964
+    x: 933
     y: 0
-    width: 326
+    width: 356
     height: 603
   m_MinSize: {x: 102, y: 121}
   m_MaxSize: {x: 4002, y: 4021}
@@ -598,7 +598,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 603
-    width: 1290
+    width: 1289
     height: 344
   m_MinSize: {x: 231, y: 271}
   m_MaxSize: {x: 10001, y: 10021}
@@ -630,7 +630,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 676
-    width: 1289
+    width: 1288
     height: 323
   m_ViewDataDictionary: {fileID: 0}
   m_SearchFilter:
@@ -659,9 +659,9 @@ MonoBehaviour:
     m_IsLocked: 1
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 90640000
-    m_LastClickedID: 25744
-    m_ExpandedIDs: 000000007c64000080640000
+    m_SelectedIDs: ca640000
+    m_LastClickedID: 25802
+    m_ExpandedIDs: 00000000be640000c0640000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -689,7 +689,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 000000007c64000080640000
+    m_ExpandedIDs: 00000000be640000c0640000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -714,9 +714,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: 
-    m_LastClickedInstanceID: 0
-    m_HadKeyboardFocusLastEvent: 1
+    m_SelectedInstanceIDs: e8410000
+    m_LastClickedInstanceID: 16872
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: c6230000a23c0000be3e0000183d0000c23b00003a4d00002c4f0000cece03002865000044410800306e0000fc6d0000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -760,9 +760,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 1290
+    x: 1289
     y: 0
-    width: 630
+    width: 631
     height: 947
   m_MinSize: {x: 276, y: 71}
   m_MaxSize: {x: 4001, y: 4021}
@@ -795,9 +795,9 @@ MonoBehaviour:
     m_Tooltip: 
   m_Pos:
     serializedVersion: 2
-    x: 1290
+    x: 1289
     y: 73
-    width: 629
+    width: 630
     height: 926
   m_ViewDataDictionary: {fileID: 0}
   m_ObjectsLockedBeforeSerialization: []
