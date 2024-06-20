@@ -45,7 +45,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         GetComponentInChildren<RectMask2D>().enabled = true;
 
         canvasHeight = canvasRectTransform.rect.height;
-        bottomPadding = -(canvasHeight / 2) + bottomPadding;
+        bottomPadding = canvasHeight * -bottomPadding;
         topPadding = topPadding * canvasHeight;
 
         Vector2 sizeDelta = panelRectTransform.sizeDelta;

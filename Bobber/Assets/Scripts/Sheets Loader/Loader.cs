@@ -113,6 +113,8 @@ public class Loader : MonoBehaviour {
 
     public IEnumerator WaitFrame() {
         yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
     }
 
     public void ProcessDataInstantly(string data, System.Action<string> onCompleted) {
