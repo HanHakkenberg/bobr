@@ -67,6 +67,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     private void ScrollRectResetLayout() {
         LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
         myScrollRect.normalizedPosition = new Vector2(0, 1);
+        myScrollRect.velocity = new Vector2(-10, 0);
     }
 
     private void ScrollRectRebuildLayout() {

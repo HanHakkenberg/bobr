@@ -69,7 +69,7 @@ public class DateManager : MonoBehaviour {
             if(selectedRegionChanged != null) {
                 Debug.Log("Region Changed");
                 selectedRegionChanged.Invoke();
-                rebuildScrollRect.Invoke();
+                resetScrollRect.Invoke();
             }
         }
 
