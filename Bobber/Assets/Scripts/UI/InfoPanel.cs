@@ -16,6 +16,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
     public float canvasHeight;
+    public RectTransform upperPannel;
 
     private Vector2 originalLocalPointerPosition;
     public Vector2 originalPanelLocalPosition;
@@ -45,8 +46,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         GetComponentInChildren<RectMask2D>().enabled = true;
 
         canvasHeight = canvasRectTransform.rect.height;
-        bottomPadding = canvasHeight * -bottomPadding;
-        topPadding = topPadding * canvasHeight;
+        Debug.Log("Height" + Screen.height);
+
+        bottomPadding = (-upperPannel.rect.height / 2) + bottomPadding;
+        topPadding = (upperPannel.rect.height / 2) - topPadding;
 
         Vector2 sizeDelta = panelRectTransform.sizeDelta;
         sizeDelta.y = canvasHeight * panelHeightPercent;
