@@ -6,7 +6,7 @@ public class RegionNameHolder : MonoBehaviour {
     public string[] regions;
     public MeshRenderer myRenderer;
     public int[] regionIndex;
-    public int borderIndex = 1;
+    [HideInInspector]public int borderIndex = 1;
 
     private void Awake() {
         myRenderer = GetComponent<MeshRenderer>();

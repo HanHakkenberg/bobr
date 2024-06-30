@@ -15,11 +15,11 @@ D:/Unity/Projects/Bobber/bobr/Bobber
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-50467
+50578
 Successfully changed project path to: D:/Unity/Projects/Bobber/bobr/Bobber
 D:/Unity/Projects/Bobber/bobr/Bobber
 Using Asset Import Pipeline V2.
-Refreshing native plugins compatible for Editor in 42.22 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 46.37 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2020.3.7f1 (dd97f2c94397)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Resources/UnitySubsystems
@@ -35,186 +35,16 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56976
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56072
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003797 seconds.
+Registered in 0.003973 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 34.55 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 42.52 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  3.836 seconds
+- Completed reload, in  3.815 seconds
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.000968 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 34.96 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.057 seconds
-Platform modules already initialized, skipping
-========================================================================
-Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1357 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 68.0 MB.
-System memory in use after: 68.1 MB.
-
-Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 1796.
-Total: 2.787100 ms (FindLiveObjects: 0.575000 ms CreateObjectMapping: 0.094400 ms MarkObjects: 2.036900 ms  DeleteObjects: 0.078600 ms)
-
-========================================================================
-Received Import Request.
-  path: Assets/Sprites/eyeball-icon-png-eye-icon-1.png
-  artifactKey: Guid(c914c3d61648a1b4b9bb835ff5b82d8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/eyeball-icon-png-eye-icon-1.png using Guid(c914c3d61648a1b4b9bb835ff5b82d8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65a7f74e7a2be70f53a6e5411f6ae10e') in 0.219526 seconds
-  Import took 0.222155 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000394 seconds.
-  path: Assets/Sprites/Background Blank.png
-  artifactKey: Guid(0a5b162bed227ca488d71c980173848d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Background Blank.png using Guid(0a5b162bed227ca488d71c980173848d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '13a40a8f6245df18c661bc11a6d5113c') in 0.053438 seconds
-  Import took 0.056050 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000404 seconds.
-  path: Assets/Sprites/Place.png
-  artifactKey: Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Place.png using Guid(2dc7f6e96f2a6f94b8b9036007424067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd76d5646b82a21f7995a25af012c708e') in 0.028058 seconds
-  Import took 0.031009 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000559 seconds.
-  path: Assets/Sprites/Open Close Button.png
-  artifactKey: Guid(a835f5c3f4feaf549b52ebeb1c8d851b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Open Close Button.png using Guid(a835f5c3f4feaf549b52ebeb1c8d851b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c02765122e5e2cf56a07279e52584641') in 0.031203 seconds
-  Import took 0.034374 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000356 seconds.
-  path: Assets/Sprites/Color Fill.png
-  artifactKey: Guid(8c546af1503c612438580ff7688b88f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Color Fill.png using Guid(8c546af1503c612438580ff7688b88f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b389a1480d105778450672e4f9e7e171') in 0.029119 seconds
-  Import took 0.032492 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000477 seconds.
-  path: Assets/Sprites/Background (1).png
-  artifactKey: Guid(342faad6efec6344b8e277efdcc9003a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Background (1).png using Guid(342faad6efec6344b8e277efdcc9003a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '60828feb3a36629ce2fefdeba9eafaf5') in 0.026189 seconds
-  Import took 0.029872 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000445 seconds.
-  path: Assets/Sprites/background white.png
-  artifactKey: Guid(4d6fd01a504c1f444af6b7e900909e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/background white.png using Guid(4d6fd01a504c1f444af6b7e900909e94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '426ee4d7855aca36072cbf3ce2c1950b') in 0.038418 seconds
-  Import took 0.042661 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000352 seconds.
-  path: Assets/Sprites/New Project.png
-  artifactKey: Guid(eac05c7316d065c439196214bc69f4bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/New Project.png using Guid(eac05c7316d065c439196214bc69f4bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '55f37f39662c2a97965687b79fde4683') in 0.025565 seconds
-  Import took 0.028748 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000321 seconds.
-  path: Assets/Sprites/Name Holder.png
-  artifactKey: Guid(8c3bb61a851eaea4da6940d9c0f50c52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Name Holder.png using Guid(8c3bb61a851eaea4da6940d9c0f50c52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3f143e4d512d77c19e4e04a138d4efa') in 0.031317 seconds
-  Import took 0.036211 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000357 seconds.
-  path: Assets/Sprites/Information Icon.png
-  artifactKey: Guid(093564e50465f5a45b025649daf382c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Information Icon.png using Guid(093564e50465f5a45b025649daf382c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd2b42b7407331b29b14bdbe5c461eb86') in 0.042030 seconds
-  Import took 0.045865 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000355 seconds.
-  path: Assets/Sprites/UI Sprites.png
-  artifactKey: Guid(c492975624614a441bfd3ee4e7b7bb1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/UI Sprites.png using Guid(c492975624614a441bfd3ee4e7b7bb1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b0e3f94cc23cbe4c2b2b10725110cf38') in 0.045659 seconds
-  Import took 0.050782 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000332 seconds.
-  path: Assets/Sprites/Background (2).png
-  artifactKey: Guid(e5084253326d3bd43844898874378f3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Background (2).png using Guid(e5084253326d3bd43844898874378f3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd54e5fcfa7136e9d50b259e53246478f') in 0.046701 seconds
-  Import took 0.052177 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000342 seconds.
-  path: Assets/Sprites/City.png
-  artifactKey: Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/City.png using Guid(93f9299c81bf93240ba6a78a156ab1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bd4391c1a91b859ca40f2778e4df4db') in 0.031260 seconds
-  Import took 0.034723 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000441 seconds.
-  path: Assets/Sprites/Arrow.png
-  artifactKey: Guid(ab871986e98dc0549ad928e416692f16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Arrow.png using Guid(ab871986e98dc0549ad928e416692f16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '923c12337f75ac15a70b73c183fe36e1') in 0.027458 seconds
-  Import took 0.032319 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000410 seconds.
-  path: Assets/Sprites/Capital.png
-  artifactKey: Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Capital.png using Guid(672076265b167614e93a6f61ddcec4c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4616fa63016982d46f14a1e35d25ae00') in 0.029695 seconds
-  Import took 0.033624 seconds .
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000305 seconds.
-  path: Assets/Sprites/Not Found.png
-  artifactKey: Guid(781b8580503f14940885f0b67e00a94f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Sprites/Not Found.png using Guid(781b8580503f14940885f0b67e00a94f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ce0bc2e45f53a05dbc5da584c33599b') in 0.024192 seconds
-  Import took 0.027310 seconds .
-
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.001208 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.82 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Mono: successfully reloaded assembly
-- Completed reload, in  1.191 seconds
-Platform modules already initialized, skipping
-Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
-Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 1340 Unused Serialized files (Serialized files now loaded: 0)
-System memory in use before: 69.0 MB.
-System memory in use after: 69.1 MB.
-
-Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1807.
-Total: 2.234500 ms (FindLiveObjects: 0.210700 ms CreateObjectMapping: 0.044100 ms MarkObjects: 1.960400 ms  DeleteObjects: 0.018100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
-AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+Registered in 0.001270 seconds.
