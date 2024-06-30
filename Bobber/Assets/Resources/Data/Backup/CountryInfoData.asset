@@ -350,11 +350,9 @@ MonoBehaviour:
   - ' Asia'
   - Afghanistan
   - Afghanistan
-  - Welcome to Afghanistan, where breathtaking mountain ranges, ancient cities, and
-    rich cultural traditions await. Explore the historic wonders of Kabul's old bazaars,
-    trek through the rugged beauty of the Hindu Kush, or immerse yourself in the
-    hospitality of local communities. Afghanistan invites you to discover its storied
-    past and resilient spirit amidst stunning landscapes!
+  - Welcome to Afghanistan, where stunning mountains, ancient cities, and rich traditions
+    await. Explore Kabul's bazaars, trek the Hindu Kush, and experience local hospitality.
+    Discover Afghanistan's history and resilient spirit amidst beautiful landscapes!
   - Type C, F
   - 220 V
   - Afghan Afghani
@@ -409,10 +407,9 @@ MonoBehaviour:
   - Albania
   - Albania
   - Welcome to Albania, where rugged mountains, pristine beaches, and ancient history
-    intertwine. Explore the medieval streets of Berat's Old Town, bask in the sun
-    along the Albanian Riviera, or discover the archaeological wonders of Butrint.
-    With its rich culture and natural beauty, Albania offers a unique and unforgettable
-    experience for travelers!
+    intertwine. Explore Berat's Old Town, relax on the Albanian Riviera, or uncover
+    Butrint's archaeological wonders. With rich culture and natural beauty, Albania
+    promises an unforgettable experience!
   - Type C, F
   - 230 V
   - Albanian Lek
@@ -1544,10 +1541,9 @@ MonoBehaviour:
   - Bangladesh
   - Bangladesh
   - Welcome to Bangladesh, where lush landscapes, vibrant cities, and rich cultural
-    heritage await. Explore the historic mosques and monuments of Dhaka, cruise through
-    the Sundarbans mangrove forest, or relax on the serene beaches of Cox's Bazar.
-    With its bustling markets and warm hospitality, Bangladesh offers a memorable
-    journey for travelers.
+    heritage await. Explore Dhaka's historic mosques, cruise through the Sundarbans
+    mangrove forest, or relax on Cox's Bazar's serene beaches. With bustling markets
+    and warm hospitality, Bangladesh offers a memorable journey for travelers.
   - Type A, C, D, G, K
   - 220 V
   - Bangladeshi Taka
@@ -2468,11 +2464,11 @@ MonoBehaviour:
   - ' Asia'
   - Cambodia
   - Cambodia
-  - Welcome to Cambodia, where the mystical allure of ancient temples and the tranquility
-    of rural landscapes intertwine. Explore the majestic wonders of Angkor Wat, cruise
-    along the floating villages of Tonle Sap Lake, or uncover the hidden treasures
-    of the Cardamom Mountains. With its rich history, vibrant culture, and warm hospitality,
-    Cambodia promises a journey filled with enchantment and discovery.
+  - Welcome to Cambodia, where ancient temples and tranquil rural landscapes intertwine.
+    Explore the wonders of Angkor Wat, cruise along Tonle Sap Lake's floating villages,
+    or uncover the treasures of the Cardamom Mountains. With its rich history, vibrant
+    culture, and warm hospitality, Cambodia promises a journey filled with enchantment
+    and discovery.
   - ACG
   - 230 V
   - '(Official) Cambodia Riel
@@ -6578,11 +6574,10 @@ MonoBehaviour:
   - India
   - India
   - Welcome to India, where vibrant diversity, ancient heritage, and bustling cities
-    await. Immerse yourself in the kaleidoscope of cultures, from the majestic palaces
-    of Rajasthan to the tranquil backwaters of Kerala. Explore the spiritual heart
-    of Varanasi, marvel at the architectural wonders of Hampi, or indulge in the
-    flavors of Mumbai's street food scene. India beckons you to uncover its rich
-    tapestry of history, tradition, and natural beauty amidst a land of endless wonders!
+    await. Immerse yourself in the cultures, from Rajasthan's majestic palaces to
+    Kerala's tranquil backwaters. Explore Varanasi's spiritual heart, marvel at Hampi's
+    architecture, or savor Mumbai's street food. India beckons you to uncover its
+    rich history, tradition, and natural beauty!
   - Type C, D, M
   - 230 V
   - India Rupee
@@ -6634,10 +6629,10 @@ MonoBehaviour:
   - Indonesia
   - Indonesia
   - Welcome to Indonesia, where vibrant landscapes, diverse cultures, and rich traditions
-    beckon. Dive into the bustling streets of Jakarta's vibrant markets, embark on
-    a journey through the lush jungles of Sumatra, or unwind on the pristine beaches
-    of Bali. Indonesia invites you to embrace its colorful heritage and natural wonders,
-    offering a tapestry of experiences that will leave you enchanted and inspired!
+    beckon. Explore Jakarta's bustling markets, journey through Sumatra's lush jungles,
+    or unwind on Bali's pristine beaches. Embrace Indonesia's colorful heritage and
+    natural wonders, offering a tapestry of experiences that will leave you enchanted
+    and inspired!
   - Type C, F
   - 230 V
   - Indonesia Rupiah
@@ -16330,12 +16325,10 @@ MonoBehaviour:
   - ' Asia'
   - Vietnam
   - Vietnam
-  - Welcome to Vietnam, where the vibrant hustle and bustle of city life blend seamlessly
-    with serene countryside landscapes and rich cultural traditions. Explore the
-    charming streets of Hanoi's Old Quarter, cruise through the serene waters of
-    the Mekong Delta, or wander through the terraced rice fields of Sapa. Immerse
-    yourself in the flavors of Vietnamese cuisine, from savory pho to crispy banh
-    mi. Or visit Hoi An, where ancient architecture and lantern-lit streets offer
+  - Welcome to Vietnam, where vibrant cities blend with serene countryside and rich
+    traditions. Explore Hanoi's Old Quarter, cruise the Mekong Delta, or wander Sapa's
+    terraced rice fields. Immerse yourself in Vietnamese cuisine, from pho to banh
+    mi, or visit Hoi An, where ancient architecture and lantern-lit streets offer
     a glimpse into Vietnam's past.
   - Type A, B, C, D
   - 220 V
