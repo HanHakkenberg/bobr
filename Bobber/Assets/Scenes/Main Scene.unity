@@ -13647,6 +13647,11 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: 2100000, guid: d6f45f31399ed5a4ba3287c8c2753664, type: 2}
+    - target: {fileID: -7952349793235835813, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
+        type: 3}
+      propertyPath: m_Name
+      value: kaliningrad
+      objectReference: {fileID: 0}
     - target: {fileID: -7942052046213700207, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
         type: 3}
       propertyPath: m_StaticEditorFlags
@@ -18837,6 +18842,11 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[1]
       value: 
       objectReference: {fileID: 2100000, guid: d6f45f31399ed5a4ba3287c8c2753664, type: 2}
+    - target: {fileID: 9038752087748445898, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
+        type: 3}
+      propertyPath: m_Name
+      value: Northern Ireland
+      objectReference: {fileID: 0}
     - target: {fileID: 9054204339538620539, guid: f8319b0ed49ae8047a0f6dd8a4e801b3,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -20679,7 +20689,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20696,7 +20706,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209688
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20713,7 +20723,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20730,7 +20740,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209690
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20747,7 +20757,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20764,7 +20774,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209692
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20781,7 +20791,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20798,7 +20808,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20815,7 +20825,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209695
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20832,7 +20842,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209696
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20849,7 +20859,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209697
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20866,7 +20876,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209698
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20883,7 +20893,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209699
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20900,7 +20910,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209700
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20917,7 +20927,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209701
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20934,7 +20944,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209702
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20957,7 +20967,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: United States
 --- !u!114 &708209703
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20974,7 +20984,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20991,7 +21001,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21008,7 +21018,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209706
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21025,7 +21035,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21042,7 +21052,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21059,7 +21069,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 0
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209709
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21076,7 +21086,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21093,7 +21103,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209711
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21110,7 +21120,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21127,7 +21137,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209713
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21144,7 +21154,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209714
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21161,7 +21171,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21178,7 +21188,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209716
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21195,7 +21205,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209717
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21212,7 +21222,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21229,7 +21239,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209719
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21246,7 +21256,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209720
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21263,7 +21273,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: England
 --- !u!114 &708209721
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21391,6 +21401,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Tunisian Sahara
+  - Edge
   - Mediterranean Tunisia
   myRenderer: {fileID: 0}
   regionIndex: 
@@ -21604,6 +21615,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Western Syria
+  - Edge
   - Eastern Syria
   myRenderer: {fileID: 0}
   regionIndex: 
@@ -21645,7 +21657,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Southern Sweden
 --- !u!114 &708209742
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21734,7 +21746,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Spain
 --- !u!114 &708209747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21751,7 +21763,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Spain
 --- !u!114 &708209748
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21768,7 +21780,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Spain
 --- !u!114 &708209749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22115,7 +22127,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: European Russia
 --- !u!114 &708209769
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22135,7 +22147,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 0
-  defaultIndex: 
+  defaultIndex: European Russia
 --- !u!114 &708209770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22206,7 +22218,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Portugal
 --- !u!114 &708209774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22257,7 +22269,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Western Philippines
 --- !u!114 &708209777
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22438,7 +22450,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Norway
 --- !u!114 &708209787
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22455,7 +22467,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Norway
 --- !u!114 &708209788
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22472,7 +22484,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Norway
 --- !u!114 &708209789
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22493,7 +22505,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Norway
 --- !u!114 &708209790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22595,7 +22607,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: New Zealand Northern Island
 --- !u!114 &708209796
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22612,7 +22624,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: New Zealand Northern Island
 --- !u!114 &708209797
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22629,7 +22641,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: New Zealand Northern Island
 --- !u!114 &708209798
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22666,7 +22678,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Netherlands
 --- !u!114 &708209800
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22683,7 +22695,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Netherlands
 --- !u!114 &708209801
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22700,7 +22712,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Netherlands
 --- !u!114 &708209802
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22717,7 +22729,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Netherlands
 --- !u!114 &708209803
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22840,6 +22852,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Northern Morocco
+  - Edge
   - Morocan Sahara
   myRenderer: {fileID: 0}
   regionIndex: 
@@ -23162,11 +23175,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55968f5999a20a4428788326f0618386, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  regions: []
+  regions:
+  - Libian Sahara
+  - Mediterranean Libya
+  - Edge
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Mediterranean Libya
 --- !u!114 &708209828
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23370,12 +23386,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   regions:
-  - ' Jordan'
   - Eastern Jordan
+  - Edge
+  - Central Jordan
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central Jordan
 --- !u!114 &708209840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23389,6 +23406,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   regions:
+  - Edge
   - Japan
   - Northern Japan
   myRenderer: {fileID: 0}
@@ -23544,7 +23562,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central India
 --- !u!114 &708209849
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23828,7 +23846,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23845,7 +23863,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209866
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23862,7 +23880,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23879,7 +23897,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209868
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23896,7 +23914,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209869
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23913,7 +23931,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23930,7 +23948,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23947,7 +23965,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209872
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23964,7 +23982,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23981,7 +23999,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209874
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23998,7 +24016,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24015,7 +24033,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Central France
 --- !u!114 &708209876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24191,6 +24209,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Egypt
+  - Edge
   - Senai Paninsula
   - Coastal Egypt
   myRenderer: {fileID: 0}
@@ -24213,7 +24232,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Ecuador
 --- !u!114 &708209887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24233,7 +24252,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Ecuador
 --- !u!114 &708209888
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24301,7 +24320,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Denmark
 --- !u!114 &708209892
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24318,7 +24337,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Denmark
 --- !u!114 &708209893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24335,7 +24354,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 0
-  defaultIndex: 
+  defaultIndex: Denmark
 --- !u!114 &708209894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24512,7 +24531,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: China
 --- !u!114 &708209904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24529,7 +24548,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: China
 --- !u!114 &708209905
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24568,7 +24587,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Chile
 --- !u!114 &708209907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24589,7 +24608,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Chile
 --- !u!114 &708209908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24996,8 +25015,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Edge
-  - Austria
   - Austrian Alps
+  - Austria
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 0
@@ -25018,7 +25037,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25035,7 +25054,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25052,7 +25071,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25069,7 +25088,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209936
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25086,7 +25105,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209937
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25103,7 +25122,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209938
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25125,7 +25144,7 @@ MonoBehaviour:
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 1
-  defaultIndex: 
+  defaultIndex: Australia
 --- !u!114 &708209939
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25156,9 +25175,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   regions:
-  - Argentina
   - Southern Argentina
   - Central Argentina
+  - Argentina
   - Edge
   myRenderer: {fileID: 0}
   regionIndex: 
@@ -25250,6 +25269,7 @@ MonoBehaviour:
   regions:
   - Algerian Sahara
   - Northern Algeria
+  - Edge
   myRenderer: {fileID: 0}
   regionIndex: 
   borderIndex: 2
@@ -37449,7 +37469,7 @@ Camera:
   m_GameObject: {fileID: 963194225}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 4
+  m_ClearFlags: 3
   m_BackGroundColor: {r: 0, g: 0.63396204, b: 0.7924528, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
@@ -37491,7 +37511,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963194225}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -3, z: -20}
+  m_LocalPosition: {x: 0, y: -3, z: -186.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1847420235}
@@ -54304,12 +54324,12 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.01
+  near clip plane: 0.71
   far clip plane: 1000
   field of view: 60
   orthographic: 0
   orthographic size: 5
-  m_Depth: -1
+  m_Depth: -2
   m_CullingMask:
     serializedVersion: 2
     m_Bits: 64
@@ -59626,7 +59646,7 @@ PrefabInstance:
     - target: {fileID: 6174587342973069462, guid: 5bab7a3722fa97f48afdca96b22494fa,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -5
+      value: -5.0000305
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5bab7a3722fa97f48afdca96b22494fa, type: 3}

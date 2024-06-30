@@ -19,15 +19,9 @@ public class ChangeColor : MonoBehaviour {
             for(int j = 0; countryRegionRenderers[i].regions.Length > j; j++) {
                 countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].regions[j]);
                 if(countryRegionRenderers[i].regionIndex[j] == -1) {
-                    if(j == 0) {
-                        string parentName = countryRegionRenderers[i].gameObject.transform.parent.name;
-                        if(parentName != "World County Cut") {
-                            countryRegionRenderers[i].regionIndex[0] = DateManager.Instance._currentData.GetCountryRegionIndex(parentName);
-                        } else {
-                            countryRegionRenderers[i].regionIndex[0] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].gameObject.name);
-                        }
-                    } else {
-                        countryRegionRenderers[i].regionIndex[j] = countryRegionRenderers[i].regionIndex[0];
+                    countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].defaultIndex);
+                    if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                        Debug.LogError(countryRegionRenderers[i].defaultIndex + "Returns -1");
                     }
                 }
             }
