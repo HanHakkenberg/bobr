@@ -113,13 +113,13 @@ public class DateLoaderMenu : EditorWindow {
     private void LoadData(GradientColorIndexDataPair currentLoad) {
         // Implement your logic here to load data using the provided key
         if(currentLoad.key != null) {
-            Loader myLoader = new Loader();
+            SheetsLoader myLoader = new SheetsLoader();
             myLoader.LoadColorIndexDataInstantly(currentLoad.key, currentLoad.colorIndexData);
         }
     }
 
     private void LoadCountryData(string countryKey) {
-        Loader myLoader = new Loader();
+        SheetsLoader myLoader = new SheetsLoader();
         myLoader.LoadCountryInfoDataInstantly(countryKey, countryInfoData);
     }
 

@@ -27,7 +27,7 @@ public class DateManager : MonoBehaviour {
     public delegate void LoadedNewData();
     public LoadedNewData loadedNewData;
 
-    Loader myLoader;
+    SheetsLoader myLoader;
 
     public bool cityModeEnebled = false;
 
@@ -178,7 +178,7 @@ public class DateManager : MonoBehaviour {
     }
 
     private void Awake() {
-        myLoader = GetComponent<Loader>();
+        myLoader = GetComponent<SheetsLoader>();
         LoadData();
     }
 
@@ -196,10 +196,10 @@ public class DateManager : MonoBehaviour {
 
 
         myLoader.LoadCountryInfoData(liveCountryInfoData.mykey, newData);
-        while(!Loader.loadComplete) {
+        while(!SheetsLoader.loadComplete) {
             yield return null;
         }
-        Loader.loadComplete = false;
+        SheetsLoader.loadComplete = false;
         liveCountryInfoData = newData;
 
 
@@ -215,10 +215,10 @@ public class DateManager : MonoBehaviour {
             newColorData.defaultColor = liveData[i].defaultColor;
             newColorData.mapName = liveData[i].mapName;
 
-            while(!Loader.loadComplete) {
+            while(!SheetsLoader.loadComplete) {
                 yield return null;
             }
-            Loader.loadComplete = false;
+            SheetsLoader.loadComplete = false;
             liveData[i] = newColorData;
         }
     }

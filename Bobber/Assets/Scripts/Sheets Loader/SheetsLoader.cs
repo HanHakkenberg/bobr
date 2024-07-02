@@ -8,7 +8,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Assertions;
 
-public class Loader : MonoBehaviour {
+public class SheetsLoader : MonoBehaviour {
 
     private int progress = 0;
     List<string> countryRegions = new List<string>();
@@ -16,7 +16,7 @@ public class Loader : MonoBehaviour {
     private ColorIndexData currentEddit;
     private CountryInfoData currentEdditCountryInfo;
 
-    int[] monthSteps = new int[] {
+    private static readonly int[] monthSteps = new int[] {
     0, 15, 23, 31,
     31, 38, 45, 60,
     60, 68, 76, 91,
@@ -44,7 +44,7 @@ public class Loader : MonoBehaviour {
         currentEddit.myKey = key;
         currentEddit.countryRegionName.Clear();
         currentEddit.animationCurves.Clear();
-        CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
+        SheetsDownloader.InstantDownloadData(InstantAfterDownload, key);
         currentEddit.SetDirty();
     }
 
@@ -52,13 +52,13 @@ public class Loader : MonoBehaviour {
         currentDataType = DataType.ColorIndexData;
         currentEddit = _currentCountryInfoData;
         currentEddit.myKey = key;
-        StartCoroutine(CSVDownloader.DownloadData(InstantAfterDownload, key));
+        StartCoroutine(SheetsDownloader.DownloadData(InstantAfterDownload, key));
     }
 
     public void LoadCountryInfoData(string key, CountryInfoData _currentCountryInfoData) {
         currentDataType = DataType.CountryInfoData;
         currentEdditCountryInfo = _currentCountryInfoData;
-        StartCoroutine(CSVDownloader.DownloadData(InstantAfterDownload, key));
+        StartCoroutine(SheetsDownloader.DownloadData(InstantAfterDownload, key));
     }
 
     public void LoadCountryInfoDataInstantly(string key, CountryInfoData _currentCountryInfoData) {
@@ -66,7 +66,7 @@ public class Loader : MonoBehaviour {
         currentEdditCountryInfo = _currentCountryInfoData;
         _currentCountryInfoData.mykey = key;
         currentEdditCountryInfo.countryRegionName.Clear();
-        CSVDownloader.InstantDownloadData(InstantAfterDownload, key);
+        SheetsDownloader.InstantDownloadData(InstantAfterDownload, key);
         currentEdditCountryInfo.SetDirty();
     }
 
