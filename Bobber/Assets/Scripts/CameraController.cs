@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class CameraController : MonoBehaviour {
-    public float rotationSpeed = 1f; // Speed of rotation
-    public float startRotationSpeed = 1f; // Speed of rotation
-    public int pcRotationSpeedMultiplier = 800; // Speed of rotation for PC
-    public int pcZoomSpeedMultiplier = 20; // Speed of zoom for PC
-    public float zoomSpeed = 1f; // Speed of zooming
-    public float minZoomDistance = 3.5f; // Minimum distance for zooming
-    public float maxZoomDistance = 25f; // Maximum distance for zooming
-    public float startDistance = 20f; // Maximum distance for zooming
-    public float startHeight = -5; // Maximum distance for zooming
+    public float rotationSpeed = 1f;
+    public float startRotationSpeed = 1f; 
+    public int pcRotationSpeedMultiplier = 800;
+    public int pcZoomSpeedMultiplier = 20;
+    public float zoomSpeed = 1f; 
+    public float minZoomDistance = 3.5f; 
+    public float maxZoomDistance = 25f;
+    public float startDistance = 20f;
+    public float startHeight = -5;
 
     public float currentZoomDistance = 20f; // Current distance from camera to target
     public static bool canTurn = true;
@@ -50,16 +50,17 @@ public class CameraController : MonoBehaviour {
             }
         }
 
-        if(!canTurn) {
-            canTurn = true;
-            return;
-        }
 
         normalizedDistance = Mathf.InverseLerp(minZoomDistance, maxZoomDistance, currentZoomDistance);
         if(normalizedDistance < 0.02f) {
             normalizedDistance = 0.02f;
         }
 
+        if(!canTurn) {
+            canTurn = true;
+            PassiveMovement();
+            return;
+        }
         RotateCamera();
 
 
@@ -70,13 +71,25 @@ public class CameraController : MonoBehaviour {
     float swipeDistanceX;
     float swipeDistanceY;
 
+    void PassiveMovement() {
+        horizontalInput += swipeDistanceX * rotationSpeed * Time.deltaTime * normalizedDistance;
+        verticalInput -= swipeDistanceY * rotationSpeed * Time.deltaTime * normalizedDistance;
+
+        // Decelerate swipe distances
+        swipeDistanceX *= decelerationFactor;
+        swipeDistanceY *= decelerationFactor;
+
+        verticalInput = Mathf.Clamp(verticalInput, -80, 80);
+        parentTransform.rotation = Quaternion.Euler(verticalInput, horizontalInput, 0);
+    }
+
     void RotateCamera() {
         if(!PlayerControllerManager.Instance.MouseOverUI) {
 #if UNITY_EDITOR || UNITY_PLAYMODE
-        if(Input.GetMouseButton(0)) {
-            swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
-            swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
-        }
+            if(Input.GetMouseButton(0)) {
+                swipeDistanceX = Input.GetAxis("Mouse X") * pcRotationSpeedMultiplier;
+                swipeDistanceY = Input.GetAxis("Mouse Y") * pcRotationSpeedMultiplier;
+            }
 #else
        if(Input.touchCount == 1 && Input.GetTouch(0).phase == TouchPhase.Moved) {
    swipeDistanceX = Input.GetTouch(0).deltaPosition.x;
@@ -113,18 +126,14 @@ public class CameraController : MonoBehaviour {
                 Touch touchZero = Input.GetTouch(0);
                 Touch touchOne = Input.GetTouch(1);
 
-                // Find the position in the previous frame of each touch
                 Vector2 touchZeroPrevPos = touchZero.position - touchZero.deltaPosition;
                 Vector2 touchOnePrevPos = touchOne.position - touchOne.deltaPosition;
 
-                // Calculate the magnitude of the vector between the touches in each frame
                 float prevTouchDeltaMag = (touchZeroPrevPos - touchOnePrevPos).magnitude;
                 float touchDeltaMag = (touchZero.position - touchOne.position).magnitude;
 
-                // Calculate the difference in magnitude between the two touches
                 float deltaMagnitudeDiff = prevTouchDeltaMag - touchDeltaMag;
 
-                // Calculate zoom input
                 zoomInput = -(deltaMagnitudeDiff * zoomSpeed * Time.deltaTime * normalizedDistance);
             }
 #endif

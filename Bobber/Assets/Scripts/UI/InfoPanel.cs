@@ -49,11 +49,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         Debug.Log("Height" + Screen.height);
 
         bottomPadding = (-upperPannel.rect.height / 2) + bottomPadding;
-        topPadding = (upperPannel.rect.height / 2) - topPadding;
-
-        Vector2 sizeDelta = panelRectTransform.sizeDelta;
-        sizeDelta.y = canvasHeight * panelHeightPercent;
-        panelRectTransform.sizeDelta = sizeDelta;
+        topPadding = panelRectTransform.localPosition.y;
 
         dateManager.eneblePanel += EneblePanel;
         dateManager.disablePanel += DisablePanel;
