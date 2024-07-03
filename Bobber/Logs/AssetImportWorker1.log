@@ -2512,3 +2512,739 @@ Total: 2.500600 ms (FindLiveObjects: 0.451700 ms CreateObjectMapping: 0.111500 m
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001563 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.322 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.72 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.7 MB.
+System memory in use after: 69.8 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 2088.
+Total: 2.721600 ms (FindLiveObjects: 0.304200 ms CreateObjectMapping: 0.099700 ms MarkObjects: 2.261900 ms  DeleteObjects: 0.053600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 1772.460800 seconds.
+  path: Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+  artifactKey: Guid(c41005c129ba4d66911b75229fd70b45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset using Guid(c41005c129ba4d66911b75229fd70b45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2147ebf232180f0f0c6ba2526f00e1ac') in 0.200234 seconds
+  Import took 0.203784 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 131.677040 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+  artifactKey: Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset using Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f2787ec1056042f08499273a248d87cc') in 1.028526 seconds
+  Import took 1.034048 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 746.708984 seconds.
+  path: Assets/TextMesh Pro/Fonts/Super Normal.ttf
+  artifactKey: Guid(e97795452dc6347408097bf73ecedddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Fonts/Super Normal.ttf using Guid(e97795452dc6347408097bf73ecedddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2d224580a3242587c9de7e7a3d7a4a21') in 0.036510 seconds
+  Import took 0.040274 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 28.569349 seconds.
+  path: Assets/TextMesh Pro/Fonts/Super Normal SDF.asset
+  artifactKey: Guid(7b47b0658789b0145bc348c147608b61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Fonts/Super Normal SDF.asset using Guid(7b47b0658789b0145bc348c147608b61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c15aeb429e4fdfd15ff9a76403e179c') in 0.055915 seconds
+  Import took 0.061770 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2434.947342 seconds.
+  path: Assets/Sprites/Currency Symbols
+  artifactKey: Guid(06efb4a97ba6d994aacca5487d0f9947) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols using Guid(06efb4a97ba6d994aacca5487d0f9947) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fdf989202cb61ba90a867f7039cf5f22') in 0.015394 seconds
+  Import took 0.019483 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 24.025366 seconds.
+  path: Assets/Sprites/Currency Symbols/₿.png
+  artifactKey: Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/₿.png using Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96b7cba0c2f93f9026b8d166f27b79b9') in 0.038776 seconds
+  Import took 0.041958 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.531476 seconds.
+  path: Assets/Sprites/Currency Symbols/₿.png
+  artifactKey: Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/₿.png using Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c350d68754ada2fa14ac60450879bc93') in 0.084228 seconds
+  Import took 0.088952 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.510830 seconds.
+  path: Assets/Sprites/Currency Symbols/₿.png
+  artifactKey: Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/₿.png using Guid(09b21f5223d0ba242a5119d1d7039f18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd652486eb21cddaa9eca69312a24dcd6') in 0.029281 seconds
+  Import took 0.032852 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2511.355510 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2dce68aec2536107da36ac4e808e9cbe') in 0.129125 seconds
+  Import took 0.133446 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.145881 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc40c226154bf5a92cf1874381606a33') in 0.053870 seconds
+  Import took 0.057470 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 444.939408 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82ccc51cbae9ede33d2e4ece20d9c947') in 0.232915 seconds
+  Import took 0.239970 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.675721 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b26e166beb6ed3432e5d5afc71de21b') in 0.134861 seconds
+  Import took 0.139359 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 23.165135 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a2ca1eb98bb8f82ad9261a166c9b2ec') in 0.076179 seconds
+  Import took 0.079414 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 390.881209 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f07cd57ee73cfc60202478cf9202e1c8') in 0.096531 seconds
+  Import took 0.101175 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 69.414975 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.asset
+  artifactKey: Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.asset using Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ec139317ba73b0b4257669a0217bc76') in 0.047974 seconds
+  Import took 0.052178 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.905515 seconds.
+  path: Assets/Resources/Fonts
+  artifactKey: Guid(98d8c02c9d37f6a4a858540415233e46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Fonts using Guid(98d8c02c9d37f6a4a858540415233e46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '409df018b68b2894eb260384afe150f5') in 0.017904 seconds
+  Import took 0.021337 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 36.769115 seconds.
+  path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+  artifactKey: Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/TMP Settings.asset using Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ec93cc57a4e930d4a2ac788495ef192e') in 0.300103 seconds
+  Import took 0.303992 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 41.322094 seconds.
+  path: Assets/Resources/Flags/American Samoa.png
+  artifactKey: Guid(e2007b6c4b408e445a0657bd6b7201a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/American Samoa.png using Guid(e2007b6c4b408e445a0657bd6b7201a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bbfc8f22ac505d5cb0266f0eba84195e') in 0.154952 seconds
+  Import took 0.164497 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000467 seconds.
+  path: Assets/Resources/Flags/Finland.png
+  artifactKey: Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Finland.png using Guid(2277ffc45a5c901478786b04574cb611) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c78b06936e0731a4c7f7ce68f592231') in 0.080857 seconds
+  Import took 0.083441 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000342 seconds.
+  path: Assets/Resources/Flags/Gibraltar.png
+  artifactKey: Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Gibraltar.png using Guid(fef4a1004b7d7f44a8aa9d4d197c6a3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b4ad56f6bc040adabf8f069fa5dc30ce') in 0.059868 seconds
+  Import took 0.063320 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000378 seconds.
+  path: Assets/Resources/Flags/Ecuador.png
+  artifactKey: Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Ecuador.png using Guid(d22472939bd07174fb454d0471dd942d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aee01fa2a6725b0a1963a06fa4e71431') in 0.061832 seconds
+  Import took 0.064823 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000338 seconds.
+  path: Assets/Resources/Flags/Germany.png
+  artifactKey: Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Germany.png using Guid(33958e0c115ae2c41a41a40d1c115faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c6e567faf1994606970ea02a35ae79a') in 0.028821 seconds
+  Import took 0.032967 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000275 seconds.
+  path: Assets/Resources/Flags/Croatia.png
+  artifactKey: Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Croatia.png using Guid(c42334381e8c62c4697cfe9aec067369) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6559f77fd01da4f1c7ebd50f3e1edd6d') in 0.053856 seconds
+  Import took 0.057545 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000289 seconds.
+  path: Assets/Resources/Flags/Galápagos Islands.png
+  artifactKey: Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Galápagos Islands.png using Guid(a8ca67ea28f3b7443992a5c8f7234e12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '78362b24a6375251ff0360f3a895acf0') in 0.082014 seconds
+  Import took 0.087681 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000369 seconds.
+  path: Assets/Resources/Flags/El Salvador.png
+  artifactKey: Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/El Salvador.png using Guid(118534389755e1c409b0b5daeefd35b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e9be46b91c0f9faf97bbe6fb4963cb3') in 0.086769 seconds
+  Import took 0.089871 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000334 seconds.
+  path: Assets/Resources/Flags/Falkland Islands.png
+  artifactKey: Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Falkland Islands.png using Guid(349a750f39677544f9d620cd59bdb172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5836574e6a54905a714a6b4a62a1675') in 0.081210 seconds
+  Import took 0.084220 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000415 seconds.
+  path: Assets/Resources/Flags/Argentina.png
+  artifactKey: Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Argentina.png using Guid(5b51c79559f794340b896284ffbb070f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82828e79e1d6c2171c7923fddf4e26a9') in 0.065136 seconds
+  Import took 0.068487 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000299 seconds.
+  path: Assets/Resources/Flags/Greece.png
+  artifactKey: Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Greece.png using Guid(d07003301b7120b488926542dbd0ccbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '772ddf2530fe8349626d13754bfd43cd') in 0.080973 seconds
+  Import took 0.083903 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000273 seconds.
+  path: Assets/Resources/Flags/Anguilla.png
+  artifactKey: Guid(06e45f8ac1f76c041b224ec5685284bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Anguilla.png using Guid(06e45f8ac1f76c041b224ec5685284bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b056e7814cb9af614f7d00f23726f3b6') in 0.087498 seconds
+  Import took 0.091029 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000292 seconds.
+  path: Assets/Resources/Flags/Belize.png
+  artifactKey: Guid(9614c02603b34e34da702a8c57d4d649) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Belize.png using Guid(9614c02603b34e34da702a8c57d4d649) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '627640364c7a56c55cb6595bcc1ce4f1') in 0.043271 seconds
+  Import took 0.050222 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000274 seconds.
+  path: Assets/Resources/Flags/Cyprus.png
+  artifactKey: Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Cyprus.png using Guid(dc141226bd22f0e43a79a81e1763cbd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f27a7c8ae6220e3a4760da632a2b73b6') in 0.075394 seconds
+  Import took 0.079170 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000350 seconds.
+  path: Assets/Resources/Flags/Costa Rica.png
+  artifactKey: Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Costa Rica.png using Guid(40a62826071a9ec4d90238cf3e79a456) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd32ce8c728e65009475301da10c146e7') in 0.068285 seconds
+  Import took 0.071147 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000249 seconds.
+  path: Assets/Resources/Flags/Faroe Islands.png
+  artifactKey: Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Faroe Islands.png using Guid(01e59df1319127f4e9f8b9c67f2ab6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48c2fb1428e996c6d0696886298c0092') in 0.065687 seconds
+  Import took 0.068128 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000322 seconds.
+  path: Assets/Resources/Flags/Estonia.png
+  artifactKey: Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Estonia.png using Guid(369b0b59d0269a544ace39a9ab232f7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cfbf10aec115a32fb0409014385ab4a3') in 0.049955 seconds
+  Import took 0.053044 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000427 seconds.
+  path: Assets/Resources/Flags/Guatemala.png
+  artifactKey: Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Guatemala.png using Guid(8956fcf7a36d28b4d9053f4552c9b3cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '474a4a977ae39360d9b78a7b297a8484') in 0.081224 seconds
+  Import took 0.084091 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000249 seconds.
+  path: Assets/Resources/Flags/Canada.png
+  artifactKey: Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Canada.png using Guid(3b49f6e73a205294490e72ba0f2339e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cd4064e24df8786acd323f554942410') in 0.063933 seconds
+  Import took 0.067388 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000242 seconds.
+  path: Assets/Resources/Flags/Cayman Islands.png
+  artifactKey: Guid(6dd05720c7defab469d8d1683d0c3ed3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Cayman Islands.png using Guid(6dd05720c7defab469d8d1683d0c3ed3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c28b7ea4910956d40d8532cc59280057') in 0.078901 seconds
+  Import took 0.081583 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000322 seconds.
+  path: Assets/Resources/Flags/Greenland.png
+  artifactKey: Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Greenland.png using Guid(7af0f834140782949a960e67a7605e9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd542b75bca57c02926601cfa72a645b8') in 0.063959 seconds
+  Import took 0.067054 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000432 seconds.
+  path: Assets/Resources/Flags/Bolivia.png
+  artifactKey: Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Bolivia.png using Guid(85219b33c536e8346a6fdaf808871c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c500c58320c190e65388dc6db100e0e8') in 0.108257 seconds
+  Import took 0.112604 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000311 seconds.
+  path: Assets/Resources/Flags/Brazil.png
+  artifactKey: Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Brazil.png using Guid(bfb407f95775e7f45887ee3cc3ccfc4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94145b941a95c0e73a1afb48d5f79a6d') in 0.048921 seconds
+  Import took 0.052338 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000376 seconds.
+  path: Assets/Resources/Flags/Chile.png
+  artifactKey: Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Chile.png using Guid(ca08fdf711309984f88494efd1682042) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ea81463bec9f9ba0f821a5105cda704') in 0.087011 seconds
+  Import took 0.090379 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000322 seconds.
+  path: Assets/Resources/Flags/England.png
+  artifactKey: Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/England.png using Guid(1e1325c7fc311564db68e82e95a554da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '882235eb26aad7a7423d0b1d7c2459ee') in 0.063222 seconds
+  Import took 0.066437 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000423 seconds.
+  path: Assets/Resources/Flags/British Virgin Islands.png
+  artifactKey: Guid(5386c7676af975c429ff44e21a3329d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/British Virgin Islands.png using Guid(5386c7676af975c429ff44e21a3329d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a0118ab9f83e9a5e90705e6dec70cc2') in 0.089413 seconds
+  Import took 0.092439 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000250 seconds.
+  path: Assets/Resources/Flags/Easter Island.png
+  artifactKey: Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Easter Island.png using Guid(b7b93f6b9b634d74ca51d2a170e5738f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26e9d25054c24a80b711078f9da6af55') in 0.089902 seconds
+  Import took 0.092814 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000368 seconds.
+  path: Assets/Resources/Flags/Czech Republic.png
+  artifactKey: Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Czech Republic.png using Guid(f6179b4675bf4da4897ab73bae637495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9c9bdedd2bb7c6ad1f93e0a13e35c16') in 0.080458 seconds
+  Import took 0.084557 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000335 seconds.
+  path: Assets/Resources/Flags/Austria.png
+  artifactKey: Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Austria.png using Guid(f9f51758ad5bb504d83887a3c6338768) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '345a951cc810e2432031e4f8aada6e9a') in 0.033669 seconds
+  Import took 0.037694 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000249 seconds.
+  path: Assets/Resources/Flags/France.png
+  artifactKey: Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/France.png using Guid(10c5aedd5a5d66247a669dd7118edced) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '592c147e43186956c2ffb13a5d3a80f2') in 0.063190 seconds
+  Import took 0.066567 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000320 seconds.
+  path: Assets/Resources/Flags/Bosnia and Herzegovina.png
+  artifactKey: Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Bosnia and Herzegovina.png using Guid(c06f47d3a601c8f40a72f4d04f63c72e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b4653d9dbea80253df248eedf1d91a46') in 0.064153 seconds
+  Import took 0.066756 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000205 seconds.
+  path: Assets/Resources/Flags/Bulgaria.png
+  artifactKey: Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Bulgaria.png using Guid(3223c9a80205e91469371dba1e73dd8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f255fc2840d200db43fdc997afeab994') in 0.038008 seconds
+  Import took 0.041172 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000262 seconds.
+  path: Assets/Resources/Flags/British Indian Ocean Territory.png
+  artifactKey: Guid(c56763e03ff40b941a5aad25dc0bfbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/British Indian Ocean Territory.png using Guid(c56763e03ff40b941a5aad25dc0bfbe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a0b84e5d1436ee9562e3af845e0d1771') in 0.050181 seconds
+  Import took 0.054905 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000316 seconds.
+  path: Assets/Resources/Flags/Denmark.png
+  artifactKey: Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Denmark.png using Guid(f059898de71b67c4da314a3470effba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '64c87b73cc1a09cc1158299f1f49f131') in 0.073827 seconds
+  Import took 0.076833 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000260 seconds.
+  path: Assets/Resources/Flags/Ascension Island.png
+  artifactKey: Guid(b4993ea0188e46349ad8b468644ee72a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Ascension Island.png using Guid(b4993ea0188e46349ad8b468644ee72a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74ba3ec36a2a34f9b0728274b3a7b419') in 0.058251 seconds
+  Import took 0.062991 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000226 seconds.
+  path: Assets/Resources/Flags/Bermuda.png
+  artifactKey: Guid(d98c1eb6599666f49973ec978f8091aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Bermuda.png using Guid(d98c1eb6599666f49973ec978f8091aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77d2acbfeacb142a518ea36f9eac2e14') in 0.068976 seconds
+  Import took 0.072492 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000245 seconds.
+  path: Assets/Resources/Flags/Colombia.png
+  artifactKey: Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Colombia.png using Guid(61f51f965ebec8c41805cbb3dfbc543e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c34e00bf9ccc215c5c12f1d426814b11') in 0.067710 seconds
+  Import took 0.071290 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 16.326536 seconds.
+  path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+  artifactKey: Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/TMP Settings.asset using Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd02a6de8495cb33bd5ce2c90a0660a4d') in 0.077611 seconds
+  Import took 0.083269 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 106.922596 seconds.
+  path: Assets/Prefab/Dropdown.prefab
+  artifactKey: Guid(f272365be56afac4db7979a403b84c7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefab/Dropdown.prefab using Guid(f272365be56afac4db7979a403b84c7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fcdefff53e27cf7b71840ab1e50d5ebd') in 0.469482 seconds
+  Import took 0.474114 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.142571 seconds.
+  path: Assets/Resources/NationalDish/Mole poblano.png
+  artifactKey: Guid(afe7a3951dde3cb47ac640db8e0e62e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/NationalDish/Mole poblano.png using Guid(afe7a3951dde3cb47ac640db8e0e62e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '160969300b68b3c941404ab0c7f4703d') in 0.158728 seconds
+  Import took 0.162507 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000405 seconds.
+  path: Assets/Resources/NationalDish/Rice and Beans.png
+  artifactKey: Guid(10261ebe977b04e4f9e11aa0975c302c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/NationalDish/Rice and Beans.png using Guid(10261ebe977b04e4f9e11aa0975c302c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37e5354d67d3de78534f57637b2ee5ad') in 0.069240 seconds
+  Import took 0.072009 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001299 seconds.
+  path: Assets/Resources/NationalDish/Rice and Beans.png
+  artifactKey: Guid(10261ebe977b04e4f9e11aa0975c302c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/NationalDish/Rice and Beans.png using Guid(10261ebe977b04e4f9e11aa0975c302c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37e5354d67d3de78534f57637b2ee5ad') in 0.026404 seconds
+  Import took 0.030569 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.674936 seconds.
+  path: Assets/Resources/County Images/Alaska.png
+  artifactKey: Guid(6bfe041e757494848a0fa3a492db1443) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Alaska.png using Guid(6bfe041e757494848a0fa3a492db1443) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '231769fcb87ce170893feeb60ceac604') in 0.151427 seconds
+  Import took 0.154972 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000380 seconds.
+  path: Assets/Resources/County Images/Venezuela.png
+  artifactKey: Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Venezuela.png using Guid(6d497c735aa22f348b1eaebf68b556dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5441f5fafff2653d1a62dcc9e0e0a8f') in 0.082414 seconds
+  Import took 0.084958 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000317 seconds.
+  path: Assets/Resources/County Images/Chile.png
+  artifactKey: Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Chile.png using Guid(909b141719c0fd04695a0859946755f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c943da5944524db8c7edec63b01a8e2') in 0.062541 seconds
+  Import took 0.066944 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/Resources/County Images/Paraguay.png
+  artifactKey: Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Paraguay.png using Guid(87a72804df089b14c9b4355e4a1d9f69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '44a08eacaffe8b5f0b34b4d880d86234') in 0.039856 seconds
+  Import took 0.044643 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000495 seconds.
+  path: Assets/Resources/County Images/Providencia and Santa Catalina.png
+  artifactKey: Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Providencia and Santa Catalina.png using Guid(ee6c0d438189a414a821be1a25a7f09e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57e95ec72c952519ddace5e9455c4f46') in 0.071579 seconds
+  Import took 0.075254 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000437 seconds.
+  path: Assets/Resources/County Images/Uruguay.png
+  artifactKey: Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Uruguay.png using Guid(7b5614d80e1609f4dba0c3f6c8a85a49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a3802b18f5e7c0a1483bd81ee588ca6a') in 0.057856 seconds
+  Import took 0.061455 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000308 seconds.
+  path: Assets/Resources/County Images/Honduras.png
+  artifactKey: Guid(250c05326cc22e8479336b1b88d5099f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Honduras.png using Guid(250c05326cc22e8479336b1b88d5099f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0e5f27095a47601b91c6c05793e4aa50') in 0.067685 seconds
+  Import took 0.071915 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000434 seconds.
+  path: Assets/Resources/County Images/American Samoa.png
+  artifactKey: Guid(d6b6fdcf51b55f24cba51b6acd81c82b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/American Samoa.png using Guid(d6b6fdcf51b55f24cba51b6acd81c82b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4825a38fffb2c8457980df4edc2d925') in 0.061051 seconds
+  Import took 0.065132 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000350 seconds.
+  path: Assets/Resources/County Images/El Salvador.png
+  artifactKey: Guid(8caf78a924fa2e544bb041b4b9e02e54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/El Salvador.png using Guid(8caf78a924fa2e544bb041b4b9e02e54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f8bea7a6a8afbc0d807ce00ba82eec2b') in 0.060360 seconds
+  Import took 0.064867 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000302 seconds.
+  path: Assets/Resources/County Images/Belize.png
+  artifactKey: Guid(59bf1dc04ad665f4b8b3e47574bdd4a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Belize.png using Guid(59bf1dc04ad665f4b8b3e47574bdd4a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c76156d3cfcba86de3eb13298ff8e3a7') in 0.055135 seconds
+  Import took 0.059407 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000261 seconds.
+  path: Assets/Resources/County Images/Costa Rica.png
+  artifactKey: Guid(119b056fb0b7e8548b7cd5bcc5a3711d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Costa Rica.png using Guid(119b056fb0b7e8548b7cd5bcc5a3711d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7459b91ddddeff96acc93ee197e493db') in 0.057119 seconds
+  Import took 0.061768 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000259 seconds.
+  path: Assets/Resources/County Images/Mexico.png
+  artifactKey: Guid(7aa75835a269ca1419f7da76bba3c62a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Mexico.png using Guid(7aa75835a269ca1419f7da76bba3c62a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e5f6f7b1184c8a2d61270e054566319') in 0.042959 seconds
+  Import took 0.046872 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000299 seconds.
+  path: Assets/Resources/County Images/Peru.png
+  artifactKey: Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Peru.png using Guid(8516e05900f504a4c9fee460df88ddb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '633ed755bb22410868154e276ccaf9a8') in 0.068153 seconds
+  Import took 0.071190 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000389 seconds.
+  path: Assets/Resources/County Images/Suriname.png
+  artifactKey: Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Suriname.png using Guid(8fb832b4433dab74784e1415f4c88231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e1d1de8f7e7fd6f19d57ee38fb4764b2') in 0.085182 seconds
+  Import took 0.089724 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000366 seconds.
+  path: Assets/Resources/County Images/San Andrés.png
+  artifactKey: Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/San Andrés.png using Guid(2417bc73de90dd244ae33f0c2841c23f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e72065d28a2bff7f408b1277afcf4f59') in 0.086960 seconds
+  Import took 0.091558 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000226 seconds.
+  path: Assets/Resources/County Images/United States.png
+  artifactKey: Guid(0ab859523f18e1c448eaad62027cbc6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/United States.png using Guid(0ab859523f18e1c448eaad62027cbc6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dfa43affb856de8cd84ef007b7278277') in 0.066422 seconds
+  Import took 0.069191 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000340 seconds.
+  path: Assets/Resources/County Images/Nicaragua.png
+  artifactKey: Guid(4d4e365a9ea94074b82bf05cfd73283b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Nicaragua.png using Guid(4d4e365a9ea94074b82bf05cfd73283b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fbe39435a207c03e754decb907a5b5d7') in 0.059004 seconds
+  Import took 0.061955 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000270 seconds.
+  path: Assets/Resources/County Images/Panama.png
+  artifactKey: Guid(8c3c3ea4e8dc41840983d52e844bdb2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Panama.png using Guid(8c3c3ea4e8dc41840983d52e844bdb2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '278d5f5669958e67a50ca5c3e97a2611') in 0.062137 seconds
+  Import took 0.064841 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000361 seconds.
+  path: Assets/Resources/County Images/Guyana.png
+  artifactKey: Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Guyana.png using Guid(dd709f602e1b61a45920e13fdd83c6d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d5a655d6cb793a718a0b36c5e569a62') in 0.062550 seconds
+  Import took 0.065712 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000256 seconds.
+  path: Assets/Resources/County Images/Guatemala.png
+  artifactKey: Guid(6d5603ca8ff7f094692e22090e85251e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Guatemala.png using Guid(6d5603ca8ff7f094692e22090e85251e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '415b75096143b72b3df745a6f516815e') in 0.075404 seconds
+  Import took 0.078809 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000300 seconds.
+  path: Assets/Resources/County Images/Easter Island.png
+  artifactKey: Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Easter Island.png using Guid(e6ee6543883795d4e9661917a619bc7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39b0d36728eb56be7027250eac37e3d3') in 0.063002 seconds
+  Import took 0.068044 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000293 seconds.
+  path: Assets/Resources/County Images/French Guiana.png
+  artifactKey: Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/French Guiana.png using Guid(3be5597f8325c7844881752826d99320) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45f90c9be1b79d25b46bab60ede7f198') in 0.059186 seconds
+  Import took 0.062311 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000269 seconds.
+  path: Assets/Resources/County Images/Bolivia.png
+  artifactKey: Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Bolivia.png using Guid(4b6c685170a037a4b835d45568ecd6ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '990cce8749af32258e858545fb9358be') in 0.047335 seconds
+  Import took 0.053138 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000476 seconds.
+  path: Assets/Resources/County Images/Brazil.png
+  artifactKey: Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Brazil.png using Guid(e1b544b9b7544bb4a887a6aa0738b7f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cb17a255e30a797035492bc6bbc25618') in 0.058575 seconds
+  Import took 0.061871 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000283 seconds.
+  path: Assets/Resources/County Images/Argentina.png
+  artifactKey: Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Argentina.png using Guid(c99522456d7226347a13147b9865e2b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4df45aa0aee612a9026f0e2ebc46d66') in 0.070318 seconds
+  Import took 0.073596 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000215 seconds.
+  path: Assets/Resources/County Images/Ecuador.png
+  artifactKey: Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Ecuador.png using Guid(771ad18f3523c534bbe322851acd3241) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a0d378ce7accb526008cfc8f76720088') in 0.062416 seconds
+  Import took 0.064995 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000270 seconds.
+  path: Assets/Resources/County Images/Galápagos Islands.png
+  artifactKey: Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/Galápagos Islands.png using Guid(0222c2af3080f2b499d990910037614e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '28477fd492a80587969668a9b804e904') in 0.068819 seconds
+  Import took 0.071502 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000442 seconds.
+  path: Assets/Resources/County Images/United States Mainland.png
+  artifactKey: Guid(0a7133bd709d75f43a86803cad427274) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/United States Mainland.png using Guid(0a7133bd709d75f43a86803cad427274) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'efab0af5f8218a5bce751e790026e57a') in 0.094741 seconds
+  Import took 0.098867 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000304 seconds.
+  path: Assets/Resources/County Images/colombia.png
+  artifactKey: Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/County Images/colombia.png using Guid(0bd6d9dcf0971774e9b548d8c29a1a7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0badaa926acff632d617a381ecc9cd0') in 0.070599 seconds
+  Import took 0.073429 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 65.131990 seconds.
+  path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+  artifactKey: Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/TMP Settings.asset using Guid(3f5b5dff67a942289a9defa416b206f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '78fd89e85e71385985320efc06cfb8b3') in 0.070610 seconds
+  Import took 0.077038 seconds .
+
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
