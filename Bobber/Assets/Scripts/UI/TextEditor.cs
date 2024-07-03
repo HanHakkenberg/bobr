@@ -1,15 +1,14 @@
-using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Events;
 using UnityEngine.UI;
-using UnityEngine.UIElements;
 
 public class TextEditor : BaseEditor {
     public TextMeshProUGUI textProTextGUI;
     public string replaceText;
+    public List<string> replaceList = new List<string>();
+
+
 
     void Awake() {
         textProTextGUI = GetComponent<TextMeshProUGUI>();
@@ -31,10 +30,10 @@ public class TextEditor : BaseEditor {
             textProTextGUI.text = replaceText;
         }
         CheckIfEmpty();
+        CheckText();
 
 
         LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
-
 
         hasChanged.Invoke();
     }
@@ -49,6 +48,7 @@ public class TextEditor : BaseEditor {
             textProTextGUI.text = replaceText;
         }
         CheckIfEmpty();
+        CheckText();
 
         hasChanged.Invoke();
         LayoutRebuilder.ForceRebuildLayoutImmediate(textProTextGUI.rectTransform);
@@ -61,10 +61,16 @@ public class TextEditor : BaseEditor {
     }
 
     public override void CheckIfEmpty() {
-            if(textProTextGUI.text == replaceText) {
-                isEmpty.Invoke();
-            } else {
-                isNotEmpty.Invoke();
-            }
+        if(textProTextGUI.text == replaceText) {
+            isEmpty.Invoke();
+        } else {
+            isNotEmpty.Invoke();
+        }
+    }
+
+    public void CheckText() {
+        for(int i = 0; i < replaceList.Count; i++) {
+            textProTextGUI.text = textProTextGUI.text.Replace(replaceList[i], "<sprite index=" + i + ">");
+        }
     }
 }

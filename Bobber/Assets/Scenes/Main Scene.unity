@@ -385,7 +385,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -32.258057}
+  m_AnchoredPosition: {x: 0, y: -32.257812}
   m_SizeDelta: {x: 728, y: 948.47}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4757424
@@ -2306,6 +2306,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Luckily nothing here yet.
+  replaceList: []
 --- !u!114 &51068497
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3314,6 +3315,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &77164415
 GameObject:
   m_ObjectHideFlags: 0
@@ -4751,6 +4753,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Luckily nothing here yet.
+  replaceList: []
 --- !u!114 &103452869
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9823,6 +9826,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &228550467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9989,6 +9993,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &228670449
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10267,6 +10272,7 @@ MonoBehaviour:
   listRowPrefab: {fileID: 4319433847252082084, guid: 0976531cc0eb34d40999bbfc9da3b47c,
     type: 3}
   hasExtraInfo: 1
+  replaceList: []
 --- !u!114 &229873763
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10531,6 +10537,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &230972278
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12693,6 +12700,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &285785001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13374,7 +13382,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <sprite index=0>
+  m_text: <sprite index=1>
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -13480,6 +13488,17 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList:
+  - "\uFDFC"
+  - "\u20BC"
+  - "\u20BA"
+  - "\u17DB"
+  - "\u09F3"
+  - ".\u062F.\u0628"
+  - "\u058F"
+  - "\u20B9"
+  - "\u20BF"
+  - "\u20BD"
 --- !u!1 &303993788
 GameObject:
   m_ObjectHideFlags: 0
@@ -13870,6 +13889,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &316091641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17317,6 +17337,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &395187592
 GameObject:
   m_ObjectHideFlags: 0
@@ -20948,6 +20969,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &485245728
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48777,6 +48799,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &715796908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51330,6 +51353,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Luckily nothing here yet.
+  replaceList: []
 --- !u!1 &772210292
 GameObject:
   m_ObjectHideFlags: 0
@@ -54557,6 +54581,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Sadly nothing here yet.
+  replaceList: []
 --- !u!114 &868678660
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57772,6 +57797,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &944934987
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60696,6 +60722,17 @@ MonoBehaviour:
   listRowPrefab: {fileID: 4319433847252082084, guid: 0976531cc0eb34d40999bbfc9da3b47c,
     type: 3}
   hasExtraInfo: 1
+  replaceList:
+  - "\uFDFC"
+  - "\u20BC"
+  - "\u20BA"
+  - "\u17DB"
+  - "\u09F3"
+  - ".\u062F.\u0628"
+  - "\u058F"
+  - "\u20B9"
+  - "\u20BF"
+  - "\u20BD"
 --- !u!114 &1010359505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62622,6 +62659,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1091174271
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63828,6 +63866,7 @@ MonoBehaviour:
   listRowPrefab: {fileID: 4319433847252082084, guid: 0976531cc0eb34d40999bbfc9da3b47c,
     type: 3}
   hasExtraInfo: 0
+  replaceList: []
 --- !u!114 &1122483477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65519,6 +65558,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1152204774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -66456,6 +66496,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &1182772462
 GameObject:
   m_ObjectHideFlags: 0
@@ -68826,7 +68867,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -32.258057}
+  m_AnchoredPosition: {x: 0, y: -32.257812}
   m_SizeDelta: {x: 728, y: 948.47}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1240120379
@@ -69006,6 +69047,7 @@ MonoBehaviour:
   listRowPrefab: {fileID: 4319433847252082084, guid: 0976531cc0eb34d40999bbfc9da3b47c,
     type: 3}
   hasExtraInfo: 0
+  replaceList: []
 --- !u!114 &1240312902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70491,7 +70533,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -39.999756}
+  m_AnchoredPosition: {x: 0, y: -40}
   m_SizeDelta: {x: 27.061, y: -40}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1275666002
@@ -71426,6 +71468,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &1294965915
 GameObject:
   m_ObjectHideFlags: 0
@@ -72632,6 +72675,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1317359492
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73553,6 +73597,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Sadly nothing here yet.
+  replaceList: []
 --- !u!1 &1328117476
 GameObject:
   m_ObjectHideFlags: 0
@@ -75455,6 +75500,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &1395656153
 GameObject:
   m_ObjectHideFlags: 0
@@ -84459,7 +84505,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -1067.5231}
+  m_AnchoredPosition: {x: 0, y: -1245.759}
   m_SizeDelta: {x: 761, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1607556678
@@ -86005,6 +86051,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1643465823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89602,6 +89649,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1728838295
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93710,10 +93758,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 32
+  m_fontSize: 25.35
   m_fontSizeBase: 32
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 0
   m_fontSizeMax: 103
   m_fontStyle: 0
@@ -93789,6 +93837,7 @@ MonoBehaviour:
   useCountyIfEmpty: 1
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &1859816062
 GameObject:
   m_ObjectHideFlags: 0
@@ -96841,6 +96890,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!1 &1961922733
 GameObject:
   m_ObjectHideFlags: 0
@@ -97425,6 +97475,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &1973004517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100055,6 +100106,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: Luckily nothing here yet.
+  replaceList: []
 --- !u!1 &2041484738
 GameObject:
   m_ObjectHideFlags: 0
@@ -103392,6 +103444,7 @@ MonoBehaviour:
   useCountyIfEmpty: 0
   textProTextGUI: {fileID: 0}
   replaceText: 
+  replaceList: []
 --- !u!114 &2140844388
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104237,6 +104290,11 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6174587342720500522, guid: 5bab7a3722fa97f48afdca96b22494fa,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0.0009765625
+      objectReference: {fileID: 0}
     - target: {fileID: 6174587342894681253, guid: 5bab7a3722fa97f48afdca96b22494fa,
         type: 3}
       propertyPath: m_AnchorMax.y
@@ -104356,6 +104414,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6792992618760525370, guid: 5bab7a3722fa97f48afdca96b22494fa,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 91.9021
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5bab7a3722fa97f48afdca96b22494fa, type: 3}

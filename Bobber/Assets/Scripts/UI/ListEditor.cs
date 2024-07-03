@@ -1,11 +1,5 @@
-using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
-using TMPro;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.UI;
-using UnityEngine.UIElements;
 
 public class ListEditor : BaseEditor {
     public int startAmount = 10;
@@ -13,6 +7,7 @@ public class ListEditor : BaseEditor {
     public GameObject listRowPrefab;
     private List<ATMUIHolder> listRows = new List<ATMUIHolder>();
     public bool hasExtraInfo;
+    public List<string> replaceList = new List<string>();
 
     public override void Initialize() {
         for(int i = 0; i < startAmount; i++) {
@@ -27,6 +22,11 @@ public class ListEditor : BaseEditor {
         base.CountryChanged();
 
         string[] _dataSplit = myCountryInfoData.data[myCountryIndex].Replace(Utils.NewLineString(), "").Split('|');
+        for(int i = 0; i < _dataSplit.Length; i++) {
+            for(int z = 0; z < replaceList.Count; z++) {
+                _dataSplit[i] = _dataSplit[i].Replace(replaceList[z], "<sprite index=" + z + ">");
+            }
+        }
         SetList(_dataSplit);
 
 
@@ -44,6 +44,11 @@ public class ListEditor : BaseEditor {
         }
 
         string[] _dataSplit = _listData.Replace(Utils.NewLineString(), "").Split('|');
+        for(int i = 0; i < _dataSplit.Length; i++) {
+            for(int z = 0; z < replaceList.Count; z++) {
+                _dataSplit[i] = _dataSplit[i].Replace(replaceList[z], "<sprite index=" + z + ">");
+            }
+        }
         SetList(_dataSplit);
 
         hasChanged.Invoke();
