@@ -75536,7 +75536,7 @@ MonoBehaviour:
   - {fileID: 2008766544}
   inputCountryField: {fileID: 772210294}
   inputField: {fileID: 879706810}
-  similateNoInternet: 1
+  similateNoInternet: 0
 --- !u!4 &1395656155
 Transform:
   m_ObjectHideFlags: 0
