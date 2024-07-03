@@ -26,11 +26,13 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public float collapseToBottom = 200;
 
     private float dragSpeed = 10f;
-    private ScrollRect myScrollRect;
     private Vector2 previousScrollPosition;
-    private RectTransform myScrollRectTransform;
     public float bottomOffsetPercentage = 0.3f;
     public float panelHeightPercent = 0.8f;
+
+    public GameObject[] panels;
+    public ScrollRect[] scrollRects;
+    int currentPanel;
 
     void Awake() {
         dateManager = DateManager.Instance;
@@ -42,7 +44,11 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         guiManager.mainCanvas = GetComponentInParent<Canvas>();
         canvasRectTransform = guiManager.mainCanvas.GetComponent<RectTransform>();
 
-        myScrollRect = GetComponentInChildren<ScrollRect>();
+        scrollRects = new ScrollRect[panels.Length];
+        for(int i = 0; i < panels.Length; i++) {
+            scrollRects[i] = panels[i].GetComponentInChildren<ScrollRect>();
+        }
+
         GetComponentInChildren<RectMask2D>().enabled = true;
 
         canvasHeight = canvasRectTransform.rect.height;
@@ -54,6 +60,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         dateManager.eneblePanel += EneblePanel;
         dateManager.disablePanel += DisablePanel;
         gameObject.SetActive(false);
+        CloseAllPanels();
 
         guiManager.screenRange.y = topInteractionPadding;
 
@@ -63,41 +70,56 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         dateManager.rebuildScrollRect += ScrollRectRebuildLayout;
     }
 
+    public void CloseAllPanels() {
+        for(int i = 0; i < panels.Length; i++) {
+            panels[i].gameObject.SetActive(false);
+        }
+    }
+
     private void ScrollRectResetLayout() {
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
-        myScrollRect.normalizedPosition = new Vector2(0, 1);
-        myScrollRect.velocity = new Vector2(-10, 0);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
+        //myScrollRect.normalizedPosition = new Vector2(0, 1);
+        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
     }
 
     private void ScrollRectRebuildLayout() {
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
     }
 
-    IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
-        myScrollRect.velocity = new Vector2(0, 0);
 
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+/*    IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
+        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+
+
+        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
 
         yield return new WaitForEndOfFrame();
-        myScrollRect.velocity = new Vector2(0, 0);
+        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
 
-        LayoutRebuilder.ForceRebuildLayoutImmediate(myScrollRect.content);
+        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
     }
 
     private void ReAlignScrollRectLayout() {
-        previousScrollPosition = myScrollRect.normalizedPosition;
+        previousScrollPosition = scrollRects[currentPanel].normalizedPosition;
         StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
-        myScrollRect.normalizedPosition = previousScrollPosition;
-    }
+        scrollRects[currentPanel].normalizedPosition = previousScrollPosition;
+    }*/
 
 
-    public void EneblePanel() {
-            gameObject.SetActive(true);
+    public void EneblePanel(int panel) {
+        currentPanel = panel;
+        CloseAllPanels();
+
+        gameObject.SetActive(true);
+        panels[panel].gameObject.SetActive(true);
+        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
     }
 
     public void DisablePanel() {
         GUIManager.Instance.ResetScreenRangeX();
         GUIManager.Instance.screenRange.y = topInteractionPadding;
+        CloseAllPanels();
+
 
         gameObject.SetActive(false);
     }
@@ -175,7 +197,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private bool coroutineRunning = false;
     public void ScrollRectOnChange() {
-        if(Mathf.Abs(myScrollRect.velocity.y) > 0.1f && myScrollRect.verticalNormalizedPosition <= 0) {
+        if(Mathf.Abs(scrollRects[currentPanel].velocity.y) > 0.1f && scrollRects[currentPanel].verticalNormalizedPosition <= 0) {
             if(coroutineRunning == false) {
                 StartCoroutine(ScrollCoroutine());
             }

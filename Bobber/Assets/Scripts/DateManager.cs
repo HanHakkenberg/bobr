@@ -40,7 +40,7 @@ public class DateManager : MonoBehaviour {
     public delegate void SelectedCountryChanged();
     public SelectedCountryChanged selectedCountryChanged;
 
-    public delegate void EneblePanel();
+    public delegate void EneblePanel(int panel);
     public EneblePanel eneblePanel;
 
     public delegate void DisablePanel();
@@ -93,7 +93,7 @@ public class DateManager : MonoBehaviour {
             }
             _currentlySelectedCountry = value;
             if(_currentlySelectedCountry != null) {
-                eneblePanel.Invoke();
+                eneblePanel.Invoke(0);
                 currentlySelectedCountryIndex = liveCountryInfoData.GetCountryRegionIndex(_currentlySelectedCountry.name);
             } else {
                 disablePanel.Invoke();
@@ -181,6 +181,11 @@ public class DateManager : MonoBehaviour {
         myLoader = GetComponent<SheetsLoader>();
         LoadData();
     }
+
+    public void OpenSettings() {
+        eneblePanel.Invoke(1);
+    }
+
 
     public void LoadData() {
         liveData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData");

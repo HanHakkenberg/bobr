@@ -27,7 +27,7 @@ public class EventGraphEditor : GraphEditor {
 
         ClearMapGraph();
         int newIndex = DateManager.Instance.currentlySelectedRegionIndex;
-        if(newIndex == -1) {
+        if(newIndex == -1) { 
             newIndex = DateManager.Instance.currentlySelectedCountryIndex;
         }
         if(newIndex == -1) {

@@ -36,7 +36,7 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
                 // Perform the action for a long press
                 hiderObject.SetActive(false);
                 hiddenObject.gameObject.SetActive(true);
-                LayoutRebuilder.ForceRebuildLayoutImmediate(hiddenObject);
+                DateManager.Instance.rebuildScrollRect();
                 yield break;
             }
             yield return null;
