@@ -1,0 +1,287 @@
+Using pre-set license
+Built from '2020.3/release' branch; Version is '2020.3.7f1 (dd97f2c94397) revision 14522354'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 10 Home; OS build 19045.4529; Version 2009; 64bit' Language: 'en' Physical Memory: 8019 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+ COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2020.3.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/Unity/Projects/Bobber/bobr/Bobber
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+50046
+Successfully changed project path to: D:/Unity/Projects/Bobber/bobr/Bobber
+D:/Unity/Projects/Bobber/bobr/Bobber
+Using Asset Import Pipeline V2.
+Refreshing native plugins compatible for Editor in 42.89 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.7f1 (dd97f2c94397)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/Projects/Bobber/bobr/Bobber/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.0]
+    Renderer: NVIDIA GeForce GTX 960M (ID=0x139b)
+    Vendor:   
+    VRAM:     2010 MB
+    Driver:   30.0.14.7212
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56944
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003752 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 34.97 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.605 seconds
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.000858 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 54.53 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  5.187 seconds
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1361 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 68.1 MB.
+System memory in use after: 68.2 MB.
+
+Unloading 21 unused Assets to reduce memory usage. Loaded Objects now: 1800.
+Total: 2.675300 ms (FindLiveObjects: 0.214500 ms CreateObjectMapping: 0.058100 ms MarkObjects: 2.321600 ms  DeleteObjects: 0.079800 ms)
+
+========================================================================
+Received Import Request.
+  path: Assets/Sprites/Just Bobr.png
+  artifactKey: Guid(2c3ba4038f7e0da4ab9535e7430783d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Just Bobr.png using Guid(2c3ba4038f7e0da4ab9535e7430783d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '714b5ede4a1208d22a9e9131d6c792b4') in 0.199076 seconds
+  Import took 0.232570 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001249 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.65 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.410 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.1 MB.
+System memory in use after: 69.2 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1809.
+Total: 2.747800 ms (FindLiveObjects: 0.290900 ms CreateObjectMapping: 0.082500 ms MarkObjects: 2.340800 ms  DeleteObjects: 0.031700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001576 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.48 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.410 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.85 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.1 MB.
+System memory in use after: 69.2 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1812.
+Total: 2.385600 ms (FindLiveObjects: 0.280000 ms CreateObjectMapping: 0.083400 ms MarkObjects: 1.998700 ms  DeleteObjects: 0.021000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Import Request.
+  Time since last request: 2974.999052 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17623b5653b0124656acba3bb1da71d7') in 0.193156 seconds
+  Import took 0.222900 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.301297 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17623b5653b0124656acba3bb1da71d7') in 0.163871 seconds
+  Import took 0.181185 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 380.265090 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.png
+  artifactKey: Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.png using Guid(4df2021cf61a45c4ab1d8b06df4b3763) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '18e3821056b0783e300e314f74eaf2c4') in 0.086694 seconds
+  Import took 0.106509 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 41.209756 seconds.
+  path: Assets/Resources/Fonts/Currency Icons.asset
+  artifactKey: Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Fonts/Currency Icons.asset using Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8bcdbe9889720d9c005d270f3efe6af2') in 0.053498 seconds
+  Import took 0.069990 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.828155 seconds.
+  path: Assets/Resources/Flags/Guyana.png
+  artifactKey: Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Guyana.png using Guid(6e428769cf0409b4ebd6fccde28a67dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '80e72c7444e58b696998409ebed530a2') in 0.545531 seconds
+  Import took 0.611672 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000395 seconds.
+  path: Assets/Resources/Flags/Iceland.png
+  artifactKey: Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Iceland.png using Guid(e20049c8f90e8464eb47f2839a10f6e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e3d208459e5991898394208a92840899') in 0.191187 seconds
+  Import took 0.218736 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000391 seconds.
+  path: Assets/Resources/Flags/Honduras.png
+  artifactKey: Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Honduras.png using Guid(7ec025f175d44ec4ba571925ddc37ce6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f24b9d188e02fcf35892077bcf67801e') in 0.067796 seconds
+  Import took 0.102188 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000312 seconds.
+  path: Assets/Resources/Flags/Hungary.png
+  artifactKey: Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Hungary.png using Guid(e9400de368e316541ab5fd061d8a0040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2985c3d5ab83b82bb412b6c3ea7f3ff5') in 0.117951 seconds
+  Import took 0.184319 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000346 seconds.
+  path: Assets/Resources/Flags/Ireland.png
+  artifactKey: Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Flags/Ireland.png using Guid(45f61bbcd792ffa458b562fdc0661f43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd2329412c34353fe4f9699e48307cf3d') in 0.093887 seconds
+  Import took 0.164614 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.692357 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons.asset
+  artifactKey: Guid(0d56e9fd7a6fb4c42b1726d61179879f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons.asset using Guid(0d56e9fd7a6fb4c42b1726d61179879f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '49d8026e5bf1bbccb51b4fc9c6b8b7f2') in 0.022927 seconds
+  Import took 0.027213 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.826540 seconds.
+  path: Assets/Sprites/Currency Symbols/Currency Icons2.asset
+  artifactKey: Guid(0d56e9fd7a6fb4c42b1726d61179879f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Currency Symbols/Currency Icons2.asset using Guid(0d56e9fd7a6fb4c42b1726d61179879f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a81b0a9ef29943812b9e1a61a5fb32ff') in 0.028494 seconds
+  Import took 0.034734 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 400.407426 seconds.
+  path: Assets/Resources/Fonts/Currency Icons.asset
+  artifactKey: Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Fonts/Currency Icons.asset using Guid(b88edd4337396444096a6a7dbf1399b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '78b1bf11c5a43e9f03f11c05474aedee') in 0.036354 seconds
+  Import took 0.044868 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002207 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.265 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.2 MB.
+System memory in use after: 69.3 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1822.
+Total: 3.098700 ms (FindLiveObjects: 0.202900 ms CreateObjectMapping: 0.075200 ms MarkObjects: 2.744800 ms  DeleteObjects: 0.074900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001508 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.77 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.143 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.2 MB.
+System memory in use after: 69.3 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1825.
+Total: 2.871600 ms (FindLiveObjects: 0.314600 ms CreateObjectMapping: 0.072000 ms MarkObjects: 2.464100 ms  DeleteObjects: 0.019400 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001860 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.87 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.437 seconds
+Platform modules already initialized, skipping
+Switching build target platform(5) subTarget(0) extendedPlatform(0) -> platform(13) subTarget(537395200) extendedPlatform(0)
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1344 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 69.2 MB.
+System memory in use after: 69.3 MB.
+
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 1828.
+Total: 3.426400 ms (FindLiveObjects: 0.307800 ms CreateObjectMapping: 0.134400 ms MarkObjects: 2.928000 ms  DeleteObjects: 0.055000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:graphics/normal-map-encoding: 01000000000000000000000000000000 -> 02000000000000000000000000000000

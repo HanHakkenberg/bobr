@@ -13382,7 +13382,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <sprite index=1>
+  m_text: <sprite index=14>
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -13499,6 +13499,11 @@ MonoBehaviour:
   - "\u20B9"
   - "\u20BF"
   - "\u20BD"
+  - (Rf)
+  - "\u0930\u0941"
+  - "\u0E3F"
+  - (NC)
+  - "\u20BE"
 --- !u!1 &303993788
 GameObject:
   m_ObjectHideFlags: 0
@@ -24448,7 +24453,7 @@ MonoBehaviour:
   changeOnRegionChange: 1
   useCountyIfEmpty: 1
   plugLayoutGroup: {fileID: 595903585}
-  plugStartSize: 220
+  plugStartSize: 200
   plugsImages:
   - {fileID: 146893999}
   - {fileID: 2098524366}
@@ -58543,7 +58548,7 @@ MonoBehaviour:
   pcRotationSpeedMultiplier: 200
   pcZoomSpeedMultiplier: 20
   zoomSpeed: 10
-  minZoomDistance: 32.5
+  minZoomDistance: 32.7
   maxZoomDistance: 250
   startDistance: 200
   startHeight: -3
@@ -60733,6 +60738,11 @@ MonoBehaviour:
   - "\u20B9"
   - "\u20BF"
   - "\u20BD"
+  - (Rf)
+  - "\u0930\u0941"
+  - "\u0E3F"
+  - (NC)
+  - "\u20BE"
 --- !u!114 &1010359505
 MonoBehaviour:
   m_ObjectHideFlags: 0
