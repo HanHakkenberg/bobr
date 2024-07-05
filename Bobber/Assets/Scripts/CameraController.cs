@@ -39,9 +39,6 @@ public class CameraController : MonoBehaviour {
                 if(Input.GetMouseButton(0) || Input.touchCount == 1) {
                     hasStartedRotating = true;
                     horizontalInput = parentTransform.eulerAngles.y;
-                    Debug.Log(parentTransform.eulerAngles);
-                    Debug.Log(parentTransform.rotation);
-                    Debug.Log(parentTransform.localEulerAngles);
                 } else {
                     return;
                 }

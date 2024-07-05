@@ -79,6 +79,7 @@ public class SheetsLoader : MonoBehaviour {
         } else {
             if(Application.isPlaying) {
                 StartCoroutine(StartProcessData(data, AfterProcessData));
+
                 if(DateManager.Instance.loadedNewData != null) {
                     DateManager.Instance.loadedNewData.Invoke();
                 }
@@ -105,8 +106,6 @@ public class SheetsLoader : MonoBehaviour {
     }
 
     public IEnumerator StartProcessData(string data, System.Action<string> onCompleted) {
-        yield return new WaitForEndOfFrame();
-        yield return new WaitForEndOfFrame();
         yield return new WaitForEndOfFrame();
         ProcessDataInstantly(data, onCompleted);
     }
@@ -262,7 +261,6 @@ public class SheetsLoader : MonoBehaviour {
                 currentEdditCountryInfo.dataCollomName.Add(currLineElements[i].Replace(" ", ""));
             }
             currentEdditCountryInfo.amountOfRows = currentEdditCountryInfo.dataCollomName.Count;
-            Debug.Log(currentEdditCountryInfo.amountOfRows);
         }
     }
 }

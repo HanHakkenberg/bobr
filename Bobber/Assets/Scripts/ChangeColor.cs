@@ -20,8 +20,8 @@ public class ChangeColor : MonoBehaviour {
                 countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].regions[j]);
                 if(countryRegionRenderers[i].regionIndex[j] == -1) {
                     countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].defaultIndex);
-                    if(countryRegionRenderers[i].regionIndex[j] == -1) {
-                        Debug.LogError(countryRegionRenderers[i].defaultIndex + "Returns -1");
+                    if(countryRegionRenderers[i].regionIndex[j] == -1 && countryRegionRenderers[i].regions[j] != "Edge") {
+                        Debug.LogError(countryRegionRenderers[i].regions[j] + "     Returns -1     " + countryRegionRenderers[i].gameObject.name);
                     }
                 }
             }

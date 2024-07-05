@@ -51,7 +51,6 @@ public class DateManager : MonoBehaviour {
         set {
             _currentlySelectedCountryIndex = value;
             if(selectedCountryChanged != null) {
-                Debug.Log("Country Changed");
                 selectedCountryChanged.Invoke();
                 resetScrollRect.Invoke();
             }
@@ -67,7 +66,6 @@ public class DateManager : MonoBehaviour {
         set {
             _currentlySelectedRegionIndex = value;
             if(selectedRegionChanged != null) {
-                Debug.Log("Region Changed");
                 selectedRegionChanged.Invoke();
                 resetScrollRect.Invoke();
             }
@@ -188,11 +186,13 @@ public class DateManager : MonoBehaviour {
 
 
     public void LoadData() {
-        liveData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData");
-        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
-        if(liveData.Length == 0 || liveCountryInfoData == null) {
-            LoadBackupData();
-        }
+        //ColorIndexData[] newColorIndexData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData"); ;
+        //liveData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData");
+        //liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
+        //CountryInfoData newCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
+        //if(liveData.Length == 0 || liveCountryInfoData == null) {
+        LoadBackupData();
+        //}
         StartCoroutine(LoadNewData());
     }
 
@@ -205,8 +205,11 @@ public class DateManager : MonoBehaviour {
             yield return null;
         }
         SheetsLoader.loadComplete = false;
-        liveCountryInfoData = newData;
 
+        if(liveCountryInfoData.countryRegions.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegions[0] == newData.countryRegionName[0]) {
+            liveCountryInfoData = newData;
+            Debug.Log("CountryInfoData Accepted");
+        }
 
 
         ColorIndexData newColorData;
@@ -223,7 +226,13 @@ public class DateManager : MonoBehaviour {
             while(!SheetsLoader.loadComplete) {
                 yield return null;
             }
+
             SheetsLoader.loadComplete = false;
+
+            if(liveData[i].countryRegionName.Count > 0 && newColorData.countryRegionName.Count > 0 && liveData[i].countryRegionName[0] == newColorData.countryRegionName[0]) {
+                liveCountryInfoData = newData;
+                Debug.Log("ColorIndexData Accepted");
+            }
             liveData[i] = newColorData;
         }
     }

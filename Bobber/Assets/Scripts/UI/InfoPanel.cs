@@ -52,7 +52,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
         GetComponentInChildren<RectMask2D>().enabled = true;
 
         canvasHeight = canvasRectTransform.rect.height;
-        Debug.Log("Height" + Screen.height);
 
         bottomPadding = (-upperPannel.rect.height / 2) + bottomPadding;
         topPadding = panelRectTransform.localPosition.y;

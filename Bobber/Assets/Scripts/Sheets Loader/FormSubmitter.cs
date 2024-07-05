@@ -16,7 +16,9 @@ public class FormSubmitter : MonoBehaviour {
     private const string PENDING_DATA_KEY = "PendingData";
 
     void Start() {
-        StartCoroutine(TryPostPendingData());
+        if(PlayerPrefs.HasKey(PENDING_DATA_KEY)) {
+            StartCoroutine(TryPostPendingData());
+        }
     }
 
     public void PostData(string s1) {
@@ -56,9 +58,7 @@ public class FormSubmitter : MonoBehaviour {
         return new List<string>(savedData.Split(new char[] { '|' }, System.StringSplitOptions.RemoveEmptyEntries));
     }
 
-    private IEnumerator TryPostPendingData() { 
-        Debug.Log("Start");
-
+    private IEnumerator TryPostPendingData() {
         while(true) {
             Debug.Log("Form Submitter error: No internet connection!");
 

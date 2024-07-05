@@ -10493,7 +10493,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   regions:
   - Yucatan Peninsula
-  - Border
+  - Edge
   - Mexico
   - Gulf of California
   myRenderer: {fileID: 0}
@@ -20337,7 +20337,7 @@ MonoBehaviour:
   pcRotationSpeedMultiplier: 200
   pcZoomSpeedMultiplier: 20
   zoomSpeed: 10
-  minZoomDistance: 32.7
+  minZoomDistance: 34.3
   maxZoomDistance: 250
   startDistance: 200
   startHeight: -3
@@ -28930,6 +28930,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4248638541683054286, guid: 42ce98bdcdc4ed547bfd49821b3fa836,
+        type: 3}
+      propertyPath: m_Name
+      value: Collor Holder
       objectReference: {fileID: 0}
     - target: {fileID: 4528297545846791068, guid: 42ce98bdcdc4ed547bfd49821b3fa836,
         type: 3}

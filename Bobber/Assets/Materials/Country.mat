@@ -40,8 +40,8 @@ Material:
         m_Scale: {x: 50, y: 50}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 83bc809445e01214a8c8ec12b1844ff9, type: 3}
-        m_Scale: {x: 20, y: 20}
+        m_Texture: {fileID: 2800000, guid: 7846247bab9df4b40be4e922c47d2772, type: 3}
+        m_Scale: {x: 60, y: 80}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
         m_Texture: {fileID: 0}
@@ -78,7 +78,7 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - _Albedo: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 0.6415094, g: 0.6415094, b: 0.6415094, a: 1}
+    - _Color: {r: 0.43529415, g: 0.63529414, b: 0.7490196, a: 1}
     - _ColorInterior: {r: 0, g: 0, b: 0, a: 0.25}
     - _ColorInteriorFaded: {r: 0.09999997, g: 0.09999997, b: 0.09999997, a: 0.1}
     - _ColorInteriorOcc: {r: 1, g: 0, b: 0, a: 0.15}

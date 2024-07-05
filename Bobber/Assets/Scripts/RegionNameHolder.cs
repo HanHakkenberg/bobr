@@ -21,10 +21,10 @@ public class RegionNameHolder : MonoBehaviour {
             regions = new string[2];
             if(borderIndex == 1) {
                 regions[0] = gameObject.name;
-                regions[1] = "";
+                regions[1] = "Edge";
             } else {
                 regions[1] = gameObject.name;
-                regions[0] = "";
+                regions[0] = "Edge";
             }
         }
 
