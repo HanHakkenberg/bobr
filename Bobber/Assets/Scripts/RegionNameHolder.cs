@@ -29,5 +29,9 @@ public class RegionNameHolder : MonoBehaviour {
         }
 
         regionIndex = new int[regions.Length];
+
+        if(defaultIndex == "") {
+            defaultIndex = gameObject.name;
+        }
     }
 }
