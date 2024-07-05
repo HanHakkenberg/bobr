@@ -4,21 +4,19 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class SetMapColors : MonoBehaviour
-{
+public class SetMapColors : MonoBehaviour {
     public RectTransform[] colorDisplays;
     private Image[] colorDisplayImages;
     private TextMeshProUGUI[] colorDisplayTexts;
     public RectTransform topUI;
 
-    void Start()
-    {
+    void Start() {
         DisableColorHolders();
 
         colorDisplayImages = new Image[colorDisplays.Length];
         colorDisplayTexts = new TextMeshProUGUI[colorDisplays.Length];
 
-        for (int i = 0; i < colorDisplays.Length; i++) {
+        for(int i = 0; i < colorDisplays.Length; i++) {
             colorDisplayImages[i] = colorDisplays[i].GetComponent<Image>();
             colorDisplayTexts[i] = colorDisplays[i].GetComponentInChildren<TextMeshProUGUI>();
         }
@@ -28,8 +26,8 @@ public class SetMapColors : MonoBehaviour
 
     }
 
-    public void DisableColorHolders(){ 
-        for (int i = 0;i < colorDisplays.Length; i++) {
+    public void DisableColorHolders() {
+        for(int i = 0; i < colorDisplays.Length; i++) {
             colorDisplays[i].gameObject.SetActive(false);
         }
     }
@@ -44,6 +42,8 @@ public class SetMapColors : MonoBehaviour
             colorDisplayImages[i].color = colorToSet[i].color;
             colorDisplays[i].gameObject.SetActive(true);
         }
-        LayoutRebuilder.ForceRebuildLayoutImmediate(topUI);
+        if(topUI != null) {
+            LayoutRebuilder.ForceRebuildLayoutImmediate(topUI);
+        }
     }
 }

@@ -86,31 +86,39 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
 
-/*    IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
-        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+    /*    IEnumerator ScrollRectRebuildLayoutCoroutine(bool resetScroll) {
+            scrollRects[currentPanel].velocity = new Vector2(0, -200000);
 
 
-        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
+            LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
 
-        yield return new WaitForEndOfFrame();
-        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+            yield return new WaitForEndOfFrame();
+            scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+        
+            LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
+        }
 
-        LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
-    }
-
-    private void ReAlignScrollRectLayout() {
-        previousScrollPosition = scrollRects[currentPanel].normalizedPosition;
-        StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
-        scrollRects[currentPanel].normalizedPosition = previousScrollPosition;
-    }*/
+        private void ReAlignScrollRectLayout() {
+            previousScrollPosition = scrollRects[currentPanel].normalizedPosition;
+            StartCoroutine(ScrollRectRebuildLayoutCoroutine(false));
+            scrollRects[currentPanel].normalizedPosition = previousScrollPosition;
+        }*/
 
 
     public void EneblePanel(int panel) {
-        currentPanel = panel;
-        CloseAllPanels();
 
-        gameObject.SetActive(true);
-        panels[panel].gameObject.SetActive(true);
+        if(gameObject.activeSelf == false || gameObject.activeSelf == true && currentPanel != panel) {
+
+            if(panelRectTransform.localPosition.y < topPadding / 2) {
+                panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding / 2);
+            }
+
+            currentPanel = panel;
+            CloseAllPanels();
+            gameObject.SetActive(true);
+            panels[panel].gameObject.SetActive(true);
+        }
+
         scrollRects[currentPanel].velocity = new Vector2(0, -200000);
     }
 

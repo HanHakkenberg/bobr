@@ -128,6 +128,9 @@ public class SheetsLoader : MonoBehaviour {
         int currCharIndex = 0;
         bool currEntryContainedQuote = false;
         List<string> currLineEntries = new List<string>();
+        if(currentEddit != null) {
+            currentEddit.reasoning.Clear();
+        }
 
         // "\r\n" means end of line and should be only occurence of '\r' (unless on macOS/iOS in which case lines ends with just \n)
         char lineEnding = Utils.NewLineCharacter();
