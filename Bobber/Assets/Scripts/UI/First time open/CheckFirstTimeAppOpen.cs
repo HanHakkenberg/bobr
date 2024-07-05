@@ -1,7 +1,6 @@
 using UnityEngine;
 
 public class CheckFirstTimeAppOpen : MonoBehaviour {
-    public GameObject targetObject; // Assign the GameObject to be disabled in the inspector
     public bool resetPlayerPref; // Boolean to reset PlayerPrefs
 
 
@@ -11,14 +10,9 @@ public class CheckFirstTimeAppOpen : MonoBehaviour {
         if(resetPlayerPref) {
             ResetFirstTimeOpen();
         }
-        
+
         if(PlayerPrefs.GetInt("FirstTimeAppOpen", 0) == 1) {
-            if(targetObject != null) {
-                targetObject.SetActive(false); // Disable the target GameObject
-                Debug.Log("Target object disabled because 'First time app open' is true");
-            } else {
-                Debug.LogError("Target object is not assigned in the inspector");
-            }
+            gameObject.SetActive(false); // Disable the target GameObject
         } else {
             Debug.Log("First time app open is not true or key does not exist");
         }
