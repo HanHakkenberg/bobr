@@ -7,38 +7,7 @@ public class CountryInfoData : ScriptableObject {
     public string mykey;
 
     public List<string> countryRegionName = new List<string>();
-
-    public List<string> plugInfo = new List<string>();
-    public List<string> VoltageInfo = new List<string>();
-
-    public List<string> currency = new List<string>();
-    public List<string> currencySymbol = new List<string>();
-    public List<string> currencyInfo = new List<string>();
-
-    public List<string> continentInfo = new List<string>();
     public List<string> countryRegions = new List<string>();
-    public List<string> regionDiscription = new List<string>();
-
-    public List<string> nationalDish = new List<string>();
-
-    public List<string> atmInformation = new List<string>();
-
-    public List<string> transportInfo = new List<string>(); 
-    public List<string> transportLink = new List<string>();
-
-    public List<string> carAndRentalInfo = new List<string>();
-
-    public List<string> TheGood = new List<string>();
-    public List<string> TheBad = new List<string>();
-    public List<string> TheUgly = new List<string>();
-
-    public List<string> simcardInfo = new List<string>();
-    public List<string> simcardCompanies = new List<string>();
-
-    public List<string> eventsAndHolidays = new List<string>();
-
-    public List<string> commonScams = new List<string>();
-
 
     public List<string> dataCollomName = new List<string>();
     public List<string> data = new List<string>();

@@ -293,26 +293,7 @@ MonoBehaviour:
   - zambia
   - zimbabwe
   - antarctica
-  plugInfo: []
-  VoltageInfo: []
-  currency: []
-  currencySymbol: []
-  currencyInfo: []
-  continentInfo: []
   countryRegions: []
-  regionDiscription: []
-  nationalDish: []
-  atmInformation: []
-  transportInfo: []
-  transportLink: []
-  carAndRentalInfo: []
-  TheGood: []
-  TheBad: []
-  TheUgly: []
-  simcardInfo: []
-  simcardCompanies: []
-  eventsAndHolidays: []
-  commonScams: []
   dataCollomName:
   - Continent
   - CountryName
@@ -480,7 +461,7 @@ MonoBehaviour:
   - Type C, F
   - 230 V
   - Algerian Dinar
-  - DA
+  - 'DA '
   - '<b>General information</b>
 
 
@@ -1764,9 +1745,7 @@ MonoBehaviour:
   - '(Official) Belize Dollar
 
     (De facto) US Dollar'
-  - 'BZ$
-
-    $'
+  - BZ$|$
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -2968,7 +2947,7 @@ MonoBehaviour:
   - Type A, C, I
   - 220 V
   - China Yuan Renminbi
-  - "\r\n\xA5"
+  - "\xA5"
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -3036,7 +3015,7 @@ MonoBehaviour:
   - Type A, C, I
   - 220 V
   - China Yuan Renminbi
-  - "\r\n\xA5"
+  - "\xA5"
   - '<b>General information</b>
 
     
@@ -3085,7 +3064,7 @@ MonoBehaviour:
   - Type D, G
   - 220 V
   - Hong Kong dollar
-  - "\u5143"
+  - HK
   - '<b>General information</b>
 
     
@@ -3661,7 +3640,7 @@ MonoBehaviour:
   - Type A, B, C, L
   - 110 V / 220 V
   - Cuba Peso
-  - "\r\n\u20B1"
+  - "\u20B1"
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -4021,8 +4000,8 @@ MonoBehaviour:
     Islands promise an adventure steeped in tranquility and breathtaking landscapes."
   - Type F, K
   - '230 V '
-  - "Faroese kr\xF3na\nDenmark Krone"
-  - "kr\u200E\nkr\u200E"
+  - "Faroese kr\xF3na"
+  - "kr\u200E"
   - '<b>General information</b>
 
     
@@ -4780,7 +4759,7 @@ MonoBehaviour:
   - Type C, F
   - 220 V
   - Ethiopian Birr
-  - "\u1265\u122D"
+  - (NC)
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -6306,7 +6285,7 @@ MonoBehaviour:
   - Type A, B
   - 110 V
   - Haitian Gourde
-  - Type G
+  - G
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -6773,7 +6752,7 @@ MonoBehaviour:
   - Type C, D, G
   - 230 V
   - Iraqi Dinar
-  - "\u062F.\u0639"
+  - ID
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -7408,7 +7387,7 @@ MonoBehaviour:
   - Type G
   - 240 V
   - Kuwaiti Dinar
-  - "\u062F.\u0643"
+  - KD
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -7420,9 +7399,19 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Al Ahli Bank|\u062F.\u0643 0.00|Unknown||\nNational Bank of Kuwait|Unknown|Unknown||\nKuwait
-    Finance House|Unknown|Unknown||\nCommercial Bank of Kuwait|Unknown|Unknown||\nBurgan
-    Bank|Unknown|Unknown||\nGulf Bank|Unknown|Unknown||"
+  - 'Al Ahli Bank|KD 0.00|Unknown||
+
+    National Bank of Kuwait|Unknown|Unknown||
+
+    Kuwait
+    Finance House|Unknown|Unknown||
+
+    Commercial Bank of Kuwait|Unknown|Unknown||
+
+    Burgan
+    Bank|Unknown|Unknown||
+
+    Gulf Bank|Unknown|Unknown||'
   - 
   - 
   - 
@@ -7792,7 +7781,7 @@ MonoBehaviour:
   - Type C, L
   - 230 V
   - Libyan Dinar
-  - "\u0644.\u062F"
+  - LD
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -8209,7 +8198,7 @@ MonoBehaviour:
   - Type C, D, G, J, K, L
   - 230 V
   - Maldivian Rufiyaa
-  - "\u0783"
+  - (Rf)
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -8221,9 +8210,17 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Maldives Bank|\u0783 2000|\u0783 100||\nMCB|Unknown|\u0783 100||\nIslamic Bank|\u0783
-    2000|\u0783 0||\nHabib Bank|0 - 2 \u0783 2000|\u0783||\nCBM|\u0783 2000|\u0783
-    100 - 0||"
+  - 'Maldives Bank|(Rf)100|(Rf)2000||
+
+    MCB|(Rf) 100|Unknown||
+
+    Islamic Bank|(Rf)
+    0|(Rf) 2000||
+
+    Habib Bank|(Rf) 0 - 2|(Rf) 2000|||
+
+    CBM|(Rf) 100 - 0|(Rf)
+    2000||'
   - 
   - 
   - 
@@ -9143,7 +9140,7 @@ MonoBehaviour:
   - Type C, E
   - 220 V
   - Moroccan Dirham
-  - "\u062F.\u0645."
+  - DH
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -9163,9 +9160,9 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Al-Barid Bank|\u062F.\u0645. 0.00|Unknown||\nBMCI|28.\u0645. 0.00|Unknown||\nCr\xE9dit
-    Agricole|\u062F.\u0645. 36.00|Unknown||\nBank of Africa|4%|Unknown||\nAttijariwafa
-    Bank|Unknown|Unknown||\nBanque Populaire du Maroc|Unknown|Unknown||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9
+  - "Al-Barid Bank|DH 0.00|Unknown||\nBMCI|DH28.0.00|Unknown||\nCr\xE9dit Agricole|DH
+    36.00|Unknown||\nBank of Africa|4%|Unknown||\nAttijariwafa Bank|Unknown|Unknown||\nBanque
+    Populaire du Maroc|Unknown|Unknown||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9
     G\xE9n\xE9rale|Unknown|Unknown||\nBank Al-Maghrib|Unknown|Unknown||\nCIH Bank|Unknown|Unknown||"
   - 
   - 
@@ -10616,7 +10613,7 @@ MonoBehaviour:
   - Type G
   - 240 V
   - Oman Rial
-  - "\uFDFC"
+  - R.O
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -12782,7 +12779,7 @@ MonoBehaviour:
   - Type C, D
   - 230 V
   - Sudanese Pound
-  - "\u062C.\u0633"
+  - PT
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -13627,7 +13624,7 @@ MonoBehaviour:
   - Type C, E
   - 230 V
   - Tunisian Dinar
-  - "\u062F.\u062A"
+  - DT
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -13647,7 +13644,7 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Al Baraka Bank|\u062F.\u062A 0.00|Unknown||\nBanque de Tunisie|Unknown|Unknown||\nBanque
+  - "Al Baraka Bank|DT 0.00|Unknown||\nBanque de Tunisie|Unknown|Unknown||\nBanque
     Internationale Arabe de Tunisie|Unknown|Unknown||\nSoci\xE9t\xE9 Tunisienne de
     Banque|Unknown|Unknown||\nAmen Bank|Unknown|Unknown||\nBanque de l'Habitat|Unknown|Unknown||"
   - 
@@ -13739,7 +13736,7 @@ MonoBehaviour:
   - Type C, F
   - 220 V
   - Turkmenistan Manat
-  - Type M
+  - m
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -13983,7 +13980,7 @@ MonoBehaviour:
   - Type G
   - 230 V
   - United Arab Emirates Dirham
-  - "\u062F.\u0625"
+  - Dh
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for

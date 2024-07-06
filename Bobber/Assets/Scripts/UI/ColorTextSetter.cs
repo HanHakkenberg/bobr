@@ -14,12 +14,10 @@ public class ColorTextSetter : MonoBehaviour {
     void CheckText() {
         for(int i = 0; i < explainText.Length; i++) {
             if(DateManager.Instance._currentData.colorInfo.Length > i) {
-                Debug.Log("EEE");
                 explainText[i].gameObject.SetActive(true);
                 explainText[i].text = DateManager.Instance._currentData.colorInfo[i].collorInfo;
             } else {
                 explainText[i].gameObject.SetActive(false);
-                Debug.Log("Kurwa");
             }
         }
     }

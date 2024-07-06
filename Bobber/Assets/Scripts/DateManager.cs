@@ -206,7 +206,7 @@ public class DateManager : MonoBehaviour {
         }
         SheetsLoader.loadComplete = false;
 
-        if(liveCountryInfoData.countryRegions.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegions[0] == newData.countryRegionName[0]) {
+        if(liveCountryInfoData.countryRegionName.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegionName[0] == newData.countryRegionName[0]) {
             liveCountryInfoData = newData;
             Debug.Log("CountryInfoData Accepted");
         }

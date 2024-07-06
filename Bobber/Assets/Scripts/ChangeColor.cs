@@ -21,7 +21,13 @@ public class ChangeColor : MonoBehaviour {
                 if(countryRegionRenderers[i].regionIndex[j] == -1) {
                     countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].defaultIndex);
                     if(countryRegionRenderers[i].regionIndex[j] == -1 && countryRegionRenderers[i].regions[j] != "Edge") {
-                        Debug.LogError(countryRegionRenderers[i].regions[j] + "     Returns -1     " + countryRegionRenderers[i].gameObject.name);
+                        countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].gameObject.name);
+                        if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                            countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].transform.parent.name);
+                            if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                                Debug.LogError(countryRegionRenderers[i].regions[j] + "     Returns -1     " + countryRegionRenderers[i].gameObject.name);
+                            }
+                        }
                     }
                 }
             }
