@@ -24,7 +24,6 @@ MonoBehaviour:
   - armenia
   - australia
   - tasmania
-  - northern territory
   - christmas island
   - norfolk island
   - cocos (keeling) islands
@@ -59,7 +58,6 @@ MonoBehaviour:
   - chile
   - easter island
   - china
-  - mainland china
   - hong kong
   - macau
   - colombia
@@ -860,9 +858,9 @@ MonoBehaviour:
   - 
   - Oceania
   - Australia
-  - Australia|Tasmania|Northern Territory|Christmas Island|Norfolk Island|Cocos (Keeling)
-    Islands|Australian Antarctic Territory|Coral Sea Islands|Ashmore and Cartier
-    Islands|Heard Island and McDonald Islands|Jervis Bay Territory
+  - Australia|Tasmania|Christmas Island|Norfolk Island|Cocos (Keeling) Islands|Australian
+    Antarctic Territory|Coral Sea Islands|Ashmore and Cartier Islands|Heard Island
+    and McDonald Islands|Jervis Bay Territory
   - Welcome to Australia, where you can discover the vibrant energy of Sydney, the
     rugged beauty of the Northern Territory, and the serene beaches of Christmas
     Island and Norfolk Island. Immerse yourself in the ancient landscapes of the
@@ -962,52 +960,6 @@ MonoBehaviour:
     Bank of Melbourne|3%|A$ 1000||
 
 '
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Oceania
-  - Northern Territory
-  - Northern Territory
-  - Welcome to the Northern Territory, where rugged landscapes and ancient cultures
-    converge. Explore vast deserts and lush wetlands. Encounter crocodiles, kangaroos,
-    and unique birdlife. Dive into Aboriginal art and immerse yourself in the heart
-    of Australia's Outback.
-  - Type I
-  - 230 V
-  - Australian Dollar
-  - A$
-  - '<b>General information</b>
-
-
-    Before using an ATM, it''s wise to inspect
-    for skimming devices, small gadgets placed on top of the machine that can copy
-    your card information when you insert it.
-
-
-    If an ATM suggests converting
-    currency using their rate, it''s Best to refuse. Your bank typically offers a
-    more favorable exchange rate, helping you save money in most instances. This
-    is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 
   - 
   - 
   - 
@@ -2938,7 +2890,7 @@ MonoBehaviour:
   - 
   - ' Asia'
   - China
-  - China|Mainland China|Hong Kong||Macau
+  - China|Hong Kong||Macau
   - Welcome to China, where ancient wonders and modern marvels coexist. Explore the
     Great Wall's grandeur, the Forbidden City's history, and the futuristic skyline
     of Hong Kong and Macau's vibrant casinos. Delve into traditional tea ceremonies,
@@ -2990,54 +2942,6 @@ MonoBehaviour:
   - 
   - 
   - Peking Duck
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Mainland China
-  - Mainland China
-  - Welcome to China, where ancient wonders and modern marvels converge in a symphony
-    of culture and innovation. Explore the iconic Great Wall, wander through the
-    historic alleyways of Beijing's hutongs, or marvel at the futuristic skyline
-    of Shanghai. With its rich history, diverse landscapes, and dynamic cities.
-  - Type A, C, I
-  - 220 V
-  - China Yuan Renminbi
-  - "\xA5"
-  - '<b>General information</b>
-
-    
-
-    Before using an ATM, it''s wise to inspect
-    for skimming devices, small gadgets placed on top of the machine that can copy
-    your card information when you insert it.
-
-    
-
-    If an ATM suggests converting
-    currency using their rate, it''s Best to refuse. Your bank typically offers a
-    more favorable exchange rate, helping you save money in most instances. This
-    is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
   - 
   - 
   - 
@@ -9032,7 +8936,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Trade and Development Bank of Mongolia|Unknown|Unknown||
+  - 'Trade and Development Bank (TDB)|Unknown|Unknown||
 
     Khan Bank|Unknown|Unknown||
 

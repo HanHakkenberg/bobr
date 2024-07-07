@@ -42835,7 +42835,7 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 90
+      time: 59
       value: 0.25
       inSlope: 0
       outSlope: 0
@@ -42844,7 +42844,7 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 91
+      time: 60
       value: 0.5
       inSlope: 0
       outSlope: 0

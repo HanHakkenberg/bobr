@@ -1,0 +1,2529 @@
+fileFormatVersion: 2
+guid: d3f3494c5695610468803de0821129db
+ModelImporter:
+  serializedVersion: 20200
+  internalIDToNameTable:
+  - first:
+      74: -9030460560949030131
+    second: Equatorial Guinea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2122618152196503715
+    second: Equatorial Guinea|Earth_Diffuse_6KAction.078
+  - first:
+      74: -6854071683592482325
+    second: Equatorial Guinea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3105009001102396770
+    second: Cape Verde|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1036568267160932060
+    second: Cape Verde|Earth_Diffuse_6KAction.004
+  - first:
+      74: 5818909433760807461
+    second: Cape Verde|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5772438423985236056
+    second: World|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 9088905977453203517
+    second: World|Earth_Diffuse_6KAction
+  - first:
+      74: -5220315972802050
+    second: World|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2678409122229287068
+    second: Portugal|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -541613377676105314
+    second: Portugal|Earth_Diffuse_6KAction.001
+  - first:
+      74: -3125380498705694342
+    second: Portugal|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4320583251664704697
+    second: Spain|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6706396547141480164
+    second: Spain|Earth_Diffuse_6KAction.002
+  - first:
+      74: 3000938745570475277
+    second: Spain|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6782977887064131819
+    second: Andorra|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -675417906548809322
+    second: Andorra|Earth_Diffuse_6KAction.003
+  - first:
+      74: -1041398947831481498
+    second: Andorra|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4227733155070630485
+    second: Peru|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5609875983039832689
+    second: Peru|Earth_Diffuse_6KAction.005
+  - first:
+      74: -2097679770054703241
+    second: Peru|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1156858269742124363
+    second: Paraguay|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6393490053222145369
+    second: Paraguay|Earth_Diffuse_6KAction.006
+  - first:
+      74: 4464672625350350631
+    second: Paraguay|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -576918951537139953
+    second: Uruguay|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6612845080066818317
+    second: Uruguay|Earth_Diffuse_6KAction.007
+  - first:
+      74: -3778338625634997069
+    second: Uruguay|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5089189333660570223
+    second: Bolivia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8482675795689609160
+    second: Bolivia|Earth_Diffuse_6KAction.008
+  - first:
+      74: 4366133986299501778
+    second: Bolivia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -843193616373203111
+    second: Chile|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -276272814224670404
+    second: Chile|Earth_Diffuse_6KAction.009
+  - first:
+      74: 6173082677198510304
+    second: Chile|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1410496302402886232
+    second: Brazil|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7323612727979192378
+    second: Brazil|Earth_Diffuse_6KAction.010
+  - first:
+      74: 3058584051980963390
+    second: Brazil|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 632418619788859816
+    second: French Guiana|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6323327077798740364
+    second: French Guiana|Earth_Diffuse_6KAction.011
+  - first:
+      74: -8052075028259478939
+    second: French Guiana|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7258467065363362242
+    second: Suriname|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8518437609249669977
+    second: Suriname|Earth_Diffuse_6KAction.012
+  - first:
+      74: 392233228156922418
+    second: Suriname|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4852983584537565403
+    second: Guyana|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8035758847624486638
+    second: Guyana|Earth_Diffuse_6KAction.013
+  - first:
+      74: -2646764155121714735
+    second: Guyana|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1210263390386662600
+    second: Venezuela|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -671541141367611360
+    second: Venezuela|Earth_Diffuse_6KAction.014
+  - first:
+      74: -3260661155191877927
+    second: Venezuela|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4980414275661507990
+    second: Colombia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7989156831483438158
+    second: Colombia|Earth_Diffuse_6KAction.015
+  - first:
+      74: -6930001994157745126
+    second: Colombia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8246736632537653106
+    second: Panama|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5183956698949178792
+    second: Panama|Earth_Diffuse_6KAction.016
+  - first:
+      74: -422434922063830449
+    second: Panama|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8457387046171601981
+    second: Costa Rica|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4950631652374412464
+    second: Costa Rica|Earth_Diffuse_6KAction.017
+  - first:
+      74: 6129028683508549286
+    second: Costa Rica|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6344736833844015566
+    second: Nicaragua|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2967807386185079827
+    second: Nicaragua|Earth_Diffuse_6KAction.018
+  - first:
+      74: 2968788940919311391
+    second: Nicaragua|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2444472778160568414
+    second: Honduras|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8624206861403319692
+    second: Honduras|Earth_Diffuse_6KAction.019
+  - first:
+      74: 7829835239045507958
+    second: Honduras|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3165755835223606229
+    second: El Salvador|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7210230238448324344
+    second: El Salvador|Earth_Diffuse_6KAction.020
+  - first:
+      74: 2260247703637726237
+    second: El Salvador|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4797344560772065784
+    second: Guatemala|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1085659749836587032
+    second: Guatemala|Earth_Diffuse_6KAction.021
+  - first:
+      74: 2376763095850357165
+    second: Guatemala|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3732808286292132378
+    second: Belize|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2245893843704709348
+    second: Belize|Earth_Diffuse_6KAction.022
+  - first:
+      74: 4098507732499039502
+    second: Belize|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2248973936165071390
+    second: Mexico|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6764897954716510726
+    second: Mexico|Earth_Diffuse_6KAction.023
+  - first:
+      74: 4035720307580976069
+    second: Mexico|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5495957528721463922
+    second: Argentina|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5642427049727289964
+    second: Argentina|Earth_Diffuse_6KAction.024
+  - first:
+      74: -7236502515271440194
+    second: Argentina|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3815098055158534885
+    second: Cyprus|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6309028128585545061
+    second: Cyprus|Earth_Diffuse_6KAction.026
+  - first:
+      74: -6321480456823792068
+    second: Cyprus|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4355152813135868503
+    second: Iceland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5865859564314582125
+    second: Iceland|Earth_Diffuse_6KAction.025
+  - first:
+      74: -3671950483787970711
+    second: Iceland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4473496233661317321
+    second: France|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6532584255552392635
+    second: France|Earth_Diffuse_6KAction.027
+  - first:
+      74: 8506191673917504491
+    second: France|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1076331219833631190
+    second: Italy|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7572890208935725618
+    second: Italy|Earth_Diffuse_6KAction.028
+  - first:
+      74: -1720446000982291460
+    second: Italy|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4102135643994525901
+    second: Liechtenstein|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5127482350179121735
+    second: Liechtenstein|Earth_Diffuse_6KAction.030
+  - first:
+      74: -8980831480600544359
+    second: Liechtenstein|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5047053414053127133
+    second: Netherlands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3644555522636687086
+    second: Netherlands|Earth_Diffuse_6KAction.031
+  - first:
+      74: 4697289882808287030
+    second: Netherlands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1294479513661412121
+    second: Luxembourg|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6794610756544647811
+    second: Luxembourg|Earth_Diffuse_6KAction.032
+  - first:
+      74: -4596162354363839367
+    second: Luxembourg|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6709573752740852570
+    second: Lithuania|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8858795533038255051
+    second: Lithuania|Earth_Diffuse_6KAction.034
+  - first:
+      74: -335523415390664398
+    second: Lithuania|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3755639081376446964
+    second: Latvia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8124461675927591635
+    second: Latvia|Earth_Diffuse_6KAction.035
+  - first:
+      74: -241028035331205387
+    second: Latvia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2222780735385547733
+    second: Estonia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5240616000049027501
+    second: Estonia|Earth_Diffuse_6KAction.036
+  - first:
+      74: 4806285757971412552
+    second: Estonia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6989184178160073971
+    second: Belarus|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6012091326012847805
+    second: Belarus|Earth_Diffuse_6KAction.037
+  - first:
+      74: -9049377363424447962
+    second: Belarus|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7561893004826160864
+    second: Moldova|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6974293335040266703
+    second: Moldova|Earth_Diffuse_6KAction.038
+  - first:
+      74: 6288994059406807804
+    second: Moldova|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 702238010151982777
+    second: Romania|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2003358770552762048
+    second: Romania|Earth_Diffuse_6KAction.039
+  - first:
+      74: 2448383629663920720
+    second: Romania|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2583126130751393136
+    second: Hungary|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4381063028798888896
+    second: Hungary|Earth_Diffuse_6KAction.040
+  - first:
+      74: 3413335633311599845
+    second: Hungary|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 9062169348569546581
+    second: Slovakia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6888424958302416534
+    second: Slovakia|Earth_Diffuse_6KAction.041
+  - first:
+      74: -138191255338358409
+    second: Slovakia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8462738018369360921
+    second: Poland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1666435903721453488
+    second: Poland|Earth_Diffuse_6KAction.042
+  - first:
+      74: -5267136900746918559
+    second: Poland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2230599400266053745
+    second: Czech Republic|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4922856948539920572
+    second: Czech Republic|Earth_Diffuse_6KAction.043
+  - first:
+      74: 7126431472880051549
+    second: Czech Republic|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8698476099955306023
+    second: Austria|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2417632567509901539
+    second: Austria|Earth_Diffuse_6KAction.044
+  - first:
+      74: 7440471892185189228
+    second: Austria|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7567517509825417700
+    second: Switzerland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8919517065948724129
+    second: Switzerland|Earth_Diffuse_6KAction.045
+  - first:
+      74: -8705005939128757135
+    second: Switzerland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1421163373130442064
+    second: Ukraine|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6085264911085369569
+    second: Ukraine|Earth_Diffuse_6KAction.046
+  - first:
+      74: -7521016891760111400
+    second: Ukraine|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4191952212566477956
+    second: Belgium|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6834994521666995189
+    second: Belgium|Earth_Diffuse_6KAction.029
+  - first:
+      74: 2488325267534492260
+    second: Belgium|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6093738082248115742
+    second: Germany|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7718672441078752195
+    second: Germany|Earth_Diffuse_6KAction.033
+  - first:
+      74: 3611620412796863682
+    second: Germany|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5958905158004921470
+    second: Finland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4682686290120862441
+    second: Finland|Earth_Diffuse_6KAction.047
+  - first:
+      74: -639568975367181481
+    second: Finland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8208570464701455253
+    second: United States|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8162976619730284259
+    second: United States|Earth_Diffuse_6KAction.048
+  - first:
+      74: 4284493417303985788
+    second: United States|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8278055180011550744
+    second: Cuba|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8560631698643131706
+    second: Cuba|Earth_Diffuse_6KAction.049
+  - first:
+      74: -8175576318310853452
+    second: Cuba|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4787455802347065272
+    second: Jamaica|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7847880734956513757
+    second: Jamaica|Earth_Diffuse_6KAction.050
+  - first:
+      74: -794862085373870909
+    second: Jamaica|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8853376189486291581
+    second: Dominican Republic|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2806977889325681895
+    second: Dominican Republic|Earth_Diffuse_6KAction.051
+  - first:
+      74: 4313345774886118222
+    second: Dominican Republic|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8973586769430821813
+    second: Haiti|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5902808793284943247
+    second: Haiti|Earth_Diffuse_6KAction.052
+  - first:
+      74: 8182196126265119823
+    second: Haiti|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1424030004310760861
+    second: Puerto Rico|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1714337314676660806
+    second: Puerto Rico|Earth_Diffuse_6KAction.053
+  - first:
+      74: 1344628177104642071
+    second: Puerto Rico|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8981937046698568423
+    second: Alaska|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3003232540939484287
+    second: Alaska|Earth_Diffuse_6KAction.054
+  - first:
+      74: 4055022580016294384
+    second: Alaska|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4664370738010486904
+    second: Canada|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3781407546657910852
+    second: Canada|Earth_Diffuse_6KAction.055
+  - first:
+      74: 4073963784870291224
+    second: Canada|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2664541427112319589
+    second: Slovenia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6553552770532806126
+    second: Slovenia|Earth_Diffuse_6KAction.056
+  - first:
+      74: -5987657051889097696
+    second: Slovenia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2958498232004375428
+    second: Croatia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1967087554879842329
+    second: Croatia|Earth_Diffuse_6KAction.057
+  - first:
+      74: 3332139696181664506
+    second: Croatia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -667389969256740918
+    second: Serbia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6367881492420061387
+    second: Serbia|Earth_Diffuse_6KAction.058
+  - first:
+      74: 4924427246880623641
+    second: Serbia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1789315575744889949
+    second: Montenegro|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3753134466001550311
+    second: Montenegro|Earth_Diffuse_6KAction.059
+  - first:
+      74: -8179546953183108121
+    second: Montenegro|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4808466557615799867
+    second: Albania|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5518305056823660969
+    second: Albania|Earth_Diffuse_6KAction.060
+  - first:
+      74: -1595763976954314076
+    second: Albania|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6952201645433557322
+    second: North Macedonia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1908756198696011286
+    second: North Macedonia|Earth_Diffuse_6KAction.061
+  - first:
+      74: -888486771718334250
+    second: North Macedonia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 861862864982484831
+    second: Kosovo|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3389585994690952480
+    second: Kosovo|Earth_Diffuse_6KAction.062
+  - first:
+      74: -3302193770415199222
+    second: Kosovo|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3314948031467829784
+    second: Greece|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2406362347954718113
+    second: Greece|Earth_Diffuse_6KAction.063
+  - first:
+      74: 6654593250448655540
+    second: Greece|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2405765963424248120
+    second: Bulgaria|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -19252721312237728
+    second: Bulgaria|Earth_Diffuse_6KAction.064
+  - first:
+      74: -5921382713929847718
+    second: Bulgaria|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2972006767189219489
+    second: Bosnia and Herzegovina|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6368607341381528996
+    second: Bosnia and Herzegovina|Earth_Diffuse_6KAction.065
+  - first:
+      74: -6085825795847788360
+    second: Bosnia and Herzegovina|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6987824807494943256
+    second: Malta|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 88461162062107436
+    second: Malta|Earth_Diffuse_6KAction.066
+  - first:
+      74: 3147340628852130919
+    second: Malta|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -209662607705524176
+    second: Laos|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5982706717433657356
+    second: Laos|Earth_Diffuse_6KAction.067
+  - first:
+      74: -8062749444451740610
+    second: Laos|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5750614975266830284
+    second: Cambodia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8043442966655895335
+    second: Cambodia|Earth_Diffuse_6KAction.068
+  - first:
+      74: -5931173946121202685
+    second: Cambodia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8454643239438909274
+    second: Thailand|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4640554379295560030
+    second: Thailand|Earth_Diffuse_6KAction.069
+  - first:
+      74: 8531251304588598209
+    second: Thailand|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 278091381880738897
+    second: Vietnam|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7068352635856251786
+    second: Vietnam|Earth_Diffuse_6KAction.070
+  - first:
+      74: 5553189295356460841
+    second: Vietnam|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7426465635330169551
+    second: North Korea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3826163768253714425
+    second: North Korea|Earth_Diffuse_6KAction.071
+  - first:
+      74: -7779820901421691568
+    second: North Korea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4261499171840408230
+    second: South Korea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1306966169899800686
+    second: South Korea|Earth_Diffuse_6KAction.072
+  - first:
+      74: 8183336170006478380
+    second: South Korea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5289592278260519915
+    second: Mongolia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8873967829673670900
+    second: Mongolia|Earth_Diffuse_6KAction.073
+  - first:
+      74: -1264568318244529129
+    second: Mongolia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1722684309220607492
+    second: Nepal|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6098813383451757220
+    second: Nepal|Earth_Diffuse_6KAction.074
+  - first:
+      74: 5099681055739710088
+    second: Nepal|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8836670447978607209
+    second: Bangladesh|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5763546974270262058
+    second: Bangladesh|Earth_Diffuse_6KAction.075
+  - first:
+      74: 2326284659128679217
+    second: Bangladesh|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4247500271043943247
+    second: Bhutan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7232009852253367471
+    second: Bhutan|Earth_Diffuse_6KAction.076
+  - first:
+      74: 5813827149907640851
+    second: Bhutan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -870320707566024375
+    second: Gabon|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 380904206414969222
+    second: Gabon|Earth_Diffuse_6KAction.079
+  - first:
+      74: -6702926829856367491
+    second: Gabon|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4558192220505466656
+    second: Myanmar|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8427453259872756355
+    second: Myanmar|Earth_Diffuse_6KAction.080
+  - first:
+      74: -2832965936675391963
+    second: Myanmar|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5049546190521369214
+    second: Sri Lanka|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4777093713719337783
+    second: Sri Lanka|Earth_Diffuse_6KAction.081
+  - first:
+      74: 6190077870681484592
+    second: Sri Lanka|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4525360108270821843
+    second: China|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1806004460283234519
+    second: China|Earth_Diffuse_6KAction.082
+  - first:
+      74: 8115557556211104983
+    second: China|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5510286451445372152
+    second: Zimbabwe|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2516547391971940573
+    second: Zimbabwe|Earth_Diffuse_6KAction.083
+  - first:
+      74: -7171587739640751270
+    second: Zimbabwe|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3289232486754519833
+    second: Zambia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3463237512827151114
+    second: Zambia|Earth_Diffuse_6KAction.084
+  - first:
+      74: 4808514480313269611
+    second: Zambia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7478200058339415482
+    second: Democratic Republic of the Congo|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4026968584645602907
+    second: Democratic Republic of the Congo|Earth_Diffuse_6KAction.085
+  - first:
+      74: 9163260065394724326
+    second: Democratic Republic of the Congo|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3332618861616406694
+    second: Angola|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1371939695190914821
+    second: Angola|Earth_Diffuse_6KAction.086
+  - first:
+      74: -5214324538916276491
+    second: Angola|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6875284087378462693
+    second: Malawi|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5306214635489081610
+    second: Malawi|Earth_Diffuse_6KAction.087
+  - first:
+      74: -5460064780252489831
+    second: Malawi|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3202975629732660298
+    second: Botswana|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7259423307181358602
+    second: Botswana|Earth_Diffuse_6KAction.088
+  - first:
+      74: 823837753919114819
+    second: Botswana|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5605307736600313237
+    second: Lesotho|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3406380364160530365
+    second: Lesotho|Earth_Diffuse_6KAction.089
+  - first:
+      74: -5365403987631718015
+    second: Lesotho|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3936699954691218445
+    second: Eswatini|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5392175530236189166
+    second: Eswatini|Earth_Diffuse_6KAction.090
+  - first:
+      74: 5303855051304560538
+    second: Eswatini|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8604078758529739675
+    second: Namibia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8092451773116755900
+    second: Namibia|Earth_Diffuse_6KAction.091
+  - first:
+      74: 3538933440093030002
+    second: Namibia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7111023098568665978
+    second: Mozambique|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3466773472367346481
+    second: Mozambique|Earth_Diffuse_6KAction.092
+  - first:
+      74: -8913510412272045122
+    second: Mozambique|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2373150466920629499
+    second: Tanzania|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7143683222056511804
+    second: Tanzania|Earth_Diffuse_6KAction.093
+  - first:
+      74: 2416385512524266917
+    second: Tanzania|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6996969303242263428
+    second: Burundi|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7072871987356490997
+    second: Burundi|Earth_Diffuse_6KAction.094
+  - first:
+      74: 2573629310898782102
+    second: Burundi|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3473190804440788606
+    second: Rwanda|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7465262983580362860
+    second: Rwanda|Earth_Diffuse_6KAction.095
+  - first:
+      74: 1315355188711239137
+    second: Rwanda|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5562140774971537987
+    second: South Africa|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7964510509802408550
+    second: South Africa|Earth_Diffuse_6KAction.096
+  - first:
+      74: -8578983817736178542
+    second: South Africa|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8903219526080936988
+    second: Madagascar|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6116011716737724291
+    second: Madagascar|Earth_Diffuse_6KAction.097
+  - first:
+      74: 4445029066505436051
+    second: Madagascar|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 902897194208551978
+    second: Armenia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2759010066139560857
+    second: Armenia|Earth_Diffuse_6KAction.101
+  - first:
+      74: -8078691887344598438
+    second: Armenia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4473323158921340594
+    second: Georgia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6041934359964397828
+    second: Georgia|Earth_Diffuse_6KAction.102
+  - first:
+      74: -4420359680052463397
+    second: Georgia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6498311738069289700
+    second: Azerbaijan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4716655203827516441
+    second: Azerbaijan|Earth_Diffuse_6KAction.103
+  - first:
+      74: -4573979790311969165
+    second: Azerbaijan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8619232191077619378
+    second: Kenya|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2822877510559114272
+    second: Kenya|Earth_Diffuse_6KAction.104
+  - first:
+      74: -6560261114720321722
+    second: Kenya|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5339350464711620153
+    second: Uganda|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2391993064507046126
+    second: Uganda|Earth_Diffuse_6KAction.105
+  - first:
+      74: -5695493196311265753
+    second: Uganda|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5723939824169064133
+    second: Ethiopia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1521384176504923325
+    second: Ethiopia|Earth_Diffuse_6KAction.106
+  - first:
+      74: 5781511194714507803
+    second: Ethiopia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3237010342262262591
+    second: Djibouti|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6151356042233946719
+    second: Djibouti|Earth_Diffuse_6KAction.107
+  - first:
+      74: -5728462146519955478
+    second: Djibouti|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 598392951263766586
+    second: Eritrea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6514423994393143378
+    second: Eritrea|Earth_Diffuse_6KAction.108
+  - first:
+      74: -4730759625571105826
+    second: Eritrea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 609117155837453860
+    second: Cameroon|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7389395164473193139
+    second: Cameroon|Earth_Diffuse_6KAction.110
+  - first:
+      74: 4666219477791068707
+    second: Cameroon|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1943331095615454069
+    second: Central African Republic|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2410171021709465241
+    second: Central African Republic|Earth_Diffuse_6KAction.111
+  - first:
+      74: 2612154011095312242
+    second: Central African Republic|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7350751641936432732
+    second: Republic of the Congo|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2260929193800333212
+    second: Republic of the Congo|Earth_Diffuse_6KAction.112
+  - first:
+      74: -2104910403989868429
+    second: Republic of the Congo|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7887353580534635361
+    second: Tunisia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6467162239039168113
+    second: Tunisia|Earth_Diffuse_6KAction.113
+  - first:
+      74: 2578115482120457437
+    second: Tunisia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3203544790385501245
+    second: Benin|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -788592246375530952
+    second: Benin|Earth_Diffuse_6KAction.114
+  - first:
+      74: 798428838754242384
+    second: Benin|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7367551925660652589
+    second: Togo|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1951604621719754880
+    second: Togo|Earth_Diffuse_6KAction.115
+  - first:
+      74: 7008553005374986077
+    second: Togo|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4994347747529870346
+    second: Ghana|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2532867618297089765
+    second: Ghana|Earth_Diffuse_6KAction.116
+  - first:
+      74: 1655719369009472086
+    second: Ghana|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -62616882388322079
+    second: "C\xF4te d'Ivoire|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: -4816078276911308973
+    second: "C\xF4te d'Ivoire|Earth_Diffuse_6KAction.117"
+  - first:
+      74: 2643270861622225056
+    second: "C\xF4te d'Ivoire|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: -8405698007457366887
+    second: Liberia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -149823165213214394
+    second: Liberia|Earth_Diffuse_6KAction.118
+  - first:
+      74: -6154121234602839804
+    second: Liberia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4196743426028183528
+    second: Burkina Faso|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6654956791682366299
+    second: Burkina Faso|Earth_Diffuse_6KAction.119
+  - first:
+      74: -4757638895395610502
+    second: Burkina Faso|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 535927761406183299
+    second: Guinea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8139081277109399418
+    second: Guinea|Earth_Diffuse_6KAction.120
+  - first:
+      74: -7606670927001478409
+    second: Guinea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2581966836891687664
+    second: Sierra Leone|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4896065267807196038
+    second: Sierra Leone|Earth_Diffuse_6KAction.121
+  - first:
+      74: -3353302577410773974
+    second: Sierra Leone|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1150542653125768090
+    second: Senegal|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8443990593870396998
+    second: Senegal|Earth_Diffuse_6KAction.122
+  - first:
+      74: 4898940632087882507
+    second: Senegal|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8108975254197293161
+    second: The Gambia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1235678644160919776
+    second: The Gambia|Earth_Diffuse_6KAction.123
+  - first:
+      74: 8015154211512765580
+    second: The Gambia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2667385927380013550
+    second: Guinea-Bissau|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5619299811761982775
+    second: Guinea-Bissau|Earth_Diffuse_6KAction.124
+  - first:
+      74: -2496121020819087165
+    second: Guinea-Bissau|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6191799533839050882
+    second: Chad|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5315885272093355361
+    second: Chad|Earth_Diffuse_6KAction.125
+  - first:
+      74: -9038211306876358943
+    second: Chad|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7307181094922775767
+    second: Niger|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2442281984177815374
+    second: Niger|Earth_Diffuse_6KAction.126
+  - first:
+      74: -1796227137878938287
+    second: Niger|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7878694121689829858
+    second: Nigeria|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3997850525156862780
+    second: Nigeria|Earth_Diffuse_6KAction.127
+  - first:
+      74: 2965093713778060986
+    second: Nigeria|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1479718834439512801
+    second: Morocco|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3444111446059482291
+    second: Morocco|Earth_Diffuse_6KAction.128
+  - first:
+      74: -5961313710496135783
+    second: Morocco|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2230642657169717177
+    second: Mauritania|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -9131935958489263392
+    second: Mauritania|Earth_Diffuse_6KAction.129
+  - first:
+      74: 8728406609643581403
+    second: Mauritania|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6146075112911598566
+    second: Mali|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8416183947691199555
+    second: Mali|Earth_Diffuse_6KAction.130
+  - first:
+      74: 4767035130598026111
+    second: Mali|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8595504016118252664
+    second: Algeria|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5663429785028827062
+    second: Algeria|Earth_Diffuse_6KAction.131
+  - first:
+      74: -3061951355863352064
+    second: Algeria|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7638958950214374288
+    second: Egypt|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6132170874544738017
+    second: Egypt|Earth_Diffuse_6KAction.132
+  - first:
+      74: -9019540469549624599
+    second: Egypt|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4038968901140359286
+    second: South Sudan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 397978985158034809
+    second: South Sudan|Earth_Diffuse_6KAction.133
+  - first:
+      74: -7489409202467147930
+    second: South Sudan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5255046342899851078
+    second: Sudan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6995077275085051768
+    second: Sudan|Earth_Diffuse_6KAction.134
+  - first:
+      74: -2102399028534962399
+    second: Sudan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -658114135094764673
+    second: Libya|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6516630455361538885
+    second: Libya|Earth_Diffuse_6KAction.135
+  - first:
+      74: 3199382988812995682
+    second: Libya|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4244818941094882340
+    second: Somalia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2979387747248227400
+    second: Somalia|Earth_Diffuse_6KAction.136
+  - first:
+      74: 817126395439703844
+    second: Somalia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1895971554410581386
+    second: Bahrain|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3158466874400932957
+    second: Bahrain|Earth_Diffuse_6KAction.139
+  - first:
+      74: 6341368131725894271
+    second: Bahrain|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7249826095036203587
+    second: Lebanon|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5021532078592986140
+    second: Lebanon|Earth_Diffuse_6KAction.141
+  - first:
+      74: 1681655536410358521
+    second: Lebanon|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4479310566128015318
+    second: Syria|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3789125351732366787
+    second: Syria|Earth_Diffuse_6KAction.142
+  - first:
+      74: -1289089423067447913
+    second: Syria|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5071952334635499178
+    second: Iraq|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1281728543253023949
+    second: Iraq|Earth_Diffuse_6KAction.143
+  - first:
+      74: 374888238670128196
+    second: Iraq|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3125496115476452834
+    second: Kuwait|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7933607513723864155
+    second: Kuwait|Earth_Diffuse_6KAction.144
+  - first:
+      74: -1654707406966925446
+    second: Kuwait|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4723674710142821335
+    second: Jordan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4040764505328225647
+    second: Jordan|Earth_Diffuse_6KAction.145
+  - first:
+      74: 5762686630645772
+    second: Jordan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1484082430800098895
+    second: Israel|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1130605283508437571
+    second: Israel|Earth_Diffuse_6KAction.146
+  - first:
+      74: -8572570546614680275
+    second: Israel|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2953595727999049180
+    second: Palestine|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3818751026350306322
+    second: Palestine|Earth_Diffuse_6KAction.147
+  - first:
+      74: 8998490142436168799
+    second: Palestine|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6183599426968226223
+    second: Qatar|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4806355916327497852
+    second: Qatar|Earth_Diffuse_6KAction.148
+  - first:
+      74: 3201973070900222971
+    second: Qatar|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8694098910747702524
+    second: Turkey|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 582885274544962977
+    second: Turkey|Earth_Diffuse_6KAction.149
+  - first:
+      74: 1864529714716200344
+    second: Turkey|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5215683595063752521
+    second: Norway|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4869926833446928152
+    second: Norway|Earth_Diffuse_6KAction.150
+  - first:
+      74: 4019223324816735120
+    second: Norway|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3683445943076348626
+    second: Sweden|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3383494461770081129
+    second: Sweden|Earth_Diffuse_6KAction.151
+  - first:
+      74: 493662761603777753
+    second: Sweden|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7123647439967570469
+    second: Denmark|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4660073719299498186
+    second: Denmark|Earth_Diffuse_6KAction.152
+  - first:
+      74: -1821257438975437766
+    second: Denmark|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2055047206220140152
+    second: Greenland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 344269016102604248
+    second: Greenland|Earth_Diffuse_6KAction.154
+  - first:
+      74: -2043986141105591873
+    second: Greenland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6613543190689703149
+    second: Faroe islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4627196424584897000
+    second: Faroe islands|Earth_Diffuse_6KAction.155
+  - first:
+      74: -3813259230785881635
+    second: Faroe islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2710487458657522085
+    second: Stalingrad|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6368886070575561174
+    second: Stalingrad|Earth_Diffuse_6KAction.077
+  - first:
+      74: 697193991719820967
+    second: Stalingrad|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -576525674290449492
+    second: North Ireland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7178893077293227878
+    second: North Ireland|Earth_Diffuse_6KAction.099
+  - first:
+      74: 4649464265712613228
+    second: North Ireland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -9052192120429961907
+    second: Ireland|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7728240644927271276
+    second: Ireland|Earth_Diffuse_6KAction.100
+  - first:
+      74: -7040031854976186633
+    second: Ireland|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7306021074518332027
+    second: United Kingdom|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6754924445717329016
+    second: United Kingdom|Earth_Diffuse_6KAction.109
+  - first:
+      74: 2412798294219893069
+    second: United Kingdom|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -209863711058449114
+    second: India|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -9040923551684801448
+    second: India|Earth_Diffuse_6KAction.138
+  - first:
+      74: -2558711242049717703
+    second: India|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5607241621988351236
+    second: Pakistan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8140660341143115233
+    second: Pakistan|Earth_Diffuse_6KAction.140
+  - first:
+      74: 6155973867236383664
+    second: Pakistan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 555464477775130331
+    second: Afghanistan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7109708756871704980
+    second: Afghanistan|Earth_Diffuse_6KAction.153
+  - first:
+      74: -6041074251515533983
+    second: Afghanistan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4761068402616163452
+    second: Tajikistan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7857834850651435190
+    second: Tajikistan|Earth_Diffuse_6KAction.156
+  - first:
+      74: 7156000787159185570
+    second: Tajikistan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1642286660536380815
+    second: Turkmenistan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4287073154868878132
+    second: Turkmenistan|Earth_Diffuse_6KAction.157
+  - first:
+      74: 7113074996453406661
+    second: Turkmenistan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7892668919181878529
+    second: Kyrgyzstan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4986901952903298398
+    second: Kyrgyzstan|Earth_Diffuse_6KAction.158
+  - first:
+      74: -4420079763439380075
+    second: Kyrgyzstan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 9030548035450032577
+    second: Uzbekistan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7204603253147994748
+    second: Uzbekistan|Earth_Diffuse_6KAction.159
+  - first:
+      74: 7359504366402074900
+    second: Uzbekistan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7262491586842207682
+    second: Kazakhstan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6235200802223041524
+    second: Kazakhstan|Earth_Diffuse_6KAction.160
+  - first:
+      74: 1464838465906950753
+    second: Kazakhstan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8686823984576150284
+    second: Iran|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2531446528706462560
+    second: Iran|Earth_Diffuse_6KAction.163
+  - first:
+      74: 7426357551416627215
+    second: Iran|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 119575184459138956
+    second: United Arab Emirates|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -884979974102932033
+    second: United Arab Emirates|Earth_Diffuse_6KAction.164
+  - first:
+      74: -3701934800519953211
+    second: United Arab Emirates|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5080154564492715960
+    second: Yemen|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7640714385567730759
+    second: Yemen|Earth_Diffuse_6KAction.165
+  - first:
+      74: 2864977207625481176
+    second: Yemen|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -132431350642559152
+    second: Oman|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2738389973290811352
+    second: Oman|Earth_Diffuse_6KAction.166
+  - first:
+      74: -3692057225816029000
+    second: Oman|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1944632517708319226
+    second: Saudi Arabia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5360493321988718477
+    second: Saudi Arabia|Earth_Diffuse_6KAction.168
+  - first:
+      74: 5578280890826543469
+    second: Saudi Arabia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5340173049564620292
+    second: Falkland Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8319237286161669562
+    second: Falkland Islands|Earth_Diffuse_6KAction.170
+  - first:
+      74: 8243465840103522214
+    second: Falkland Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8636360778654008652
+    second: Svalbard|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5053160441140812773
+    second: Svalbard|Earth_Diffuse_6KAction.171
+  - first:
+      74: -4753797286669757104
+    second: Svalbard|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6240357947621247077
+    second: Taiwan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 9167768728443784651
+    second: Taiwan|Earth_Diffuse_6KAction.172
+  - first:
+      74: 4207905619782948921
+    second: Taiwan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3786379211135079872
+    second: Palawan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8378206942625218881
+    second: Palawan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6268726251298627764
+    second: Philippines|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8777038442552717003
+    second: Philippines|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7708838342305436141
+    second: Madeira|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6966274364477426313
+    second: Madeira|Earth_Diffuse_6KAction.175
+  - first:
+      74: 2130666066295310094
+    second: Madeira|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6061847957089098211
+    second: Balearic Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6030152692639797892
+    second: Balearic Islands|Earth_Diffuse_6KAction.176
+  - first:
+      74: -1304695011365430831
+    second: Balearic Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3346350604750991210
+    second: Canary Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3439398898550936366
+    second: Canary Islands|Earth_Diffuse_6KAction.177
+  - first:
+      74: -4442577986699612299
+    second: Canary Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7332169999584721625
+    second: Azores|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6457004056858624404
+    second: Azores|Earth_Diffuse_6KAction.178
+  - first:
+      74: 3897679641601765626
+    second: Azores|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6470341795360439299
+    second: Trinidad and Tobago|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1619088193045959026
+    second: Trinidad and Tobago|Earth_Diffuse_6KAction.161
+  - first:
+      74: -3856066313500280698
+    second: Trinidad and Tobago|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 60337289501121000
+    second: The Bahamas|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 613796171991762972
+    second: The Bahamas|Earth_Diffuse_6KAction.162
+  - first:
+      74: 8338580959455418839
+    second: The Bahamas|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6025974642023963843
+    second: Turks and Caicos Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -9221928056942367078
+    second: Turks and Caicos Islands|Earth_Diffuse_6KAction.169
+  - first:
+      74: -9102702122149298926
+    second: Turks and Caicos Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7044874670199587136
+    second: Cayman Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7258295851294187834
+    second: Cayman Islands|Earth_Diffuse_6KAction.173
+  - first:
+      74: -4124465705448181811
+    second: Cayman Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3848552878196523470
+    second: ABC Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3459653403340237719
+    second: ABC Islands|Earth_Diffuse_6KAction.179
+  - first:
+      74: -4059498968407987821
+    second: ABC Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -7901511900716073
+    second: Grenada|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2120767761483731493
+    second: Grenada|Earth_Diffuse_6KAction.180
+  - first:
+      74: 7296230460234789212
+    second: Grenada|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 557115041127349736
+    second: Barbados|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -9123225625570550922
+    second: Barbados|Earth_Diffuse_6KAction.181
+  - first:
+      74: 7425988600980532837
+    second: Barbados|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -131521222450459109
+    second: Saint  Vincent and the Grenadines|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5316020676371589356
+    second: Saint  Vincent and the Grenadines|Earth_Diffuse_6KAction.182
+  - first:
+      74: 578478948461687569
+    second: Saint  Vincent and the Grenadines|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -729953591415723743
+    second: Saint Lucia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4083456966794622391
+    second: Saint Lucia|Earth_Diffuse_6KAction.183
+  - first:
+      74: 509697129658824216
+    second: Saint Lucia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4604794722486500101
+    second: Martinique|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1782546409805497017
+    second: Martinique|Earth_Diffuse_6KAction.184
+  - first:
+      74: 3505036747578436510
+    second: Martinique|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6364921304221973688
+    second: Dominica|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8360246314450044641
+    second: Dominica|Earth_Diffuse_6KAction.185
+  - first:
+      74: -218974692853584049
+    second: Dominica|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5935617873228055510
+    second: Guadeloupe|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3583147313454252548
+    second: Guadeloupe|Earth_Diffuse_6KAction.186
+  - first:
+      74: 8897272243613861137
+    second: Guadeloupe|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3725648303963859385
+    second: Montserrat|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7692658641544557149
+    second: Montserrat|Earth_Diffuse_6KAction.187
+  - first:
+      74: 3799816746360493084
+    second: Montserrat|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5138151109408606658
+    second: Antigua and Barbuda|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1888176368547493725
+    second: Antigua and Barbuda|Earth_Diffuse_6KAction.188
+  - first:
+      74: -896933431715725500
+    second: Antigua and Barbuda|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1775538896716901151
+    second: Saint Kitts and Nevis|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8648503103226368623
+    second: Saint Kitts and Nevis|Earth_Diffuse_6KAction.189
+  - first:
+      74: 7990834345685462471
+    second: Saint Kitts and Nevis|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 9201614780499376696
+    second: Sint Eustatius|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6783182804386271178
+    second: Sint Eustatius|Earth_Diffuse_6KAction.190
+  - first:
+      74: -5134357868323576524
+    second: Sint Eustatius|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3852161721349114155
+    second: Saba|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8812914354571522436
+    second: Saba|Earth_Diffuse_6KAction.191
+  - first:
+      74: -1522591354873049117
+    second: Saba|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3523379473647437164
+    second: "Saint Barth\xE9lemy|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: -2745693161508847511
+    second: "Saint Barth\xE9lemy|Earth_Diffuse_6KAction.192"
+  - first:
+      74: 6764004961978498247
+    second: "Saint Barth\xE9lemy|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: -7695461198871112114
+    second: Sint Maarten|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5157948301696494203
+    second: Sint Maarten|Earth_Diffuse_6KAction.193
+  - first:
+      74: 3431406578585555594
+    second: Sint Maarten|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5364359567545593289
+    second: St Martin|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3556896298814510413
+    second: St Martin|Earth_Diffuse_6KAction.194
+  - first:
+      74: 7771492159739945290
+    second: St Martin|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8413064251031176089
+    second: Anguilla|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7851702315847119681
+    second: Anguilla|Earth_Diffuse_6KAction.195
+  - first:
+      74: -546454481526385704
+    second: Anguilla|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3920322925239030310
+    second: British Virgin Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8513174159027318608
+    second: British Virgin Islands|Earth_Diffuse_6KAction.196
+  - first:
+      74: 7039462527869997725
+    second: British Virgin Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6440006149801067492
+    second: U.S. Virgin Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2013098338706211596
+    second: U.S. Virgin Islands|Earth_Diffuse_6KAction.197
+  - first:
+      74: 2837527966767597016
+    second: U.S. Virgin Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 833184128425320227
+    second: Australia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2139842132034109549
+    second: Australia|Earth_Diffuse_6KAction.199
+  - first:
+      74: -7775601221666168975
+    second: Australia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5573390332743282907
+    second: New Zealand|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5191378574487411327
+    second: New Zealand|Earth_Diffuse_6KAction.201
+  - first:
+      74: 6502059019968594459
+    second: New Zealand|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8253887155441600296
+    second: South Georgia and the South Sandwich Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 705802450763625599
+    second: South Georgia and the South Sandwich Islands|Earth_Diffuse_6KAction.203
+  - first:
+      74: 5465457931835526748
+    second: South Georgia and the South Sandwich Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6151472283446529780
+    second: New Caledonia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7469263573384861199
+    second: New Caledonia|Earth_Diffuse_6KAction.204
+  - first:
+      74: -7407736160398827495
+    second: New Caledonia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3399771637547753858
+    second: Vanuatu|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6806899723312530108
+    second: Vanuatu|Earth_Diffuse_6KAction.205
+  - first:
+      74: -8666911992806163908
+    second: Vanuatu|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5419867793379653901
+    second: Papua New Guinea|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6400508382062831521
+    second: Papua New Guinea|Earth_Diffuse_6KAction.206
+  - first:
+      74: -3144040265397354244
+    second: Papua New Guinea|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1037330960671583556
+    second: Solomon Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6921872812468461598
+    second: Solomon Islands|Earth_Diffuse_6KAction.207
+  - first:
+      74: 7888441456131574261
+    second: Solomon Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3345846510984997791
+    second: Fiji|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 391941585986808728
+    second: Fiji|Earth_Diffuse_6KAction.208
+  - first:
+      74: 7720751804946914402
+    second: Fiji|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3990335134818901625
+    second: Wallis and Futuna|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6441080589773656363
+    second: Wallis and Futuna|Earth_Diffuse_6KAction.209
+  - first:
+      74: -2585249517607561135
+    second: Wallis and Futuna|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4909330508595282619
+    second: Samoa|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3163321642589851066
+    second: Samoa|Earth_Diffuse_6KAction.210
+  - first:
+      74: 5827009360600322494
+    second: Samoa|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3419295327589611071
+    second: American Samoa|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7542652026158837702
+    second: American Samoa|Earth_Diffuse_6KAction.211
+  - first:
+      74: -2957264794745405182
+    second: American Samoa|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7938667756041602310
+    second: Niue|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1989963126619217957
+    second: Niue|Earth_Diffuse_6KAction.212
+  - first:
+      74: -6373379133604537316
+    second: Niue|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3487445753110854689
+    second: Tonga|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6808178132908783419
+    second: Tonga|Earth_Diffuse_6KAction.213
+  - first:
+      74: 420089283680009958
+    second: Tonga|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7272837268243584999
+    second: Cook Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2263150093793482970
+    second: Cook Islands|Earth_Diffuse_6KAction.214
+  - first:
+      74: 2483278140603920188
+    second: Cook Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3195238520525354188
+    second: French Polynesia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 167448055372389376
+    second: French Polynesia|Earth_Diffuse_6KAction.215
+  - first:
+      74: -3875889635224617157
+    second: French Polynesia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6217012417138458313
+    second: Easter Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8696636768231297351
+    second: Easter Island|Earth_Diffuse_6KAction.216
+  - first:
+      74: 4471841002855091458
+    second: Easter Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7425364058163428249
+    second: "Gal\xE1pagos Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: 2279545694630555124
+    second: "Gal\xE1pagos Islands|Earth_Diffuse_6KAction.217"
+  - first:
+      74: -2409475209683881172
+    second: "Gal\xE1pagos Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: 2621417488453881961
+    second: Kiribati|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5495548896080061290
+    second: Kiribati|Earth_Diffuse_6KAction.218
+  - first:
+      74: -3425982020572114990
+    second: Kiribati|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2420872346710239870
+    second: Nauru|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8340615568305586984
+    second: Nauru|Earth_Diffuse_6KAction.219
+  - first:
+      74: 2078221368933611278
+    second: Nauru|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1987644652990045858
+    second: Hawaii|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5607699601152606185
+    second: Hawaii|Earth_Diffuse_6KAction.220
+  - first:
+      74: -5530484890330428792
+    second: Hawaii|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2454633781165918306
+    second: Northern Mariana Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2674483378754015205
+    second: Northern Mariana Islands|Earth_Diffuse_6KAction.222
+  - first:
+      74: 6464722366992615954
+    second: Northern Mariana Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4306369195830649188
+    second: Guam|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3845239726640568809
+    second: Guam|Earth_Diffuse_6KAction.223
+  - first:
+      74: -7738349334088919057
+    second: Guam|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 2421648310155210640
+    second: Palau|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4233803636901384623
+    second: Palau|Earth_Diffuse_6KAction.224
+  - first:
+      74: 1051966665882618030
+    second: Palau|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1991189829823726691
+    second: Micronesia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7263296000851306757
+    second: Micronesia|Earth_Diffuse_6KAction.225
+  - first:
+      74: -7298543085833675137
+    second: Micronesia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2798575966892644245
+    second: Marshall Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4968045264679577658
+    second: Marshall Islands|Earth_Diffuse_6KAction.227
+  - first:
+      74: 5196860808228060591
+    second: Marshall Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7582735356623613400
+    second: Timor-Leste|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5517458301787587442
+    second: Timor-Leste|Earth_Diffuse_6KAction.229
+  - first:
+      74: -5103954233436854565
+    second: Timor-Leste|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6230830767442684842
+    second: Pitcairn Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -8761325629093889353
+    second: Pitcairn Islands|Earth_Diffuse_6KAction.230
+  - first:
+      74: 6427309324488547635
+    second: Pitcairn Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4774702663507988507
+    second: "S\xE3o Tom\xE9 and Pr\xEDncipe|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: 2061618283302128019
+    second: "S\xE3o Tom\xE9 and Pr\xEDncipe|Earth_Diffuse_6KAction.221"
+  - first:
+      74: 5925044240750842828
+    second: "S\xE3o Tom\xE9 and Pr\xEDncipe|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: -6147410106679587288
+    second: "R\xE9union|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: 923430053705854321
+    second: "R\xE9union|Earth_Diffuse_6KAction.226"
+  - first:
+      74: -3062992854750380638
+    second: "R\xE9union|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: 5511142299543472108
+    second: Mauritius|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6375827871639104344
+    second: Mauritius|Earth_Diffuse_6KAction.231
+  - first:
+      74: 8239163636268822333
+    second: Mauritius|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4609562663883347457
+    second: Mayotte|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2431656496877654922
+    second: Mayotte|Earth_Diffuse_6KAction.232
+  - first:
+      74: -3905394208483518689
+    second: Mayotte|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4851761130076060499
+    second: Comoros|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5484627545594491742
+    second: Comoros|Earth_Diffuse_6KAction.233
+  - first:
+      74: -515545792702633618
+    second: Comoros|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6458546158164771814
+    second: Seychelles|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4738363475455452729
+    second: Seychelles|Earth_Diffuse_6KAction.234
+  - first:
+      74: 5004835761824969510
+    second: Seychelles|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4678982386271244965
+    second: British Indian Ocean Territory|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2540993686348267342
+    second: British Indian Ocean Territory|Earth_Diffuse_6KAction.235
+  - first:
+      74: 3780668456224841411
+    second: British Indian Ocean Territory|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3593445912542080168
+    second: Maldives|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3763579958882490681
+    second: Maldives|Earth_Diffuse_6KAction.236
+  - first:
+      74: -1995982480632492294
+    second: Maldives|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1216795096414762370
+    second: Japan|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8365801961505084597
+    second: Japan|Earth_Diffuse_6KAction.237
+  - first:
+      74: -8481695019394699324
+    second: Japan|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6095929924388615280
+    second: Brunei|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5246059927846352489
+    second: Brunei|Earth_Diffuse_6KAction.240
+  - first:
+      74: -4158442177071356397
+    second: Brunei|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4425434947081464576
+    second: Andaman and Nicobar Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2890846212754170105
+    second: Andaman and Nicobar Islands|Earth_Diffuse_6KAction.241
+  - first:
+      74: -1482803954231068098
+    second: Andaman and Nicobar Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1985316635626627676
+    second: Malaysia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1625588815872648764
+    second: Malaysia|Earth_Diffuse_6KAction.242
+  - first:
+      74: 3459430934146395194
+    second: Malaysia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3503992456778288043
+    second: Singapore|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4223175325720237264
+    second: Singapore|Earth_Diffuse_6KAction.243
+  - first:
+      74: 6503782064105209824
+    second: Singapore|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4517753773268648337
+    second: Indonesia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2863361815637140472
+    second: Indonesia|Earth_Diffuse_6KAction.244
+  - first:
+      74: -6621499792736154581
+    second: Indonesia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -4025747726642267421
+    second: Bouvet Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -2280755046635344326
+    second: Bouvet Island|Earth_Diffuse_6KAction.245
+  - first:
+      74: 3511702806473503172
+    second: Bouvet Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6942121214141705944
+    second: French Southern and Antarctic Lands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8194527578480163640
+    second: French Southern and Antarctic Lands|Earth_Diffuse_6KAction.246
+  - first:
+      74: -6998176036530498135
+    second: French Southern and Antarctic Lands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2601122330897355566
+    second: Heard Island and McDonald Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4304459668889237530
+    second: Heard Island and McDonald Islands|Earth_Diffuse_6KAction.247
+  - first:
+      74: -33908627054439456
+    second: Heard Island and McDonald Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1651858258626832266
+    second: Saint Helena, Ascension and Tristan da Cunha|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 5193928010015454413
+    second: Saint Helena, Ascension and Tristan da Cunha|Earth_Diffuse_6KAction.248
+  - first:
+      74: -5440685048888575564
+    second: Saint Helena, Ascension and Tristan da Cunha|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8004315666396616470
+    second: Akrotiri and Dhekelia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4156249443652724570
+    second: Akrotiri and Dhekelia|Earth_Diffuse_6KAction.249
+  - first:
+      74: 6002191187036755259
+    second: Akrotiri and Dhekelia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4445221167938284066
+    second: Ashmore and Cartier Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4390761722591025833
+    second: Ashmore and Cartier Islands|Earth_Diffuse_6KAction.250
+  - first:
+      74: 3874406055035106151
+    second: Ashmore and Cartier Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 94939085632904384
+    second: Christmas Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -4479322254710837469
+    second: Christmas Island|Earth_Diffuse_6KAction.251
+  - first:
+      74: -6776369254548106160
+    second: Christmas Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1561391050798216785
+    second: Cocos (Keeling) Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 9208203427879689529
+    second: Cocos (Keeling) Islands|Earth_Diffuse_6KAction.252
+  - first:
+      74: 4602213636195653320
+    second: Cocos (Keeling) Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6064230124310764079
+    second: Macau|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3166222642735927575
+    second: Macau|Earth_Diffuse_6KAction.253
+  - first:
+      74: -365186677860248944
+    second: Macau|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -3776237540944957162
+    second: Hong Kong|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7735402899791620386
+    second: Hong Kong|Earth_Diffuse_6KAction.254
+  - first:
+      74: 5600939088264246041
+    second: Hong Kong|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 5270357648938016868
+    second: Gibraltar|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8607131694270292280
+    second: Gibraltar|Earth_Diffuse_6KAction.255
+  - first:
+      74: 1632922485053462783
+    second: Gibraltar|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -6216240028330321412
+    second: Isle of Man|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1601414172055119715
+    second: Isle of Man|Earth_Diffuse_6KAction.256
+  - first:
+      74: -860646238975848028
+    second: Isle of Man|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1569069778105526380
+    second: Jan Mayen|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 1746581238061788261
+    second: Jan Mayen|Earth_Diffuse_6KAction.257
+  - first:
+      74: -2800859805088384087
+    second: Jan Mayen|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5493526968058142632
+    second: Guernsey|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 746038095001719479
+    second: Guernsey|Earth_Diffuse_6KAction.258
+  - first:
+      74: -486933590843667083
+    second: Guernsey|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8114171483801735590
+    second: Jersey|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 838066482650950618
+    second: Jersey|Earth_Diffuse_6KAction.259
+  - first:
+      74: 3322271344473970438
+    second: Jersey|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8233954089836390472
+    second: "\xC5land Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202"
+  - first:
+      74: -2613922395875736488
+    second: "\xC5land Islands|Earth_Diffuse_6KAction.260"
+  - first:
+      74: 718670904950090957
+    second: "\xC5land Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137"
+  - first:
+      74: 4409336626308774136
+    second: Clipperton Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7079944864237847756
+    second: Clipperton Island|Earth_Diffuse_6KAction.261
+  - first:
+      74: 6665413592529532090
+    second: Clipperton Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -1679042451647555812
+    second: Navassa Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7398355921666837240
+    second: Navassa Island|Earth_Diffuse_6KAction.262
+  - first:
+      74: 1678235574953450779
+    second: Navassa Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3612219034075530160
+    second: Baker Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -6530171452029978483
+    second: Baker Island|Earth_Diffuse_6KAction.263
+  - first:
+      74: -8814541019747889048
+    second: Baker Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2097480886625210441
+    second: Coral Sea Islands|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3534300822394266860
+    second: Coral Sea Islands|Earth_Diffuse_6KAction.264
+  - first:
+      74: -1555317516603378001
+    second: Coral Sea Islands|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 6049793511290650245
+    second: Tokelau|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 6511592078729730932
+    second: Tokelau|Earth_Diffuse_6KAction.265
+  - first:
+      74: -9073970867801370936
+    second: Tokelau|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2473941278192624069
+    second: Howland Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3599739008388953520
+    second: Howland Island|Earth_Diffuse_6KAction.266
+  - first:
+      74: 4438356506597315891
+    second: Howland Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5280129675398253857
+    second: Johnston Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 7970331132092211654
+    second: Johnston Island|Earth_Diffuse_6KAction.268
+  - first:
+      74: 7876159813859398707
+    second: Johnston Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 9004393212762177319
+    second: Jarvis Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1139635285664443533
+    second: Jarvis Island|Earth_Diffuse_6KAction.269
+  - first:
+      74: 5423416779557082367
+    second: Jarvis Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -5319472741601029664
+    second: Palmyra Atoll|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 4576685882700213185
+    second: Palmyra Atoll|Earth_Diffuse_6KAction.270
+  - first:
+      74: -8673711010159279775
+    second: Palmyra Atoll|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 3044403481972079261
+    second: Midway Atoll|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -7178216642151771891
+    second: Midway Atoll|Earth_Diffuse_6KAction.271
+  - first:
+      74: 633141706040022678
+    second: Midway Atoll|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 7146277020871038752
+    second: Norfolk Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -3543971353856312625
+    second: Norfolk Island|Earth_Diffuse_6KAction.272
+  - first:
+      74: -3316291927084907209
+    second: Norfolk Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -418005213606535835
+    second: Kingman Reef|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 3782521924724517072
+    second: Kingman Reef|Earth_Diffuse_6KAction.273
+  - first:
+      74: 5332927447425455864
+    second: Kingman Reef|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4097654454096353589
+    second: Wake Island|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 789466050408509333
+    second: Wake Island|Earth_Diffuse_6KAction.274
+  - first:
+      74: 2511991441931503835
+    second: Wake Island|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 1669395214421548240
+    second: Bermuda|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8104950261022973787
+    second: Bermuda|Earth_Diffuse_6KAction.098
+  - first:
+      74: 1051060876149227078
+    second: Bermuda|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -2544011749744458213
+    second: Tristan da Cunha|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -5889728310539843625
+    second: Tristan da Cunha|Earth_Diffuse_6KAction.174
+  - first:
+      74: 5723716837219965989
+    second: Tristan da Cunha|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 4179841467551069117
+    second: Ecuador|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 8286802178209124772
+    second: Ecuador|Earth_Diffuse_6KAction.198
+  - first:
+      74: -2227508903365830470
+    second: Ecuador|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: -8149086807597437695
+    second: Russia|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: 2635772444481425760
+    second: Russia|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  - first:
+      74: 8633873025101877788
+    second: Antarctica|Antarctica.001|Antarctica|Earth_Diffuse_6KAction.202
+  - first:
+      74: -1773412927721091174
+    second: Antarctica|Russia.003|Russia|Earth_Diffuse_6KAction.137
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
