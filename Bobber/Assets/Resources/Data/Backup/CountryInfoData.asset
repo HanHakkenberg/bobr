@@ -90,7 +90,6 @@ MonoBehaviour:
   - fiji
   - finland
   - france
-  - mainland france
   - french guiana
   - french polynesia
   - guadeloupe
@@ -4826,9 +4825,9 @@ MonoBehaviour:
   - 
   - Europe
   - France
-  - "France|Mainland France|French Guiana|French Polynesia|Guadeloupe|Martinique|Mayotte|New
-    Caledonia|R\xE9union|Saint Barth\xE9lemy|Saint Martin|Saint Pierre and Miquelon|Wallis
-    and Futuna|Clipperton Island|French Southern and Antarctic Lands"
+  - "France|French Guiana|French Polynesia|Guadeloupe|Martinique|Mayotte|New Caledonia|R\xE9union|Saint
+    Barth\xE9lemy|Saint Martin|Saint Pierre and Miquelon|Wallis and Futuna|Clipperton
+    Island|French Southern and Antarctic Lands"
   - Welcome to France. Indulge in the romance of Paris, venture through the sun-soaked
     vineyards of Provence, or unwind on the beaches of French Polynesia. Immerse
     yourself in diverse cultures, from the historic architecture of Normandy to the
@@ -4868,55 +4867,6 @@ MonoBehaviour:
   - 
   - 
   - pot-au-feu
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - Europe
-  - Mainland France
-  - Mainland France
-  - Welcome to France, where timeless elegance meets vibrant culture amidst iconic
-    landmarks and picturesque landscapes. Explore the charming streets of Paris,
-    savor the culinary delights of Provence, or wander through the vineyards of Bordeaux.
-    Immerse yourself in the rich artistic heritage, from the masterpieces of the
-    Louvre to the enchanting gardens of Versailles.
-  - Type C, E
-  - 230 V
-  - Euro
-  - "\u20AC"
-  - '<b>General information</b>
-
-    
-
-    Before using an ATM, it''s wise to inspect
-    for skimming devices, small gadgets placed on top of the machine that can copy
-    your card information when you insert it.
-
-    
-
-    If an ATM suggests converting
-    currency using their rate, it''s Best to refuse. Your bank typically offers a
-    more favorable exchange rate, helping you save money in most instances. This
-    is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
   - 
   - 
   - 
@@ -9568,8 +9518,8 @@ MonoBehaviour:
   - 
   - 
   - South America
-  - 'Aruba '
-  - 'Aruba '
+  - Aruba
+  - Aruba
   - Welcome to Aruba, where endless sunshine and azure seas await. Sink your toes
     into powder-white sands, snorkel among colorful coral gardens, and explore rugged
     desert landscapes. Experience the warmth of Aruban hospitality and unwind in
@@ -9621,8 +9571,8 @@ MonoBehaviour:
   - 
   - 
   - South America
-  - "Cura\xE7ao "
-  - "Cura\xE7ao "
+  - "Cura\xE7ao"
+  - "Cura\xE7ao"
   - "Welcome to Cura\xE7ao, where vibrant culture meets stunning natural beauty.
     Dive into crystal-clear waters to discover vibrant coral reefs, stroll through
     pastel-colored streets adorned with colonial architecture, and savor the flavors
