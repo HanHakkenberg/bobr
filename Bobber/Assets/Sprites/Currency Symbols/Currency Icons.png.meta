@@ -491,7 +491,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 2
+        y: 0
         width: 256
         height: 256
       alignment: 0
@@ -511,7 +511,7 @@ TextureImporter:
       name: "\u0E3F"
       rect:
         serializedVersion: 2
-        x: 254
+        x: 256
         y: 0
         width: 256
         height: 256
@@ -549,6 +549,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Currency Icons_0
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376eef0728fc94446990182b6d8f1234
+      internalID: 1208971341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -560,6 +581,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      Currency Icons_0: 1208971341
       Currency Icons_5: 3920226699762321079
       "\u058F": 7760152423909035423
       "\u0783": 4531633040996647898
