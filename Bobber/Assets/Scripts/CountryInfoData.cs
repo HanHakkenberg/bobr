@@ -7,7 +7,6 @@ public class CountryInfoData : ScriptableObject {
     public string mykey;
 
     public List<string> countryRegionName = new List<string>();
-    public List<string> countryRegions = new List<string>();
 
     public List<string> dataCollomName = new List<string>();
     public List<string> data = new List<string>();

@@ -290,7 +290,6 @@ MonoBehaviour:
   - zambia
   - zimbabwe
   - antarctica
-  countryRegions: []
   dataCollomName:
   - Continent
   - CountryName
@@ -857,9 +856,9 @@ MonoBehaviour:
   - 
   - Oceania
   - Australia
-  - Australia|Tasmania|Christmas Island|Norfolk Island|Cocos (Keeling) Islands|Australian
-    Antarctic Territory|Coral Sea Islands|Ashmore and Cartier Islands|Heard Island
-    and McDonald Islands|Jervis Bay Territory
+  - Australia|Tasmania|Christmas Island|Norfolk Island|Cocos (Keeling) Islands|Coral
+    Sea Islands|Ashmore and Cartier Islands|Heard Island and McDonald Islands|Jervis
+    Bay Territory
   - Welcome to Australia, where you can discover the vibrant energy of Sydney, the
     rugged beauty of the Northern Territory, and the serene beaches of Christmas
     Island and Norfolk Island. Immerse yourself in the ancient landscapes of the
@@ -2889,7 +2888,7 @@ MonoBehaviour:
   - 
   - ' Asia'
   - China
-  - China|Hong Kong||Macau
+  - China|Hong Kong|Macau
   - Welcome to China, where ancient wonders and modern marvels coexist. Explore the
     Great Wall's grandeur, the Forbidden City's history, and the futuristic skyline
     of Hong Kong and Macau's vibrant casinos. Delve into traditional tea ceremonies,
@@ -4827,7 +4826,7 @@ MonoBehaviour:
   - France
   - "France|French Guiana|French Polynesia|Guadeloupe|Martinique|Mayotte|New Caledonia|R\xE9union|Saint
     Barth\xE9lemy|Saint Martin|Saint Pierre and Miquelon|Wallis and Futuna|Clipperton
-    Island|French Southern and Antarctic Lands"
+    Island"
   - Welcome to France. Indulge in the romance of Paris, venture through the sun-soaked
     vineyards of Provence, or unwind on the beaches of French Polynesia. Immerse
     yourself in diverse cultures, from the historic architecture of Normandy to the
@@ -6962,7 +6961,7 @@ MonoBehaviour:
   - CDFGJ
   - 230 V
   - Jordanian Dinar
-  - "\u062F.\u0623"
+  - (DN)
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -6974,11 +6973,27 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Jordan Kuwait Bank|\u062F.\u0623 0.00|Unknown||\nArab Bank|Unknown|Unknown||\nHousing
-    Bank for Trade and Finance|Unknown|Unknown||\nBank al Etihad|Unknown|Unknown||\nCairo
-    Amman Bank|Unknown|Unknown||\nCapital Bank of Jordan|Unknown|Unknown||\nJordan
-    Islamic Bank|Unknown|Unknown||\nBank of Jordan|Unknown|Unknown||\nJordan Commercial
-    Bank|Unknown|Unknown||"
+  - 'Jordan Kuwait Bank|(DN) 0.00|Unknown||
+
+    Arab Bank|Unknown|Unknown||
+
+    Housing
+    Bank for Trade and Finance|Unknown|Unknown||
+
+    Bank al Etihad|Unknown|Unknown||
+
+    Cairo
+    Amman Bank|Unknown|Unknown||
+
+    Capital Bank of Jordan|Unknown|Unknown||
+
+    Jordan
+    Islamic Bank|Unknown|Unknown||
+
+    Bank of Jordan|Unknown|Unknown||
+
+    Jordan
+    Commercial Bank|Unknown|Unknown||'
   - 
   - 
   - 

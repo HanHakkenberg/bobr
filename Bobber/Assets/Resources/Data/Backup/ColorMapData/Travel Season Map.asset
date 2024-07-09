@@ -41,6 +41,7 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
+    m_ColorSpace: -1
     m_NumColorKeys: 3
     m_NumAlphaKeys: 2
   animationCurves:
@@ -25649,4 +25650,4 @@ MonoBehaviour:
       crowds and higher prices due to high demand for accommodations, dining, and
       attractions. You can also expect. all tourist services operate at full capacity,
       ensuring a lively atmosphere.
-  defaultColor: {r: 0, g: 0, b: 1, a: 1}
+  defaultColor: {r: 0.5660378, g: 0.5660378, b: 0.5660378, a: 1}

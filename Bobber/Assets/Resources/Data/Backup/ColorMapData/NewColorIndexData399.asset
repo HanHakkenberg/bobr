@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c68ee3909f160b24e884a03dd5867641, type: 3}
-  m_Name: Best time map
+  m_Name: NewColorIndexData399
   m_EditorClassIdentifier: 
   myKey: 12HoPkTZQx5mzHKuIOiy0cGIjwzt64vrFByfWSY0xwUc
   mapName: Ideal Travel Dates
@@ -41,6 +41,7 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
+    m_ColorSpace: -1
     m_NumColorKeys: 5
     m_NumAlphaKeys: 2
   animationCurves:
@@ -52624,4 +52625,4 @@ MonoBehaviour:
       they attract a large number of visitors, resulting in higher costs and increased
       crowds. However, this influx of tourists also ensures that the tourist infrastructure
       is operating at its peak.'
-  defaultColor: {r: 0, g: 0, b: 1, a: 1}
+  defaultColor: {r: 0.5647059, g: 0.5647059, b: 0.5647059, a: 1}
