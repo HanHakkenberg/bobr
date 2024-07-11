@@ -180,10 +180,6 @@ public class DateManager : MonoBehaviour {
         LoadData();
     }
 
-    public void OpenSettings() {
-        eneblePanel.Invoke(1);
-    }
-
 
     public void LoadData() {
         //ColorIndexData[] newColorIndexData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData"); ;
@@ -207,8 +203,11 @@ public class DateManager : MonoBehaviour {
         SheetsLoader.loadComplete = false;
 
         if(liveCountryInfoData.countryRegionName.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegionName[0] == newData.countryRegionName[0]) {
-            liveCountryInfoData = newData;
+            liveCountryInfoData.data = newData.data;
+            liveCountryInfoData.SetDirty();
             Debug.Log("CountryInfoData Accepted");
+        } else {
+            Debug.LogError("LoadUnsuccesfull");
         }
 
 
@@ -218,22 +217,25 @@ public class DateManager : MonoBehaviour {
             newColorData = ScriptableObject.CreateInstance<ColorIndexData>();
 
             myLoader.LoadColorIndexData(liveData[i].myKey, newColorData);
-            newColorData.colorInfo = liveData[i].colorInfo;
-            newColorData.gradient = liveData[i].gradient;
-            newColorData.defaultColor = liveData[i].defaultColor;
-            newColorData.mapName = liveData[i].mapName;
+            //newColorData.colorInfo = liveData[i].colorInfo;
+            //newColorData.gradient = liveData[i].gradient;
+            //newColorData.defaultColor = liveData[i].defaultColor;
+            // newColorData.mapName = liveData[i].mapName;
 
             while(!SheetsLoader.loadComplete) {
-                yield return null;
+                yield return new WaitForEndOfFrame();
             }
 
             SheetsLoader.loadComplete = false;
 
             if(liveData[i].countryRegionName.Count > 0 && newColorData.countryRegionName.Count > 0 && liveData[i].countryRegionName[0] == newColorData.countryRegionName[0]) {
-                liveCountryInfoData = newData;
+                liveData[i].reasoning = newColorData.reasoning;
+                liveData[i].animationCurves = newColorData.animationCurves;
+                liveData[i].SetDirty();
                 Debug.Log("ColorIndexData Accepted");
+            } else {
+                Debug.LogError("LoadUnsuccesfull");
             }
-            liveData[i] = newColorData;
         }
     }
 

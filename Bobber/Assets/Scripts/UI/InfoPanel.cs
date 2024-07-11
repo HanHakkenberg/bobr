@@ -77,7 +77,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     private void ScrollRectResetLayout() {
         LayoutRebuilder.ForceRebuildLayoutImmediate(scrollRects[currentPanel].content);
-        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+        scrollRects[currentPanel].normalizedPosition = new Vector2(0, 1);
     }
 
     private void ScrollRectRebuildLayout() {
@@ -85,7 +85,10 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void EneblePanel(int panel) {
-
+        Debug.Log("Test");
+        if(currentPanel == panel && currentPanel != 0) {
+            return;
+        }
         if(gameObject.activeSelf == false || gameObject.activeSelf == true && currentPanel != panel) {
 
             if(panelRectTransform.localPosition.y < topPadding / 2) {
@@ -95,6 +98,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
             currentPanel = panel;
             if(currentPanel != 0) {
                 scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+                panelRectTransform.localPosition = new Vector2(originalPanelLocalPosition.x, topPadding);
             }
 
             CloseAllPanels();
@@ -104,7 +108,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         if(currentPanel == panel && currentPanel == 0) {
             scrollRects[currentPanel].velocity = new Vector2(0, -200000);
-
         }
     }
 

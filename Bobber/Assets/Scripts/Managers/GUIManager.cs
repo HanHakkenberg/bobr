@@ -34,6 +34,8 @@ public class GUIManager : MonoBehaviour {
     public delegate void ScrollRectRebuildEvent();
     public Vector2 screenRange;
     public Canvas mainCanvas;
+    public delegate void EnebleToolTip(Vector3 position, string text);
+    public EnebleToolTip enebleToolTip;
 
     private void Awake() {
         AwakenManager();

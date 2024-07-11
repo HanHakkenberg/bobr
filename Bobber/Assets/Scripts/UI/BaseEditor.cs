@@ -4,37 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 
 public class BaseEditor : MonoBehaviour {
-    public enum DataType {
-        Continent,
-        Regions,
-        RegionDescription,
-        Plug,
-        Voltage,
-        Currency,
-        CurrencyIcon,
-        CurrencyInfo,
-        ATMInformation,
-        TheGood,
-        TheBad,
-        TheUgly,
-        SimcardInfo,
-        SimcardCompanies,
-        NationalDish,
-        localCuisine,
-        TaxiAndFoodApps,
-        TippingCulture,
-        TransportInfo,
-        TransportLink,
-        DrivingInformation,
-        CommonScams,
-        Heathcare,
-        Clothing,
-        TapWater,
-        SoloFemaleTraveler,
-        Events,
-        CountryName
-    }
-    public DataType myDataType;
+    public DataTypeHolder.DataType myDataType;
     public int index;
     public int myRegionIndex;
     public int myCountryIndex;

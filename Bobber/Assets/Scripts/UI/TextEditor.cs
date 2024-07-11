@@ -62,8 +62,10 @@ public class TextEditor : BaseEditor {
 
     public override void CheckIfEmpty() {
         if(textProTextGUI.text == replaceText) {
+            Debug.Log("Empty" + gameObject.name);
             isEmpty.Invoke();
         } else {
+            Debug.Log("Not Empty" + gameObject.name);
             isNotEmpty.Invoke();
         }
     }

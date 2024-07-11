@@ -4,11 +4,11 @@ using UnityEngine;
 
 public class CameraController : MonoBehaviour {
     public float rotationSpeed = 1f;
-    public float startRotationSpeed = 1f; 
+    public float startRotationSpeed = 1f;
     public int pcRotationSpeedMultiplier = 800;
     public int pcZoomSpeedMultiplier = 20;
-    public float zoomSpeed = 1f; 
-    public float minZoomDistance = 3.5f; 
+    public float zoomSpeed = 1f;
+    public float minZoomDistance = 3.5f;
     public float maxZoomDistance = 25f;
     public float startDistance = 20f;
     public float startHeight = -5;
@@ -20,6 +20,11 @@ public class CameraController : MonoBehaviour {
     private bool hasStartedRotating = false;
 
     private Transform parentTransform;
+
+    private float lastTapTime = 0f;
+    public float zoomStepSpeed = 10f;
+    private float doubleTapDelay = 0.2f; // Time allowed between taps for it to be considered a double-tap
+    private bool isDoubleTapZooming = false;
 
     void Start() {
         parentTransform = transform.parent;
@@ -62,6 +67,8 @@ public class CameraController : MonoBehaviour {
 
 
         ZoomCamera();
+
+        CheckDoubleTap();
     }
     float verticalInput;
     float horizontalInput;
@@ -142,4 +149,58 @@ public class CameraController : MonoBehaviour {
 
         transform.localPosition = new Vector3(0f, startHeight * normalizedValue, -currentZoomDistance);
     }
+
+    void CheckDoubleTap() {
+        // For touch devices
+        if(Input.touchCount == 1) {
+            Touch touch = Input.GetTouch(0);
+            if(touch.phase == TouchPhase.Ended) {
+                if(Time.time - lastTapTime < doubleTapDelay) {
+                    // Double-tap detected
+                    StartCoroutine(DoubleTapZoomCoroutine());
+                }
+                lastTapTime = Time.time;
+            }
+        }
+
+        // For PC
+        if(Input.GetMouseButtonDown(0)) {
+            if(Time.time - lastTapTime < doubleTapDelay) {
+                // Double-click detected
+                StartCoroutine(DoubleTapZoomCoroutine());
+            }
+            lastTapTime = Time.time;
+        }
+    }
+
+    IEnumerator DoubleTapZoomCoroutine() {
+        float elapsedTime = 0;
+        float initialZoomDistance = currentZoomDistance;
+
+        // Calculate the target zoom distance
+        float targetZoomDistance = Mathf.Clamp(currentZoomDistance - (currentZoomDistance - minZoomDistance) * 0.5f, minZoomDistance, maxZoomDistance);
+
+        // Set a fixed zoom duration (e.g., 0.5 seconds)
+        float zoomDuration = 0.3f;
+
+        while(elapsedTime < zoomDuration) {
+            // Lerp to smoothly interpolate between initial and target distances
+            currentZoomDistance = Mathf.Lerp(initialZoomDistance, targetZoomDistance, elapsedTime / zoomDuration);
+
+            // Normalized value between 0 and 1
+            float normalizedValue = (currentZoomDistance - minZoomDistance) / (maxZoomDistance - minZoomDistance);
+
+            // Update the local position based on the current zoom distance
+            transform.localPosition = new Vector3(0f, startHeight * normalizedValue, -currentZoomDistance);
+
+            elapsedTime += Time.deltaTime;
+            yield return null;
+        }
+
+        // Ensure the final position is set
+        currentZoomDistance = targetZoomDistance;
+        float finalNormalizedValue = (currentZoomDistance - minZoomDistance) / (maxZoomDistance - minZoomDistance);
+        transform.localPosition = new Vector3(0f, startHeight * finalNormalizedValue, -currentZoomDistance);
+    }
+
 }
