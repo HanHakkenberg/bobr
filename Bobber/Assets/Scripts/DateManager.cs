@@ -83,14 +83,20 @@ public class DateManager : MonoBehaviour {
         }
     }
 
-    private GameObject _currentlySelectedCountry;
-    public GameObject currentlySelectedCountry {
+    public bool noConnectionTest;
+
+    private CountrySelector _currentlySelectedCountry;
+    public CountrySelector currentlySelectedCountry {
         set {
             if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
                 return;
             }
+            if(_currentlySelectedCountry != null) {
+                _currentlySelectedCountry.DeSelectCountryBorder();
+            }
             _currentlySelectedCountry = value;
             if(_currentlySelectedCountry != null) {
+                _currentlySelectedCountry.SelectCountryBorder();
                 eneblePanel.Invoke(0);
                 currentlySelectedCountryIndex = liveCountryInfoData.GetCountryRegionIndex(_currentlySelectedCountry.name);
             } else {
@@ -187,7 +193,7 @@ public class DateManager : MonoBehaviour {
         //liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
         //CountryInfoData newCountryInfoData = Resources.Load<CountryInfoData>("Data/Download/CountryInfoData");
         //if(liveData.Length == 0 || liveCountryInfoData == null) {
-        LoadBackupData();
+        //LoadBackupData();
         //}
         StartCoroutine(LoadNewData());
     }
@@ -201,13 +207,14 @@ public class DateManager : MonoBehaviour {
             yield return null;
         }
         SheetsLoader.loadComplete = false;
-
-        if(liveCountryInfoData.countryRegionName.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegionName[0] == newData.countryRegionName[0]) {
-            liveCountryInfoData.data = newData.data;
-            liveCountryInfoData.SetDirty();
-            Debug.Log("CountryInfoData Accepted");
-        } else {
-            Debug.LogError("LoadUnsuccesfull");
+        if(noConnectionTest == false) {
+            if(liveCountryInfoData.countryRegionName.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegionName[0] == newData.countryRegionName[0]) {
+                liveCountryInfoData.data = newData.data;
+                liveCountryInfoData.SetDirty();
+                Debug.Log("CountryInfoData Accepted");
+            } else {
+                Debug.LogError("LoadUnsuccesfull");
+            }
         }
 
 
@@ -227,14 +234,15 @@ public class DateManager : MonoBehaviour {
             }
 
             SheetsLoader.loadComplete = false;
-
-            if(liveData[i].countryRegionName.Count > 0 && newColorData.countryRegionName.Count > 0 && liveData[i].countryRegionName[0] == newColorData.countryRegionName[0]) {
-                liveData[i].reasoning = newColorData.reasoning;
-                liveData[i].animationCurves = newColorData.animationCurves;
-                liveData[i].SetDirty();
-                Debug.Log("ColorIndexData Accepted");
-            } else {
-                Debug.LogError("LoadUnsuccesfull");
+            if(noConnectionTest == false) {
+                if(liveData[i].countryRegionName.Count > 0 && newColorData.countryRegionName.Count > 0 && liveData[i].countryRegionName[0] == newColorData.countryRegionName[0]) {
+                    liveData[i].reasoning = newColorData.reasoning;
+                    liveData[i].animationCurves = newColorData.animationCurves;
+                    liveData[i].SetDirty();
+                    Debug.Log("ColorIndexData Accepted");
+                } else {
+                    Debug.LogError("LoadUnsuccesfull");
+                }
             }
         }
     }
@@ -244,8 +252,8 @@ public class DateManager : MonoBehaviour {
     }
 
     private void LoadBackupData() {
-        liveData = Resources.LoadAll<ColorIndexData>("Data/Backup/ColorMapData");
-        liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Backup/CountryInfoData");
+        //liveData = Resources.LoadAll<ColorIndexData>("Data/Backup/ColorMapData");
+        //liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Backup/CountryInfoData");
     }
 
     public TimeSpan GetDateDifference(DateTime date1, DateTime date2) {

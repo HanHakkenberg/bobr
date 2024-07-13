@@ -194,6 +194,8 @@ MonoBehaviour:
   - philippines
   - poland
   - portugal
+  - azores
+  - madeira
   - qatar
   - republic of the congo
   - romania
@@ -217,6 +219,8 @@ MonoBehaviour:
   - south korea
   - south sudan
   - spain
+  - the balearic islands
+  - the canary islands
   - sri lanka
   - saint kitts and nevis
   - saint lucia
@@ -366,7 +370,8 @@ MonoBehaviour:
   - 
   - 
   - Kabuli pulao
-  - Potato
+  - Kabuli pulao is a rice dish with lamb or beef, carrots, raisins, and spices,
+    known for its aromatic and sweet-savory flavor.
   - 
   - 
   - 
@@ -434,7 +439,8 @@ MonoBehaviour:
   - 
   - 
   - "Tav\xEB kosi"
-  - 
+  - "Tav\xEB kosi is a baked dish with lamb, rice, and a yogurt-egg sauce, known
+    for its creamy texture and tangy flavor."
   - 
   - 
   - 
@@ -496,7 +502,8 @@ MonoBehaviour:
   - 
   - 
   - couscous
-  - 
+  - Couscous is a dish of steamed semolina granules, often served with vegetables,
+    meat, or stew, known for its light and fluffy texture.
   - 
   - 
   - 
@@ -516,10 +523,8 @@ MonoBehaviour:
   - Andorra
   - Andorra
   - Welcome to Andorra, where stunning mountain scenery, charming villages, and outdoor
-    adventures await. Explore the picturesque streets of Andorra la Vella, hike through
-    the rugged Pyrenees, or ski in world-class resorts. With its blend of natural
-    beauty and outdoor activities, Andorra offers a delightful escape for adventurers
-    and nature lovers alike!
+    adventures await. With its blend of natural beauty and outdoor activities, Andorra
+    offers a delightful escape for adventurers and nature lovers alike!
   - Type C, F
   - 230 V
   - Euro
@@ -585,10 +590,9 @@ MonoBehaviour:
   - Angola
   - Angola
   - Welcome to Angola, where diverse landscapes, rich cultural heritage, and vibrant
-    cities await exploration. Discover the natural wonders of Kalandula Falls, explore
-    the colonial architecture of Luanda, or immerse yourself in traditional Angolan
-    music and dance. With its fascinating history and warm hospitality, Angola offers
-    a journey of discovery and adventure!
+    cities await exploration. Discover the natural wonders of Kalandula Falls or
+    immerse yourself in traditional Angolan music and dance. With its fascinating
+    history and warm hospitality, Angola offers a journey of discovery and adventure!
   - Type C
   - 220 V
   - Angolan Kwanza
@@ -642,10 +646,9 @@ MonoBehaviour:
   - Antigua and Barbuda
   - Antigua and Barbuda
   - Welcome to Antigua and Barbuda, where pristine beaches, turquoise waters, and
-    colonial history await. Explore historic sites like Nelson's Dockyard, snorkel
-    in coral reefs teeming with marine life, or simply relax on secluded shores.
-    With its blend of natural beauty and cultural charm, Antigua and Barbuda offers
-    a tranquil paradise for every traveler.
+    colonial history await. Explore historic sites like Nelson's Dockyard or simply
+    relax on secluded shores. With its blend of natural beauty and cultural charm,
+    Antigua and Barbuda offers a tranquil paradise for every traveler.
   - Type A, B
   - 230 V
   - Eastern Caribbean Dollar
@@ -715,10 +718,9 @@ MonoBehaviour:
   - Argentina
   - "Welcome to Argentina, where diverse landscapes, vibrant culture, and rich history
     await. Explore the majestic beauty of Patagonia, wander through the bustling
-    streets of Buenos Aires, or marvel at the natural wonder of Iguaz\xFA Falls.
-    With its passionate tango, world-class cuisine, and stunning scenery, Argentina
-    offers an unforgettable experience for travelers seeking adventure and culture
-    alike!"
+    streets of Buenos Aires, or marvel at the natural wonder of Iguaz\xFA Falls. 
+    Argentina offers an unforgettable experience for travelers seeking adventure
+    and culture alike!"
   - Type C, I
   - 220 V
   - Argentina Peso
@@ -816,11 +818,10 @@ MonoBehaviour:
   - ' Asia'
   - Armenia
   - Armenia
-  - Welcome to Armenia, where ancient history, breathtaking landscapes, and warm
+  - 'Welcome to Armenia, where ancient history, breathtaking landscapes, and warm
     hospitality await. Explore the centuries-old monasteries of Geghard and Tatev,
     wander through the charming streets of Yerevan, or hike in the stunning mountains
-    of the Caucasus. With its rich cultural heritage and stunning natural beauty,
-    Armenia offers a journey of discovery and serenity.
+    of the Caucasus. '
   - Type C, F
   - 230 V
   - Armenian Dram
@@ -869,10 +870,9 @@ MonoBehaviour:
     Sea Islands|Ashmore and Cartier Islands|Heard Island and McDonald Islands|Jervis
     Bay Territory
   - Welcome to Australia, where Sydney's vibrant energy, the rugged beauty of the
-    Northern Territory, and the serene beaches of Christmas Island and Norfolk Island
-    await. Immerse yourself in the Outback's ancient landscapes, Tasmania's cultural
-    richness, and Kangaroo Island's unique wildlife. Experience diverse cultures
-    and breathtaking vistas that make Australia truly unforgettable!
+    Northern Territory and much more. Immerse yourself in the Outback's ancient landscapes,
+    Tasmania's cultural richness, and Kangaroo Island's unique wildlife. Australia
+    offers a truly unforgettable experience!
   - Type I
   - 230 V
   - Australian Dollar
@@ -934,10 +934,10 @@ MonoBehaviour:
   - Oceania
   - Tasmania
   - Tasmania
-  - Welcome to Tasmania, where rugged coastlines and untamed wilderness offer an
-    escape into nature's embrace. Explore ancient forests, encounter unique wildlife
-    like Tasmanian devils, and embark on unforgettable hikes in the shadow of towering
-    mountains. Prepare to be captivated by the raw beauty of Australia's island state.
+  - Welcome to Tasmania, where rugged coastlines offer an escape into nature's embrace.
+    Encounter unique wildlife like Tasmanian devils, and embark on unforgettable
+    hikes in the shadow of towering mountains. Prepare to be captivated by the raw
+    beauty of Australia's island state.
   - Type I
   - 230 V
   - Australian Dollar
@@ -993,12 +993,10 @@ MonoBehaviour:
   - Oceania
   - Christmas Island
   - Christmas Island
-  - 'Welcome to Christmas Island, where tropical paradise meets natural wonder. Discover
+  - Welcome to Christmas Island, where tropical paradise meets natural wonder. Discover
     pristine beaches and lush rainforests teeming with wildlife. Witness the spectacular
     annual red crab migration. Dive into turquoise waters to explore vibrant coral
     reefs and encounter rare species found only here.
-
-'
   - Type I
   - 230 V
   - Australian Dollar
@@ -1042,12 +1040,10 @@ MonoBehaviour:
   - Oceania
   - Norfolk Island
   - Norfolk Island
-  - 'Welcome to Norfolk Island, where history and natural beauty intertwine. Wander
+  - Welcome to Norfolk Island, where history and natural beauty intertwine. Wander
     through convict ruins and lush forests dotted with endemic flora. Explore pristine
     beaches and crystal-clear waters perfect for snorkeling and diving. Immerse yourself
     in the charm of this remote island paradise.
-
-'
   - Type I
   - 230 V
   - Australian Dollar
@@ -1091,12 +1087,10 @@ MonoBehaviour:
   - Oceania
   - Cocos (Keeling) Islands
   - Cocos (Keeling) Islands
-  - 'Welcome to the Cocos (Keeling) Islands, where secluded beaches and azure waters
+  - Welcome to the Cocos (Keeling) Islands, where secluded beaches and azure waters
     beckon. Explore uninhabited islands and vibrant coral reefs teeming with marine
     life. Encounter nesting seabirds and rare coconut crabs. Dive into a tranquil
     oasis in the heart of the Indian Ocean.
-
-'
   - Type I
   - 240 V
   - Australian Dollar
@@ -1140,12 +1134,10 @@ MonoBehaviour:
   - Oceania
   - Coral Sea Islands
   - Coral Sea Islands
-  - 'Welcome to the Coral Sea Islands, where remote atolls and vibrant reefs abound.
+  - Welcome to the Coral Sea Islands, where remote atolls and vibrant reefs abound.
     Discover hidden coves and untouched coral gardens teeming with marine biodiversity.
     Encounter rare seabirds and majestic manta rays. Dive into a world of natural
     wonder in this pristine marine sanctuary.
-
-'
   - 
   - 
   - Australian Dollar
@@ -1189,12 +1181,10 @@ MonoBehaviour:
   - Oceania
   - Ashmore and Cartier Islands
   - Ashmore and Cartier Islands
-  - 'Welcome to the Ashmore and Cartier Islands, where untouched wilderness and vibrant
+  - Welcome to the Ashmore and Cartier Islands, where untouched wilderness and vibrant
     marine life thrive. Explore pristine coral reefs and turquoise lagoons. Encounter
     nesting seabirds and rare sea turtles. Dive into a secluded paradise in the heart
     of the Timor Sea.
-
-'
   - 
   - 
   - Australian Dollar
@@ -1238,12 +1228,10 @@ MonoBehaviour:
   - Oceania
   - Heard Island and McDonald Islands
   - Heard Island and McDonald Islands
-  - 'Welcome to Heard Island and McDonald Islands, where rugged terrain and unique
+  - Welcome to Heard Island and McDonald Islands, where rugged terrain and unique
     wildlife await. Explore towering volcanic peaks and vast ice fields. Encounter
     penguins, seals, and albatross colonies. Dive into the pristine waters surrounding
     these remote subantarctic islands.
-
-'
   - 
   - 
   - Australian Dollar
@@ -1287,12 +1275,10 @@ MonoBehaviour:
   - Oceania
   - Jervis Bay Territory
   - Jervis Bay Territory
-  - 'Welcome to Jervis Bay Territory, where white sandy beaches and crystal-clear
+  - Welcome to Jervis Bay Territory, where white sandy beaches and crystal-clear
     waters enchant. Explore secluded coves and pristine bushland teeming with native
     wildlife. Encounter dolphins and fur seals in their natural habitat. Dive into
     a coastal paradise nestled between Sydney and Canberra.
-
-'
   - Type I
   - 240 V
   - Australian Dollar
@@ -1395,9 +1381,8 @@ MonoBehaviour:
   - Azerbaijan
   - Welcome to Azerbaijan, where ancient history, modern architecture, and diverse
     landscapes converge. Explore the historic streets of Baku's Old City, marvel
-    at the natural beauty of the Caucasus Mountains, or relax by the shores of the
-    Caspian Sea. With its blend of Eastern and Western influences, Azerbaijan offers
-    a fascinating journey for travelers.
+    at the natural beauty of the Caucasus Mountains. With its blend of Eastern and
+    Western influences, Azerbaijan offers a fascinating journey for travelers.
   - Type C, F
   - 220 V
   - Azerbaijan Manat
@@ -1492,9 +1477,9 @@ MonoBehaviour:
   - Bangladesh
   - Bangladesh
   - Welcome to Bangladesh, where lush landscapes, vibrant cities, and rich cultural
-    heritage await. Explore Dhaka's historic mosques, cruise through the Sundarbans
-    mangrove forest, or relax on Cox's Bazar's serene beaches. With bustling markets
-    and warm hospitality, Bangladesh offers a memorable journey for travelers.
+    heritage await. Explore Dhaka's historic mosques or relax on Cox's Bazar's serene
+    beaches. With bustling markets and warm hospitality, Bangladesh offers a memorable
+    journey for travelers.
   - Type A, C, D, G, K
   - 220 V
   - Bangladeshi Taka
@@ -1662,9 +1647,8 @@ MonoBehaviour:
   - Belgium
   - Welcome to Belgium, where medieval cities, delicious cuisine, and artistic treasures
     await. Explore the charming canals of Bruges, marvel at the Gothic architecture
-    of Brussels' Grand Place, or indulge in world-renowned chocolates and waffles.
-    With its rich history, diverse culture, and picturesque landscapes, Belgium offers
-    a delightful experience for travelers.
+    of Brussels' Grand Place. With its rich history, diverse culture, and picturesque
+    landscapes, Belgium offers a delightful experience for travelers.
   - Type C, E
   - 230 V
   - Euro
@@ -1854,10 +1838,9 @@ MonoBehaviour:
   - Bhutan
   - Bhutan
   - Welcome to Bhutan, where majestic mountains, ancient monasteries, and Gross National
-    Happiness await. Explore the stunning landscapes of the Himalayas, visit sacred
-    sites like Tiger's Nest Monastery, or experience the vibrant culture during a
-    festival. With its focus on sustainability and spirituality, Bhutan offers a
-    unique and enriching travel experience.
+    Happiness await. Explore the stunning landscapes of the Himalayas or experience
+    the vibrant culture during a festival. With its focus on sustainability and spirituality,
+    Bhutan offers a unique and enriching travel experience.
   - Type C, D, G
   - 230 V
   - Bhutanese Ngultrum
@@ -1913,10 +1896,9 @@ MonoBehaviour:
   - Bolivia
   - Bolivia
   - Welcome to Bolivia, where diverse landscapes, indigenous cultures, and colonial
-    heritage await. Explore the otherworldly landscapes of the Salar de Uyuni, discover
-    the ancient ruins of Tiwanaku, or trek through the Amazon rainforest. With its
-    vibrant markets, traditional festivals, and rich history, Bolivia offers a journey
-    of discovery and adventure.
+    heritage await. Explore the otherworldly landscapes of the Salar de Uyuni or
+    trek through the Amazon rainforest. With its vibrant markets, traditional festivals,
+    and rich history, Bolivia offers a journey of discovery and adventure.
   - Type A, C
   - 230 V
   - "Bolivia Bol\xEDviano"
@@ -2014,10 +1996,9 @@ MonoBehaviour:
   - Bosnia and Herzegovina
   - Bosnia and Herzegovina
   - Welcome to Bosnia and Herzegovina, where Ottoman architecture, scenic landscapes,
-    and cultural diversity await. Explore the historic streets of Sarajevo, marvel
-    at the beauty of Mostar's Stari Most bridge, or hike in the picturesque countryside
-    of the Dinaric Alps. With its blend of Eastern and Western influences, Bosnia
-    and Herzegovina offers a fascinating travel experience.
+    and cultural diversity await. Explore the historic streets of Sarajevo or hike
+    in the picturesque countryside of the Dinaric Alps. With its blend of Eastern
+    and Western influences, Bosnia and Herzegovina offers a fascinating travel experience.
   - Type C, F
   - 230 V
   - Bosnia and Herzegovina Convertible Mark
@@ -2086,9 +2067,8 @@ MonoBehaviour:
   - Botswana
   - Welcome to Botswana, where vast wilderness, diverse wildlife, and traditional
     cultures await. Explore the Okavango Delta by mokoro, embark on a safari in Chobe
-    National Park, or meet the San Bushmen of the Kalahari Desert. With its commitment
-    to conservation and ecotourism, Botswana offers an unforgettable safari experience
-    in the heart of Africa.
+    National Park. With its commitment to conservation and ecotourism, Botswana offers
+    an unforgettable safari experience in the heart of Africa.
   - Type D, G
   - 230 V
   - Botswana Pula
@@ -2211,10 +2191,9 @@ MonoBehaviour:
   - ' Asia'
   - Brunei
   - Brunei
-  - Welcome to Brunei, where opulent mosques, lush rainforests, and royal heritage
-    await. Explore the majestic splendor of Omar Ali Saifuddien Mosque, cruise along
-    the Temburong River, or immerse yourself in the culture of Kampong Ayer water
-    village. With its blend of modernity and tradition, Brunei offers a captivating
+  - Welcome to Brunei, where opulent mosques, lush rainforests await. Explore the
+    majestic Omar Ali Saifuddien Mosque, cruise along the Temburong River, or immerse
+    yourself in the culture of Kampong Ayer water village. Brunei offers a captivating
     travel experience in Southeast Asia.
   - Type G
   - 240 V
@@ -2327,10 +2306,9 @@ MonoBehaviour:
   - Africa
   - Burkina Faso
   - Burkina Faso
-  - Welcome to Burkina Faso, where vibrant markets, traditional music, and Sahelian
-    landscapes await. Explore the colorful markets of Ouagadougou, visit the mud-brick
-    mosques of Bobo-Dioulasso, or experience the Mask Festival in Banfora. With its
-    rich cultural heritage and warm hospitality, Burkina Faso offers a unique and
+  - Welcome to Burkina Faso, where vibrant markets and traditional music awaits.
+    Explore the colorful markets of Ouagadougou, visit the mud-brick mosques of Bobo-Dioulasso,
+    or experience the Mask Festival in Banfora. Burkina Faso offers a unique and
     authentic travel experience in West Africa.
   - Type C, E
   - 220 V
@@ -2379,10 +2357,9 @@ MonoBehaviour:
   - Burundi
   - Burundi
   - Welcome to Burundi, where the heartbeat of Africa pulses through verdant landscapes
-    and ancient traditions. Explore the bustling markets of Bujumbura, trek the misty
-    trails of Kibira National Park, or discover the secrets of Lake Tanganyika's
-    shores. With its rich cultural tapestry and untouched beauty, Burundi invites
-    you to embark on a journey unlike any other.
+    and ancient traditions. Explore the bustling markets of Bujumbura or discover
+    the secrets of Lake Tanganyika's shores. With its rich cultural tapestry and
+    untouched beauty, Burundi invites you to embark on a journey unlike any other.
   - Type C, E
   - 220 V
   - Burundian Franc
@@ -2522,12 +2499,11 @@ MonoBehaviour:
   - Africa
   - Cameroon
   - Cameroon
-  - Welcome to Cameroon, where the vibrant beats of makossa music mingle with the
-    aroma of freshly roasted coffee beans. Explore the bustling streets of Bamenda,
-    trek through the dense jungles of Korup National Park, or immerse yourself in
-    the rich traditions of the Fulani people. With its diverse landscapes, colorful
-    festivals, and warm hospitality, Cameroon invites you to embark on a journey
-    that dances to the rhythm of its own unique melody.
+  - Welcome to Cameroon, where makossa music fills the air and freshly roasted coffee
+    scents mingle. Explore bustling Bamenda, trek Korup National Park's jungles,
+    or discover the Fulani traditions. With diverse landscapes, vibrant festivals,
+    and warm hospitality, Cameroon invites you to a journey of unique rhythm and
+    melody.
   - Type C, E
   - 220 V
   - Central African CFA franc
@@ -2576,11 +2552,9 @@ MonoBehaviour:
   - Canada
   - Canada
   - Welcome to Canada, where the wilderness whispers secrets of the Great North and
-    the pulse of multicultural cities beats in harmony. Explore the rugged beauty
-    of Banff National Park, stroll through the historic streets of Quebec City's
-    Old Town, or immerse yourself in the vibrant cultural tapestry of Toronto. From
-    the majestic Rockies to the coastal wonders of Newfoundland. Canada is ready
-    to be explored.
+    the pulse of multicultural cities beats in harmony. Immerse yourself in the vibrant
+    cultural tapestry of Toronto. From the majestic Rockies to the coastal wonders
+    of Newfoundland. Canada is ready to be explored.
   - Type A, B
   - 120 V
   - Canada Dollar
@@ -2933,10 +2907,9 @@ MonoBehaviour:
   - China
   - China|Hong Kong|Macau
   - Welcome to China, where ancient wonders and modern marvels coexist. Explore the
-    Great Wall's grandeur, the Forbidden City's history, and the futuristic skyline
-    of Hong Kong and Macau's vibrant casinos. Delve into traditional tea ceremonies,
-    vibrant markets, and serene landscapes. China beckons with a blend of timeless
-    charm and contemporary allure.
+    Great Wall's grandeur and see the Forbidden City's history. Delve into traditional
+    tea ceremonies, vibrant markets, and serene landscapes. China beckons with a
+    blend of timeless charm and contemporary allure.
   - Type A, C, I
   - 220 V
   - China Yuan Renminbi
@@ -3003,10 +2976,9 @@ MonoBehaviour:
   - Hong Kong
   - Hong Kong
   - Welcome to Hong Kong, where East meets West in a vibrant fusion of culture and
-    commerce. Explore bustling street markets, savor tantalizing dim sum, and admire
-    the iconic skyline from Victoria Peak. Discover ancient temples nestled amid
-    towering skyscrapers and unwind at tranquil parks overlooking the harbor. In
-    Hong Kong, every corner tells a story of tradition, modernity, and endless excitement.
+    commerce. Admire the iconic skyline from Victoria Peak. Discover ancient temples
+    nestled amid towering skyscrapers. In Hong Kong, every corner tells a story of
+    tradition, modernity, and endless excitement.
   - Type D, G
   - 220 V
   - Hong Kong dollar
@@ -3057,9 +3029,8 @@ MonoBehaviour:
   - Macau
   - Welcome to Macau, where history and glamour collide in the ""Vegas of the East"".
     Marvel at the opulent grandeur of historic Portuguese architecture juxtaposed
-    with dazzling modern casinos. Indulge in Michelin-starred cuisine, stroll through
-    picturesque cobblestone streets, and experience the thrill of world-class entertainment.
-    In Macau, luxury and tradition blend seamlessly to create an unforgettable escape.
+    with dazzling modern casinos. In Macau, luxury and tradition blend seamlessly
+    to create an unforgettable escape.
   - Type D, M, G, F
   - 220 V
   - Macanese Pataca
@@ -3526,9 +3497,9 @@ MonoBehaviour:
   - Croatia
   - Welcome to Croatia, where the Adriatic Sea sparkles against ancient walls and
     a tapestry of cultures unfolds in historic cities. Explore the cobbled streets
-    of Dubrovnik's Old Town, island-hop along the Dalmatian coast, or wander through
-    the cascading waterfalls of Plitvice Lakes. With its rich history, stunning landscapes,
-    and it's Mediterranean charm. It's worth a visit!
+    of Dubrovnik's Old Town or wander through the cascading waterfalls of Plitvice
+    Lakes. With its rich history, stunning landscapes, and it's Mediterranean charm.
+    It's worth a visit!
   - Type C, F
   - 230 V
   - Euro
@@ -3587,11 +3558,9 @@ MonoBehaviour:
   - Cuba
   - "Welcome to Cuba, where time seems to stand still amidst vintage cars, colorful
     streets, and revolutionary spirit. Explore the historic streets of Havana's Old
-    Town, where every corner holds a story from the past. Indulge in the nation's
-    unique fusion of Spanish, African, and Caribbean influences through its music,
-    art, and cuisine. From the tobacco fields of Vi\xF1ales to the untouched beauty
-    of Baracoa, Cuba offers a journey unlike any other, where every moment is filled
-    with passion and authenticity.\r\n\r\n\r\n\r\n\r\n"
+    Town. From the tobacco fields of Vi\xF1ales to the untouched beauty of Baracoa,
+    Cuba offers a journey unlike any other, where every moment is filled with passion
+    and authenticity."
   - Type A, B, C, L
   - 110 V / 220 V
   - Cuba Peso
@@ -3640,9 +3609,8 @@ MonoBehaviour:
   - Cyprus
   - Welcome to Cyprus, where ancient ruins whisper tales of civilizations past amidst
     azure seas and sun-drenched landscapes. Explore the winding streets of Nicosia's
-    Old Town, bask in the golden sands of Ayia Napa, or wander through the tranquil
-    villages of the Troodos Mountains. Indulge in the flavors of Cypriot cuisine,
-    from savory souvlaki to sweet loukoumades.
+    Old Town or wander through the tranquil villages of the Troodos Mountains. Indulge
+    in the flavors of Cypriot cuisine, from savory souvlaki to sweet loukoumades.
   - Type G
   - 230 V
   - Euro
@@ -3704,9 +3672,9 @@ MonoBehaviour:
   - Czech Republic
   - "Welcome to the Czech Republic, where fairytale castles dot the landscape and
     cobblestone streets lead to hidden treasures. Explore the enchanting alleys of
-    Prague's Old Town, marvel at the Gothic splendor of \u010Cesk\xFD Krumlov, or
-    unwind in the thermal spas of Karlovy Vary. With its rich history, architectural
-    wonders, and Bohemian allure waiting to be seen"
+    Prague's Old Town or marvel at the Gothic splendor of \u010Cesk\xFD Krumlov,.
+    With its rich history, architectural wonders, and Bohemian allure waiting to
+    be seen"
   - Type C, E
   - 230 V
   - Czech Republic Koruna
@@ -3834,7 +3802,7 @@ MonoBehaviour:
     Explore the colorful houses of Nyhavn in Copenhagen, cycle along the scenic coastline
     of Bornholm, or indulge in the culinary delights of Aarhus. Immerse yourself
     in the cozy concept of hygge, whether sipping coffee in a quaint caf\xE9 or strolling
-    through lush gardens."
+    through gardens."
   - Type C, E, F, K
   - 230 V
   - Denmark Krone
@@ -3955,8 +3923,7 @@ MonoBehaviour:
   - Faroe islands
   - Faroe islands
   - "Welcome to the Faroe Islands, a hidden gem in the North Atlantic where dramatic
-    cliffs meet the ocean and green valleys cradle quaint villages. Experience the
-    unique blend of Nordic culture and stunning natural beauty. Hike rugged trails,
+    cliffs meet the ocean and green valleys cradle quaint villages. Hike rugged trails,
     spot puffins and sheep, and explore the vibrant capital, T\xF3rshavn. The Faroe
     Islands promise an adventure steeped in tranquility and breathtaking landscapes."
   - Type F, K
@@ -4062,11 +4029,9 @@ MonoBehaviour:
   - Dominica
   - Dominica
   - Welcome to Dominica, where emerald forests cloak towering mountains and pristine
-    rivers cascade into the Caribbean Sea. Explore the lush trails of Morne Trois
-    Pitons National Park, dive into the vibrant underwater world of Scotts Head Marine
-    Reserve, or unwind on the secluded beaches of Secret Bay. Immerse yourself in
-    the vibrant culture of Kalinago villages, where traditions endure amidst natural
-    wonders.
+    rivers cascade into the Caribbean Sea. Unwind on the secluded beaches of Secret
+    Bay. Immerse yourself in the vibrant culture of Kalinago villages, where traditions
+    endure amidst natural wonders.
   - Type D, G
   - 230 V
   - Dominican Peso
@@ -4172,11 +4137,10 @@ MonoBehaviour:
   - ' Asia'
   - Timor-Leste
   - Timor-Leste
-  - Welcome to Timor-Leste, where rugged landscapes meet pristine beaches and ancient
-    traditions thrive in a land of contrasts. Explore the historic streets of Dili,
-    dive into the waters of Atauro Island, or trek through the lush jungles of the
-    interior. Immerse yourself in the vibrant culture of the Tetum and Portuguese
-    heritage, where rituals and customs echo centuries of history.
+  - Welcome to Timor-Leste! Discover rugged landscapes, pristine beaches, and ancient
+    traditions thriving in a land of contrasts. Explore historic Dili, dive into
+    Atauro Island's waters, or trek lush jungles. Immerse in vibrant Tetum and Portuguese
+    heritage, echoing centuries of history and culture.
   - Type C, E, F, I
   - 220 V
   - United States Dollar
@@ -4228,12 +4192,10 @@ MonoBehaviour:
   - South America
   - Ecuador
   - "Ecuador|Gal\xE1pagos Islands"
-  - Welcome to Ecuador, where diverse landscapes and vibrant culture await. Immerse
-    yourself in the lush Amazon rainforest, explore the majestic peaks of the Andes,
-    or relax on pristine Pacific beaches. Encounter unique wildlife, from colorful
-    toucans to elusive jaguars. Whether hiking through cloud forests or savoring
-    delicious cuisine, Ecuador promises an unforgettable adventure blending natural
-    beauty with rich heritage.
+  - Welcome to Ecuador! Discover diverse landscapes from the lush Amazon rainforest
+    to the majestic Andes peaks and pristine Pacific beaches. Encounter unique wildlife
+    and savor delicious cuisine. Ecuador promises an unforgettable adventure blending
+    natural beauty with rich heritage.
   - Type A, B
   - 120 V
   - United States Dollar
@@ -4366,11 +4328,10 @@ MonoBehaviour:
   - Africa
   - Egypt
   - Egypt
-  - Welcome to Egypt, where echoes of pharaohs resonate through time, and the Nile
-    tells tales of ancient glory. Discover the enigmatic pyramids of Giza, wander
-    the labyrinthine streets of Cairo, or immerse yourself in the vibrant chaos of
-    Khan El Khalili bazaar. Egypt blends ancient wonders with modern marvels for
-    an unforgettable journey into history.
+  - "Welcome to Egypt, where echoes of pharaohs and the Nile's ancient tales await.
+    Explore the pyramids of Giza, Cairo's labyrinthine streets, and the vibrant chaos
+    of Khan El Khalili bazaar. Experience Egypt's blend of ancient wonders and modern
+    marvels\u2014a journey into unforgettable history."
   - Type C, F
   - 220 V
   - Egypt Pound
@@ -4424,11 +4385,10 @@ MonoBehaviour:
   - North America
   - El Salvador
   - El Salvador
-  - Welcome to El Salvador, where the beating heart of Central America pulses with
-    resilience and beauty. Explore the dramatic landscapes of volcanoes and beaches,
-    uncover the secrets of Mayan ruins, or savor the flavors of pupusas in colorful
-    markets. With its fusion of indigenous culture and Spanish heritage, El Salvador
-    offers a captivating journey off the beaten path.
+  - Welcome to El Salvador! Discover dramatic landscapes of volcanoes and beaches,
+    explore ancient Mayan ruins, and indulge in pupusas in vibrant markets. Experience
+    a blend of indigenous culture and Spanish heritage in this captivating Central
+    American gem.
   - Type A, B
   - 120 V
   - United States Dollar|Bitcoin
@@ -4503,11 +4463,10 @@ MonoBehaviour:
   - Africa
   - Equatorial Guinea
   - Equatorial Guinea
-  - "Welcome to Equatorial Guinea, where lush rainforests harbor rare wildlife and
-    colonial architecture whispers of a complex past. Explore the bustling markets
-    of Malabo, trek through the dense jungles of Bioko Island, or unwind on the pristine
-    beaches of Annob\xF3n. Immerse yourself in the vibrant cultures of Fang and Bubi
-    peoples, where traditions blend with modern influences."
+  - "Welcome to Equatorial Guinea! Explore lush rainforests, colonial architecture,
+    vibrant markets in Malabo, dense jungles on Bioko Island, and pristine beaches
+    on Annob\xF3n. Immerse yourself in Fang and Bubi cultures, blending tradition
+    with modern influences."
   - Type C, E
   - 220 V
   - West African CFA franc
@@ -4552,12 +4511,10 @@ MonoBehaviour:
   - Africa
   - Eritrea
   - Eritrea
-  - Welcome to Eritrea, where ancient ruins stand testament to a storied past amid
-    the Red Sea's shores. Explore the winding streets of Asmara's Art Deco district,
-    dive into the colorful coral reefs of the Dahlak Archipelago, or trek through
-    the rugged beauty of the Dankalia region. Immerse yourself in the rich cultures
-    of Tigrinya, Tigre, and other ethnic groups, where traditions thrive amidst breathtaking
-    landscapes.
+  - Welcome to Eritrea, where ancient ruins along the Red Sea tell stories of the
+    past. Explore Asmara's Art Deco district, dive into the Dahlak Archipelago's
+    coral reefs, or trek through the rugged Dankalia region. Discover vibrant cultures
+    like Tigrinya and Tigre amidst breathtaking landscapes.
   - Type C, L
   - 230 V
   - Eritrean Nakfa
@@ -4723,10 +4680,9 @@ MonoBehaviour:
   - Ethiopia
   - Ethiopia
   - Welcome to Ethiopia, where ancient civilizations converge in the horn of Africa.
-    Explore the historic streets of Addis Ababa, trek through the rugged landscapes
-    of the Simien Mountains, or discover the rock-hewn churches of Lalibela. Immerse
-    yourself in the rich traditions of Ethiopian coffee ceremonies and the rhythmic
-    sounds of traditional music.
+    Explore the historic streets of Addis Ababa or discover the rock-hewn churches
+    of Lalibela. Immerse yourself in the rich traditions of Ethiopian coffee ceremonies
+    and the rhythmic sounds of traditional music.
   - Type C, F
   - 220 V
   - Ethiopian Birr
@@ -4957,13 +4913,9 @@ MonoBehaviour:
   - South America
   - French Guiana
   - French Guiana
-  - 'Welcome to French Guiana, where dense rainforests and diverse wildlife await.
-    Explore the Amazonian jungle, spot colorful birds, and marvel at rare species
-    like the Guianan cock-of-the-rock. Embark on a journey through history at Devil''s
-    Island or cruise the winding Maroni River, immersing in the vibrant culture of
-    this unique destination.
-
-'
+  - Welcome to French Guiana, where dense rainforests and diverse wildlife await.
+    Embark on a journey through history at Devil's Island or cruise the winding Maroni
+    River, immersing in the vibrant culture of this unique destination.
   - Type C, D, E
   - 220 V
   - Euro
@@ -5012,13 +4964,10 @@ MonoBehaviour:
   - Oceania
   - French Polynesia
   - French Polynesia
-  - 'Welcome to French Polynesia, where paradise islands beckon with azure lagoons
-    and swaying palms. Dive into crystalline waters teeming with vibrant coral reefs
-    and exotic fish. Encounter graceful manta rays, playful dolphins, and majestic
+  - Welcome to French Polynesia, where paradise islands beckon with azure lagoons
+    and swaying palms. Encounter graceful manta rays, playful dolphins, and majestic
     humpback whales. Whether relaxing on pristine beaches or immersing in Polynesian
     culture, every moment here is a true escape into serenity.
-
-'
   - Type A, B, E
   - 110 / 220 V
   - CFP Franc
@@ -5066,8 +5015,7 @@ MonoBehaviour:
   - Guadeloupe
   - Guadeloupe
   - Welcome to Guadeloupe, where lush rainforests, volcanic peaks, and golden beaches
-    await. Dive into turquoise waters to discover colorful coral gardens and vibrant
-    marine life. Encounter the endangered Caribbean manatee and rare Guadeloupe raccoon.
+    await. Encounter the endangered Caribbean manatee and rare Guadeloupe raccoon.
     Whether hiking through tropical forests or savoring Creole cuisine, Guadeloupe
     offers a journey rich in natural beauty and cultural heritage.
   - Type C, D, E
@@ -5118,7 +5066,6 @@ MonoBehaviour:
   - Martinique
   - Martinique
   - Welcome to Martinique, where lush landscapes and vibrant culture intertwine.
-    Explore volcanic beaches and emerald forests, home to unique flora and fauna.
     Encounter the playful Martinique's volcano frog and colorful Martinique amazon.
     Whether indulging in French-Caribbean cuisine or hiking through stunning natural
     reserves, Martinique invites you to embrace its enchanting charm.
@@ -5170,11 +5117,10 @@ MonoBehaviour:
   - Africa
   - Mayotte
   - Mayotte
-  - Welcome to Mayotte, where pristine beaches and rich marine life await. Dive into
-    turquoise waters to swim alongside dolphins and sea turtles. Encounter the colorful
-    coelacanth and rare dugong. Explore lush mangrove forests and vibrant coral reefs.
-    Whether relaxing on sandy shores or immersing in Mahoran culture, Mayotte offers
-    an unforgettable island escape.
+  - Welcome to Mayotte, where pristine beaches and rich marine life await. Encounter
+    the colorful coelacanth and rare dugong. Explore lush mangrove forests and vibrant
+    coral reefs. Whether relaxing on sandy shores or immersing in Mahoran culture,
+    Mayotte offers an unforgettable island escape.
   - Type C, E
   - 230 V
   - Euro
@@ -5221,11 +5167,10 @@ MonoBehaviour:
   - Oceania
   - New Caledonia
   - New Caledonia
-  - Welcome to New Caledonia, where azure lagoons and lush forests beckon. Dive into
-    vibrant coral reefs teeming with marine life, including the iconic Nautilus.
-    Encounter the unique kagu bird and New Caledonian crow. Explore ancient Kanak
-    culture or relax on pristine white-sand beaches. Every moment in New Caledonia
-    is a journey into the heart of the Pacific.
+  - Welcome to New Caledonia, where azure lagoons and lush forests beckon. Encounter
+    the unique kagu bird and New Caledonian crow. Explore ancient Kanak culture or
+    relax on pristine white-sand beaches. Every moment in New Caledonia is a journey
+    into the heart of the Pacific.
   - Type F
   - 220 V
   - CFP Franc
@@ -5274,10 +5219,10 @@ MonoBehaviour:
   - "R\xE9union"
   - "R\xE9union"
   - "Welcome to R\xE9union, where dramatic landscapes and diverse ecosystems await.
-    Trek through lush rainforests and lunar-like volcanic terrain. Encounter the
-    rare R\xE9union cuckooshrike and colorful Reunion Island day gecko. Explore cascading
-    waterfalls and breathtaking viewpoints. Whether hiking Piton de la Fournaise
-    or indulging in Creole cuisine, R\xE9union offers an adventure like no other."
+    Encounter the rare R\xE9union cuckooshrike and colorful Reunion Island day gecko.
+    Explore cascading waterfalls and breathtaking viewpoints. Whether hiking Piton
+    de la Fournaise or indulging in Creole cuisine, R\xE9union offers an adventure
+    like no other."
   - Type E
   - 220 V
   - Euro
@@ -5327,10 +5272,10 @@ MonoBehaviour:
   - "Saint Barth\xE9lemy"
   - "Saint Barth\xE9lemy"
   - "Welcome to Saint Barth\xE9lemy, where pristine beaches and chic sophistication
-    await. Dive into turquoise waters to snorkel among vibrant coral reefs. Encounter
-    green sea turtles and colorful parrotfish. Explore charming villages and luxury
-    boutiques. Whether relaxing in exclusive resorts or sailing along the coast,
-    Saint Barth\xE9lemy invites you to indulge in pure Caribbean elegance."
+    await. Encounter green sea turtles and colorful parrotfish. Explore charming
+    villages and luxury boutiques. Whether relaxing in exclusive resorts or sailing
+    along the coast, Saint Barth\xE9lemy invites you to indulge in pure Caribbean
+    elegance."
   - Type E
   - 220 V
   - Euro
@@ -5379,11 +5324,9 @@ MonoBehaviour:
   - Saint Martin
   - Saint Martin
   - Welcome to Saint Martin, where Dutch and French cultures blend seamlessly amid
-    stunning landscapes. Dive into crystal-clear waters to snorkel with tropical
-    fish and vibrant coral. Encounter the endangered St. Martin iguana and Caribbean
-    flamingo. Explore charming towns and secluded coves. Whether savoring gourmet
-    cuisine or lounging on white-sand beaches, Saint Martin offers a harmonious island
-    escape.
+    stunning landscapes. Explore charming towns and secluded coves. Whether savoring
+    gourmet cuisine or lounging on white-sand beaches, Saint Martin offers a harmonious
+    island escape.
   - Type E
   - 220 V
   - Euro
@@ -5433,11 +5376,11 @@ MonoBehaviour:
   - North America
   - Saint Pierre and Miquelon
   - Saint Pierre and Miquelon
-  - "Welcome to Saint Pierre and Miquelon, where French charm meets North American
-    allure. Explore rugged coastlines and picturesque fishing villages. Encounter
-    playful seals and seabird colonies. Dive into rich maritime history at the Museum
-    of the Sea. Whether exploring lighthouses or indulging in fresh seafood, Saint
-    Pierre and Miquelon offer a unique blend of culture and nature.\r\n\r"
+  - Welcome to Saint Pierre and Miquelon, where French charm meets North American
+    allure. Encounter playful seals and seabird colonies. Dive into rich maritime
+    history at the Museum of the Sea. Whether exploring lighthouses or indulging
+    in fresh seafood, Saint Pierre and Miquelon offer a unique blend of culture and
+    nature.
   - Type E
   - 230 V
   - Euro
@@ -5486,10 +5429,10 @@ MonoBehaviour:
   - Wallis and Futuna
   - Wallis and Futuna
   - Welcome to Wallis and Futuna, where idyllic islands and Polynesian culture await.
-    Dive into pristine lagoons to snorkel among colorful coral reefs. Encounter spinner
-    dolphins and green sea turtles. Explore ancient archaeological sites and traditional
-    villages. Whether feasting on Uvean delicacies or dancing to the rhythm of local
-    music, Wallis and Futuna offer a journey into the heart of the Pacific.
+    Encounter spinner dolphins and green sea turtles. Explore ancient archaeological
+    sites and traditional villages. Whether feasting on Uvean delicacies or dancing
+    to the rhythm of local music, Wallis and Futuna offer a journey into the heart
+    of the Pacific.
   - Type E
   - 220 V
   - CFP Franc
@@ -5535,14 +5478,11 @@ MonoBehaviour:
   - North America
   - Clipperton Island
   - Clipperton Island
-  - 'Welcome to Clipperton Island, a remote atoll shrouded in mystery and natural
-    beauty. Dive into untouched waters to witness thriving coral reefs and abundant
-    marine life. Encounter nesting seabird colonies and rare coconut crabs. Explore
-    the island''s rugged coastline and pristine beaches. Whether studying scientific
-    research or marveling at its untouched wilderness, Clipperton Island offers a
-    unique adventure off the beaten path.
-
-'
+  - Welcome to Clipperton Island, a remote atoll shrouded in mystery and natural
+    beauty. Encounter nesting seabird colonies and rare coconut crabs. Explore the
+    island's rugged coastline and pristine beaches. Whether studying scientific research
+    or marveling at its untouched wilderness, Clipperton Island offers a unique adventure
+    off the beaten path.
   - 
   - 
   - 
@@ -5638,10 +5578,9 @@ MonoBehaviour:
   - Georgia
   - Georgia
   - Welcome to Georgia, where ancient traditions blend with stunning landscapes.
-    Explore the cobblestone streets of Tbilisi's Old Town, trek through the rugged
-    mountains of the Caucasus, or relax in the vineyards of Kakheti. Immerse yourself
-    in the rich history and warm hospitality of Georgian culture, from traditional
-    supra feasts to the haunting polyphonic music.
+    Trek through the rugged mountains of the Caucasus, or relax in the vineyards
+    of Kakheti. Immerse yourself in the rich history and warm hospitality of Georgian
+    culture, from traditional supra feasts to the haunting polyphonic music.
   - Type C, F
   - 220 V
   - Georgian Lari
@@ -5792,14 +5731,10 @@ MonoBehaviour:
   - Europe
   - Greece
   - Greece
-  - 'Welcome to Greece, where ancient history, stunning landscapes, and vibrant culture
-    converge into a timeless destination. Explore Athens'' iconic ruins, Santorini''s
-    whitewashed villages, and Mykonos'' pristine beaches. Immerse yourself in Greece''s
-    rich mythology and traditions, from the Acropolis to Crete''s olive groves. With
-    azure seas, sun-drenched islands, and warm hospitality, Greece promises a journey
-    of discovery in the cradle of Western civilization.
-
-'
+  - Welcome to Greece, where ancient history, stunning landscapes, and vibrant culture
+    converge into a timeless destination. Immerse yourself in Greece's rich mythology
+    and traditions. With azure seas, sun-drenched islands, and warm hospitality,
+    Greece promises a journey of discovery in the cradle of Western civilization.
   - Type C, F
   - 230 V
   - Euro
@@ -6065,10 +6000,10 @@ MonoBehaviour:
   - Guinea
   - Guinea
   - "Welcome to Guinea, where vibrant markets, rich traditions, and diverse landscapes
-    paint a vivid picture of West African culture. Explore the bustling streets of
-    Conakry, trek through the lush forests of Fouta Djallon, or discover the remote
-    beauty of the \xCEles de Los archipelago. Immerse yourself in the rhythms of
-    traditional music and dance, and savor the flavors of authentic Guinean cuisine."
+    paint a vivid picture of West African culture. Trek through the lush forests
+    of Fouta Djallon or discover the remote beauty of the \xCEles de Los archipelago.
+    Immerse yourself in the traditional music and dance, and savor the flavors of
+    authentic Guinean cuisine."
   - Type C, F, K
   - 220 V
   - Guinean Franc
@@ -6118,8 +6053,7 @@ MonoBehaviour:
   - "Welcome to Guinea-Bissau, where pristine coastlines, lush mangrove forests,
     and vibrant cultural heritage beckon. Embark on a journey through the charming
     streets of Bissau, delve into the rhythms of traditional music, or venture into
-    the untamed beauty of the Bijag\xF3s Archipelago. Guinea-Bissau invites you to
-    uncover its rich history and warm hospitality amidst breathtaking landscapes!"
+    the untamed beauty of the Bijag\xF3s Archipelago. Come and look for yourself!"
   - Type C
   - 220 V
   - West African CFA franc
@@ -6166,10 +6100,9 @@ MonoBehaviour:
   - Guyana
   - Welcome to Guyana, where dense rainforests, meandering rivers, and diverse wildlife
     await your discovery. Immerse yourself in the vibrant atmosphere of Georgetown's
-    bustling markets, embark on a thrilling jungle adventure in the heart of the
-    Amazon, or connect with indigenous communities for a glimpse into their ancient
-    traditions. Guyana welcomes you to explore its natural wonders and cultural tapestry
-    amidst awe-inspiring landscapes!
+    bustling markets or connect with indigenous communities for a glimpse into their
+    ancient traditions. Guyana welcomes you to explore its natural wonders and cultural
+    tapestry amidst awe-inspiring landscapes!
   - ABDG
   - 120 V / 240 V
   - Guyana Dollar
@@ -6226,11 +6159,10 @@ MonoBehaviour:
   - Haiti
   - Haiti
   - "Welcome to Haiti, where Caribbean waters, lush mountains, and a vibrant cultural
-    tapestry await your exploration. Lose yourself in the colorful streets of Port-au-Prince,
-    where art and music fill the air, hike through the breathtaking beauty of the
-    Pic Macaya National Park, or immerse yourself in the rich history of the Citadel
-    Laferri\xE8re. Haiti invites you to discover its resilient spirit and captivating
-    charm amidst stunning landscapes and cultural treasures!"
+    tapestry await your exploration. Lose yourself in the colorful streets of Port-au-Prince
+    or immerse yourself in the rich history of the Citadel Laferri\xE8re. Haiti invites
+    you to discover its resilient spirit and captivating charm amidst stunning landscapes
+    and cultural treasures!"
   - Type A, B
   - 110 V
   - Haitian Gourde
@@ -6445,10 +6377,9 @@ MonoBehaviour:
   - Iceland
   - "Welcome to Iceland, where dramatic landscapes, cascading waterfalls, and otherworldly
     wonders await your exploration. Traverse the rugged terrain of \xDEingvellir
-    National Park, marvel at the breathtaking beauty of the Northern Lights dancing
-    across the night sky, or unwind in the soothing waters of the Blue Lagoon. Iceland
-    beckons you to experience its unique blend of fire and ice amidst stunning natural
-    scenery!"
+    National Park or marvel at the breathtaking beauty of the Northern Lights dancing
+    across the night sky. You can experience an unique blend of fire and ice amidst
+    stunning natural scenery!"
   - Type C, F
   - 230 V
   - Iceland Krona
@@ -6505,11 +6436,10 @@ MonoBehaviour:
   - ' Asia'
   - India
   - India
-  - Welcome to India, where vibrant diversity, ancient heritage, and bustling cities
-    await. Immerse yourself in the cultures, from Rajasthan's majestic palaces to
-    Kerala's tranquil backwaters. Explore Varanasi's spiritual heart, marvel at Hampi's
-    architecture, or savor Mumbai's street food. India beckons you to uncover its
-    rich history, tradition, and natural beauty!
+  - Welcome to India, where vibrant diversity and bustling cities await. Immerse
+    yourself in Rajasthan's majestic palaces, Kerala's tranquil backwaters, and Varanasi's
+    spiritual heart. Explore Hampi's architecture, savor Mumbai's street food, and
+    uncover India's rich history, tradition, and natural beauty!
   - Type C, D, M
   - 230 V
   - India Rupee
@@ -6561,11 +6491,10 @@ MonoBehaviour:
   - ' Asia'
   - Indonesia
   - Indonesia
-  - Welcome to Indonesia, where vibrant landscapes, diverse cultures, and rich traditions
-    beckon. Explore Jakarta's bustling markets, journey through Sumatra's lush jungles,
-    or unwind on Bali's pristine beaches. Embrace Indonesia's colorful heritage and
-    natural wonders, offering a tapestry of experiences that will leave you enchanted
-    and inspired!
+  - Welcome to Indonesia. Explore Jakarta's bustling markets, journey through Sumatra's
+    lush jungles, or unwind on Bali's pristine beaches. Embrace Indonesia's colorful
+    heritage and natural wonders, offering a tapestry of experiences that will leave
+    you enchanted and inspired!
   - Type C, F
   - 230 V
   - Indonesia Rupiah
@@ -6635,12 +6564,10 @@ MonoBehaviour:
   - ' Asia'
   - Iran
   - Iran
-  - Welcome to Iran, where vibrant bazaars, majestic architecture, and millennia
-    of history beckon. Experience the bustling energy of Tehran's grand markets,
-    journey through the timeless beauty of Persepolis, or savor the warmth of Iranian
-    hospitality in quaint villages. Iran invites you to uncover its enchanting past
-    and dynamic present against a backdrop of diverse landscapes and enduring cultural
-    traditions!
+  - Welcome to Iran, where vibrant bazaars, majestic architecture awaits. Experience
+    the bustling energy of Tehran's grand markets, journey through the timeless beauty
+    of Persepolis, or savor the warmth of Iranian hospitality in quaint villages.
+    Iran is waiting to be explored.
   - Type C, F
   - 230 V
   - Iran Rial
@@ -6700,11 +6627,10 @@ MonoBehaviour:
   - ' Asia'
   - Iraq
   - Iraq
-  - Welcome to Iraq, where a tapestry of ancient civilizations, vibrant cities, and
-    warm hospitality beckon. Traverse the timeless allure of Baghdad's bustling markets,
-    journey through the majestic landscapes of Mesopotamia, or delve into the rich
-    heritage of Babylon's ruins. Iraq invites you to unravel its fascinating history
-    and embrace the enduring spirit of its people amidst captivating surroundings!
+  - Explore Iraq's ancient civilizations, vibrant cities, and warm hospitality. Discover
+    Baghdad's bustling markets, Mesopotamia's majestic landscapes, and Babylon's
+    rich heritage. Unravel fascinating history and embrace the enduring spirit of
+    its people!
   - Type C, D, G
   - 230 V
   - Iraqi Dinar
@@ -6765,8 +6691,7 @@ MonoBehaviour:
   - Welcome to Ireland, where verdant landscapes, ancient castles, and lively traditions
     beckon. Experience the timeless charm of Dublin's cobblestone streets, wander
     through the mystical beauty of the Giant's Causeway, or indulge in the warmth
-    of Irish pubs and their traditional music. Ireland invites you to uncover its
-    rich history and enduring spirit amidst breathtaking scenery!
+    of Irish pubs. Ireland invites you to uncover and visit the breathtaking scenery!
   - Type G
   - 230 V
   - Euro
@@ -6820,14 +6745,10 @@ MonoBehaviour:
   - ' Asia'
   - Israel
   - Israel
-  - Welcome to Israel, where vibrant history, diverse landscapes, and a tapestry
-    of cultures await your exploration. Delve into the ancient wonders of Jerusalem's
-    old city, wander through bustling markets filled with tantalizing aromas, or
+  - Welcome to Israel. Delve into the ancient wonders of Jerusalem's old city or
     bask in the tranquility of the Dead Sea's shores. Whether you're tracing the
     footsteps of ancient civilizations, indulging in delectable culinary delights,
-    or marveling at the modern innovation thriving in Tel Aviv, Israel invites you
-    to embark on a journey filled with wonder and discovery amidst its rich tapestry
-    of experiences!
+    or marveling at the modern innovation thriving in Tel Aviv. Come explore it all!
   - Type C, H
   - 230 V
   - Israel Shekel
@@ -6938,9 +6859,8 @@ MonoBehaviour:
   - Jamaica
   - Welcome to Jamaica, where vibrant culture and natural beauty collide. Immerse
     yourself in the rhythm of reggae as you sway under palm trees on white sandy
-    beaches. Explore lush rainforests teeming with exotic wildlife, from colorful
-    birds to elusive reptiles. Whether sipping on a refreshing coconut drink or hiking
-    through misty mountains, Jamaica offers an unforgettable journey through paradise.
+    beaches. Whether sipping on a refreshing coconut drink or hiking through misty
+    mountains, Jamaica offers an unforgettable journey through paradise.
   - Type A, B
   - 110 V
   - Jamaica Dollar
@@ -7013,9 +6933,7 @@ MonoBehaviour:
   - Welcome to Japan, where ancient tradition and modern innovation blend harmoniously.
     Explore vibrant cities pulsing with energy, and serene temples steeped in history.
     Indulge in exquisite cuisine, from delicate sushi to savory ramen. Discover iconic
-    landmarks like Mount Fuji and the bustling streets of Tokyo. Whether immersing
-    yourself in traditional tea ceremonies or marveling at cutting-edge technology,
-    Japan offers an unforgettable journey through culture and diversity.
+    landmarks like Mount Fuji and the bustling streets of Tokyo. Japan has it all!
   - Type A, B
   - 100 V
   - Japan Yen
@@ -7130,10 +7048,9 @@ MonoBehaviour:
   - Kazakhstan
   - Kazakhstan
   - Welcome to Kazakhstan, where untamed landscapes and cultural treasures beckon.
-    Explore vast steppe expanses and rugged mountain ranges. Encounter nomadic traditions
-    alive in yurts and hospitality. From the shores of the Caspian Sea to the ancient
-    cities along the Silk Road, Kazakhstan invites you to embark on a journey rich
-    in history and natural beauty.
+    Encounter nomadic traditions alive in yurts and hospitality. From the shores
+    of the Caspian Sea to the ancient cities along the Silk Road, Kazakhstan invites
+    you to embark on a journey rich in history and natural beauty.
   - Type C, F
   - 220 V
   - Kazakhstan Tenge
@@ -7178,12 +7095,10 @@ MonoBehaviour:
   - Africa
   - Kenya
   - Kenya
-  - Welcome to Kenya, where the untamed beauty of Africa beckons. Explore vast savannas
-    teeming with iconic wildlife like lions, elephants, and giraffes. Embark on thrilling
-    safaris to witness the Great Migration, a spectacle unlike any other. Immerse
-    yourself in Maasai culture, known for its vibrant traditions and warm hospitality.
-    Whether trekking through lush forests or relaxing on pristine beaches, Kenya
-    promises an unforgettable journey through the heart of the wild.
+  - Welcome to Kenya, where Africa's untamed beauty awaits. Experience thrilling
+    safaris, including the Great Migration. Immerse yourself in Maasai culture known
+    for its vibrant traditions. Whether trekking lush forests or relaxing on pristine
+    beaches, Kenya offers an unforgettable journey through the wild heart of Africa.
   - Type G
   - 240 V
   - Kenyan Shilling
@@ -7307,13 +7222,9 @@ MonoBehaviour:
   - Europe
   - Kosovo
   - Kosovo
-  - 'Welcome to Kosovo, where rich history and stunning landscapes collide. Explore
+  - Welcome to Kosovo, where rich history and stunning landscapes collide. Explore
     medieval monasteries nestled in picturesque valleys. Hike through rugged mountains
     and discover warm hospitality in charming villages.
-
-    
-
-'
   - Type C, F
   - 230 V
   - '(Official)Euro
@@ -7360,13 +7271,9 @@ MonoBehaviour:
   - ' Asia'
   - Kuwait
   - Kuwait
-  - 'Welcome to Kuwait, where modernity meets tradition in the heart of the Arabian
+  - Welcome to Kuwait, where modernity meets tradition in the heart of the Arabian
     Desert. Experience bustling souks and iconic skyscrapers. Delve into the culture
     of pearl diving and savor traditional cuisine under the desert sky.
-
-    
-
-'
   - Type G
   - 240 V
   - Kuwaiti Dinar
@@ -7421,13 +7328,9 @@ MonoBehaviour:
   - ' Asia'
   - Kyrgyzstan
   - Kyrgyzstan
-  - 'Welcome to Kyrgyzstan, where majestic mountains and nomadic heritage await.
-    Trek through lush valleys dotted with yurts. Immerse yourself in Kyrgyz hospitality
+  - Welcome to Kyrgyzstan, where majestic mountains and nomadic heritage await. Trek
+    through lush valleys dotted with yurts. Immerse yourself in Kyrgyz hospitality
     and witness the beauty of alpine lakes reflecting snow-capped peaks.
-
-    
-
-'
   - Type C, F
   - 220 V
   - Kyrgyzstan Som
@@ -7473,13 +7376,9 @@ MonoBehaviour:
   - ' Asia'
   - Laos
   - Laos
-  - 'Welcome to Laos, where tranquil landscapes and ancient temples enchant. Cruise
+  - Welcome to Laos, where tranquil landscapes and ancient temples enchant. Cruise
     down the Mekong River and explore hidden caves. Encounter friendly locals and
     experience the spiritual allure of Buddhist monasteries.
-
-    
-
-'
   - Type A, B, C, D, E, F
   - 230 V
   - Laos Kip
@@ -7586,13 +7485,9 @@ MonoBehaviour:
   - Africa
   - Lebanon
   - Lebanon
-  - 'Welcome to Lebanon, where history, culture, and natural beauty converge. Explore
+  - Welcome to Lebanon, where history, culture, and natural beauty converge. Explore
     ancient ruins amidst towering cedar forests. Indulge in delectable cuisine and
     experience the warmth of Lebanese hospitality.
-
-    
-
-'
   - Type C, D, G
   - 230 V
   - 'Lebanon Pound
@@ -7641,7 +7536,7 @@ MonoBehaviour:
   - Lesotho
   - Welcome to Lesotho, where rugged mountains and traditional villages await. Trek
     through the dramatic Drakensberg Range and experience Basotho culture firsthand.
-    Encounter stunning vistas and warm smiles in the ""Kingdom in the Sky.""
+    Encounter stunning vistas and warm smiles in the ""Kingdom in the Sky.
   - Type M
   - 220 V
   - Lesotho Loti
@@ -7751,23 +7646,9 @@ MonoBehaviour:
   - Africa
   - Libya
   - Libya
-  - 'Welcome to Libya, where ancient ruins and desert landscapes captivate the imagination.
+  - Welcome to Libya, where ancient ruins and desert landscapes captivate the imagination.
     Explore Roman ruins amidst endless dunes in the Sahara. Experience Libyan hospitality
     and delve into the rich tapestry of Berber traditions.
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-'
   - Type C, L
   - 230 V
   - Libyan Dinar
@@ -7875,13 +7756,9 @@ MonoBehaviour:
   - Europe
   - Lithuania
   - Lithuania
-  - 'Welcome to Lithuania, where medieval towns and lush countryside beckon. Discover
+  - Welcome to Lithuania, where medieval towns and lush countryside beckon. Discover
     ancient forests, serene lakes, and rich heritage, offering a journey through
     time and tradition.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Euro
@@ -7941,13 +7818,9 @@ MonoBehaviour:
   - Europe
   - Luxembourg
   - Luxembourg
-  - 'Welcome to Luxembourg, where fairytale castles and picturesque valleys enchant.
+  - Welcome to Luxembourg, where fairytale castles and picturesque valleys enchant.
     Delve into a blend of old-world charm and modern elegance, with historic fortresses
     and cosmopolitan delights at every turn.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Euro
@@ -7992,13 +7865,9 @@ MonoBehaviour:
   - Africa
   - Madagascar
   - Madagascar
-  - 'Welcome to Madagascar, where biodiversity thrives in a tapestry of rainforests
+  - Welcome to Madagascar, where biodiversity thrives in a tapestry of rainforests
     and beaches. Encounter lemurs, baobabs, and vibrant marine life, immersing yourself
     in an unparalleled adventure of discovery.
-
-    
-
-'
   - Type C, E
   - 230 V
   - Malagasy Ariary
@@ -8044,13 +7913,9 @@ MonoBehaviour:
   - Africa
   - Malawi
   - Malawi
-  - 'Welcome to Malawi, where the ""Warm Heart of Africa"" embraces you with its
-    scenic beauty. From the shores of Lake Malawi to the heights of Mount Mulanje,
-    experience the hospitality and natural wonders of this captivating land.
-
-    
-
-'
+  - Welcome to Malawi, where the ""Warm Heart of Africa"" embraces you with its scenic
+    beauty. From the shores of Lake Malawi to the heights of Mount Mulanje, experience
+    the hospitality and natural wonders of this captivating land.
   - Type G
   - 230 V
   - Malawian Kwacha
@@ -8110,13 +7975,9 @@ MonoBehaviour:
   - ' Asia'
   - Malaysia
   - Malaysia
-  - 'Welcome to Malaysia, where cultural diversity and natural splendor intertwine.
+  - Welcome to Malaysia, where cultural diversity and natural splendor intertwine.
     Explore bustling cities, pristine rainforests, and tropical islands, offering
     an unforgettable blend of experiences for every traveler.
-
-    
-
-'
   - Type G
   - 240 V
   - Malaysia Ringgit
@@ -8185,13 +8046,9 @@ MonoBehaviour:
   - ' Asia'
   - Maldives
   - Maldives
-  - 'Welcome to the Maldives, where turquoise waters and white-sand beaches await.
+  - Welcome to the Maldives, where turquoise waters and white-sand beaches await.
     Dive into a world of luxury and tranquility, where overwater bungalows and vibrant
     coral reefs create a paradise unlike any other.
-
-    
-
-'
   - Type C, D, G, J, K, L
   - 230 V
   - Maldivian Rufiyaa
@@ -8244,13 +8101,9 @@ MonoBehaviour:
   - Africa
   - Mali
   - Mali
-  - 'Welcome to Mali, where ancient civilizations and vibrant traditions converge.
+  - Welcome to Mali, where ancient civilizations and vibrant traditions converge.
     Journey through Saharan landscapes, bustling markets, and mud-brick mosques,
     experiencing the essence of West African culture.
-
-    
-
-'
   - Type C, E
   - 220 V
   - West African CFA franc
@@ -8303,13 +8156,9 @@ MonoBehaviour:
   - Europe
   - Malta
   - Malta
-  - 'Welcome to Malta, where history comes alive amidst Mediterranean beauty. Explore
+  - Welcome to Malta, where history comes alive amidst Mediterranean beauty. Explore
     ancient temples, fortified cities, and crystal-clear waters, immersing yourself
     in a timeless blend of past and present.
-
-    
-
-'
   - Type G
   - 230 V
   - Euro
@@ -8363,13 +8212,9 @@ MonoBehaviour:
   - Oceania
   - Marshall Islands
   - Marshall Islands
-  - 'Welcome to the Marshall Islands, where pristine atolls and azure seas beckon.
+  - Welcome to the Marshall Islands, where pristine atolls and azure seas beckon.
     Discover a world of endless blue, rich in culture and biodiversity, offering
     a tranquil escape like no other.
-
-    
-
-'
   - Type A, B
   - 120 V
   - United States Dollar
@@ -8417,13 +8262,9 @@ MonoBehaviour:
   - Africa
   - Mauritania
   - Mauritania
-  - 'Welcome to Mauritania, where Sahara''s vast expanse meets the Atlantic''s rugged
+  - Welcome to Mauritania, where Sahara's vast expanse meets the Atlantic's rugged
     coast. Explore desert dunes, ancient caravan routes, and vibrant markets, delving
     into a land of nomadic traditions and natural wonders.
-
-    
-
-'
   - Type C
   - 220 V
   - Mauritanian Ouguiya
@@ -8470,23 +8311,9 @@ MonoBehaviour:
   - Africa
   - Mauritius
   - Mauritius
-  - 'Welcome to Mauritius, where tropical paradise and cultural fusion await. Relax
+  - Welcome to Mauritius, where tropical paradise and cultural fusion await. Relax
     on palm-fringed beaches, explore lush forests, and indulge in a melting pot of
     cuisines, creating memories to last a lifetime.
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-'
   - Type C, G
   - 230 V
   - Mauritius Rupee
@@ -8849,13 +8676,9 @@ MonoBehaviour:
   - Oceania
   - Micronesia
   - Micronesia
-  - 'Welcome to Micronesia, where pristine coral reefs and ancient ruins await. Dive
+  - Welcome to Micronesia, where pristine coral reefs and ancient ruins await. Dive
     into turquoise waters to discover vibrant marine life. Explore lush jungles and
     historic sites for an adventure rich in culture and natural beauty.
-
-    
-
-'
   - Type A, B
   - 120 V
   - United States Dollar
@@ -8910,13 +8733,9 @@ MonoBehaviour:
   - Europe
   - Moldova
   - Moldova
-  - 'Welcome to Moldova, where vineyard-covered hills and medieval monasteries beckon.
+  - Welcome to Moldova, where vineyard-covered hills and medieval monasteries beckon.
     Indulge in exquisite wines and traditional cuisine. Wander through charming villages
     and explore hidden gems for an authentic experience in Eastern Europe.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Moldovan Leu
@@ -8967,13 +8786,9 @@ MonoBehaviour:
   - Europe
   - Monaco
   - Monaco
-  - 'Welcome to Monaco, where luxury and glamour meet on the French Riviera. Marvel
+  - Welcome to Monaco, where luxury and glamour meet on the French Riviera. Marvel
     at the opulent casinos and yacht-filled harbors. Stroll through picturesque streets
     and soak in panoramic views for an unforgettable escape in the heart of Europe.
-
-    
-
-'
   - Type C, E, F
   - 230 V
   - Euro
@@ -9017,13 +8832,9 @@ MonoBehaviour:
   - ' Asia'
   - Mongolia
   - Mongolia
-  - 'Welcome to Mongolia, where vast steppes and nomadic culture await. Embark on
+  - Welcome to Mongolia, where vast steppes and nomadic culture await. Embark on
     a journey through rugged landscapes and ancient traditions. Encounter wild horses
     and eagle hunters for an adventure off the beaten path.
-
-    
-
-'
   - Type C, E
   - 230 V
   - Mongolia Tughrik
@@ -9077,14 +8888,10 @@ MonoBehaviour:
   - Europe
   - Montenegro
   - Montenegro
-  - 'Welcome to Montenegro, where dramatic coastlines and medieval towns enchant.
+  - Welcome to Montenegro, where dramatic coastlines and medieval towns enchant.
     Sail along crystal-clear waters and explore hidden coves. Hike through rugged
     mountains and discover ancient fortresses for an unforgettable Mediterranean
     escape.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Euro
@@ -9139,13 +8946,9 @@ MonoBehaviour:
   - ' Asia'
   - Morocco
   - Morocco
-  - 'Welcome to Morocco, where vibrant souks and desert dunes await. Immerse yourself
+  - Welcome to Morocco, where vibrant souks and desert dunes await. Immerse yourself
     in the bustling markets and intricate architecture. Trek through the Atlas Mountains
     and camp under starry skies for an authentic North African adventure.
-
-    
-
-'
   - Type C, E
   - 220 V
   - Moroccan Dirham
@@ -9199,14 +9002,10 @@ MonoBehaviour:
   - Africa
   - Mozambique
   - Mozambique
-  - 'Welcome to Mozambique, where white sandy beaches and diverse wildlife beckon.
+  - Welcome to Mozambique, where white sandy beaches and diverse wildlife beckon.
     Dive into azure waters to discover colorful coral reefs. Safari through lush
     national parks and encounter elephants and lions for an unforgettable African
     experience.
-
-    
-
-'
   - Type C, F, M
   - 220 V
   - Mozambique Metical
@@ -9472,10 +9271,10 @@ MonoBehaviour:
   - Netherlands
   - "Netherlands|Aruba|Cura\xE7ao|Bonaire|Sint Maarten|Sint Eustatius|Saba"
   - Welcome to the Netherlands, where windmills dot the picturesque landscapes and
-    tulip fields burst with color. Explore historic cities like Amsterdam, with its
-    iconic canals, or venture to the Caribbean islands of Aruba, Curacao, and Sint
-    Maarten, all part of the Dutch Kingdom. Discover a blend of old-world charm and
-    modern innovation in this diverse and dynamic nation.
+    tulip fields burst with color. Explore historic cities like Amsterda or venture
+    to the Caribbean islands of Aruba, Curacao, and Sint Maarten, all part of the
+    Dutch Kingdom. Discover a blend of old-world charm and modern innovation in this
+    diverse and dynamic nation.
   - Type C, F
   - 230 V
   - Euro
@@ -9847,8 +9646,7 @@ MonoBehaviour:
   - New Zealand|Tokelau|Cook Islands|Niue
   - Welcome to New Zealand, where pristine landscapes and Maori culture converge.
     Explore lush forests, stunning fjords, and volcanic wonders. Encounter unique
-    wildlife like kiwis and glowworms. Whether hiking in Tongariro or relaxing on
-    sandy beaches in the Cook Islands, New Zealand offers an adventure filled with
+    wildlife like kiwis and glowworms. New Zealand offers an adventure filled with
     natural marvels and cultural richness.
   - Type I
   - 230 V
@@ -9903,12 +9701,10 @@ MonoBehaviour:
   - Oceania
   - Tokelau
   - Tokelau
-  - 'Welcome to Tokelau, where pristine beaches and rich Polynesian culture await.
+  - Welcome to Tokelau, where pristine beaches and rich Polynesian culture await.
     Immerse yourself in turquoise lagoons, explore ancient coral atolls, and discover
-    the warmth of the locals'' hospitality. Experience a tranquil escape surrounded
+    the warmth of the locals' hospitality. Experience a tranquil escape surrounded
     by natural beauty.
-
-'
   - Type I
   - 230 V
   - New Zealand Dollar
@@ -10058,11 +9854,9 @@ MonoBehaviour:
   - Nicaragua
   - Nicaragua
   - "Welcome to Nicaragua, a land of undiscovered beauty and endless adventure. Explore
-    the colonial splendor of Granada, where historic churches and colorful architecture
-    line the streets. Journey to the remote wilderness of Indio Ma\xEDz Biological
-    Reserve or relax on Lake Nicaragua's tranquil shores. From the vibrant Garifuna
-    culture to the breathtaking Apoyo Lagoon vistas, Nicaragua promises surprises
-    at every turn!"
+    the colonial splendor of Granada. Journey to the remote wilderness of Indio Ma\xEDz
+    Biological Reserve or relax on Lake Nicaragua's tranquil shores. Nicaragua promises
+    surprises at every turn!"
   - Type A
   - 120 V
   - "Nicaragua C\xF3rdoba"
@@ -10173,13 +9967,9 @@ MonoBehaviour:
   - Africa
   - Nigeria
   - Nigeria
-  - 'Welcome to Nigeria, where vibrant cities pulse with energy and rich cultures
+  - Welcome to Nigeria, where vibrant cities pulse with energy and rich cultures
     converge. Explore bustling markets, historic sites, and lush rainforests teeming
     with wildlife. Experience the rhythm of Afrobeat and the warmth of Nigerian hospitality.
-
-    
-
-'
   - Type D, G
   - 230 V
   - Nigeria Naira
@@ -10244,13 +10034,9 @@ MonoBehaviour:
   - ' Asia'
   - North Korea
   - North Korea
-  - 'Welcome to North Korea, where ancient traditions and modern intrigue collide.
+  - Welcome to North Korea, where ancient traditions and modern intrigue collide.
     Explore historic sites, vibrant cities, and serene landscapes. Encounter the
     resilience and spirit of the Korean people amidst a landscape of contrasts.
-
-    
-
-'
   - Type C
   - 220 V
   - North Korea Won
@@ -10301,14 +10087,10 @@ MonoBehaviour:
   - Europe
   - North Macedonia
   - North Macedonia
-  - 'Welcome to North Macedonia, where ancient history and scenic beauty captivate.
+  - Welcome to North Macedonia, where ancient history and scenic beauty captivate.
     Explore charming villages, archaeological wonders, and breathtaking mountains.
     Experience the warmth of Macedonian hospitality and the rich tapestry of Balkan
     culture.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Macedonia Denar
@@ -10356,14 +10138,10 @@ MonoBehaviour:
   - Europe
   - Norway
   - Norway|Bouvet Island|Peter I Island|Svalbard|Jan Mayen
-  - 'Welcome to Norway, where majestic fjords and northern lights enchant. Trek through
+  - Welcome to Norway, where majestic fjords and northern lights enchant. Trek through
     pristine wilderness, cruise along coastal wonders, and ski in snowy landscapes.
     Encounter reindeer, polar bears, and the Sami culture in this land of natural
     wonders.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Norway Krone
@@ -10428,12 +10206,10 @@ MonoBehaviour:
   - Antarctica
   - Bouvet Island
   - Bouvet Island
-  - 'Welcome to Bouvet Island, where icy landscapes and untouched wilderness beckon.
+  - Welcome to Bouvet Island, where icy landscapes and untouched wilderness beckon.
     Explore glaciers and snow-capped peaks amidst the solitude of the Southern Ocean.
     Encounter penguins, seals, and seabirds in their pristine habitat, a true haven
     for nature lovers.
-
-'
   - Type C, F
   - 230 V
   - Norway Krone
@@ -10479,12 +10255,10 @@ MonoBehaviour:
   - Antarctica
   - Peter I Island
   - Peter I Island
-  - 'Welcome to Peter I Island, a remote Antarctic paradise of untouched beauty.
-    Marvel at towering ice cliffs and dramatic fjords as you traverse this frozen
-    landscape. Encounter colonies of penguins and seals amid the stunning backdrop
-    of untouched wilderness.
-
-'
+  - Welcome to Peter I Island, a remote Antarctic paradise of untouched beauty. Marvel
+    at towering ice cliffs and dramatic fjords as you traverse this frozen landscape.
+    Encounter colonies of penguins and seals amid the stunning backdrop of untouched
+    wilderness.
   - Type C, F
   - 230 V
   - Norway Krone
@@ -10530,12 +10304,10 @@ MonoBehaviour:
   - Europe
   - Svalbard
   - Svalbard
-  - 'Welcome to Svalbard, where rugged mountains and icy fjords create a landscape
+  - Welcome to Svalbard, where rugged mountains and icy fjords create a landscape
     of unparalleled beauty. Explore glaciers and Arctic tundra teeming with wildlife,
     from polar bears to reindeer. Witness the mesmerizing Northern Lights dancing
     across the sky in this Arctic wonderland.
-
-'
   - Type F
   - 230 V
   - Norway Krone
@@ -10588,12 +10360,10 @@ MonoBehaviour:
   - Europe
   - Jan Mayen
   - Jan Mayen
-  - 'Welcome to Jan Mayen, a volcanic island of raw beauty in the North Atlantic.
+  - Welcome to Jan Mayen, a volcanic island of raw beauty in the North Atlantic.
     Explore rugged coastlines and towering peaks rising from the sea. Encounter colonies
     of seabirds nesting on steep cliffs and witness the power of nature in this remote
     outpost between Iceland and Greenland.
-
-'
   - Type F
   - 230 V
   - Norway Krone
@@ -10639,13 +10409,9 @@ MonoBehaviour:
   - ' Asia'
   - Oman
   - Oman
-  - 'Welcome to Oman, where ancient forts and desert landscapes inspire. Explore
-    bustling souks, rugged mountains, and pristine beaches. Encounter Bedouin hospitality
+  - Welcome to Oman, where ancient forts and desert landscapes inspire. Explore bustling
+    souks, rugged mountains, and pristine beaches. Encounter Bedouin hospitality
     and dive into the rich history and traditions of Arabia.
-
-    
-
-'
   - Type G
   - 240 V
   - Oman Rial
@@ -10700,23 +10466,9 @@ MonoBehaviour:
   - ' Asia'
   - Pakistan
   - Pakistan
-  - 'Welcome to Pakistan, where ancient civilizations and dramatic landscapes beckon.
+  - Welcome to Pakistan, where ancient civilizations and dramatic landscapes beckon.
     Explore bustling bazaars, majestic mountains, and serene valleys. Encounter diverse
     cultures and warm hospitality in this land of adventure and discovery.
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-'
   - Type C, D
   - 230 V
   - Pakistan Rupee
@@ -11013,11 +10765,10 @@ MonoBehaviour:
   - South America
   - Paraguay
   - Paraguay
-  - "Welcome to Paraguay, where the spirit of Guarani legends weaves through lush
-    landscapes and colonial towns. Explore Asunci\xF3n's historic streets, delve
-    into the mysteries of the Gran Chaco, or unwind along the Paran\xE1 River's tranquil
-    shores. With its vibrant culture and untamed wilderness, Paraguay invites you
-    to embark on a journey of discovery and adventure."
+  - "Welcome to Paraguay. Explore Asunci\xF3n's historic streets, delve into the
+    mysteries of the Gran Chaco, or unwind along the Paran\xE1 River's tranquil shores.
+    With its vibrant culture and untamed wilderness, Paraguay invites you to embark
+    on a journey of discovery and adventure."
   - Type C
   - 220 V
   - Paraguay Guarani
@@ -11067,11 +10818,9 @@ MonoBehaviour:
   - Peru
   - Peru
   - Welcome to Peru, where ancient civilizations whisper through the winds of the
-    Andes, and the Amazon rainforest teems with life. Explore the mystical ruins
-    of Machu Picchu, navigate the depths of the Colca Canyon, or embark on a culinary
-    adventure through Lima's bustling markets. With its rich cultural heritage, diverse
-    landscapes, and warm-hearted people, Peru promises a journey of discovery and
-    wonder.
+    Andes. Explore the mystical ruins of Machu Picchu, navigate the depths of the
+    Colca Canyon, or embark on a culinary adventure through Lima's bustling markets.
+    Peru promises a journey of discovery and wonder.
   - Type A, C
   - 220 V
   - Peru Sol
@@ -11151,13 +10900,9 @@ MonoBehaviour:
   - ' Asia'
   - Philippines
   - Philippines
-  - 'Welcome to the Philippines, where pristine beaches and vibrant coral reefs beckon.
+  - Welcome to the Philippines, where pristine beaches and vibrant coral reefs beckon.
     Immerse in diverse marine life, explore lush jungles, and encounter the warm
     hospitality of the Filipino people. Experience an adventure like no other.
-
-    
-
-'
   - Type A, B, C
   - 220 V
   - Philippines Peso
@@ -11260,7 +11005,7 @@ MonoBehaviour:
   - 
   - Europe
   - Portugal
-  - Portugal
+  - Portugal|Azores|Madeira
   - Welcome to Portugal, where sun-kissed beaches and historic cities enchant. Indulge
     in delectable cuisine, explore ancient castles, and wander through vineyard-covered
     hills. Experience the allure of Portugal, where every corner reveals a story.
@@ -11298,6 +11043,77 @@ MonoBehaviour:
   - 
   - 
   - Bacalhau
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Europe
+  - Azores
+  - Azores
+  - Welcome to the Azores, Immerse yourself in natural beauty, indulge in local cuisine,
+    and discover vibrant festivals. From hiking volcanic peaks to enjoying traditional
+    music, the Azores offer a unique blend of adventure and cultural experiences.
+  - Type A, B, C, F
+  - 230 V
+  - Euro
+  - "\u20AC"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Europe
+  - Madeira
+  - Madeira
+  - Welcome to Madeira, Explore verdant mountains, indulge in local delicacies, and
+    experience lively festivals. From hiking along levadas to enjoying traditional
+    music and festivities, Madeira offers a blend of natural beauty and cultural
+    richness.
+  - Type F
+  - 230 V
+  - Euro
+  - "\u20AC"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   - 
   - 
   - 
@@ -11564,14 +11380,9 @@ MonoBehaviour:
   - Africa
   - Rwanda
   - Rwanda
-  - 'Welcome to Rwanda, where lush rainforests and rare mountain gorillas await.
-    Trek through Volcanoes National Park, explore vibrant markets, and discover the
-    resilience of a nation. In Rwanda, nature and culture intertwine in a tapestry
-    of beauty.
-
-    
-
-'
+  - Welcome to Rwanda, where lush rainforests and rare mountain gorillas await. Trek
+    through Volcanoes National Park, explore vibrant markets, and discover the resilience
+    of a nation. In Rwanda, nature and culture intertwine in a tapestry of beauty.
   - Type C, J
   - 230 V
   - Rwandan Franc
@@ -11895,13 +11706,9 @@ MonoBehaviour:
   - ' Asia'
   - Senegal
   - Senegal
-  - 'Welcome to Senegal, where vibrant culture and rich history beckon. Explore bustling
+  - Welcome to Senegal, where vibrant culture and rich history beckon. Explore bustling
     markets, indulge in flavorful cuisine, and unwind on pristine beaches along the
     Atlantic coast.
-
-    
-
-'
   - CDEK
   - 230 V
   - West African CFA franc
@@ -11948,13 +11755,9 @@ MonoBehaviour:
   - Europe
   - Serbia
   - Serbia
-  - 'Welcome to Serbia, where ancient heritage and lively cities await. Discover
-    medieval monasteries, stroll through charming villages, and experience the warmth
-    of Serbian hospitality.
-
-    
-
-'
+  - Welcome to Serbia, where ancient heritage and lively cities await. Discover medieval
+    monasteries, stroll through charming villages, and experience the warmth of Serbian
+    hospitality.
   - Type C, F
   - 230 V
   - Serbia Dinar
@@ -12001,13 +11804,9 @@ MonoBehaviour:
   - Africa
   - Seychelles
   - Seychelles
-  - 'Welcome to the Seychelles, where paradise found meets untouched beauty. Relax
+  - Welcome to the Seychelles, where paradise found meets untouched beauty. Relax
     on powdery white beaches, snorkel in turquoise waters, and marvel at lush rainforests
     teeming with unique wildlife.
-
-    
-
-'
   - Type G
   - 240 V
   - Seychelles Rupee
@@ -12052,13 +11851,9 @@ MonoBehaviour:
   - Africa
   - Sierra Leone
   - Sierra Leone
-  - 'Welcome to Sierra Leone, where golden beaches and lush landscapes enchant. Immerse
+  - Welcome to Sierra Leone, where golden beaches and lush landscapes enchant. Immerse
     yourself in vibrant culture, trek through verdant mountains, and explore historic
     sites along the West African coast.
-
-    
-
-'
   - Type D, G
   - 230 V
   - Sierra Leonean Leone
@@ -12113,13 +11908,9 @@ MonoBehaviour:
   - ' Asia'
   - Singapore
   - Singapore
-  - 'Welcome to Singapore, where innovation and tradition converge. Wander through
+  - Welcome to Singapore, where innovation and tradition converge. Wander through
     futuristic gardens, savor diverse cuisine, and experience the vibrant energy
     of this dynamic city-state.
-
-    
-
-'
   - Type G
   - 230 V
   - Singapore Dollar
@@ -12176,12 +11967,8 @@ MonoBehaviour:
   - Europe
   - Slovakia
   - Slovakia
-  - 'Welcome to Slovakia, where fairytale castles and scenic landscapes await. Discover
+  - Welcome to Slovakia, where fairytale castles and scenic landscapes await. Discover
     charming towns, hike through majestic mountains, and unwind in natural hot springs.
-
-    
-
-'
   - Type C, E
   - 230 V
   - Euro
@@ -12235,13 +12022,9 @@ MonoBehaviour:
   - Europe
   - Slovenia
   - Slovenia
-  - 'Welcome to Slovenia, where alpine wonders and Mediterranean charm beckon. Explore
+  - Welcome to Slovenia, where alpine wonders and Mediterranean charm beckon. Explore
     emerald-green rivers, hike in pristine national parks, and wander through picturesque
     villages.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Euro
@@ -12295,13 +12078,9 @@ MonoBehaviour:
   - Oceania
   - Solomon Islands
   - Solomon Islands
-  - 'Welcome to the Solomon Islands, where paradise unfolds in crystal-clear waters.
+  - Welcome to the Solomon Islands, where paradise unfolds in crystal-clear waters.
     Dive among vibrant coral reefs, trek through lush rainforests, and experience
     the authentic culture of Melanesia.
-
-    
-
-'
   - Type G, I
   - 230 V
   - Solomon Islands Dollar
@@ -12345,13 +12124,9 @@ MonoBehaviour:
   - Africa
   - Somalia
   - Somalia
-  - 'Welcome to Somalia, where ancient history and untouched landscapes await. Explore
+  - Welcome to Somalia, where ancient history and untouched landscapes await. Explore
     bustling markets, relax on secluded beaches, and embark on safaris to spot rare
     wildlife.
-
-    
-
-'
   - Type C
   - 220 V
   - Somalia Shilling
@@ -12406,14 +12181,10 @@ MonoBehaviour:
   - Africa
   - South Africa
   - South Africa
-  - 'Welcome to South Africa, where diverse landscapes and vibrant cultures await.
+  - Welcome to South Africa, where diverse landscapes and vibrant cultures await.
     Safari in Kruger National Park, explore cosmopolitan cities, and indulge in world-class
     cuisine and wine. Discover the beauty of the rainbow nation, from majestic mountains
     to pristine coastlines.
-
-    
-
-'
   - Type D, M, N
   - 230 V
   - South Africa Rand
@@ -12587,7 +12358,7 @@ MonoBehaviour:
   - 
   - Europe
   - Spain
-  - Spain
+  - Spain|The Balearic Islands|The Canary Islands
   - Welcome to Spain, where vibrant culture and rich history beckon. Explore ancient
     architecture, indulge in flavorful cuisine, and wander through bustling markets.
     From the majestic Alhambra to the lively streets of Barcelona, Spain offers a
@@ -12650,17 +12421,85 @@ MonoBehaviour:
   - 
   - 
   - 
+  - Europe
+  - The Balearic Islands
+  - The Balearic Islands
+  - Welcome to the Balearic Islands, where vibrant culture and rich history await
+    your exploration. Dive into crystal-clear waters, savor exquisite cuisine, and
+    enjoy legendary nightlife. From Ibiza's iconic clubs to Mallorca's lively beach
+    parties, it's a destination where days are as vibrant as nights.
+  - Type F
+  - 230 V
+  - Euro
+  - "\u20AC"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Africa
+  - The Canary Islands
+  - The Canary Islands
+  - Welcome to the Canary Islands, where vibrant culture and rich history await.
+    Discover breathtaking landscapes, savor delicious cuisine, and immerse yourself
+    in the warmth of local hospitality. From volcanic wonders to pristine beaches,
+    the Canary Islands offer a tapestry of unique experiences waiting to be explored.
+  - Type C, E, F
+  - 230 V
+  - Euro
+  - "\u20AC"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   - ' Asia'
   - Sri Lanka
   - Sri Lanka
-  - 'Welcome to Sri Lanka, where lush landscapes and ancient ruins await. Immerse
+  - Welcome to Sri Lanka, where lush landscapes and ancient ruins await. Immerse
     yourself in the charm of tea plantations, discover sacred temples, and unwind
     on pristine beaches. Encounter elephants in the wild or embark on a scenic train
     ride through the hillsides.
-
-    
-
-'
   - Type D, G
   - 230 V
   - Sri Lanka Rupee
@@ -12712,14 +12551,10 @@ MonoBehaviour:
   - North America
   - Saint Kitts and Nevis
   - Saint Kitts and Nevis
-  - 'Welcome to Saint Kitts and Nevis, where Caribbean paradise awaits. Relax on
-    sun-kissed beaches, explore lush rainforests, and hike to breathtaking viewpoints.
-    Dive into vibrant coral reefs, or stroll through historic towns brimming with
-    colonial charm.
-
-    
-
-'
+  - Welcome to Saint Kitts and Nevis, where Caribbean paradise awaits. Relax on sun-kissed
+    beaches, explore lush rainforests, and hike to breathtaking viewpoints. Dive
+    into vibrant coral reefs, or stroll through historic towns brimming with colonial
+    charm.
   - Type D, G
   - 230 V
   - Eastern Caribbean Dollar
@@ -12783,14 +12618,10 @@ MonoBehaviour:
   - North America
   - Saint Lucia
   - Saint Lucia
-  - 'Welcome to Saint Lucia, where tropical beauty and adventure thrive. Relax on
+  - Welcome to Saint Lucia, where tropical beauty and adventure thrive. Relax on
     palm-fringed beaches, trek through verdant rainforests, and discover cascading
     waterfalls. Snorkel in crystal-clear waters or sail along dramatic coastlines
     with the iconic Pitons as your backdrop.
-
-    
-
-'
   - Type G
   - 230 V
   - Eastern Caribbean Dollar
@@ -12841,14 +12672,10 @@ MonoBehaviour:
   - Africa
   - Sudan
   - Sudan
-  - 'Welcome to Sudan, where ancient history and diverse landscapes beckon. Explore
+  - Welcome to Sudan, where ancient history and diverse landscapes beckon. Explore
     Nubian pyramids, cruise along the Nile, and camp under starry desert skies. Encounter
     nomadic tribes, witness wildlife migrations, and experience the hospitality of
     Sudanese culture.
-
-    
-
-'
   - Type C, D
   - 230 V
   - Sudanese Pound
@@ -13150,14 +12977,10 @@ MonoBehaviour:
   - ' Asia'
   - Taiwan
   - Taiwan
-  - 'Welcome to Taiwan, where vibrant street food and stunning landscapes await.
-    Explore bustling night markets, hike through lush mountains, and soak in natural
-    hot springs. Discover ancient temples, bustling metropolises, and the warm hospitality
+  - Welcome to Taiwan, where vibrant street food and stunning landscapes await. Explore
+    bustling night markets, hike through lush mountains, and soak in natural hot
+    springs. Discover ancient temples, bustling metropolises, and the warm hospitality
     of Taiwanese culture.
-
-    
-
-'
   - Type A, B
   - 110 V
   - Taiwan New Dollar
@@ -13525,14 +13348,10 @@ MonoBehaviour:
   - Africa
   - Togo
   - Togo
-  - 'Welcome to Togo, where rich history and diverse landscapes await. Discover vibrant
+  - Welcome to Togo, where rich history and diverse landscapes await. Discover vibrant
     markets, ancient voodoo traditions, and palm-fringed beaches. Trek through lush
     forests to encounter rare wildlife and immerse yourself in authentic West African
     charm.
-
-    
-
-'
   - Type C
   - 220 V
   - West African CFA franc
@@ -13589,14 +13408,9 @@ MonoBehaviour:
   - Oceania
   - Tonga
   - Tonga
-  - 'Welcome to Tonga, where pristine beaches and azure waters beckon. Dive into
-    vibrant coral reefs teeming with life, or explore lush rainforests and cascading
-    waterfalls. Experience Polynesian culture and hospitality amidst stunning natural
-    beauty.
-
-    
-
-'
+  - Welcome to Tonga, where pristine beaches and azure waters beckon. Dive into vibrant
+    coral reefs teeming with life, or explore lush rainforests and cascading waterfalls.
+    Experience Polynesian culture and hospitality amidst stunning natural beauty.
   - Type I
   - 240 V
   - "Tongan pa\u02BBanga"
@@ -13646,10 +13460,10 @@ MonoBehaviour:
   - South America
   - Trinidad and Tobago
   - Trinidad and Tobago
-  - "Welcome to Trinidad and Tobago, where vibrant festivals and stunning biodiversity
+  - Welcome to Trinidad and Tobago, where vibrant festivals and stunning biodiversity
     await. Explore lush rainforests, vibrant coral reefs, and pristine beaches. Encounter
     exotic wildlife like colorful birds, butterflies, and leatherback turtles nesting
-    under the Caribbean sun.\r\n\r"
+    under the Caribbean sun.
   - Type A, B
   - 115 V
   - Trinidad and Tobago Dollar
@@ -13705,9 +13519,9 @@ MonoBehaviour:
   - ' Asia'
   - Tunisia
   - Tunisia
-  - "Welcome to Tunisia, where ancient history and Mediterranean charm meet. Explore
+  - Welcome to Tunisia, where ancient history and Mediterranean charm meet. Explore
     bustling souks, ancient ruins, and golden beaches. Trek through the Sahara desert
-    or dive into azure waters to discover vibrant marine life and underwater wonders.\r\n\r"
+    or dive into azure waters to discover vibrant marine life and underwater wonders.
   - Type C, E
   - 230 V
   - Tunisian Dinar
@@ -13760,10 +13574,10 @@ MonoBehaviour:
   - ' Asia'
   - Turkey
   - Turkey
-  - "Welcome to Turkey, where East meets West in a tapestry of culture and beauty.
+  - Welcome to Turkey, where East meets West in a tapestry of culture and beauty.
     Explore ancient ruins, bustling bazaars, and breathtaking landscapes. Sail along
     the Turquoise Coast or indulge in delicious cuisine amidst stunning historical
-    sites.\r\n\r"
+    sites.
   - Type C, F
   - 230 V
   - Turkey Lira
@@ -13814,14 +13628,10 @@ MonoBehaviour:
   - ' Asia'
   - Turkmenistan
   - Turkmenistan
-  - 'Welcome to Turkmenistan, where ancient civilizations and natural wonders abound.
+  - Welcome to Turkmenistan, where ancient civilizations and natural wonders abound.
     Discover the enigmatic beauty of the Karakum Desert, the flaming gas crater of
     Darvaza, and the ancient Silk Road cities. Encounter warm hospitality amidst
     a landscape of contrasts.
-
-    
-
-'
   - Type C, F
   - 220 V
   - Turkmenistan Manat
@@ -13866,14 +13676,10 @@ MonoBehaviour:
   - Oceania
   - Tuvalu
   - Tuvalu
-  - 'Welcome to Tuvalu, where pristine atolls and turquoise lagoons await. Dive into
+  - Welcome to Tuvalu, where pristine atolls and turquoise lagoons await. Dive into
     crystal-clear waters teeming with colorful marine life or relax on untouched
     beaches. Experience Polynesian culture and hospitality amidst the tranquil beauty
     of the South Pacific.
-
-    
-
-'
   - Type I
   - 230 V
   - Tuvalu Dollar
@@ -13918,14 +13724,10 @@ MonoBehaviour:
   - Africa
   - Uganda
   - Uganda
-  - 'Welcome to Uganda, where the lush landscapes of the Pearl of Africa beckon.
-    Explore dense jungles teeming with primates, including mountain gorillas and
-    chimpanzees. Embark on thrilling safaris to encounter the Big Five amidst stunning
-    savannahs and mist-covered mountains.
-
-    
-
-'
+  - Welcome to Uganda, where the lush landscapes of the Pearl of Africa beckon. Explore
+    dense jungles teeming with primates, including mountain gorillas and chimpanzees.
+    Embark on thrilling safaris to encounter the Big Five amidst stunning savannahs
+    and mist-covered mountains.
   - Type G
   - 240 V
   - Ugandan Shilling
@@ -13988,13 +13790,9 @@ MonoBehaviour:
   - Europe
   - Ukraine
   - Ukraine
-  - 'Welcome to Ukraine, where ancient traditions and vibrant cities await. Explore
+  - Welcome to Ukraine, where ancient traditions and vibrant cities await. Explore
     historic landmarks, picturesque countryside, and golden wheat fields. Experience
     warm hospitality and rich culture amidst a landscape steeped in history.
-
-    
-
-'
   - Type C, F
   - 230 V
   - Ukraine Hryvnia
@@ -14062,14 +13860,10 @@ MonoBehaviour:
   - ' Asia'
   - United Arab Emirates
   - United Arab Emirates
-  - 'Welcome to the United Arab Emirates, where modern marvels and ancient traditions
+  - Welcome to the United Arab Emirates, where modern marvels and ancient traditions
     intertwine. Explore futuristic cities, pristine beaches, and towering sand dunes.
     Experience luxury shopping, world-class dining, and Arabian hospitality amidst
     the desert oasis.
-
-    
-
-'
   - Type G
   - 230 V
   - United Arab Emirates Dirham
@@ -14196,12 +13990,10 @@ MonoBehaviour:
   - Europe
   - Scotland
   - Scotland
-  - 'Welcome to Scotland, where rugged landscapes and ancient castles await. Explore
+  - Welcome to Scotland, where rugged landscapes and ancient castles await. Explore
     misty lochs and rolling hills, or stroll along historic streets in charming villages.
     From the Highlands to the Hebrides, Scotland offers a journey steeped in rich
     history and breathtaking scenery.
-
-'
   - Type G
   - 230 V
   - Pound sterling
@@ -14247,12 +14039,10 @@ MonoBehaviour:
   - Europe
   - Gibraltar
   - Gibraltar
-  - 'Welcome to Gibraltar, where history and culture meet against a stunning Mediterranean
+  - Welcome to Gibraltar, where history and culture meet against a stunning Mediterranean
     backdrop. Explore the Rock of Gibraltar and its resident Barbary macaques, or
     wander through quaint streets lined with British and Moorish influences. With
     panoramic views and a blend of worlds, Gibraltar promises an unforgettable experience.
-
-'
   - Type G
   - 240 V
   - Gibraltar pound
@@ -14311,10 +14101,10 @@ MonoBehaviour:
   - Europe
   - Wales
   - Wales
-  - "Welcome to Wales, where majestic mountains and ancient ruins beckon. Explore
+  - Welcome to Wales, where majestic mountains and ancient ruins beckon. Explore
     the rugged beauty of Snowdonia National Park, or wander along the picturesque
     coastline dotted with medieval castles. From quaint villages to bustling cities,
-    Wales offers a journey through history and natural splendor.\r\n\r"
+    Wales offers a journey through history and natural splendor.
   - Type G
   - 230 V
   - Pound sterling
@@ -14360,11 +14150,11 @@ MonoBehaviour:
   - Europe
   - Northern Ireland
   - Northern Ireland
-  - "Welcome to Northern Ireland, where dramatic landscapes and vibrant cities await.
+  - Welcome to Northern Ireland, where dramatic landscapes and vibrant cities await.
     Discover the iconic Giant's Causeway and its mythic stones, or explore the lush
     countryside dotted with ancient ruins and serene lakes. With a blend of history,
     culture, and natural beauty, Northern Ireland invites you to explore its enchanting
-    landscapes.\r\n\r"
+    landscapes.
   - Type G
   - 230 V
   - Pound sterling
@@ -14410,10 +14200,10 @@ MonoBehaviour:
   - Europe
   - England
   - England
-  - "Welcome to England, where history comes alive amidst stunning countryside and
+  - Welcome to England, where history comes alive amidst stunning countryside and
     iconic landmarks. Explore the bustling streets of London or wander through picturesque
     villages in the Cotswolds. From historic castles to scenic coastal paths, England
-    offers a tapestry of experiences waiting to be discovered.\r\n\r"
+    offers a tapestry of experiences waiting to be discovered.
   - Type G
   - 230 V
   - Pound sterling
@@ -14459,10 +14249,10 @@ MonoBehaviour:
   - North America
   - Cayman Islands
   - Cayman Islands
-  - "Welcome to the Cayman Islands, where azure waters and pristine beaches beckon.
+  - Welcome to the Cayman Islands, where azure waters and pristine beaches beckon.
     Dive into vibrant coral reefs teeming with marine life, or relax on white-sand
     beaches kissed by the Caribbean sun. With world-class diving and luxurious resorts,
-    the Cayman Islands offer a tropical escape like no other.\r\n\r"
+    the Cayman Islands offer a tropical escape like no other.
   - Type A, B
   - 120 V
   - Cayman Islands Dollar
@@ -14518,10 +14308,10 @@ MonoBehaviour:
   - North America
   - Anguilla
   - Anguilla
-  - "Welcome to Anguilla, where tranquility meets tropical paradise. Explore secluded
+  - Welcome to Anguilla, where tranquility meets tropical paradise. Explore secluded
     beaches with powdery white sands and crystal-clear waters, or indulge in delectable
     cuisine at beachfront restaurants. With laid-back luxury and natural beauty,
-    Anguilla invites you to unwind in style.\r\n\r"
+    Anguilla invites you to unwind in style.
   - Type A
   - 110 V
   - East Caribbean Dollar
@@ -14568,10 +14358,10 @@ MonoBehaviour:
   - North America
   - British Virgin Islands
   - British Virgin Islands
-  - "Welcome to the British Virgin Islands, where idyllic beaches and hidden coves
+  - Welcome to the British Virgin Islands, where idyllic beaches and hidden coves
     beckon. Sail azure waters dotted with lush islands, or snorkel among vibrant
     coral reefs alive with marine life. With a blend of natural beauty and Caribbean
-    charm, the British Virgin Islands offer a slice of paradise waiting to be explored.\r\n\r"
+    charm, the British Virgin Islands offer a slice of paradise waiting to be explored.
   - Type A, B
   - 110 V
   - United States Dollar
@@ -14742,10 +14532,10 @@ MonoBehaviour:
   - South America
   - Falkland Islands
   - Falkland Islands
-  - "Welcome to the Falkland Islands, where rugged landscapes and abundant wildlife
+  - Welcome to the Falkland Islands, where rugged landscapes and abundant wildlife
     thrive. Witness penguins waddle along windswept shores and seals bask in the
     sun. Whether hiking coastal cliffs or birdwatching in vast open spaces, the Falklands
-    promise an unforgettable adventure.\r\n\r"
+    promise an unforgettable adventure.
   - Type G
   - 240 V
   - Falkland Islands pound
@@ -15204,11 +14994,10 @@ MonoBehaviour:
     Mariana Islands|American Samoa|U.S. Virgin Islands|Palmyra Atoll|Wake Island|Johnston
     Atoll|Midway Islands|Baker Island|Howland Island|Jarvis Island|Kingman Reef|Navassa
     Island
-  - Welcome to the USA, from coast to coast, including Alaska and Hawaii. Discover
-    diverse landscapes, from the Rockies to tropical Hawaii. Taste culinary delights
-    like Tex-Mex and New England seafood. Explore iconic landmarks like the Statue
-    of Liberty and the Grand Canyon, making the USA a land of endless adventure and
-    discovery across its states and territories!
+  - Welcome to the USA, from coast to coast, including Alaska and Hawaii. Taste culinary
+    delights like Tex-Mex and New England seafood. Explore iconic landmarks like
+    the Statue of Liberty and the Grand Canyon, making the USA a land of endless
+    adventure and discovery across its states and territories!
   - Type A, B
   - 120 V
   - United States Dollar
@@ -15308,10 +15097,9 @@ MonoBehaviour:
   - United States Mainland
   - United States Mainland
   - Welcome to the mainland USA, where diverse landscapes, iconic landmarks, and
-    vibrant cities offer a captivating experience. From majestic peaks to bustling
-    streets, there's exploration everywhere. Indulge in regional cuisines from Southern
-    comfort food to West Coast fusion. With rich history and culture, the mainland
-    invites discovery and adventure!
+    vibrant cities offer a captivating experience. Indulge in regional cuisines from
+    Southern comfort food to West Coast fusion. With rich history and culture, the
+    mainland invites discovery and adventure!
   - Type A, B
   - 120 V
   - United States Dollar
@@ -15405,10 +15193,10 @@ MonoBehaviour:
   - American Samoa
   - American Samoa
   - Welcome to American Samoa, a tropical paradise in the South Pacific. With lush
-    rainforests, pristine beaches, and vibrant coral reefs, this U.S. territory offers
-    a tranquil escape. Immerse yourself in Polynesian culture, explore the National
-    Park of American Samoa, and enjoy snorkeling, hiking, and relaxation in this
-    unforgettable island getaway. Welcome to paradise!
+    rainforests, pristine beaches, and vibrant coral reefs, this U.S. Immerse yourself
+    in Polynesian culture, explore the National Park of American Samoa, and enjoy
+    snorkeling, hiking, and relaxation in this unforgettable island getaway. Welcome
+    to paradise!
   - Type A, B, F, I
   - 120 V
   - United States Dollar
@@ -15454,11 +15242,9 @@ MonoBehaviour:
   - 'Navassa Island
 
 '
-  - 'Welcome to Navassa Island, where rugged cliffs and pristine waters create a
-    haven for marine life. Explore underwater caves, spot rare seabirds, and immerse
-    yourself in the untouched beauty of this remote paradise.
-
-'
+  - Welcome to Navassa Island, where rugged cliffs and pristine waters create a haven
+    for marine life. Explore underwater caves, spot rare seabirds, and immerse yourself
+    in the untouched beauty of this remote paradise.
   - 
   - 
   - United States Dollar
@@ -15504,12 +15290,10 @@ MonoBehaviour:
   - North America
   - Alaska
   - Alaska
-  - 'Welcome to Alaska, where majestic glaciers meet towering mountains in a land
+  - Welcome to Alaska, where majestic glaciers meet towering mountains in a land
     of wild adventure. Witness breaching whales, roam vast forests with grizzlies,
     and marvel at the Northern Lights dancing across the sky. Get ready for an unforgettable
     journey into the heart of the Last Frontier.
-
-'
   - Type A, B
   - 120 V
   - United States Dollar
@@ -15825,11 +15609,9 @@ MonoBehaviour:
   - Oceania
   - Jarvis Island
   - Jarvis Island
-  - 'Welcome to Jarvis Island, a secluded sanctuary of natural splendor. Embark on
+  - Welcome to Jarvis Island, a secluded sanctuary of natural splendor. Embark on
     a journey to uncover its untouched landscapes, encounter diverse wildlife, and
     bask in the serenity of this hidden gem.
-
-'
   - 
   - 
   - United States Dollar
@@ -15875,11 +15657,9 @@ MonoBehaviour:
   - Oceania
   - Johnston Atoll
   - Johnston Atoll
-  - 'Welcome to Johnston Atoll, a haven for marine enthusiasts and nature lovers
-    alike. Delve into the depths of its azure waters, marvel at colorful coral reefs,
-    and witness the wonders of this remote atoll.
-
-'
+  - Welcome to Johnston Atoll, a haven for marine enthusiasts and nature lovers alike.
+    Delve into the depths of its azure waters, marvel at colorful coral reefs, and
+    witness the wonders of this remote atoll.
   - 
   - 
   - United States Dollar
@@ -16021,11 +15801,9 @@ MonoBehaviour:
   - Oceania
   - Northern Mariana Islands
   - Northern Mariana Islands
-  - 'Welcome to the Northern Mariana Islands, where culture thrives amidst stunning
+  - Welcome to the Northern Mariana Islands, where culture thrives amidst stunning
     landscapes. Dive into crystal-clear waters, hike through lush forests, and experience
     the warmth of Chamorro hospitality.
-
-'
   - 
   - 
   - United States Dollar
@@ -16171,10 +15949,10 @@ MonoBehaviour:
   - Uruguay
   - Uruguay
   - Welcome to Uruguay, where the rhythm of tango fills the air and the shores of
-    the Rio de la Plata call out to you. Explore the charming streets of Montevideo,
-    relax on the pristine beaches of Punta del Este, or savor the flavors of traditional
-    asado. With its blend of colonial charm, natural beauty, and laid-back lifestyle,
-    Uruguay offers a unique and enchanting escape.
+    the Rio de la Plata call out to you. Explore the charming streets of Montevideo
+    or savor the flavors of traditional asado. With its blend of colonial charm,
+    natural beauty, and laid-back lifestyle, Uruguay offers a unique and enchanting
+    escape.
   - Type C, F, L
   - 220 V
   - Uruguay Peso
@@ -16364,9 +16142,7 @@ MonoBehaviour:
   - Welcome to Vatican City, the smallest sovereign state in the world, where history,
     art, and spirituality converge within its sacred walls. Explore the iconic St.
     Peter's Basilica, admire the breathtaking artwork of the Sistine Chapel, or stroll
-    through the tranquil Vatican Gardens. Immerse yourself in the spiritual atmosphere
-    of this holy city, where pilgrims from around the globe gather to experience
-    the heart of Christianity.
+    through the tranquil Vatican Gardens.  Find the spirit of God in his house.
   - Type C, F, L
   - 230 V
   - Euro
@@ -16568,13 +16344,10 @@ MonoBehaviour:
   - ' Asia'
   - Socotra
   - Socotra
-  - 'Welcome to Socotra, where surreal landscapes and endemic species await. Explore
-    dragon''s blood trees and vibrant coral reefs. Encounter Socotri starlings and
-    Socotra warblers found nowhere else on Earth. Whether trekking through unique
-    ecosystems or diving into turquoise seas, Socotra offers an adventure like no
-    other.
-
-'
+  - Welcome to Socotra, home to surreal landscapes and unique wildlife. Discover
+    dragon's blood trees, vibrant coral reefs, and endemic species like Socotri starlings
+    and warblers. Whether trekking through diverse ecosystems or diving into turquoise
+    seas, Socotra promises an adventure unlike any other.
   - Type G
   - 230 V
   - Yemen Rial
@@ -16696,10 +16469,9 @@ MonoBehaviour:
   - Zimbabwe
   - Zimbabwe
   - Welcome to Zimbabwe, where majestic wildlife roams vast savannahs. Explore the
-    awe-inspiring wonder of Victoria Falls, embark on a safari in Hwange National
-    Park, or journey through the mystical ruins of Great Zimbabwe. Immerse yourself
-    in the rich cultural heritage of the Shona and Ndebele peoples, and experience
-    the warmth of Zimbabwean hospitality.
+    awe-inspiring wonder of Victoria Falls or journey through the mystical ruins
+    of Great Zimbabwe. Immerse yourself in the rich cultural heritage of the Shona
+    and Ndebele peoples, and experience the warmth of Zimbabwean hospitality.
   - Type D, G
   - 240 V
   - Zimbabwe Dollar
@@ -16758,10 +16530,10 @@ MonoBehaviour:
   - Antarctica
   - Antarctica
   - Welcome to Antarctica, where the icy wilderness of the southernmost continent
-    awaits your exploration. Traverse vast glaciers, encounter majestic icebergs,
-    and witness the serene beauty of untouched landscapes. From encounters with unique
-    wildlife to the mesmerizing spectacle of the aurora australis, Antarctica offers
-    an unforgettable journey into the heart of the frozen world.
+    awaits your exploration. Traverse vast glaciers and encounter majestic icebergs.
+    From encounters with unique wildlife to the mesmerizing spectacle of the aurora
+    australis, Antarctica offers an unforgettable journey into the heart of the frozen
+    world.
   - Type C, G
   - 230 V
   - 'Euro

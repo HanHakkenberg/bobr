@@ -23,7 +23,8 @@ public class CameraController : MonoBehaviour {
 
     private float lastTapTime = 0f;
     public float zoomStepSpeed = 10f;
-    private float doubleTapDelay = 0.2f; // Time allowed between taps for it to be considered a double-tap
+    private float doubleTapDelay = 0.18f; // Time allowed between taps for it to be considered a double-tap
+    public float zoomDuration = 0.3f; // Duration of the zoom effect
     private bool isDoubleTapZooming = false;
 
     void Start() {
@@ -163,6 +164,7 @@ public class CameraController : MonoBehaviour {
             }
         }
 
+#if UNITY_EDITOR || UNITY_STANDALONE
         // For PC
         if(Input.GetMouseButtonDown(0)) {
             if(Time.time - lastTapTime < doubleTapDelay) {
@@ -171,6 +173,7 @@ public class CameraController : MonoBehaviour {
             }
             lastTapTime = Time.time;
         }
+#endif
     }
 
     IEnumerator DoubleTapZoomCoroutine() {
@@ -179,9 +182,6 @@ public class CameraController : MonoBehaviour {
 
         // Calculate the target zoom distance
         float targetZoomDistance = Mathf.Clamp(currentZoomDistance - (currentZoomDistance - minZoomDistance) * 0.5f, minZoomDistance, maxZoomDistance);
-
-        // Set a fixed zoom duration (e.g., 0.5 seconds)
-        float zoomDuration = 0.3f;
 
         while(elapsedTime < zoomDuration) {
             // Lerp to smoothly interpolate between initial and target distances

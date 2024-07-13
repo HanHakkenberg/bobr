@@ -30,8 +30,16 @@ public class RegionNameHolder : MonoBehaviour {
 
         regionIndex = new int[regions.Length];
 
-        if(defaultIndex == "") {
+        if(defaultIndex == "") { 
             defaultIndex = gameObject.name;
         }
+    }
+
+    public void SelectCountry() {
+        myRenderer.materials[borderIndex].SetColor("_Color", new Color32(20, 75, 102, 255));
+    }
+
+    public void DeSelectCountry() {
+        myRenderer.materials[borderIndex].color = Color.black;
     }
 }

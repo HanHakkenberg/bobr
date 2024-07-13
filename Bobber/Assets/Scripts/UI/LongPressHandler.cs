@@ -8,7 +8,7 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
     private float pressedTime = 0.0f;
     private Coroutine longPressCoroutine;
 
-    public GameObject hiderObject;
+    public RectTransform hiderObject;
     public RectTransform hiddenObject;
 
     public void OnPointerDown(PointerEventData eventData) {
@@ -24,7 +24,7 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
 
         float pressDuration = Time.time - pressedTime;
         if(pressDuration >= longPressDuration) {
-            hiderObject.SetActive(false);
+            hiderObject.gameObject.SetActive(false);
             hiddenObject.gameObject.SetActive(true);
         }
     }
@@ -34,8 +34,9 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
             float pressDuration = Time.time - pressedTime;
             if(pressDuration >= longPressDuration) {
                 // Perform the action for a long press
-                hiderObject.SetActive(false);
+                hiderObject.gameObject.SetActive(false);
                 hiddenObject.gameObject.SetActive(true);
+                LayoutRebuilder.MarkLayoutForRebuild(hiderObject);
                 DateManager.Instance.rebuildScrollRect();
                 yield break;
             }
@@ -44,7 +45,7 @@ public class LongPressHandler : MonoBehaviour, IPointerDownHandler, IPointerUpHa
     }
 
     private void OnEnable() {
-        hiderObject.SetActive(true);
+        hiderObject.gameObject.SetActive(true);
         hiddenObject.gameObject.SetActive(false);
     }
 }

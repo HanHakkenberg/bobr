@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c68ee3909f160b24e884a03dd5867641, type: 3}
-  m_Name: NewColorIndexData399
+  m_Name: Ideal Travel Dates
   m_EditorClassIdentifier: 
   myKey: 12HoPkTZQx5mzHKuIOiy0cGIjwzt64vrFByfWSY0xwUc
   mapName: Ideal Travel Dates
