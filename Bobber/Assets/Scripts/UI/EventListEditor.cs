@@ -7,7 +7,7 @@ public class EventListEditor : BaseEditor {
     public int splitAmount = 4;
     public GameObject listRowPrefab;
     private List<ATMUIHolder> listRows = new List<ATMUIHolder>();
-    public bool hasExtraInfo;
+    public EventGraphEditor myEventGraphEditor;
 
     public override void Initialize() {
         for(int i = 0; i < startAmount; i++) {
@@ -23,9 +23,25 @@ public class EventListEditor : BaseEditor {
         ResetList();
         base.CountryChanged();
 
-        string[] _dataSplit = myCountryInfoData.data[myCountryIndex].Replace(Utils.NewLineString(), "").Split('|');
-        SetList(_dataSplit);
+        string[] _preDataSplit = myCountryInfoData.data[myCountryIndex].Replace(Utils.NewLineString(), "").Split(">");
+        string _currentYearString = DateManager.Instance.CurrentDate.Year.ToString();
+        if(_preDataSplit[0] == "") {
+            isEmpty.Invoke();
+            return;
+        }
+        isNotEmpty.Invoke();
 
+        for(int i = 1; i < _preDataSplit.Length; i++) {
+            if(_preDataSplit[i].Substring(0, 4) == _currentYearString) {
+                Debug.Log("1");
+                _preDataSplit[0] += _preDataSplit[i].Replace(_currentYearString, "");
+                break;
+            }
+        }
+
+        string[] _dataSplit = _preDataSplit[0].Split('|');
+        SetList(_dataSplit);
+        myEventGraphEditor.FillEventAndHolidayData(_dataSplit);
 
         hasChanged.Invoke();
     }
@@ -40,41 +56,49 @@ public class EventListEditor : BaseEditor {
             _listData = myCountryInfoData.data[myCountryIndex];
         }
 
-        string[] _dataSplit = _listData.Replace(Utils.NewLineString(), "").Split('|');
-        SetList(_dataSplit);
+        string[] _preDataSplit = _listData.Replace(Utils.NewLineString(), "").Split(">");
+        string _currentYearString = DateManager.Instance.CurrentDate.Year.ToString();
 
+        if(_preDataSplit[0] == "") {
+            isEmpty.Invoke();
+            return;
+        }
+        isNotEmpty.Invoke();
+
+        for(int i = 1; i < _preDataSplit.Length; i++) {
+            if(_preDataSplit[i].Substring(0, 4) == _currentYearString) {
+                _preDataSplit[0] += _preDataSplit[i].Replace(_currentYearString, "");
+                break;
+            }
+        }
+
+        string[] _dataSplit = _preDataSplit[0].Split('|');
+        SetList(_dataSplit);
+        myEventGraphEditor.FillEventAndHolidayData(_dataSplit);
+         
         hasChanged.Invoke();
     }
 
     public void SetList(string[] _dataSplit) {
-        string _currentYearString = DateManager.Instance.CurrentDate.Year.ToString();
-        Debug.Log(_currentYearString);
+        Debug.Log("3");
 
         if(_dataSplit.Length % splitAmount == 1 && _dataSplit.Length > 2) {
-            for(int i = 0; i < _dataSplit.Length - 1; i += splitAmount) {
-                if(_dataSplit[i + splitAmount - 1].Substring(0, 4) == "0000") {
-                    string modifiedSubstring = _currentYearString + _dataSplit[i + splitAmount - 1].Substring(4);
+            Debug.Log("4");
 
-                    _dataSplit[i + splitAmount - 1] = modifiedSubstring;
-                } else if(_dataSplit[i + splitAmount - 1].Substring(0, 4) != _currentYearString) {
-                    return;
-                }
+            for(int i = 0; i < _dataSplit.Length - 1; i += splitAmount) {
+
                 if((_dataSplit.Length / splitAmount) - listRows.Count > 0) {
                     CreateRow();
                     Debug.Log("Had To Add One To List:" + myDataType);
                 }
+
                 if(i > _dataSplit.Length) {
                     break;
                 }
-                if(hasExtraInfo == true) {
-                    for(int plus = 0; plus < splitAmount - 1; plus++) {
-                        listRows[i / splitAmount].SetHolderData(plus, _dataSplit[i + plus], false);
-                    }
-                    listRows[i / splitAmount].SetHolderData(splitAmount - 1, _dataSplit[i + splitAmount - 1], true);
-                } else {
-                    for(int plus = 0; plus < splitAmount; plus++) {
-                        listRows[i / splitAmount].SetHolderData(plus, _dataSplit[i + plus], false);
-                    }
+
+                for(int plus = 0; plus < splitAmount; plus++) {
+                    Debug.Log("5");
+                    listRows[i / splitAmount].SetHolderData(plus, _dataSplit[i + plus], false);
                 }
             }
         } else {

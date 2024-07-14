@@ -17,12 +17,12 @@ public class DataTypeHolder : MonoBehaviour
         TheGood,
         TheBad,
         TheUgly,
-        SimcardInfo,
-        SimcardCompanies,
+        SimCardInfo,
+        SimCardCompanies,
         NationalDish,
         localCuisine,
-        TaxiAndFoodApps,
-        TippingCulture,
+        Apps,
+        Tips,
         TransportInfo,
         TransportLink,
         DrivingInformation,
@@ -33,6 +33,8 @@ public class DataTypeHolder : MonoBehaviour
         SoloFemaleTraveler,
         Events,
         CountryName,
-        NationalDishInformation
+        NationalDishInformation,
+        ImportantLaws,
+        ExtraTips
     }
 }

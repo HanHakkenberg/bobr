@@ -152,28 +152,30 @@ public class CameraController : MonoBehaviour {
     }
 
     void CheckDoubleTap() {
-        // For touch devices
-        if(Input.touchCount == 1) {
-            Touch touch = Input.GetTouch(0);
-            if(touch.phase == TouchPhase.Ended) {
+        if(!PlayerControllerManager.Instance.MouseOverUI) {
+            // For touch devices
+            if(Input.touchCount == 1) {
+                Touch touch = Input.GetTouch(0);
+                if(touch.phase == TouchPhase.Ended) {
+                    if(Time.time - lastTapTime < doubleTapDelay) {
+                        // Double-tap detected
+                        StartCoroutine(DoubleTapZoomCoroutine());
+                    }
+                    lastTapTime = Time.time;
+                }
+            }
+
+#if UNITY_EDITOR || UNITY_STANDALONE
+            // For PC
+            if(Input.GetMouseButtonDown(0)) {
                 if(Time.time - lastTapTime < doubleTapDelay) {
-                    // Double-tap detected
+                    // Double-click detected
                     StartCoroutine(DoubleTapZoomCoroutine());
                 }
                 lastTapTime = Time.time;
             }
-        }
-
-#if UNITY_EDITOR || UNITY_STANDALONE
-        // For PC
-        if(Input.GetMouseButtonDown(0)) {
-            if(Time.time - lastTapTime < doubleTapDelay) {
-                // Double-click detected
-                StartCoroutine(DoubleTapZoomCoroutine());
-            }
-            lastTapTime = Time.time;
-        }
 #endif
+        }
     }
 
     IEnumerator DoubleTapZoomCoroutine() {

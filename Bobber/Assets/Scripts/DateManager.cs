@@ -88,11 +88,11 @@ public class DateManager : MonoBehaviour {
     private CountrySelector _currentlySelectedCountry;
     public CountrySelector currentlySelectedCountry {
         set {
-            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
-                return;
-            }
             if(_currentlySelectedCountry != null) {
                 _currentlySelectedCountry.DeSelectCountryBorder();
+            }
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
+                return;
             }
             _currentlySelectedCountry = value;
             if(_currentlySelectedCountry != null) {

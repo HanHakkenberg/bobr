@@ -15,7 +15,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     public TextMeshProUGUI MapName;
     public float topPanelRectPadding = 40f;
     public float topInteractionPadding = 200f;
-    public float canvasHeight;
     public RectTransform upperPannel;
 
     private Vector2 originalLocalPointerPosition;
@@ -51,8 +50,6 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
         GetComponentInChildren<RectMask2D>().enabled = true;
 
-        canvasHeight = canvasRectTransform.rect.height;
-
         bottomPadding = (-upperPannel.rect.height / 2) + bottomPadding;
         topPadding = panelRectTransform.localPosition.y;
 
@@ -85,10 +82,23 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
     }
 
     public void EneblePanel(int panel) {
-        Debug.Log("Test");
-        if(currentPanel == panel && currentPanel != 0) {
-            return;
+        if(gameObject.activeSelf == true) {
+            if(currentPanel != panel && currentPanel == 0) {
+                dateManager.currentlySelectedCountry = null;
+            }
+            if(currentPanel == panel) {
+                if(currentPanel == 0) {
+                    if(gameObject.activeSelf == false) {
+                        scrollRects[currentPanel].velocity = new Vector2(0, -200000);
+                        return;
+                    }
+                } else {
+                    DisablePanel();
+                    return;
+                }
+            }
         }
+
         if(gameObject.activeSelf == false || gameObject.activeSelf == true && currentPanel != panel) {
 
             if(panelRectTransform.localPosition.y < topPadding / 2) {
