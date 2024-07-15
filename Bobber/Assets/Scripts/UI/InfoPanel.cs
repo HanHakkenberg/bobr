@@ -83,7 +83,7 @@ public class InfoPanel : MonoBehaviour, IPointerDownHandler, IDragHandler {
 
     public void EneblePanel(int panel) {
         if(gameObject.activeSelf == true) {
-            if(currentPanel != panel && currentPanel == 0) {
+            if(panel != 0) {
                 dateManager.currentlySelectedCountry = null;
             }
             if(currentPanel == panel) {

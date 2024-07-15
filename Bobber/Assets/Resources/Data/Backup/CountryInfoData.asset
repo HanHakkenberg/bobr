@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: CountryInfoData
   m_EditorClassIdentifier: 
   mykey: 118zJz9oBE9vvSeDJwLGt8kgrPADS4Xg1BfGodKNFPms
+  confirmationKey: 
   countryRegionName:
   - afghanistan
   - albania
@@ -454,7 +455,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Shaking your head left to right actually means yes and up and down means no.
+  - Shaking your head from left to right actually means ""yes,"" while nodding up
+    and down means ""no"".
   - 
   - Africa
   - Algeria
@@ -570,7 +572,8 @@ MonoBehaviour:
   - 
   - 
   - Escudella
-  - 
+  - Escudella is a hearty stew made with pork, chicken, beef, potatoes, carrots,
+    beans, and flavored with herbs, often served with pasta or rice.
   - 
   - 
   - 
@@ -626,7 +629,8 @@ MonoBehaviour:
   - 
   - 
   - Moambe chicken
-  - 
+  - Moambe chicken is chicken cooked in a spicy sauce made from palm nuts or peanut
+    butter, often with vegetables and seasoned with herbs and spices.
   - 
   - 
   - 
@@ -3436,12 +3440,12 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Don''t pay too much to bribe the police. its very common
+  - 'Don''t pay too much to bribe the police; it''s common.
 
 
-    Some beaches
-    are protected because of sea turtles that lay eggs. they can only be visited
-    with a guide'
+    Some beaches are
+    protected because sea turtles lay their eggs there. These beaches can only be
+    visited with a guide.'
   - 
   - Africa
   - "C\xF4te d'Ivoire"
@@ -4448,7 +4452,7 @@ MonoBehaviour:
     Ana\u2019s Fiestas Julias|Santa Ana|2024-07-17 ~ 2024-07-26|\nCarnaval de San
     Miguel|San Miguel|2024-11-30\n\n"
   - 
-  - Public toilets may cost money and you have to bring youw own toilet paper
+  - Public toilets may cost money, and you have to bring your own toilet paper.
   - 'Things go slow: Everything will go at a slow pace. Dont expect you''r bus to
     always leave on time.
 
@@ -5903,16 +5907,16 @@ MonoBehaviour:
     sim card plans include unlimited calling/texting in Guatemala and the USA.\n\nTigo
     prepaid sim card costs 50 GTQ\n\nPrices for prepaid sim cards in Guatemala are
     pretty much the same, but the 4G/5G network coverage of Claro and Tigo are different.
-    Claro has a much better 5G network than Tigo.\r\n\r\nUnfortunately there are
-    not that many e-sim cards for Guatemala available yet, the choice is limited.
-    I hope in the future there will be more Guatemala e-sim card available.\r\n\r\nIf
-    you combine a trip to Guatemala with visiting Honduras and El Salvador then I
-    would recommend you getting a Claro sim card as they have free roaming included.
-    I tried it out myself but ended up buying a sim card in Honduras and El Salvador
-    as well.\n\nBuy a Tigo prepaid SIM card \u2013 it has the best and fastest coverage
-    around the country.\n\nYes, you need to have your passport with you to buy a
-    SIM card in Guatemala.\n\nClaro is in el salvador and hondures and you can also
-    use it there with the bundle"
+    Claro has a much better 5G network than Tigo.\n\nUnfortunately there are not
+    that many e-sim cards for Guatemala available yet, the choice is limited. I hope
+    in the future there will be more Guatemala e-sim card available.\n\nIf you combine
+    a trip to Guatemala with visiting Honduras and El Salvador then I would recommend
+    you getting a Claro sim card as they have free roaming included. I tried it out
+    myself but ended up buying a sim card in Honduras and El Salvador as well.\n\nBuy
+    a Tigo prepaid SIM card \u2013 it has the best and fastest coverage around the
+    country.\n\nYes, you need to have your passport with you to buy a SIM card in
+    Guatemala.\n\nClaro is in el salvador and hondures and you can also use it there
+    with the bundle"
   - 'Tigo|10 GB data + free social media apps + 200 minutes & sms for 30 days|Q99|
 
     Claro|4
@@ -8491,39 +8495,51 @@ MonoBehaviour:
     valid for 30 days"
   - Mole poblano
   - 
-  - 'Rappi(Food Delivery)
-
-    DIDI Food(Food Delivery)
-
-    Uber Eats(Food Delivery)
+  - '<b>Rappi</b>(Food Delivery)
 
 
-    BlaBlaCar(Ride
-    Share)
-
-    Share a ride from one city to another for a small fee.
+    <b>DIDI Food</b>(Food Delivery)
 
 
-    Uber|Taxi
-    Service|https://www.uber.com/|Widely Avalible|
+    <b>Uber
+    Eats</b>(Food Delivery)
 
-    Ola Cabs|Taxi Service|https://www.olacabs.com/||
 
-    DIDI|Taxi
-    Service|https://web.didiglobal.com/mx/pasajero/||
+    <b>BlaBlaCar</b>(Ride Share)
 
-    CABIFY|Taxi Service|https://cabify.com/en|Extra
-    Safety Features|
+    Share a ride
+    from one city to another for a small fee.
 
-    BEAT|Taxi Service|https://www.taxibeat.com.mx/||
 
-    LYFT|Taxi
-    Service|https://www.lyft.com||
+    <b>Uber(Taxi Service)
 
-    WINGZ|Taxi Service|https://www.wingz.me||
+    Widely
+    Avalible
 
-    HEETCH|Taxi
-    Service|https://www.Heetch.me||'
+
+    <b>Ola Cabs</b>(Taxi Service)
+
+
+    <b>DIDI</b>(Taxi Service)
+
+
+    <b>CABIFY</b>(Taxi
+    Service)
+
+    Extra Safety Features
+
+
+    <b>BEAT</b>(Taxi Service)
+
+
+    <b>LYFT</b>(Taxi
+    Service)
+
+
+    <b>WINGZ</b>(Taxi Service)
+
+
+    <b>HEETCH</b>(Taxi Service)'
   - 'Navigating Mexico City is easily done using the metro or taxis. It''s recommended
     to use taxi apps or taxi stands to secure licensed taxis and prevent overpaying
     or getting into unlicensed ones.

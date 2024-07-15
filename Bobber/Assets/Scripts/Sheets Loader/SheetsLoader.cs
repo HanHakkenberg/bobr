@@ -83,9 +83,6 @@ public class SheetsLoader : MonoBehaviour {
                 if(DateManager.Instance.loadedNewData != null) {
                     DateManager.Instance.loadedNewData.Invoke();
                 }
-                if(DateManager.Instance.mapChanged != null) {
-                    DateManager.Instance.mapChanged.Invoke();
-                }
             } else {
                 ProcessDataInstantly(data, AfterProcessData);
             }

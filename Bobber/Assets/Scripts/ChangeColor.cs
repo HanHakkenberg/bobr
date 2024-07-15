@@ -4,28 +4,30 @@ using UnityEngine;
 
 public class ChangeColor : MonoBehaviour {
     private RegionNameHolder[] countryRegionRenderers;
-    public float outlineLightenFactor = 1.5f; // Adjust this factor for the lighter outline color
 
     void Start() {
+        countryRegionRenderers = gameObject.GetComponentsInChildren<RegionNameHolder>();
         DateManager.Instance.mapChanged += SetCountryRegion;
         DateManager.Instance.nonYearChange += ChangeObjectColorS;
+        DateManager.Instance.loadedNewData += ChangeObjectColorS;
         SetCountryRegion();
         ChangeObjectColorS();
     }
 
     void SetCountryRegion() {
-        countryRegionRenderers = gameObject.GetComponentsInChildren<RegionNameHolder>();
         for(int i = 0; i < countryRegionRenderers.Length; i++) {
             for(int j = 0; countryRegionRenderers[i].regions.Length > j; j++) {
-                countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].regions[j]);
-                if(countryRegionRenderers[i].regionIndex[j] == -1) {
-                    countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].defaultIndex);
-                    if(countryRegionRenderers[i].regionIndex[j] == -1 && countryRegionRenderers[i].regions[j] != "Edge") {
-                        countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].gameObject.name);
+                if(countryRegionRenderers[i].regions[j] != "Edge") {
+                    countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].regions[j]);
+                    if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                        countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].defaultIndex);
                         if(countryRegionRenderers[i].regionIndex[j] == -1) {
-                            countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].transform.parent.name);
+                            countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].gameObject.name);
                             if(countryRegionRenderers[i].regionIndex[j] == -1) {
-                                Debug.LogError(countryRegionRenderers[i].regions[j] + "     Returns -1     " + countryRegionRenderers[i].gameObject.name);
+                                countryRegionRenderers[i].regionIndex[j] = DateManager.Instance._currentData.GetCountryRegionIndex(countryRegionRenderers[i].transform.parent.name);
+                                if(countryRegionRenderers[i].regionIndex[j] == -1) {
+                                    Debug.Log(countryRegionRenderers[i].regions[j] + "     Returns -1     " + countryRegionRenderers[i].gameObject.name);
+                                }
                             }
                         }
                     }
@@ -49,6 +51,7 @@ public class ChangeColor : MonoBehaviour {
                         //Color outlineColor = countryRegionRenderers[i].myRenderer.materials[q].color * outlineLightenFactor;
                         //countryRegionRenderers[i].myRenderer.materials[q].SetColor("_ColorOutline", outlineColor);
                     } else {
+                        countryRegionRenderers[i].myRenderer.materials[q].color = DateManager.Instance._currentData.defaultColor;
                         Debug.Log("NoKey" + countryRegionRenderers[0]);
                     }
                 }

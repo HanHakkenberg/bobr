@@ -29,8 +29,6 @@ public class DateManager : MonoBehaviour {
 
     SheetsLoader myLoader;
 
-    public bool cityModeEnebled = false;
-
     public delegate void ResetScrollRect();
     public ResetScrollRect resetScrollRect;
 
@@ -91,7 +89,8 @@ public class DateManager : MonoBehaviour {
             if(_currentlySelectedCountry != null) {
                 _currentlySelectedCountry.DeSelectCountryBorder();
             }
-            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value || cityModeEnebled == true) {
+            if(!GUIManager.Instance.CursorOutsideUIArea() && value == null || _currentlySelectedCountry == value) {
+                _currentlySelectedCountry = null;
                 return;
             }
             _currentlySelectedCountry = value;
@@ -237,6 +236,7 @@ public class DateManager : MonoBehaviour {
             if(noConnectionTest == false) {
                 if(liveData[i].countryRegionName.Count > 0 && newColorData.countryRegionName.Count > 0 && liveData[i].countryRegionName[0] == newColorData.countryRegionName[0]) {
                     liveData[i].reasoning = newColorData.reasoning;
+                    liveData[i].countryRegionName = newColorData.countryRegionName;
                     liveData[i].animationCurves = newColorData.animationCurves;
                     liveData[i].SetDirty();
                     Debug.Log("ColorIndexData Accepted");
@@ -249,11 +249,6 @@ public class DateManager : MonoBehaviour {
 
     private void SetDate() {
         currentDate = DateTime.Now;
-    }
-
-    private void LoadBackupData() {
-        //liveData = Resources.LoadAll<ColorIndexData>("Data/Backup/ColorMapData");
-        //liveCountryInfoData = Resources.Load<CountryInfoData>("Data/Backup/CountryInfoData");
     }
 
     public TimeSpan GetDateDifference(DateTime date1, DateTime date2) {

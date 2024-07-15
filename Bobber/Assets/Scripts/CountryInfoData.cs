@@ -5,6 +5,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "CountryInfoData", menuName = "ScriptableObjects/CountryInfoData", order = 1)]
 public class CountryInfoData : ScriptableObject {
     public string mykey;
+    public string confirmationKey;
 
     public List<string> countryRegionName = new List<string>();
 
