@@ -23,6 +23,9 @@ public class ToolTip : MonoBehaviour {
     }
 
     public void ShowTooltip(Vector3 position, string text) {
+        if(string.IsNullOrEmpty(text)) {
+            return;
+        }
         toolTipText.text = text;
 
         // Adjust the position to stay within canvas boundaries

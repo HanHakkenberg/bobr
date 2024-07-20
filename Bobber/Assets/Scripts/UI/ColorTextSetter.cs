@@ -9,6 +9,7 @@ public class ColorTextSetter : MonoBehaviour {
 
     void Start() {
         DateManager.Instance.mapChanged += CheckText;
+        CheckText();
     }
 
     void CheckText() {

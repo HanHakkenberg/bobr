@@ -323,7 +323,7 @@ MonoBehaviour:
   - CommonScams
   - healthcare
   - clothing
-  - tapwater
+  - 
   - SoloFemaleTraveler
   - Events
   - ImportantLaws
@@ -352,17 +352,17 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Afghanistan International Bank|Unknown|$140||
+  - 'Afghanistan International Bank|Unknown|<b>$   </b>140||
 
-    Azizi Bank|Unknown|Af 40,000||
+    Azizi Bank|Unknown|<b>Af 
+    </b>40K||
 
-    Afghan
-    United Bank|Unknown|Af 40,000||
+    Afghan United Bank|Unknown|<b>Af  </b>40K||
 
-    Kabul Bank|Unknown|$ 1000||
+    Kabul Bank|Unknown|<b>$  
+    </b>1K||
 
-    Pashtany
-    Bank|Unknown|Af 30,000||'
+    Pashtany Bank|Unknown|<b>Af  </b>30K||'
   - Afghanistan is currently grappling with terrorism, the risk of wrongful detention,
     kidnapping, and other crimes and the political situation there is unstable.
   - Amazing nature especially in the north where it touches the himalayas.
@@ -418,12 +418,13 @@ MonoBehaviour:
 
 
     Some ATM''s also offer the option to withdrawl Euro.'
-  - "Credins Bank|Lek 0 - 600|Lek 50,000||\nBanka Komb\xEBtare Tregtare(BKT)|\u20AC5.00|\u20AC
-    1,000||\nBanca Intesa Sanpaolo|\u20AC 7.00|\u20AC  500||\nRaiffeisen Bank|Lek
-    800|Lek 50,000||\nFibank|2%|Unknown|Minimum withdrawl fee is Lek 500|\nOTP|2.5%|Lek
-    100,000|Minimum withdrawl fee is Lek 400|\nAlpha Bank|2.5%|Unknown|Minimum withdrawl
-    fee is Lek 400|\nTirana Bank|2.5%|Lek 75,000|Minimum withdrawl fee is Lek 500|\nUnion
-    Bank|2.5%|Lek 50,000|Minimum withdrawl fee is Lek 500|"
+  - "Credins Bank|<b>Lek </b>0 - 600|<b>Lek </b>50K||\nBanka Komb\xEBtare Tregtare(BKT)|<b>\u20AC  
+    </b> 5.00|<b>\u20AC   </b>1K||\nBanca Intesa Sanpaolo|<b>\u20AC   </b>7.00|<b>\u20AC  
+    </b>500||\nRaiffeisen Bank|<b>Lek </b>800|<b>Lek </b>50K||\nFibank|2%|Unknown|Minimum
+    withdrawl fee is <b>Lek </b>500|\nOTP|2.5%|<b>Lek </b>100K|Minimum withdrawl
+    fee is <b>Lek </b>400|\nAlpha Bank|2.5%|Unknown|Minimum withdrawl fee is <b>Lek
+    </b>400|\nTirana Bank|2.5%|<b>Lek </b>75K|Minimum withdrawl fee is <b>Lek </b>500|\nUnion
+    Bank|2.5%|<b>Lek </b>50K|Minimum withdrawl fee is <b>Lek </b>500|"
   - 
   - 'One of the cheapest destinations in europe with great value for money.
 
@@ -455,8 +456,11 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Shaking your head from left to right actually means ""yes,"" while nodding up
-    and down means ""no"".
+  - '<b>Yes and No</b>
+
+    Shaking your head from left to right actually means ""yes,""
+    while nodding up and down means ""no"". This issue is uncommon problem in touristy
+    areas but can cause confusion in rural ones.'
   - 
   - Africa
   - Algeria
@@ -550,9 +554,9 @@ MonoBehaviour:
 
     Most places in andorra accept card and cash but there are
     still some places that will only accept cash.'
-  - "Andbank|\u20AC0.00|Unknown||\nCreand|Unknown|Unknown|Former name is Credit Andorra.|\nMora
-    Banc|Unknown|Unknown||\nSabadell Andorra|Unknown|Unknown||\nMora Bank|Unknown|Unknown||\nVall
-    Banc|Unknown|Unknown|"
+  - "Andbank|<b>\u20AC   </b>0.00|Unknown||\nCreand|Unknown|Unknown|Former name is
+    Credit Andorra.|\nMora Banc|Unknown|Unknown||\nSabadell Andorra|Unknown|Unknown||\nMora
+    Bank|Unknown|Unknown||\nVall Banc|Unknown|Unknown|"
   - 
   - 'In the heart of the Pyrenees mountain and its stunning scenery and hiking trails.
 
@@ -671,7 +675,7 @@ MonoBehaviour:
     is also true when you pay with a card at a restaurant or shop using a card machine.
     This is also true when you pay with a card at a restaurant or shop using a card
     machine.'
-  - 'Caribbean Union Bank|Unknown|EC$1,000.00||
+  - 'Caribbean Union Bank|Unknown|<b>EC$ </b>1K||
 
     Scotiabank|Unknown|Unknown||
 
@@ -701,7 +705,8 @@ MonoBehaviour:
   - 
   - 
   - fungie
-  - 
+  - Fungie is a cornmeal dish often cooked with okra, resulting in a smooth, sticky
+    texture, and is commonly served with fish or meat.
   - 
   - 
   - 
@@ -771,7 +776,7 @@ MonoBehaviour:
 
     Withdrawals are typically capped at a
     maximum of ARS 1,500-4,000 per transaction.'
-  - 'Banco Nacion|$ 6.00|Unknown||
+  - 'Banco Nacion|<b>$   </b>6.00|Unknown||
 
     Santander Bank|Unknown|Unknown||
 
@@ -803,7 +808,9 @@ MonoBehaviour:
   - 
   - 
   - 'asado '
-  - 
+  - Asado is a barbecue dish featuring various cuts of meat, slow-cooked on a grill
+    or open fire, seasoned with simple herbs and spices, known for its smoky flavor
+    and tenderness.
   - 
   - 
   - 
@@ -842,9 +849,10 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - "Unibank Armenia|\u058F 0.00|Unknown||\nAmeriabank|Unknown|\u058F 500,000||\nArdshinbank|Unknown|\u058F
-    500,000||\nArmbusinessbank|Unknown|\u058F 500,000||\nConverse Bank|Unknown|\u058F
-    500,000||\nACBA-Credit Agricole Bank|Unknown|Unknown||\nInecobank|Unknown|Unknown||"
+  - "Unibank Armenia|<b>\u058F   </b>0.00|Unknown||\nAmeriabank|Unknown|<b>\u058F  
+    </b>500K||\nArdshinbank|Unknown|<b>\u058F   </b>500K||\nArmbusinessbank|Unknown|<b>\u058F  
+    </b>500K||\nConverse Bank|Unknown|<b>\u058F   </b>500K||\nACBA-Credit Agricole
+    Bank|Unknown|Unknown||\nInecobank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -852,7 +860,8 @@ MonoBehaviour:
   - 
   - 
   - Harissa
-  - 
+  - Harissa is a porridge-like dish made from wheat and meat, slow-cooked until creamy
+    and thick, seasoned with simple spices for a comforting and hearty flavor.
   - 
   - 
   - 
@@ -893,25 +902,26 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Nab Bank|A$ 0.00|Unknown||
+  - 'Nab Bank|<b>A$  </b>0.00|Unknown||
 
-    ANZ|A$ 0.00|Unknown||
+    ANZ|<b>A$  </b>0.00|Unknown||
 
-    Australia and New
-    Zealand Bank(ANZ)|A$ 2.00|A$ 1,000 - 2,000||
+    Australia
+    and New Zealand Bank(ANZ)|<b>A$  </b>2.00|<b>A$  </b>1K - 2K||
 
-    Westpac|A$ 4.00|A$ 2,000||
+    Westpac|A$
+    4.00|A$ 2,000||
 
-    HSBC|2%|A$
-    500|Withdrawl fee has a minimum of A$1.75 and a of maximum A$ 5.00|
+    HSBC|2%|A$ 500|Withdrawl fee has a minimum of <b>A$  </b>1.75
+    and a of maximum <b>A$  </b>5.00|
 
-    National
-    Australia Bank (NAB)|A$ 7.5|A$ 500 - 2,000||
+    National Australia Bank (NAB)|<b>A$  </b>7.5|<b>A$ 
+    </b>500 - 2K||
 
-    Comon Wealth|A$ 7.50|A$ 400
-    - 2,000||
+    Comon Wealth|A$ 7.50|<b>A$  </b>400 - 2K||
 
-    Bank of Melbourne|3%|A$ 1000||'
+    Bank of Melbourne|3%|<b>A$ 
+    </b>1K||'
   - 
   - 
   - 
@@ -919,7 +929,8 @@ MonoBehaviour:
   - 
   - 
   - Roast lamb
-  - 
+  - Roast lamb is a dish featuring lamb seasoned with garlic and rosemary, slow-roasted
+    until tender, and often served with roasted vegetables and gravy.
   - 
   - 
   - 
@@ -958,17 +969,18 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Comon Wealth|A$ 7.5|A$ 400 - 2,000||
+  - 'Comon Wealth|<b>A$  </b>7.5|<b>A$  </b>400 - 2K||
 
-    Westpac|A$ 4|A$ 2,000||
+    Westpac|<b>A$  </b>4|<b>A$ 
+    </b>2K||
 
-    Australia
-    and New Zealand Bank(ANZ)|A$ 2|A$ 1,000 - 2,000||
+    Australia and New Zealand Bank(ANZ)|<b>A$  </b>2|<b>A$  </b>1K
+    - 2K||
 
-    National Australia Bank
-    (NAB)|A$ 7.5|A$ 500 - 2,000||
+    National Australia Bank (NAB)|<b>A$  </b>7.5|<b>A$  </b>500 - 2K||
 
-    Bank of Melbourne|3%|A$ 1000||
+    Bank
+    of Melbourne|3%|<b>A$  </b>1K||
 
 '
   - 
@@ -977,8 +989,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Tasmanian Scallop Pie
+  - Tasmanian Scallop Pie is a savory pastry filled with scallops in a creamy curry
+    sauce, baked until the crust is golden and flaky, offering a rich and flavorful
+    taste.
   - 
   - 
   - 
@@ -1024,8 +1038,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Coconut Crabs
+  - Coconut Crabs are large crabs with sweet, succulent meat, often cooked with coconut
+    milk and spices, creating a rich and tropical flavor.
   - 
   - 
   - 
@@ -1071,8 +1086,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Pilhi
+  - Pilhi is a traditional dish made with taro, coconut milk, and mashed bananas,
+    resulting in a sweet and creamy texture with a tropical flavor.
   - 
   - 
   - 
@@ -1118,8 +1134,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Chicken and Coconut Curry
+  - Chicken and Coconut Curry is a flavorful dish with tender chicken pieces simmered
+    in a rich coconut milk sauce, seasoned with aromatic spices and herbs.
   - 
   - 
   - 
@@ -1165,8 +1182,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Coral Sea Islands does not have a national dish.
   - 
   - 
   - 
@@ -1212,8 +1229,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Ashmore and Cartier Islands does not have a national dish.
   - 
   - 
   - 
@@ -1259,8 +1276,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Heard Island and McDonald Islands does not have a national dish.
   - 
   - 
   - 
@@ -1306,8 +1323,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Jervis Bay Territory does not have a national dish.
   - 
   - 
   - 
@@ -1364,7 +1381,9 @@ MonoBehaviour:
   - 
   - 
   - Vienna Schnitzel
-  - 
+  - Vienna Schnitzel is a breaded and fried veal cutlet, known for its crispy golden
+    crust and tender, juicy interior, often served with a slice of lemon, fries and
+    salad.
   - 
   - 
   - 
@@ -1409,7 +1428,9 @@ MonoBehaviour:
   - 
   - 
   - Plov
-  - 
+  - Azerbaijan Plov is a fragrant rice dish cooked with saffron, herbs, and spices,
+    often including meat, dried fruits, and nuts, resulting in a rich and aromatic
+    flavor.
   - 
   - 
   - 
@@ -1461,7 +1482,9 @@ MonoBehaviour:
   - 
   - 
   - Machboos
-  - 
+  - Bahrain Machboos is a spiced rice dish cooked with tender meat, often lamb or
+    chicken, seasoned with a blend of spices, onions, and tomatoes, known for its
+    rich and flavorful taste.
   - 
   - 
   - 
@@ -1512,7 +1535,8 @@ MonoBehaviour:
   - 
   - 
   - Hilsa
-  - 
+  - Hilsa is a prized fish from Bangladesh, often cooked with spices and mustard
+    oil, resulting in a flavorful and aromatic dish with tender, flaky meat.
   - 
   - 
   - 
@@ -1574,7 +1598,9 @@ MonoBehaviour:
   - 
   - 
   - Cou-cou and flying fish
-  - 
+  - Cou-cou is a savory dish made from cornmeal and okra, served alongside fried
+    flying fish, creating a flavorful and satisfying combination with a hint of Caribbean
+    spice.
   - 
   - 
   - 
@@ -1630,7 +1656,8 @@ MonoBehaviour:
   - 
   - 
   - Draniki
-  - 
+  - Draniki are crispy, golden-brown potato pancakes, often served with sour cream,
+    featuring a savory flavor and a tender interior.
   - 
   - 
   - 
@@ -1679,7 +1706,9 @@ MonoBehaviour:
   - 
   - 
   - Moules-frites
-  - 
+  - Moules-frites is a classic dish featuring tender mussels cooked in a savory broth,
+    served with crispy, golden fries, often accompanied by a garlic or white wine
+    sauce.
   - 
   - 
   - 
@@ -1767,6 +1796,8 @@ MonoBehaviour:
 
     Smart'
   - Rice and Beans
+  - Rice and Beans is a hearty dish made with coconut milk-infused rice and tender
+    beans, seasoned with spices and often served with a side of meat or seafood.
   - 
   - 
   - 
@@ -1777,18 +1808,29 @@ MonoBehaviour:
   - 
   - 
   - 
-  - The tap water is not drinkable but check hotels and hostels for free drinking
-    water. if you bring youw own bottle you might be able to fill it up on tours
-    and such
   - 
   - 
-  - 'Dont walk around with alcholhol in glass
+  - 'Don''t walk around with alcohol in glass containers; it''s best to use plastic
+    containers.
 
-    Weed is illigal although you might
-    smell it'
-  - 
-  - "Island time: Everything will go at a slow pace. Dont expect you'r bus to always
-    leave on time.\r"
+
+    Although weed is illegal, you might still smell it in certain
+    areas.'
+  - '<b>Drinking Water</b>
+
+    The tap water is not safe to drink, but hotels and
+    hostels often provide free drinking water. If you bring your own bottle, you
+    might be able to refill it during tours and similar activities.
+
+
+    <b>Island
+    Time</b>
+
+    Everything moves at a leisurely pace. Don''t expect your bus to
+    always depart on schedule.'
+  - '
+
+'
   - Africa
   - Benin
   - Benin
@@ -1822,7 +1864,8 @@ MonoBehaviour:
   - 
   - 
   - "P\xE2te de Ma\xEFs"
-  - 
+  - "P\xE2te de Ma\xEFs is a smooth, thick maize porridge, often served with savory
+    stews or sauces, providing a mild and comforting base for flavorful accompaniments."
   - 
   - 
   - 
@@ -1880,7 +1923,8 @@ MonoBehaviour:
   - 
   - 
   - Ema Datshi
-  - 
+  - Ema Datshi is a spicy stew made with chili peppers and cheese, often paired with
+    vegetables, creating a rich and flavorful dish that's a staple in Bhutanese cuisine.
   - 
   - 
   - 
@@ -1971,7 +2015,9 @@ MonoBehaviour:
   - 
   - Entel
   - "Salte\xF1as"
-  - 
+  - "Salte\xF1as are savory pastries filled with a spicy mix of meat, vegetables,
+    and sometimes olives or eggs, known for their juicy, flavorful filling encased
+    in a flaky crust."
   - 
   - "Flotas(Not Consistant or on sceduals)\n\ndeparture tax at bus terminal(around
     B$2) its shown with a sign that says bolatas\n\nThere are also night busses.\n\nBreakdowns
@@ -1987,12 +2033,21 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Carnaval de Oruro|Oruro|2024-02-05 ~ 2024-02-14|
+  - 'New Year Eve|Celebrated across Mexico|12-31|
 
-    Carnaval de Oruro|Oruro|2025-02-24
-    ~ 2025-03-05|
+    >2024
 
-    Carnaval de Oruro|Oruro|2026-02-09 ~ 2026-02-18'
+    Carnaval de Oruro|Oruro|02-05
+    ~ 02-14|
+
+    >2025
+
+    Carnaval de Oruro|Oruro|02-24 ~ 03-05|
+
+    >2026
+
+    Carnaval
+    de Oruro|Oruro|02-09 ~ 02-18|'
   - 
   - 
   - 
@@ -2050,7 +2105,9 @@ MonoBehaviour:
   - 
   - 
   - "\u0107evapi"
-  - 
+  - "\u0106evapi are grilled minced meat sausages, typically made from beef or lamb,
+    seasoned with spices and herbs, served with flatbread and onions for a savory,
+    flavorful experience."
   - 
   - 
   - 
@@ -2111,7 +2168,8 @@ MonoBehaviour:
   - 
   - 
   - Seswaa
-  - 
+  - Seswaa is a slow-cooked, shredded beef stew seasoned with salt and pepper, resulting
+    in a tender and flavorful dish often served with maize porridge or rice.
   - 
   - 
   - 
@@ -2176,7 +2234,9 @@ MonoBehaviour:
   - 
   - 
   - Feijoada
-  - 
+  - Feijoada is a hearty black bean stew with pork and beef, simmered with spices
+    and served with rice, collard greens, and orange slices for a rich, flavorful
+    meal.
   - 
   - 
   - 
@@ -2232,7 +2292,9 @@ MonoBehaviour:
   - 
   - 
   - Ambuyat
-  - 
+  - Ambuyat is a unique, sticky dish made from sago starch, served with a variety
+    of dips and side dishes, offering a neutral base that absorbs bold, flavorful
+    sauces.
   - 
   - 
   - 
@@ -2291,7 +2353,9 @@ MonoBehaviour:
   - 
   - 
   - Shopska Salad
-  - 
+  - Shopska Salad is a refreshing mix of cucumbers, tomatoes, peppers, and onions,
+    topped with crumbled feta cheese and fresh herbs, drizzled with olive oil and
+    vinegar.
   - 
   - 
   - 
@@ -2341,7 +2405,9 @@ MonoBehaviour:
   - 
   - 
   - "T\xF4"
-  - 
+  - "T\xF4 is a thick, porridge-like dish made from millet or sorghum, typically
+    served with a variety of savory soups or stews, providing a hearty and versatile
+    base."
   - 
   - 
   - 
@@ -2390,7 +2456,9 @@ MonoBehaviour:
   - 
   - 
   - Boko book harees
-  - 
+  - Boko Book Harees is a traditional dish featuring slow-cooked wheat and meat,
+    often seasoned with spices, resulting in a thick, creamy porridge-like consistency
+    with rich, comforting flavors.
   - 
   - 
   - 
@@ -2484,7 +2552,9 @@ MonoBehaviour:
   - 
   - 
   - samlor korkor
-  - 
+  - Samlor Korkor is a flavorful stew made with a variety of vegetables and meat,
+    often including fish or pork, cooked in a rich, aromatic broth with spices and
+    herbs.
   - 
   - 
   - 
@@ -2535,8 +2605,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - "Ndol\xE9 "
-  - 
+  - "Ndol\xE9"
+  - "Ndol\xE9 is a savory stew made with bitterleaf, peanuts, and meat or fish, simmered
+    to create a rich, nutty, and slightly bitter flavor, often served with plantains
+    or rice."
   - 
   - 
   - 
@@ -2602,7 +2674,8 @@ MonoBehaviour:
   - 
   - 
   - 'poutine '
-  - 
+  - Poutine is a comfort dish featuring crispy fries topped with cheese curds and
+    smothered in rich, savory gravy, creating a deliciously gooey and flavorful combination.
   - 
   - 
   - 
@@ -2651,7 +2724,8 @@ MonoBehaviour:
   - 
   - 
   - Cachupa Rica
-  - 
+  - Cachupa Rica is a hearty stew made with a mix of corn, beans, meat (often pork
+    or sausage), and vegetables, simmered to create a rich and flavorful dish.
   - 
   - 
   - 
@@ -2702,7 +2776,9 @@ MonoBehaviour:
   - 
   - 
   - poulet moambe
-  - 
+  - Poulet Moambe is a flavorful chicken stew cooked in a rich sauce made from palm
+    nuts or peanut butter, often with vegetables and spices, creating a creamy and
+    savory dish.
   - 
   - 
   - 
@@ -2760,7 +2836,8 @@ MonoBehaviour:
   - 
   - 
   - Boule
-  - 
+  - Boule is a thick, porridge-like dish made from millet or sorghum flour, typically
+    served with savory stews or sauces, offering a hearty and versatile base.
   - 
   - 
   - 
@@ -2842,7 +2919,8 @@ MonoBehaviour:
   - 
   - 
   - Cazuela
-  - 
+  - Cazuela is a comforting stew made with meat, potatoes, corn, and vegetables,
+    simmered in a savory broth with herbs and spices for a rich, hearty flavor.
   - 
   - 
   - 
@@ -2890,8 +2968,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - "um\xF9"
+  - A traditional underground oven-cooked feast featuring meats like pork and chicken,
+    and root vegetables such as sweet potatoes.
   - 
   - 
   - 
@@ -2960,7 +3039,8 @@ MonoBehaviour:
   - 
   - 
   - Peking Duck
-  - 
+  - Peking Duck is a crispy, roasted duck known for its thin, crackling skin and
+    tender meat, often served with thin pancakes, hoisin sauce, and sliced vegetables.
   - 
   - 
   - 
@@ -3011,8 +3091,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Dim Sum
+  - A variety of small, savory dishes such as dumplings, buns, and spring rolls,
+    typically enjoyed with tea.
   - 
   - 
   - 
@@ -3070,8 +3151,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Macanese Egg Tart
+  - A pastry with a creamy egg custard filling, reflecting its Portuguese and Chinese
+    culinary influences.
   - 
   - 
   - 
@@ -3147,7 +3229,8 @@ MonoBehaviour:
   - Easily avalible in big cities in small shops and on the street
   - Claro
   - bandeja paisa
-  - 
+  - Bandeja Paisa is a hearty platter featuring rice, beans, ground beef, fried pork
+    belly, plantains, avocado, and a fried egg, known for its rich and diverse flavors.
   - 'Uber
 
     Didi
@@ -3170,15 +3253,14 @@ MonoBehaviour:
     take a photo with them be ready to give a tip!'
   - 
   - 
-  - 'Bogata = Safe
+  - 
+  - 
+  - 
+  - 
+  - '<b>Comunication</b>
 
-    Medillin = Safe
-
-    Cali = Safe'
-  - 
-  - 
-  - 
-  - Whatsapp is used a lot by companies to comunicate informatio and to reach them
+    WhatsApp is widely used by companies to communicate
+    information and to reach out to customers.'
   - 
   - North America
   - Providencia and Santa Catalina
@@ -3217,8 +3299,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - "rond\xF3n"
+  - A traditional Caribbean stew made with fish, coconut milk, and various local
+    vegetables.
   - 
   - 
   - 
@@ -3273,8 +3356,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - coco rice
+  - A dish made with rice cooked in coconut milk, often served with fish or other
+    seafood.
   - 
   - 
   - 
@@ -3321,7 +3405,8 @@ MonoBehaviour:
   - 
   - 
   - "Langouste \xE0 la vanille"
-  - 
+  - "Langouste \xE0 la Vanille features succulent lobster cooked in a creamy vanilla-infused
+    sauce, combining sweet and savory flavors for a luxurious seafood dish."
   - 
   - 
   - 
@@ -3409,7 +3494,9 @@ MonoBehaviour:
   - 
   - 
   - Gallo pinto
-  - 
+  - Gallo Pinto is a traditional dish of rice and black beans stir-fried with onions,
+    peppers, and spices, often served with eggs, plantains, or meat for a flavorful
+    and hearty meal.
   - 'Whatsapp is the main comunication app.
 
 
@@ -3433,18 +3520,20 @@ MonoBehaviour:
     car rentals will add extra fees after you've already rented the car online for
     a lower price.\n\nFake Guards:\nAt national parks there might be \"\"Guards\"\".
     They will try and make you stop and park at thier parking lot. Especially at
-    Manuel Antonio national park."
+    Manuel Antonio national park.\n\nSpeeding Tickets:\nIt's somewhat common to have
+    to bribe the police. Make sure you carry small bills in different places so you
+    don't end up paying too much. It's even possible to \"\"negotiate\"\" with the
+    police."
   - 
   - 
   - 
   - 
   - 
   - 
-  - 'Don''t pay too much to bribe the police; it''s common.
+  - '<b>Protected Areas</b>
 
-
-    Some beaches are
-    protected because sea turtles lay their eggs there. These beaches can only be
+    Some beaches are protected because sea turtles lay
+    their eggs there. Access to these beaches is restricted and they can only be
     visited with a guide.'
   - 
   - Africa
@@ -3480,7 +3569,9 @@ MonoBehaviour:
   - 
   - 
   - Fufu
-  - 
+  - Fufu is a starchy, dough-like dish made from boiled and pounded yams, plantains,
+    or cassava, commonly served with savory soups or stews for a hearty and versatile
+    meal.
   - 
   - 
   - 
@@ -3541,7 +3632,8 @@ MonoBehaviour:
   - 
   - 
   - Istrian Yota
-  - 
+  - Istrian Yota is a hearty stew made with beans, sauerkraut, and pork, simmered
+    together to create a flavorful and satisfying dish with a tangy and rich taste.
   - 
   - 
   - 
@@ -3592,7 +3684,9 @@ MonoBehaviour:
   - 
   - 
   - Ropa Vieja
-  - 
+  - Ropa Vieja is a dish featuring shredded beef simmered in a savory tomato sauce
+    with peppers, onions, and spices, served with rice, black beans, and plantains
+    for a flavorful and comforting meal.
   - 
   - 
   - 
@@ -3655,7 +3749,8 @@ MonoBehaviour:
   - 
   - 
   - Fasolada
-  - 
+  - Fasolada is a robust bean soup made with tomatoes, olive oil, onions, and a blend
+    of herbs, often served with crusty bread for a hearty and satisfying meal.
   - 
   - 
   - 
@@ -3720,7 +3815,8 @@ MonoBehaviour:
   - 
   - 
   - "vep\u0159o knedlo zelo"
-  - 
+  - "Vep\u0159o Knedlo Zelo is a traditional dish featuring roasted pork with a crispy
+    skin, served with dumplings and sauerkraut, offering a rich and savory combination."
   - 
   - 
   - 
@@ -3783,7 +3879,9 @@ MonoBehaviour:
   - 
   - 
   - Moambe chicken
-  - 
+  - Moambe Chicken is a flavorful dish featuring chicken cooked in a rich, creamy
+    sauce made from palm nuts or peanut butter, often accompanied by vegetables and
+    seasoned with spices.
   - 
   - 
   - 
@@ -3847,7 +3945,8 @@ MonoBehaviour:
   - 
   - 
   - "stegt fl\xE6sk"
-  - 
+  - "Stegt Fl\xE6sk is a classic dish of crispy, fried pork belly served with boiled
+    potatoes and parsley sauce, known for its rich, savory flavor and hearty texture."
   - 
   - 
   - 
@@ -3906,8 +4005,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Mattak
+  - Whale blubber served raw or dried, often accompanied by whale skin.
   - 
   - 
   - 
@@ -3955,8 +4054,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - "R\xE6st kj\xF8t"
+  - Fermented lamb, typically served with potatoes, vegetables, and a side of flatbread.
   - 
   - 
   - 
@@ -4013,7 +4112,9 @@ MonoBehaviour:
   - 
   - 
   - Skudahkharis
-  - 
+  - Skudahkharis is a savory stew made with meat, often lamb or beef, cooked with
+    tomatoes, onions, and spices, resulting in a rich and aromatic dish typically
+    served with rice or flatbread.
   - 
   - 
   - 
@@ -4074,7 +4175,9 @@ MonoBehaviour:
   - 
   - 
   - Callaloo
-  - 
+  - Callaloo is a vibrant stew made with callaloo leaves, often cooked with okra,
+    spices, and sometimes meat or seafood, creating a rich, flavorful, and nutritious
+    dish.
   - 
   - 
   - 
@@ -4122,7 +4225,9 @@ MonoBehaviour:
   - 
   - 
   - La Bandera
-  - 
+  - La Bandera is a classic dish featuring rice, beans, and meat (usually chicken
+    or beef), often served with a side of salad and fried plantains, creating a well-balanced
+    and flavorful meal.
   - 
   - 
   - 
@@ -4177,7 +4282,8 @@ MonoBehaviour:
   - 
   - 
   - Ikan Pepes
-  - 
+  - Ikan Pepes is a dish of fish marinated in a blend of spices and wrapped in banana
+    leaves, then grilled or steamed to infuse it with a rich, aromatic flavor.
   - 
   - 
   - 
@@ -4254,7 +4360,9 @@ MonoBehaviour:
 
     Claro'
   - Bolon de verde
-  - 
+  - "Bol\xF3n de Verde is a hearty dish made from green plantains that are mashed
+    and shaped into balls, often filled with cheese or pork, and then fried until
+    golden and crispy."
   - 'AzuTazi(Cuenca)
 
     Click&Go(Portoviejo)
@@ -4264,7 +4372,10 @@ MonoBehaviour:
     EasyTaxi(Quito)
 
     Cabify'
-  - 
+  - 'When taking buses, opt for the Ejecutivo option. It''s slightly more expensive,
+    but they don''t make as many stops along the way.
+
+'
   - 
   - 
   - 'Has no tipping culture but might be included in the bill.
@@ -4280,12 +4391,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Dont go during national holidays(Very buzzy and very expensive)
-
-
-    When getting
-    busses go for the Ejecutivo option its slightly more expensive but they dont
-    stop in between.'
+  - 
   - South America
   - "Gal\xE1pagos Islands"
   - 
@@ -4313,7 +4419,9 @@ MonoBehaviour:
   - 
   - 
   - Arroz Marinero
-  - 
+  - Arroz Marinero is a seafood rice dish featuring a mix of fresh seafood, such
+    as shrimp, fish, and calamari, cooked with rice, tomatoes, and spices for a rich,
+    flavorful meal.
   - 
   - 
   - 
@@ -4370,7 +4478,9 @@ MonoBehaviour:
   - 
   - 
   - koshari
-  - 
+  - Koshari is a popular dish made with layers of rice, lentils, and pasta, topped
+    with a spiced tomato sauce, crispy onions, and sometimes chickpeas, offering
+    a hearty and flavorful meal.
   - 
   - 
   - 
@@ -4433,7 +4543,9 @@ MonoBehaviour:
   - 
   - 
   - Pupusas
-  - 
+  - Pupusas are thick, stuffed tortillas filled with cheese, beans, or meat, and
+    often served with a side of pickled cabbage and salsa for a flavorful and satisfying
+    meal.
   - Uber avalible in san salvador
   - 
   - 
@@ -4445,25 +4557,26 @@ MonoBehaviour:
     he will ask you to pay for it.'
   - 
   - 
-  - Dont drink the tab water. Take a bottle  with you can you can ask your hostel
-    or hotel to fill it up.
   - 
-  - "Balls of Fire|Nejapa|0000-08-31|\nIndependence Day|Celebrated across El Salvador|0000-09-15|\n\nSanta
-    Ana\u2019s Fiestas Julias|Santa Ana|2024-07-17 ~ 2024-07-26|\nCarnaval de San
-    Miguel|San Miguel|2024-11-30\n\n"
   - 
-  - Public toilets may cost money, and you have to bring your own toilet paper.
-  - 'Things go slow: Everything will go at a slow pace. Dont expect you''r bus to
-    always leave on time.
+  - "Balls of Fire|Nejapa|08-31|\nIndependence Day|Celebrated across El Salvador|09-15|\n>2024\nSanta
+    Ana\u2019s Fiestas Julias|Santa Ana|07-17 ~ 07-26|\nCarnaval de San Miguel|San
+    Miguel|11-30|"
+  - 
+  - '<b>Public Toilets</b>
+
+    Public toilets may cost money, and you have to bring
+    your own toilet paper. So, keep some small bills on you for this purpose.
 
 
+    <b>Calm
+    Pace</b>
 
-    The San Miguel Carnival in El Salvador takes place
-    every year on the night of the last Saturday in November; it begins at 10 pm
-    and runs until the morning of the following day.
-
-
-    No Huricanes'
+    Everything moves at a leisurely pace here. Don''t expect your bus
+    or other scheduled events to always depart on time.'
+  - The San Miguel Carnival in El Salvador takes place every year on the night of
+    the last Saturday in November; it begins at 10 pm and runs until the morning
+    of the following day.
   - Africa
   - Equatorial Guinea
   - Equatorial Guinea
@@ -4496,7 +4609,9 @@ MonoBehaviour:
   - 
   - 
   - Succotash
-  - 
+  - Succotash is a dish of mixed vegetables, typically including corn and beans,
+    often seasoned with spices and sometimes served with meat or seafood, offering
+    a hearty and flavorful side.
   - 
   - 
   - 
@@ -4549,8 +4664,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - ZIGNI
-  - 
+  - Zigni
+  - Zigni is a spicy stew made with beef or lamb, simmered in a rich tomato sauce
+    with a blend of Eritrean spices, creating a flavorful and aromatic dish often
+    served with injera.
   - 
   - 
   - 
@@ -4606,7 +4723,8 @@ MonoBehaviour:
   - 
   - 
   - verivorst
-  - 
+  - Verivorst is a traditional blood sausage made with pork, barley, and spices,
+    often served with sauerkraut and potatoes for a hearty and flavorful meal.
   - 
   - 
   - 
@@ -4664,7 +4782,9 @@ MonoBehaviour:
   - 
   - 
   - roast ostrich steak
-  - 
+  - Roast Ostrich Steak is a tender cut of ostrich meat seasoned and roasted to perfection,
+    known for its rich flavor and lean, juicy texture, often served with vegetables
+    or a light sauce
   - 
   - 
   - 
@@ -4727,7 +4847,9 @@ MonoBehaviour:
   - 
   - 
   - Doro wat
-  - 
+  - Doro Wat is a spicy chicken stew simmered with berbere spice blend, onions, and
+    garlic, served with hard-boiled eggs and injera for a rich, flavorful, and traditional
+    Ethiopian meal.
   - 
   - 
   - 
@@ -4791,7 +4913,9 @@ MonoBehaviour:
   - 
   - 
   - Kokoda
-  - 
+  - Kokoda is a refreshing dish of raw fish marinated in citrus juice and mixed with
+    coconut milk, tomatoes, onions, and herbs, creating a light and tangy seafood
+    salad.
   - 
   - 
   - 
@@ -4838,7 +4962,9 @@ MonoBehaviour:
   - 
   - 
   - 'Karjalanpiirakka '
-  - 
+  - Karjalanpiirakka are traditional Karelian pasties with a thin rye crust filled
+    with rice porridge or mashed potatoes, often served with egg butter for a rich
+    and savory flavor.
   - 
   - 
   - 
@@ -4898,7 +5024,9 @@ MonoBehaviour:
   - 
   - 
   - pot-au-feu
-  - 
+  - Pot-au-Feu is a classic French stew made with beef, vegetables, and aromatic
+    herbs, simmered to create a rich, flavorful broth and tender meat, often served
+    with mustard or pickles.
   - 
   - 
   - 
@@ -4949,7 +5077,8 @@ MonoBehaviour:
   - 
   - 
   - Awara Broth
-  - 
+  - Awara Broth is a rich and flavorful soup made from awara palm nuts, often simmered
+    with meat and spices, creating a savory and aromatic dish.
   - 
   - 
   - 
@@ -4999,7 +5128,9 @@ MonoBehaviour:
   - 
   - 
   - Poisson cru
-  - 
+  - Poisson Cru is a traditional dish of raw fish marinated in lime juice and mixed
+    with coconut milk, tomatoes, cucumbers, and onions, creating a fresh and tangy
+    seafood salad.
   - 
   - 
   - 
@@ -5050,7 +5181,9 @@ MonoBehaviour:
   - 
   - 
   - porc-colombo
-  - 
+  - Porc-Colombo is a flavorful stew made with tender pork cooked in a spicy, aromatic
+    colombo sauce, featuring a blend of spices, vegetables, and sometimes fruit,
+    often served with rice or plantains.
   - 
   - 
   - 
@@ -5102,7 +5235,9 @@ MonoBehaviour:
   - 
   - 
   - Grilled snapper in Sauce Chien.
-  - 
+  - Grilled Snapper in Sauce Chien features tender snapper fillets grilled to perfection
+    and topped with a tangy, spicy sauce made from vinegar, onions, peppers, and
+    herbs, offering a vibrant and flavorful seafood dish.
   - 
   - 
   - 
@@ -5152,7 +5287,9 @@ MonoBehaviour:
   - 
   - 
   - madaba
-  - 
+  - Madaba is a savory dish made from beef or lamb slow-cooked with spices, vegetables,
+    and sometimes coconut milk, creating a rich and flavorful stew often served with
+    rice or couscous.
   - 
   - 
   - 
@@ -5203,7 +5340,9 @@ MonoBehaviour:
   - 
   - 
   - Bougna
-  - 
+  - Bougna is a traditional dish made by slow-cooking a mix of meat (often chicken
+    or pork), root vegetables, and yams, wrapped in banana leaves and simmered to
+    create a rich, aromatic flavor.
   - 
   - 
   - 
@@ -5255,8 +5394,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Cari
+  - Curry made with meat (often chicken or pork), vegetables, and a blend of spices,
+    usually served with rice and lentils.
   - 
   - 
   - 
@@ -5307,8 +5447,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Colombo
+  - Spicy Caribbean curry made with meat like chicken or goat. Also includes vegetables,
+    and a blend of aromatic spices.
   - 
   - 
   - 
@@ -5360,8 +5501,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - callaloo
+  - Stew made with leafy greens, often combined with meat, seafood, and spices.
   - 
   - 
   - 
@@ -5412,8 +5553,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - moules frites
+  - Mussels served with fries, reflecting its French influence.
   - 
   - 
   - 
@@ -5462,8 +5603,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Faka
+  - Stew made with fish or meat, yams, and taro, flavored with coconut milk.
   - 
   - 
   - 
@@ -5512,8 +5653,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Clipperton Island does not have a national dish.
   - 
   - 
   - 
@@ -5562,7 +5703,9 @@ MonoBehaviour:
   - 
   - 
   - Poulet Nyembwe
-  - 
+  - Poulet Nyembwe is a flavorful chicken stew cooked in a rich sauce made from ground
+    nuts, often accompanied by vegetables and served with rice or plantains for a
+    hearty meal.
   - 
   - 
   - 
@@ -5610,7 +5753,8 @@ MonoBehaviour:
   - 
   - 
   - Khachapuri
-  - 
+  - Khachapuri is a traditional Georgian bread filled with cheese, often topped with
+    a runny egg and butter, offering a warm, savory, and indulgent dish.
   - 
   - 
   - 
@@ -5669,7 +5813,9 @@ MonoBehaviour:
   - 
   - 
   - 'Sauerbraten '
-  - 
+  - Sauerbraten is a pot roast marinated in a mixture of vinegar, spices, and vegetables,
+    then slow-cooked until tender, served with a rich gravy and often accompanied
+    by dumplings or potatoes.
   - 
   - 
   - 
@@ -5716,7 +5862,8 @@ MonoBehaviour:
   - 
   - 
   - 'Fufu '
-  - 
+  - Fufu is a starchy, dough-like dish made from pounded yams, plantains, or cassava,
+    typically served with rich soups or stews for a hearty and versatile meal.
   - 
   - 
   - 
@@ -5772,7 +5919,8 @@ MonoBehaviour:
   - 
   - 
   - Moussaka
-  - 
+  - "Moussaka is a layered casserole made with eggplant, ground meat, and b\xE9chamel
+    sauce, baked to create a rich, savory, and creamy dish."
   - 
   - 
   - 
@@ -5826,7 +5974,8 @@ MonoBehaviour:
   - 
   - 
   - oildown
-  - 
+  - Oildown is a hearty stew made with salted meat, vegetables, and breadfruit, simmered
+    in coconut milk and seasoned with spices for a flavorful and satisfying meal.
   - 
   - 
   - 
@@ -5931,7 +6080,9 @@ MonoBehaviour:
     Claro|15 GB data + free social media apps for 30
     days|Q199'
   - "Pepi\xE1n"
-  - 
+  - "Pepi\xE1n is a rich, spiced stew made with chicken or beef, simmered in a sauce
+    of roasted tomatoes, peppers, and seeds, creating a deep, complex flavor often
+    served with rice."
   - Uber avalible in most cities pay by cash because the driver might cancel by card.
   - 'Fly into Guatemala airpoirt or go by bus from mexico in the north or by bus
     from Belize in the east
@@ -5967,11 +6118,7 @@ MonoBehaviour:
     with, and there''s no one to hold accountable.'
   - Altitude Sickness
   - 
-  - 'Don''t drink or brush your teeth with the tap water.
-
-
-    Clean fruits with
-    clean water before eating.'
+  - 
   - 
   - "D\xEDa de la Independencia|Celebrated across Guatemala|09-15|\nD\xEDa de la
     Revoluci\xF3n|Celebrated across Guatemala|10-20|\nD\xEDa de Todos los Santos|Celebrated
@@ -5981,24 +6128,7 @@ MonoBehaviour:
     Santa|Antigua|03-24 ~ 03-30|\nFeria de Santiago|Antigua|07-25|"
   - 
   - 
-  - "The rainy season: Officially begins at the end of May and runs until  October,
-    but it is still possible to enjoy the country\u2019s many beautiful attractions
-    with minimal disruption, especially in the central areas that have clear skies,
-    but heavy downpours in the afternoon/evening. In the more remote areas, the rains
-    can affect travel due to poorly maintained roads. \nThe dry season: Lasts from
-    November to April. Please note that during this time, it can be very busy, especially
-    when the festivals are on (e.g Semana Santa in Antigua).\n\nThe average temperature
-    in Guatemala is around 22\u2103 (72\u2109), but this varies according to altitude.
-    In the mountainous central region (Antigua, Guatemala City, Lake Atitlan, Chichicastenango)
-    temperatures are average 18\u2103 (64\u2109) in the dry season, which is perfect
-    for hiking and outdoor pursuits. Temperatures drop significantly in the evenings,
-    so pack warm clothes. The dry season is also when all of the festivals are on
-    and you won\u2019t want to miss those (Semana Santa, Day of the Dead, Saint Thomas).
-    To the northeast and on the Pacific coast, temperatures can reach up to 37\u2103
-    (99\u2109)\n\nThe best time to visit Guatemala is during the dry season (May
-    to October), but prices can be inflated and some places can feel overrun with
-    tourists.  Accommodation gets booked up early, so I suggest planning ahead. 
-    \n\nChill slow everything"
+  - 
   - Africa
   - Guinea
   - Guinea
@@ -6034,7 +6164,8 @@ MonoBehaviour:
   - 
   - 
   - Poulet Yassa
-  - 
+  - Poulet Yassa is a flavorful chicken dish marinated in a tangy mixture of lemon,
+    onions, and mustard, then grilled or simmered, creating a savory and zesty meal.
   - 
   - 
   - 
@@ -6082,7 +6213,9 @@ MonoBehaviour:
   - 
   - 
   - soups and stews
-  - 
+  - In Guinea-Bissau, soups and stews often feature a rich combination of meat or
+    fish with vegetables and spices, simmered to create deeply flavorful and hearty
+    dishes, commonly served with rice or cassava.
   - 
   - 
   - 
@@ -6142,7 +6275,9 @@ MonoBehaviour:
   - 
   - 
   - Pepper pot
-  - 
+  - Pepper Pot is a spicy, slow-cooked stew made with beef, seasoned with a blend
+    of hot peppers, spices, and cassareep (cassava extract), resulting in a rich
+    and flavorful dish typically enjoyed with bread or rice.
   - 
   - 
   - 
@@ -8612,14 +8747,7 @@ MonoBehaviour:
 
 
     shorts are for the beach and sundays'
-  - 'don''t drink tap water. free water at restaurants from a jug at the back
-
-
-    Water
-    filter machines
-
-
-    Water in hotles and hostels usualy'
+  - 
   - Test SoloFemaleTraveler
   - "Feast of San Antonio Abad|Celebrated across Mexico|01-17|\nD\xEDa de los Reyes|Celebrated
     across Mexico|01-06|\nDay of the Virgin of Guadalupe|Mexico City|12-12|\nChristmas
@@ -8633,8 +8761,10 @@ MonoBehaviour:
     Metropolitan Region|10-12|\nFestival Internacional Cervantino|Guanajuato City|10-15
     ~ 11-02|\nJanal Pix\xE1n|M\xE9rida|10-31 ~ 11-02|\nLas Posadas|Celebrated across
     Mexico|12-16 ~ 12-24|"
-  - Posession of guns and amuntion is highly illigal in Mexico and will get you into
-    jail!
+  - '<b>Guns and Ammunition</b>
+
+    Possession of guns and ammunition is highly
+    illegal in Mexico and will result in imprisonment.'
   - 
   - 
   - Oceania
@@ -8677,8 +8807,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - '?'
-  - 
+  - Mwoakot
+  - Dish made with fermented breadfruit and fish, often wrapped in leaves and cooked
+    in an underground oven.
   - 
   - 
   - 
@@ -9335,8 +9466,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - stobbe
+  - Hearty stew made with beef, pork, or chicken, and vegetables, typically served
+    with rice or dumplings.
   - 
   - 
   - 
@@ -9381,8 +9513,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Saltfish and johnny cakes
+  - Salted codfish served with fried bread, often accompanied by vegetables or plantains.
   - 
   - 
   - 
@@ -9428,8 +9560,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Tutu
+  - Dish made from a mixture of beans, cornmeal, and sometimes salted fish, often
+    served as a side or main dish.
   - 
   - 
   - 
@@ -9482,8 +9615,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Keshi yena
+  - Stuffed cheese dish made with Gouda or Edam, filled with spiced meat, vegetables,
+    and sometimes raisins, then baked.
   - 
   - 
   - 
@@ -9531,8 +9665,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - stoba
+  - Hearty stew made with beef or goat, slow-cooked with vegetables and spices, often
+    served with rice or dumplings.
   - 
   - 
   - 
@@ -9588,8 +9723,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Kabritu stoba
+  - Goat stew cooked with local spices and vegetables, typically served with rice
+    or polenta.
   - 
   - 
   - 
@@ -9694,8 +9830,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - 'Palusami '
+  - Dish made with taro leaves, coconut cream, and sometimes meat or fish, wrapped
+    and baked.
   - 
   - 
   - 
@@ -9748,8 +9885,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Ika mata
+  - Traditional ceviche made with raw fish marinated in coconut milk, lime juice,
+    and mixed with vegetables.
   - 
   - 
   - 
@@ -9797,8 +9935,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Lu pulu
+  - Savory dish made with corned beef, taro leaves, and coconut milk, often cooked
+    in an underground oven.
   - 
   - 
   - 
@@ -10199,8 +10338,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Bouvet Island does not have a national dish.
   - 
   - 
   - 
@@ -10248,8 +10387,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Peter I Island does not have a national dish.
   - 
   - 
   - 
@@ -10304,8 +10443,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Rakfisk
+  - Fermented fish, typically trout, served with flatbread, sour cream, and onions.
   - 
   - 
   - 
@@ -10353,8 +10492,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Jan Mayen does not have a national dish.
   - 
   - 
   - 
@@ -10508,8 +10647,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - '?'
-  - 
+  - Taro
+  - root vegetable often served boiled or fried, and sometimes used in traditional
+    dishes like taro soup or taro cakes.
   - 
   - 
   - 
@@ -11041,8 +11181,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Cozido das Furnas
+  - Hearty stew made with various meats, vegetables, and sometimes sausages, slow-cooked
+    in volcanic soil.
   - 
   - 
   - 
@@ -11077,8 +11218,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Espada com banana
+  - Black scabbard fish served with bananas, typically fried or grilled, often accompanied
+    by a side of vegetables or rice.
   - 
   - 
   - 
@@ -11795,8 +11937,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - '?'
-  - 
+  - Cari coco
+  - A coconut curry made with fish, seafood, or chicken, flavored with spices and
+    served with rice or lentils.
   - 
   - 
   - 
@@ -12125,8 +12268,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - '?'
-  - 
+  - Bariis iskukaris
+  - A spiced rice dish typically served with meat, such as chicken or beef, and often
+    accompanied by vegetables and a side of salad.
   - 
   - 
   - 
@@ -12404,8 +12548,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - ensaimada
+  - Sweet, spiral-shaped pastry often enjoyed with coffee or hot chocolate.
   - 
   - 
   - 
@@ -12440,8 +12584,11 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Papas arrugadas
+  - 'small, wrinkled potatoes boiled in their skins and served with mojo sauce, either
+    red mojo rojo or green mojo verde.
+
+'
   - 
   - 
   - 
@@ -13983,8 +14130,11 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Haggis
+  - 'savory pudding made from sheep''s offal mixed with oats, onions, and spices,
+    traditionally served with neeps turnips and tatties potatoes.
+
+'
   - 
   - 
   - 
@@ -14045,8 +14195,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - calentita
+  - Savory chickpea flour and olive oil custard, often enjoyed as a snack or light
+    meal.
   - 
   - 
   - 
@@ -14094,8 +14245,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Cawl
+  - A hearty stew made with meat (usually lamb or beef), potatoes, leeks, and other
+    vegetables.
   - 
   - 
   - 
@@ -14144,8 +14296,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Ulster fry
+  - A hearty breakfast featuring bacon, sausages, eggs, black pudding, white pudding,
+    potato bread, and soda bread.
   - 
   - 
   - 
@@ -14193,8 +14346,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Fish and chips
+  - Battered and fried fish served with thick-cut fries, often accompanied by peas
+    and tartar sauce.
   - 
   - 
   - 
@@ -14252,8 +14406,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Conch fritters
+  - Deep-fried balls of conch meat mixed with spices and vegetables, often served
+    with a dipping sauce.
   - 
   - 
   - 
@@ -14302,8 +14457,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Barbecue lobster
+  - Lobster grilled and basted with a flavorful marinade, often served with sides
+    like rice and salad.
   - 
   - 
   - 
@@ -14363,8 +14519,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Roti
+  - A flavorful, spiced curry served with a soft, flatbread, often filled with chicken,
+    beef, or goat.
   - 
   - 
   - 
@@ -14414,8 +14571,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Fish chowder
+  - A tomato-based soup made with fish, often flavored with spices like black rum
+    and served with a side of ""sherry peppers.""
   - 
   - 
   - 
@@ -14476,8 +14634,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - British Indian Ocean Territory does not have a national dish.
   - 
   - 
   - 
@@ -14527,8 +14685,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Falkland lamb
+  - Tender lamb from locally raised sheep, often prepared simply with herbs and served
+    with vegetables or potatoes.
   - 
   - 
   - 
@@ -14578,8 +14737,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Goat water
+  - A hearty stew made with goat meat, vegetables, and spices, typically enjoyed
+    with rice or dumplings.
   - 
   - 
   - 
@@ -14627,8 +14787,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Pita
+  - A Stew made with locally sourced meat, vegetables, and spices, reflecting its
+    unique blend of Polynesian and European influences.
   - 
   - 
   - 
@@ -14676,8 +14837,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Salt fish and beans
+  - Salted codfish cooked with beans, vegetables, and spices, often served with rice
+    or bread.
   - 
   - 
   - 
@@ -14727,8 +14889,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Fish and chips
+  - a reflecting its British influence and the island's access to fresh seafood.
   - 
   - 
   - 
@@ -14777,8 +14939,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - South Georgia and the South Sandwich Islands does not have a national dish.
   - 
   - 
   - 
@@ -14826,8 +14988,13 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Kleftiko
+  - 'Slow-cooked lamb, marinated with herbs and cooked in a sealed pot.
+
+
+
+
+'
   - 
   - 
   - 
@@ -14884,8 +15051,13 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - conch fritters
+  - 'Deep-fried balls made from conch meat mixed with spices and vegetables, often
+    served with a spicy dipping sauce.
+
+
+
+'
   - 
   - 
   - 
@@ -14935,8 +15107,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Tristan da Cunha stew
+  - "A stew made with locally sourced meat, vegetables, and sometimes fish, reflecting
+    the island\u2019s self-sufficient lifestyle."
   - 
   - 
   - 
@@ -14984,36 +15157,37 @@ MonoBehaviour:
 
     In some supermarkets, there are ATMs that do charge
     a fee, but then give you a coupon for the same amount.'
-  - 'Comerica Bank|$ 0.00|Unkonwn||
+  - 'Comerica Bank|<b>$</b> 0.00|Unkonwn||
 
-    Synovus Bank|$ 0.00|Unkonwn||
+    Synovus Bank|<b>$</b> 0.00|Unkonwn||
 
     Truist
-    Bank|$ 0.00|Unkonwn||
+    Bank|<b>$</b> 0.00|Unkonwn||
 
-    Actors Federal Credit Union|$ 1.19|Unkonwn||
+    Actors Federal Credit Union|<b>$</b> 1.19|Unkonwn||
 
-    Citibank|$
-    3|$ 500||
+    Citibank|<b>$</b>
+    3|<b>$</b> 500||
 
-    Chase|$ 3.50|$ 200||
+    Chase|<b>$</b> 3.50|<b>$</b> 200||
 
-    TD Bank|$ 3.50|$ 500||
+    TD Bank|<b>$</b>
+    3.50|<b>$</b> 500||
 
-    Citizens
-    Bank|$ 3.50|$ 100||
+    Citizens Bank|<b>$</b> 3.50|<b>$</b> 100||
 
-    PNC|$ 3.75|$ 800||
+    PNC|<b>$</b>
+    3.75|<b>$</b> 800||
 
-    BankUnited|$ 4.00|Unkonwn||
+    BankUnited|<b>$</b> 4.00|Unkonwn||
 
-    Bank
-    of America|$ 4.00|Unkonwn||
+    Bank of America|<b>$</b>
+    4.00|Unkonwn||
 
-    Citibank|$ 3.50 - 6.95|$ 200||
+    Citibank|<b>$</b> 3.50 - 6.95|<b>$</b> 200||
 
-    Travelex|$
-    6.95|$ 100||'
+    Travelex|<b>$</b>
+    6.95|<b>$</b> 100||'
   - 
   - 'Amazing National parks
 
@@ -15935,7 +16109,7 @@ MonoBehaviour:
     is also true when you pay with a card at a restaurant or shop using a card machine.
 
 
-    <b>General
+    <b>Uruguay
     information</b>
 
 
@@ -15969,9 +16143,12 @@ MonoBehaviour:
   - 
   - 
   - 
+  - '<b>Weed</b>
+
+    As of the writing of this, weed is legal in Uruguay. However,
+    always confirm the current laws before using it.'
   - 
   - 
-  - Weed is Legal
   - ' Asia'
   - Uzbekistan
   - Uzbekistan
@@ -16083,7 +16260,7 @@ MonoBehaviour:
   - 
   - 
   - 
-  - lap lap
+  - Lap lap
   - 
   - 
   - 
@@ -16130,7 +16307,7 @@ MonoBehaviour:
   - 
   - 
   - N/A
-  - 
+  - Vatican City does not have a national dish.
   - 
   - 
   - 
@@ -16514,7 +16691,7 @@ MonoBehaviour:
   - 
   - 
   - N/A
-  - 
+  - Antarctica does not have a national dish.
   - 
   - 
   - 
