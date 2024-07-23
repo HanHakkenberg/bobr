@@ -25651,4 +25651,7 @@ MonoBehaviour:
       crowds and higher prices due to high demand for accommodations, dining, and
       attractions. You can also expect. all tourist services operate at full capacity,
       ensuring a lively atmosphere.
+  mapDisclaimer: This is a rough map of the different travel seasons. It does not
+    take in consideration skiing and surfing seasons. For those, please refer to
+    the skiing or surfing maps, which may still be in development and not yet available.
   defaultColor: {r: 0.5660378, g: 0.5660378, b: 0.5660378, a: 1}

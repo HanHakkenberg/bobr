@@ -26,7 +26,7 @@ public class CountrySelector : MonoBehaviour {
         }
     }
     private void OnMouseUp() {
-        if(!PlayerControllerManager.Instance.MouseOverUI && !PlayerControllerManager.Instance.IsDragging) {
+        if(!PlayerControllerManager.Instance.MouseOverUI && !PlayerControllerManager.Instance.IsDragging && !PlayerControllerManager.Instance.isZooming) {
             if(!isMouseDown) {
                 // First click
                 isMouseDown = true;

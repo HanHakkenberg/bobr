@@ -22,7 +22,7 @@ MonoBehaviour:
     key2: {r: 0.28648987, g: 0.6981132, b: 0.44084862, a: 0}
     key3: {r: 0.19357423, g: 0.5471698, b: 0.2207739, a: 0}
     key4: {r: 0.113424204, g: 0.4245283, b: 0.06608224, a: 0}
-    key5: {r: 0.113424204, g: 0.4245283, b: 0.06608224, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
     key6: {r: 0, g: 0, b: 0, a: 0}
     key7: {r: 0, g: 0, b: 0, a: 0}
     ctime0: 0
@@ -30,7 +30,7 @@ MonoBehaviour:
     ctime2: 32768
     ctime3: 49151
     ctime4: 65535
-    ctime5: 65535
+    ctime5: 0
     ctime6: 0
     ctime7: 0
     atime0: 0
@@ -42,10 +42,33 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_ColorSpace: 0
+    m_ColorSpace: -1
     m_NumColorKeys: 5
     m_NumAlphaKeys: 2
   animationCurves:
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: -1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 366
+      value: -1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
   - serializedVersion: 2
     m_Curve:
     - serializedVersion: 3
@@ -7838,6 +7861,7 @@ MonoBehaviour:
   - -1
   - -1
   - -1
+  - -1
   - 1
   - -1
   - -1
@@ -7873,6 +7897,7 @@ MonoBehaviour:
   - -1
   countryRegionName:
   - afghanistan
+  - stop
   - afhghani himalayas
   - albania
   - northern algeria
@@ -8218,4 +8243,6 @@ MonoBehaviour:
     collorInfo: This destination is renowned for its luxurious accommodations, fine
       dining options, and exclusive attractions, catering to travelers with a big
       budget.
+  mapDisclaimer: This shows the price per country compared to other countries. It
+    does not account for different travel styles.
   defaultColor: {r: 0.5647059, g: 0.5647059, b: 0.5647059, a: 1}

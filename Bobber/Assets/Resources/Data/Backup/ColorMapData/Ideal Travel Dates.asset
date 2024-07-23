@@ -52633,4 +52633,9 @@ MonoBehaviour:
       they attract a large number of visitors, resulting in higher costs and increased
       crowds. However, this influx of tourists also ensures that the tourist infrastructure
       is operating at its peak.'
+  mapDisclaimer: This map shows the best time to visit for the average tourist, with
+    pleasant, warm weather. It does not take into account festivals, other events
+    that may occur on different dates each year, or skiing and surfing activities.
+    For those, please refer to the skiing or surfing maps, which may still be in
+    development and not yet available.
   defaultColor: {r: 0.5647059, g: 0.5647059, b: 0.5647059, a: 1}

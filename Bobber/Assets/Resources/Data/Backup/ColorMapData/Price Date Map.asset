@@ -52601,4 +52601,9 @@ MonoBehaviour:
   - collorName: More Expensive Dates
     collorInfo: These dates are relatively expensive in this country, possibly due
       to celebrations or events.
+  mapDisclaimer: This map shows the cost of visiting different countries on a per-country
+    basis. What may be expensive in one country might still be cheap compared to
+    others. This does not take festivals, events, or holidays into consideration,
+    as these dates can vary. However, it does include prices for holidays that are
+    always on the same date.
   defaultColor: {r: 0.5647059, g: 0.5647059, b: 0.5647059, a: 1}

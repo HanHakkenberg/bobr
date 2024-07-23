@@ -29,6 +29,8 @@ public class PlayerControllerManager : MonoBehaviour {
         get { return mouseOverUI; }
     }
 
+    public bool isZooming = false;
+
     private void Awake() {
         // Check if an instance already exists
         if(_instance != null && _instance != this) {

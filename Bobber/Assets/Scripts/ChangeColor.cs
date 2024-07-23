@@ -12,7 +12,7 @@ public class ChangeColor : MonoBehaviour {
         DateManager.Instance.loadedNewData += ChangeObjectColorS;
         SetCountryRegion();
         ChangeObjectColorS();
-    }
+    } 
 
     void SetCountryRegion() {
         for(int i = 0; i < countryRegionRenderers.Length; i++) {

@@ -12,6 +12,7 @@ public class ColorIndexData : ScriptableObject {
     public List<string> reasoning = new List<string>();
     public List<string> countryRegionName = new List<string>();
     public CollorInfo[] colorInfo;
+    [TextArea] public string mapDisclaimer;
 
     public Color defaultColor = Color.blue;
 

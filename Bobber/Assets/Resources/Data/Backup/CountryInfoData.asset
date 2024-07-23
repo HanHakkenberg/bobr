@@ -352,15 +352,15 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Afghanistan International Bank|Unknown|<b>$   </b>140||
+  - 'Kabul Bank|Unknown|<b>$   </b>1K||
 
-    Azizi Bank|Unknown|<b>Af 
-    </b>40K||
+    Azizi Bank|Unknown|<b>Af  </b>40K||
 
-    Afghan United Bank|Unknown|<b>Af  </b>40K||
+    Afghan
+    United Bank|Unknown|<b>Af  </b>40K||
 
-    Kabul Bank|Unknown|<b>$  
-    </b>1K||
+    Afghanistan International Bank|Unknown|<b>$  
+    </b>140||
 
     Pashtany Bank|Unknown|<b>Af  </b>30K||'
   - Afghanistan is currently grappling with terrorism, the risk of wrongful detention,
@@ -418,8 +418,8 @@ MonoBehaviour:
 
 
     Some ATM''s also offer the option to withdrawl Euro.'
-  - "Credins Bank|<b>Lek </b>0 - 600|<b>Lek </b>50K||\nBanka Komb\xEBtare Tregtare(BKT)|<b>\u20AC  
-    </b> 5.00|<b>\u20AC   </b>1K||\nBanca Intesa Sanpaolo|<b>\u20AC   </b>7.00|<b>\u20AC  
+  - "Banka Komb\xEBtare Tregtare(BKT)|<b>\u20AC   </b>5.00|<b>\u20AC   </b>1K||\nCredins
+    Bank|<b>Lek </b>0 - 600|<b>Lek </b>50K||\nBanca Intesa Sanpaolo|<b>\u20AC   </b>7.00|<b>\u20AC  
     </b>500||\nRaiffeisen Bank|<b>Lek </b>800|<b>Lek </b>50K||\nFibank|2%|Unknown|Minimum
     withdrawl fee is <b>Lek </b>500|\nOTP|2.5%|<b>Lek </b>100K|Minimum withdrawl
     fee is <b>Lek </b>400|\nAlpha Bank|2.5%|Unknown|Minimum withdrawl fee is <b>Lek
@@ -909,19 +909,19 @@ MonoBehaviour:
     Australia
     and New Zealand Bank(ANZ)|<b>A$  </b>2.00|<b>A$  </b>1K - 2K||
 
-    Westpac|A$
-    4.00|A$ 2,000||
+    Westpac|<b>A$ 
+    </b>4.00|<b>A$  </b>2K||
 
-    HSBC|2%|A$ 500|Withdrawl fee has a minimum of <b>A$  </b>1.75
-    and a of maximum <b>A$  </b>5.00|
+    HSBC|2%|A$ 500|Withdrawl fee has a minimum of <b>A$ 
+    </b>1.75 and a of maximum <b>A$  </b>5.00|
 
-    National Australia Bank (NAB)|<b>A$  </b>7.5|<b>A$ 
-    </b>500 - 2K||
+    National Australia Bank (NAB)|<b>A$ 
+    </b>7.50|<b>A$  </b>500 - 2K||
 
-    Comon Wealth|A$ 7.50|<b>A$  </b>400 - 2K||
+    Comon Wealth|<b>A$  </b>7.50|<b>A$  </b>400
+    - 2K||
 
-    Bank of Melbourne|3%|<b>A$ 
-    </b>1K||'
+    Bank of Melbourne|3%|<b>A$  </b>1K||'
   - 
   - 
   - 
@@ -969,15 +969,15 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Comon Wealth|<b>A$  </b>7.5|<b>A$  </b>400 - 2K||
+  - 'Comon Wealth|<b>A$  </b>7.50|<b>A$  </b>400 - 2K||
 
-    Westpac|<b>A$  </b>4|<b>A$ 
+    Westpac|<b>A$  </b>4.00|<b>A$ 
     </b>2K||
 
-    Australia and New Zealand Bank(ANZ)|<b>A$  </b>2|<b>A$  </b>1K
+    Australia and New Zealand Bank(ANZ)|<b>A$  </b>2.00|<b>A$  </b>1K
     - 2K||
 
-    National Australia Bank (NAB)|<b>A$  </b>7.5|<b>A$  </b>500 - 2K||
+    National Australia Bank (NAB)|<b>A$  </b>7.50|<b>A$  </b>500 - 2K||
 
     Bank
     of Melbourne|3%|<b>A$  </b>1K||
@@ -1371,9 +1371,9 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Sparkasse|\u20AC 4.00|Unknown||\nRaiffeisen Bank|\u20AC 4.95|Unknown||\nErste
-    Bank|\u20AC 4.95|Unknown||\nUniCredit Bank|\u20AC 6.95|Unknown||\nBAWAG|Unknown|\u20AC
-    2,000||\nVolksbanken|Unknown|Unknown||\nOberbank|Unknown|Unknown||"
+  - "Sparkasse|<b>\u20AC   </b>4.00|Unknown||\nRaiffeisen Bank|<b>\u20AC   </b>4.95|Unknown||\nErste
+    Bank|<b>\u20AC   </b>4.95|Unknown||\nUniCredit Bank|<b>\u20AC   </b>6.95|Unknown||\nBAWAG|Unknown|<b>\u20AC  
+    </b>2K||\nVolksbanken|Unknown|Unknown||\nOberbank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -1417,10 +1417,10 @@ MonoBehaviour:
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.\n\n<b>Azerbaijan
     information</b>\n\nWithdrawal limits at ATMs range from \u20BC 200 - 1000"
-  - "Premium Bank|\u20BC 0.00|Unknown||\r\nExpressbank|\u20BC 0.00|Unknown||\nKapital
-    Bank|Unknown|Unknown||\nPasha Bank|Unknown|Unknown||\nAccess Bank|Unknown|Unknown||\nInternational
-    Bank of Azerbaijan|Unknown|Unknown||\nBank of Baku|Unknown|Unknown||\nXalq Bank|Unknown|Unknown||\nAzer
-    Turk Bank|Unknown|Unknown||\nASB|Unknown|Unknown||\nVTB|Unknown|Unknown||\n\n"
+  - "Premium Bank|<b>\u20BC   </b> 0.00|Unknown||\r\nExpressbank|<b>\u20BC   </b>
+    0.00|Unknown||\nKapital Bank|Unknown|Unknown||\nPasha Bank|Unknown|Unknown||\nAccess
+    Bank|Unknown|Unknown||\nInternational Bank of Azerbaijan|Unknown|Unknown||\nBank
+    of Baku|Unknown|Unknown||\nXalq Bank|Unknown|Unknown||\nAzer Turk Bank|Unknown|Unknown||\nASB|Unknown|Unknown||\nVTB|Unknown|Unknown||\n\n"
   - 
   - 
   - 
@@ -1523,7 +1523,7 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - "AB Bank|\u09F3 0.00|Unknown||\nTrust Bank Limited|Unknown|Unknown||\nStandard
+  - "AB Bank|<b>\u09F3   </b>0.00|Unknown||\nTrust Bank Limited|Unknown|Unknown||\nStandard
     Chartered Bank|Unknown|Unknown||\nBRAC Bank|Unknown|Unknown||\nDutch-Bangla Bank
     Limited|Unknown|Unknown||\nEastern Bank Limited|Unknown|Unknown||\nUnited Commercial
     Bank Limited|Unknown|Unknown||\nBangladesh Krishi Bank|Unknown|Unknown||\nIslami
@@ -1696,9 +1696,10 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - "Bancontact|\u20AC 0|\u20AC 650 - 2,000||\nBelfius|\u20AC 0|\u20AC 600 - 2,000||\nKBC|\u20AC
-    0|\u20AC 650||\nING|\u20AC 0|650||\nArgenta|\u20AC 0|\u20AC 625 - 650||\nBNP
-    Paribas|\u20AC 0|\u20AC 625||"
+  - "Bancontact|<b>\u20AC   </b>0.00|<b>\u20AC   </b>650 - 2K||\nBelfius|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>600 - 2K|||\nKBC|<b>\u20AC   </b>0.00|<b>\u20AC   </b>650||\nING|<b>\u20AC  
+    </b>0.00|650||\nArgenta|<b>\u20AC   </b>0.00|<b>\u20AC   </b>625 - 650||\nBNP
+    Paribas|<b>\u20AC   </b>0.00|<b>\u20AC   </b>625||"
   - 
   - 
   - 
@@ -1768,14 +1769,15 @@ MonoBehaviour:
     Fridays are typically also buzzier than orhter days. ATMs are not readily available
     especially on the islands. There is only one ATM on Caye Caulker which accepts
     foreign cards and only four in San Pedro.'
-  - 'Atlantic Bank|BZ$ 0.00|No Limit||
+  - 'Atlantic Bank|<b>BZ$ </b>0.00|No Limit||
 
-    Heritage Bank|BZ$ 6.00|BZ $ 1,000||
+    Heritage Bank|<b>BZ$ </b>6.00|<b>BZ$
+    </b>1K||
 
-    Scotiabank|BZ$
-    16.00|BZ $ 1,500||
+    Scotiabank|<b>BZ$ </b>16.00|<b>BZ$ </b>1,5K||
 
-    Belize Bank|BZ$ 7.00 +1%|BZ $ 1,000||'
+    Belize Bank|<b>BZ$
+    </b>7.00 +1%|<b>BZ$ </b>1K||'
   - 
   - Belize has the second biggest coral reef in the world.
   - 'You can''t flush the toilet paper!
@@ -1810,12 +1812,16 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Don''t walk around with alcohol in glass containers; it''s best to use plastic
-    containers.
+  - '<b>Alcohol</b>
+
+    Don''t walk around with alcohol in glass containers; it''s
+    best to use plastic containers.
 
 
-    Although weed is illegal, you might still smell it in certain
-    areas.'
+    <b>Weed</b>
+
+    Although weed is illegal,
+    you might still smell it in certain areas.'
   - '<b>Drinking Water</b>
 
     The tap water is not safe to drink, but hotels and
@@ -1981,27 +1987,28 @@ MonoBehaviour:
 
     Bolivian
     ATM''s do not accept PINs over 4-digit.'
-  - 'Banca Ganadero|$b 0|$ 700||
+  - 'Banca Ganadero|<b>$b  </b>0.00|<b>$   </b>700||
 
-    BancoBisa|$b 9.00|Unknown||
+    BancoBisa|<b>$b  </b>9.00|Unknown||
 
-    Banco Sol|$b
-    17|Unknown||
+    Banco
+    Sol|<b>$b  </b>17.00|Unknown||
 
-    Banco Nacional de Bolivia(BNB)|$b 35|$ 500||
+    Banco Nacional de Bolivia(BNB)|<b>$b  </b>35.00|<b>$  
+    </b>500||
 
-    BCP|$b 0
-    - 48|Unknown||
+    BCP|<b>$b  </b>0 - 48|Unknown||
 
-    Banco Mercantil Santa Cruz|$b 48|$ 550||
+    Banco Mercantil Santa Cruz|<b>$b 
+    </b>48.00|$ 550||
 
-    Banco Fie|$b
-    48|$b 2,000 - 4,500||
+    Banco Fie|<b>$b  </b>48.00|<b>$b  </b>2K- 4,5K||
 
-    Banco Fassil|5%|Unknown||
+    Banco
+    Fassil|5%|Unknown||
 
-    Banco Union|Unknown|$
-    650|Might only accept visa|
+    Banco Union|Unknown|<b>$   </b>650|Might only accept
+    visa|
 
     Banco Mercantil Santa Cruz(BMSC)|Unknown|Unknown||'
   - 
@@ -2019,11 +2026,29 @@ MonoBehaviour:
     and sometimes olives or eggs, known for their juicy, flavorful filling encased
     in a flaky crust."
   - 
-  - "Flotas(Not Consistant or on sceduals)\n\ndeparture tax at bus terminal(around
-    B$2) its shown with a sign that says bolatas\n\nThere are also night busses.\n\nBreakdowns
-    are common\n\nBus Companies:Todo Turismo, El Dorado, Trans Copacabana and Bollivar
-    \n\nNo need to prebook most of the time. no option to book online in bolivia\n\nBolivia
-    Hop(Toeristic bus company)"
+  - '<size=125%><b>Flotas</b></size>
+
+    Local public buses, known as flotas, do
+    not run on a set schedule.
+
+
+    <size=125%><b>Busses</b></size>
+
+    Many bus
+    terminals have a departure tax of <b>B$ </b>2. Look for the sign that says ""boletas""
+    to pay it.
+
+
+    Bus breakdowns are uncommon but happen more frequently than
+    in other countries.
+
+
+    Prebooking is usually not necessary, and many companies
+    do not offer online booking.
+
+
+    For a more relaxed and luxurious experience,
+    book with Bolivia Hop. This is a more expensive, tourist-focused bus company.'
   - 
   - 
   - 
@@ -2073,31 +2098,32 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'UniCredit Bank|KM 0|Unknown||
+  - 'UniCredit Bank|<b>KM  </b>0.00|Unknown||
 
-    ATOS banka|KM 0|Unknown||
+    ATOS banka|<b>KM  </b>0.00|Unknown||
 
-    Nova bank|KM
-    0|Unknown||
+    Nova
+    bank|<b>KM  </b>0.00|Unknown||
 
-    Sberbank|KM 0|Unknown||
+    Sberbank|<b>KM  </b>0.00|Unknown||
 
-    ZiraatBank|KM 0|Unknown||
+    ZiraatBank|<b>KM 
+    </b>0.00|Unknown||
 
-    Addiko
-    Bank|KM 0|Unknown||
+    Addiko Bank|<b><b>KM  </b></b>0.00|Unknown||
 
-    Intesa Sanpaolo|KM 6.00|Unknown||
+    Intesa
+    Sanpaolo|<b>KM  </b>6.00|Unknown||
 
-    Sparkasse|KM
-    7.00|Unknown||
+    Sparkasse|<b>KM  </b>7.00|Unknown||
 
-    Raiffeisenbank|KM 8.00|KM 2000||
+    Raiffeisenbank|<b>KM 
+    </b>8.00|<b>KM  </b>2K||
 
-    Splitska|KM 10.00|Unknown||
+    Splitska|<b>KM  </b>10.00|Unknown||
 
-    Asa|KM
-    10.00|Unknown||'
+    Asa|<b>KM 
+    </b>10.00|Unknown||'
   - 
   - 
   - 
@@ -2223,10 +2249,11 @@ MonoBehaviour:
 
     On avarage the maximum is R$1000 but after 10PM
     this might drop down to R$500.'
-  - "Banco Bradesco|R$ 0|R$ 2500||\nSantader|R$ 20|R$ 2000||\nBanco24hrs|R$ 24|R$
-    2000||\nBanco do Brasil|Unknown|R$ 500||\nIta\xFA Unibanco|Unknown|Unknown||\nCaixa
-    Econ\xF4mica Federal|Unknown|Unknown||\nBradesco|Unknown|R$ 2500||\nBanco Inter|Unknown|Unknown||\nBanco
-    Original|Unknown|Unknown||\nBTG Pactual|Unknown|Unknown||"
+  - "Banco Bradesco|<b>R$  </b>0|<b>R$  </b>2,5K||\nSantader|<b>R$  </b>20|<b>R$ 
+    </b>2K||\nBanco24hrs|<b>R$  </b>24|<b>R$  </b>2K||\nBanco do Brasil|Unknown|<b>R$ 
+    </b>500||\nIta\xFA Unibanco|Unknown|Unknown||\nCaixa Econ\xF4mica Federal|Unknown|Unknown||\nBradesco|Unknown|<b>R$ 
+    </b>2,5K||\nBanco Inter|Unknown|Unknown||\nBanco Original|Unknown|Unknown||\nBTG
+    Pactual|Unknown|Unknown||"
   - 
   - 
   - 
@@ -2341,11 +2368,12 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "DSK Bank|\u043B\u0432 0.00|Unknown||\nCCB|\u043B\u0432 0.00|Unknown||\nPost
-    Bank|\u043B\u0432 0.00|Unknown||\nZiraat bank|\u043B\u0432 0.00|Unknown||\nFibank
-    |\u043B\u0432 5.50|\u043B\u0432 250||\nUniCredit Bulbank|\u043B\u0432 6.00|Unknown||\nRaiffeisenbank|Unknown|Unknown||\nFirst
-    Investment Bank|Unknown|Unknown||\nUnited Bulgarian Bank|Unknown|Unknown||\nEurobank|Unknown|Unknown||\nSociete
-    Generale Expressbank|Unknown|Unknown||"
+  - "DSK Bank|<b>\u043B\u0432  </b>0.00|Unknown||\nCCB|<b>\u043B\u0432  </b>0.00|Unknown||\nPost
+    Bank|<b>\u043B\u0432  </b>0.00|Unknown||\nZiraat bank|<b>\u043B\u0432  </b>0.00|Unknown||\nFibank
+    |<b>\u043B\u0432  </b>5.50|<b>\u043B\u0432  </b>250||\nUniCredit Bulbank|<b>\u043B\u0432 
+    </b>6.00|Unknown||\nRaiffeisenbank|Unknown|Unknown||\nFirst Investment Bank|Unknown|Unknown||\nUnited
+    Bulgarian Bank|Unknown|Unknown||\nEurobank|Unknown|Unknown||\nSociete Generale
+    Expressbank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -2356,7 +2384,13 @@ MonoBehaviour:
   - Shopska Salad is a refreshing mix of cucumbers, tomatoes, peppers, and onions,
     topped with crumbled feta cheese and fresh herbs, drizzled with olive oil and
     vinegar.
-  - 
+  - '<size=125%><b>Taxi Service</b></size>
+
+
+    <b>Triumph Taxi</b>
+
+    The cheaper
+    option in most cities.'
   - 
   - 
   - 
@@ -2507,44 +2541,47 @@ MonoBehaviour:
 
     Exchange rate between Riel and Dollar can be different
     slightly around the country.'
-  - 'Bred Bank|$ 4|$ 2000||
+  - 'Bred Bank|<b>$   </b>4.00|<b>$   </b>2K||
 
-    Vattanac Bank|$ 4|$ 500||
+    Vattanac Bank|<b>$   </b>4|<b>$  
+    </b>500||
 
-    Canadia Bank|$ 4
-    - 5|$ 500|Some EU cands have no fee|
+    Canadia Bank|<b>$   </b>4.00 - 5.00|<b>$   </b>500|Some EU cands
+    have no fee|
 
-    ACLEDA Bank|$ 5|$ 500||
+    ACLEDA Bank|<b>$   </b>5.00|<b>$   </b>500||
 
-    Campu
-    Bank|$ 5|$ 250||
+    Campu Bank|<b>$  
+    </b>5.00|<b>$   </b>250||
 
-    Prince Bank|$ 5|$ 500 - 1000|$ 9 fee for withdrawls Above
-    $ 500|
+    Prince Bank|<b>$   </b>5.00|<b>$   </b>500 - 1K|<b>$  
+    </b>9.00 fee for withdrawls Above <b>$   </b>500|
 
-    Maybank|$ 5|$ 500||
+    Maybank|<b>$   </b>5.00|<b>$  
+    </b>500||
 
-    FTB|$ 5|$ 500||
+    FTB|<b>$   </b>5.00|<b>$   </b>500||
 
-    PPC Bank|$ 5|$ 500||
+    PPC Bank|<b>$   </b>5.00|<b>$  
+    </b>500||
 
-    Cathay
-    Uni|$ 6|$ 500||
+    Cathay Uni|<b>$   </b>6.00|<b>$   </b>500||
 
-    ANZ|1.5%|Card Limit|Minimum withdrawl fee is $ 5|
+    ANZ|1.5%|Card
+    Limit|Minimum withdrawl fee is <b>$   </b>5.00|
 
-    JTrust|1.5%|Card
-    Limit|Minimum withdrawl fee is $ 5|
+    JTrust|1.5%|Card Limit|Minimum
+    withdrawl fee is <b>$   </b>5.00|
 
-    Sathapana|2%|$ 1000|Minimum withdrawl
-    fee is $ 5|
+    Sathapana|2%|<b>$   </b>1K|Minimum withdrawl
+    fee is <b>$   </b>5.00|
 
-    SacomBank|2%|$ 500||
+    SacomBank|2%|<b>$   </b>500||
 
-    ABA Bank|2% - 3%|$ 400 - 500||
+    ABA Bank|2% -
+    3%|<b>$   </b>400 - 500||
 
-    MB
-    Bank|$ 0.00|$ 500 - 1000||'
+    MB Bank|<b>$   </b>0.00|<b>$   </b>500 - 1K||'
   - 
   - 
   - There are still many landmines spread throughout the country.
@@ -2646,27 +2683,27 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Blueshore Financial|C$ 0|Unknown||
+  - 'Blueshore Financial|<b>C$  </b> 0.00|Unknown||
 
-    Vancity|C$ 0|Unknown||
+    Vancity|<b>C$  </b>0.00|Unknown||
 
-    Desjardins|C$
-    0 - 2|C$ 1000||
+    Desjardins|<b>C$ 
+    </b>0.00 - 2.00|<b>C$  </b>1K||
 
-    RBC|C$ 3|Card Limit||
+    RBC|<b>C$  </b>3.00|Card Limit||
 
-    CIBC|C$ 3|Card Limit||
+    CIBC|<b>C$ 
+    </b>3.00|Card Limit||
 
-    HSBC|C$
-    3|Card Limit||
+    HSBC|<b>C$  </b>3.00|Card Limit||
 
-    ScotiaBank|C$ 3|Card Limit|No fee for Global ATM alliance
-    bank cards & Tangerine cards.|
+    ScotiaBank|<b>C$ 
+    </b>3.00|Card Limit|No fee for Global ATM alliance bank cards & Tangerine cards.|
 
-    TD|C$ 3.5|Card Limit||
+    TD|<b>C$ 
+    </b>3.50|Card Limit||
 
-    Ca Trust|C$ 3.5|Card
-    Limit||'
+    Ca Trust|<b>C$  </b>3.50|Card Limit||'
   - 
   - 
   - 
@@ -2884,34 +2921,36 @@ MonoBehaviour:
 
     Paying for tours in dollars might be cheaper than paying
     by card or Chilian pesos.'
-  - 'Scotiabank|CL$ 0.00 - 5500|CL$ 200,000||
+  - 'Scotiabank|<b>CL$ </b>0.00 - 5,5K|<b>CL$ </b>200K||
 
-    Banco de Chile|CL$ 8,500|CL$ 200,000||
+    Banco de Chile|<b>CL$
+    </b>8,5K|<b>CL$ </b>200K||
 
-    Santander|CL$
-    8,500|CL$ 200,000||
-
-    Banco Estado|CL$ 5,500|400,000||
-
-    Banco Condell|CL$
-    6,000|CL$ 200,000||
-
-    Banco Falabella|Unknown|Unknown|Does not accept foreigh
-    cards|
-
-    Banco BCI|CL$ 8,000|CL$ 200,000||
-
-    Scotiabank|CL$ 7,000|CL$ 200,000||
+    Santander|<b>CL$ </b>8,5K|<b>CL$ </b>200K||
 
     Banco
-    Internacianal|CL$ 5,000|CL$ 200,000||
+    Estado|<b>CL$ </b>5,5K|400K||
 
-    Itau|CL$ 6,000|CL$ 200,000||
+    Banco Condell|<b>CL$ </b>6K|<b>CL$ </b>200K||
 
     Banco
-    Security|CL$ 8,000|CL$ 200,000||
+    Falabella|Unknown|Unknown|Does not accept foreigh cards|
 
-    Banco Consoricio|CL$ 5,000|CL$ 200,000||'
+    Banco BCI|<b>CL$
+    </b>8K|<b>CL$ </b>200K||
+
+    Scotiabank|<b>CL$ </b>7K|<b>CL$ </b>200K||
+
+    Banco
+    Internacianal|<b>CL$ </b>5K|<b>CL$ </b>200K||
+
+    Itau|<b>CL$ </b>6K|<b>CL$
+    </b>200K||
+
+    Banco Security|<b>CL$ </b>8K|<b>CL$ </b>200K||
+
+    Banco Consoricio|<b>CL$
+    </b>5K|<b>CL$ </b>200K||'
   - 
   - 
   - 
@@ -3081,7 +3120,7 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - "HSBC|Unknown|Unknown||\nBank of China (Hong Kong)|\u5143 50|Unknown||\nHang
+  - "HSBC|Unknown|Unknown||\nBank of China (Hong Kong)|<b>\u5143  </b>50|Unknown||\nHang
     Seng Bank|Unknown|Unknown||\nStandard Chartered Bank (Hong Kong)|Unknown|Unknown||\nCitibank
     (Hong Kong)|Unknown|Unknown||\nDBS Bank (Hong Kong)|Unknown|Unknown||\nICBC (Asia)|Unknown|Unknown||\nBank
     of East Asia|Unknown|Unknown||"
@@ -3206,22 +3245,23 @@ MonoBehaviour:
 
     Withdrawl
     fees can be up to Col$25,000'
-  - 'Davivienda|Col$ 0.00|Col$ 2,000,000|Might now charge a fee|
+  - 'Davivienda|<b>Col$ </b>0.00|<b>Col$ </b>2M|Might now charge a fee|
 
-    Banco Caja
-    Social|Col$ 0.00|Col$ 300,000||
+    Banco
+    Caja Social|<b>Col$ </b>0.00|<b>Col$ </b>300K||
 
-    Colpatria|Col$ 0.00|Col$ 900,000||
+    Colpatria|<b>Col$ </b>0.00|<b>Col$
+    </b>900K||
 
-    BBVA|Col$
-    20,150|Col$ 300,000||
+    BBVA|<b>Col$ </b>20,150|<b>Col$ </b>300K||
 
-    Banco de Bogota|Col$ 20,200|Col$ 2,000,000||
+    Banco de Bogota|<b>Col$
+    </b>20,200|<b>Col$ </b>2M||
 
-    Servibanca|Col$
-    22,500|Col$ 2,000,000||
+    Servibanca|<b>Col$ </b>22,5K|<b>Col$ </b>2M||
 
-    Banco Colombia|Col$ 26,990|Col$ 600,000||'
+    Banco
+    Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||'
   - 
   - 
   - More expensive than you might expect.
@@ -3231,36 +3271,56 @@ MonoBehaviour:
   - bandeja paisa
   - Bandeja Paisa is a hearty platter featuring rice, beans, ground beef, fried pork
     belly, plantains, avocado, and a fried egg, known for its rich and diverse flavors.
-  - 'Uber
-
-    Didi
-
-    Picap
-
-    Cabify
-
-    Beat'
-  - Even tho uber is illigal in columbia it still operates using a loophole.
-  - 
-  - 
-  - 
-  - 
-  - 'Rappers: These rappers will come up to you and start to rap and ask you to pay
-    afterwards
+  - '<size=125%><b>Taxi Service</b></size>
 
 
-    Palenqueras: These are ladies with fruit on thier head. It you
-    take a photo with them be ready to give a tip!'
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - '<b>Comunication</b>
+    <b>Uber</b>
 
-    WhatsApp is widely used by companies to communicate
-    information and to reach out to customers.'
+    Even tho uber is
+    illigal in columbia it still operates using a loophole.
+
+
+    <b>Didi</b>
+
+
+    <b>Picap</b>
+
+
+    <b>Cabify</b>
+
+
+    <b>Beat</b>
+
+
+    <size=125%><b>Comunication</b></size>
+
+
+    <b>WhatsApp</b>
+
+    WhatsApp
+    is widely used by companies to communicate information and to reach out to customers.'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 'Rappers:
+
+    These rappers will come up to you and start to rap and ask you
+    to pay afterwards.
+
+
+    Palenqueras:
+
+    These are ladies with fruit on thier
+    head. If you take a photo with them be ready to give a tip!'
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   - 
   - North America
   - Providencia and Santa Catalina
@@ -3287,12 +3347,12 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Davivienda|No Fee|Col$ 2,000,000||
+  - 'Davivienda|No Fee|<b>Col$ </b>2M||
 
-    Banco de Bogota|Col$ 20,200|Col$ 2,000,000||
+    Banco de Bogota|<b>Col$ </b>20,2K|<b>Col$
+    </b>2M||
 
-    Banco
-    Colombia|Col$ 26,990|Col$ 600,000||'
+    Banco Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||'
   - 
   - 
   - 
@@ -3342,14 +3402,15 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Davivienda|No Fee|Col$ 2,000,000||
+  - 'Davivienda|No Fee|<b>Col$ </b>2M||
 
-    Banco de Bogota|Col$ 20,200|Col$ 2,000,000||
+    Banco de Bogota|<b>Col$ </b>20,2K|<b>Col$
+    </b>2M||
+
+    Banco Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||
 
     Banco
-    Colombia|Col$ 26,990|Col$ 600,000||
-
-    Banco de Occidente|Unknown|Unknown||'
+    de Occidente|Unknown|Unknown||'
   - 
   - 
   - 
@@ -3459,9 +3520,10 @@ MonoBehaviour:
 
 
     Some ATM''s also offer USD withdrawl'
-  - "Banco de Costa Rica(BCR)|$ 0.00|\u20A1 500,000||\nThe Banco Nacional|$ 0.00|\u20A1
-    200,000||\nBanca Popular|$ 1.50|\u20A1 750,000||\nBanco BAC|$ 4.75|\u20A1 600,000||\nDavivienda|$
-    9.00|\u20A1 500,000||\nPromerica|$ 9.00|\u20A1 100,000||"
+  - "Banco de Costa Rica(BCR)|$ 0.00|<b>\u20A1   </b>500K||\nThe Banco Nacional|$
+    0.00|<b>\u20A1   </b>200K||\nBanca Popular|$ 1.50|<b>\u20A1   </b>750K||\nBanco
+    BAC|$ 4.75|<b>\u20A1   </b>600K||\nDavivienda|$ 9.00|<b>\u20A1   </b>500K||\nPromerica|$
+    9.00|<b>\u20A1   </b>100K||"
   - 
   - 'One of the most biodiverse countries in the world.
 
@@ -3497,18 +3559,26 @@ MonoBehaviour:
   - Gallo Pinto is a traditional dish of rice and black beans stir-fried with onions,
     peppers, and spices, often served with eggs, plantains, or meat for a flavorful
     and hearty meal.
-  - 'Whatsapp is the main comunication app.
+  - '<size=125%><b>Comunication Apps</b></size>
 
 
-    Google maps is not great here use
-    Waze instead'
+    <b>Whatsapp</b>
+
+    Whatsapp
+    gets used by many buisnesses and tours to comunicate.
+
+
+    <size=125%><b>Navigation</b></size>
+
+    Google
+    maps is not great here use Waze instead to navigate.'
   - 
   - 
-  - 'Rent a big car because the raods are bad.
+  - 'Renting a large car is recomended since the roads can be quite bad.
 
 
-    A lot of speed checks across
-    the country'
+    Watch
+    out for speed controlls since they are commen.'
   - 'Included in bill:
 
     13% sales tax
@@ -3529,12 +3599,12 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
   - '<b>Protected Areas</b>
 
-    Some beaches are protected because sea turtles lay
-    their eggs there. Access to these beaches is restricted and they can only be
-    visited with a guide.'
+    Some beaches are protected because sea turtles
+    lay their eggs there. Access to these beaches is restricted and they can only
+    be visited with a guide.'
+  - 
   - 
   - Africa
   - "C\xF4te d'Ivoire"
@@ -3618,13 +3688,14 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Orsz\xE1gos Takar\xE9k P\xE9nzt\xE1r(OTP)|\u20AC 0.00|Card Limit||\nIstarska
-    Kreditna Banka|\u20AC 0.00|\u20AC 800||\nAgram Banka|\u20AC 0.00|\u20AC 100 -
-    \u20AC 150||\nKent Bank|\u20AC 0.00|Unknown||\nRaiffeisen Bank International|\u20AC
-    4.65|Card Limit||\nErste Group Bank|\u20AC 4.75 |\u20AC 700 - \u20AC 1850||\nPrivredna
-    banka Zagreb(PBZ)|\u20AC 4.75|\u20AC 700||\nHrvatska po\u0161tanska banka(HPB)|\u20AC
-    5|Card Limit||\nAddiko Bank|\u20AC 5|Card Limit||\nZagreba\u010Dka banka|\u20AC
-    5,31|\u20AC 700||"
+  - "Orsz\xE1gos Takar\xE9k P\xE9nzt\xE1r(OTP)|<b>\u20AC   </b>0.00|Card Limit||\nIstarska
+    Kreditna Banka|<b>\u20AC   </b>0.00|<b>\u20AC   </b>800||\nAgram Banka|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>100 - <b>\u20AC   </b>150||\nKent Bank|<b>\u20AC   </b>0.00|Unknown||\nRaiffeisen
+    Bank International|<b>\u20AC   </b>4.65|Card Limit||\nErste Group Bank|<b>\u20AC  
+    </b>4.75 |<b>\u20AC   </b>700 - <b>\u20AC   </b>1850||\nPrivredna banka Zagreb(PBZ)|<b>\u20AC  
+    </b>4.75|<b>\u20AC   </b>700||\nHrvatska po\u0161tanska banka(HPB)|<b>\u20AC  
+    </b>5|Card Limit||\nAddiko Bank|<b>\u20AC   </b>5|Card Limit||\nZagreba\u010Dka
+    banka|<b>\u20AC   </b>5,31|<b>\u20AC   </b>700||"
   - 
   - 
   - 
@@ -3802,12 +3873,13 @@ MonoBehaviour:
     At a lot of ATMs
     when you declined the currency conversion, the machine automatically dispensed
     the money and impose the fees without notifying you or seeking your consent!'
-  - "Raiffeisen|K\u010D\u200E 0.00|K\u010D\u200E 80000||\nKomer\u010Dn\xED banka
-    (kb)|K\u010D\u200E 0.00|K\u010D\u200E 80000||\nFio Banka|K\u010D\u200E 0.00|K\u010D\u200E
-    80000||\nAir Bank|K\u010D\u200E 125|K\u010D\u200E 80000||\nCsob|K\u010D\u200E
-    150|K\u010D\u200E 80000||\nUnicredit|K\u010D\u200E 155|K\u010D\u200E 80000||\n\u010Cesk\xE1
-    spo\u0159itelna|K\u010D\u200E 169|K\u010D\u200E 80000||\nMoneta|K\u010D\u200E
-    239|K\u010D\u200E 80000||"
+  - "Raiffeisen|<b>K\u010D\u200E  </b>0.00|<b>K\u010D\u200E  </b>80K||\nKomer\u010Dn\xED
+    banka (kb)|<b>K\u010D\u200E  </b>0.00|<b>K\u010D\u200E  </b>80K||\nFio Banka|<b>K\u010D\u200E 
+    </b>0.00|<b>K\u010D\u200E  </b>80K||\nAir Bank|<b>K\u010D\u200E  </b>125|<b>K\u010D\u200E 
+    </b>80K||\nCsob|<b>K\u010D\u200E  </b>150|<b>K\u010D\u200E  </b>80K||\nUnicredit|<b>K\u010D\u200E 
+    </b>155|<b>K\u010D\u200E  </b>80K||\n\u010Cesk\xE1 spo\u0159itelna|<b>K\u010D\u200E 
+    </b>169|<b>K\u010D\u200E  </b>80K||\nMoneta|<b>K\u010D\u200E  </b>239|<b>K\u010D\u200E 
+    </b>80K||"
   - 
   - 
   - 
@@ -3930,7 +4002,7 @@ MonoBehaviour:
     rates. Only use them if absolutely necessary.'
   - 'Danske Bank|Unknown|Unknown||
 
-    Nordea Bank|kr 0.00|Unknown||
+    Nordea Bank|<b>Kr  </b>0.00|Unknown||
 
     Jyske
     Bank|Unknown|Unknown||
@@ -4215,8 +4287,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Banco de Reservas|RD$ 300|RD$ 10,000||\nScotiabank|Unknown|RD$ 10,000-15,000||\nBanco
-    Popular Dominicano|Unknown|Unknown||\nBanco BHD Le\xF3n|Unknown|Unknown||\nBanco
+  - "Banco de Reservas|<b>RD$ </b>300|<b>RD$ </b>10K||\nScotiabank|Unknown|<b>RD$
+    </b>10K-15K||\nBanco Popular Dominicano|Unknown|Unknown||\nBanco BHD Le\xF3n|Unknown|Unknown||\nBanco
     Santa Cruz|Unknown|Unknown||\nBanco del Progreso|Unknown|Unknown||"
   - 
   - 
@@ -4335,22 +4407,24 @@ MonoBehaviour:
 
     Paying with bills bigger than $20 will be dificult
     so make sure you have small notes.'
-  - 'Banco Internacional|$ 0 - $0.50|$ 300||
+  - 'Banco Internacional|<b>$   </b>0 - <b>$   </b>0.50|<b>$   </b>300||
 
-    Produbanco|$ 4.00|$ 500||
+    Produbanco|<b>$  
+    </b>4.00|<b>$   </b>500||
 
-    Banco
-    del Austro|$ 4.00|$ 500||
-
-    Banco de Guayaquil|$ 0.50 - $ 1.50|$ 300||
+    Banco del Austro|<b>$   </b>4.00|<b>$   </b>500||
 
     Banco
-    del Pacifico|$ 6.00|$ 500||
+    de Guayaquil|<b>$   </b>0.50 - <b>$   </b>1.50|<b>$   </b>300||
 
-    Banco Pichincha|$ 4.85|$ 500|No fee for some
-    cards.|
+    Banco del
+    Pacifico|<b>$   </b>6.00|<b>$   </b>500||
 
-    Banco Bolivariano|$ 2.00|$ 500||'
+    Banco Pichincha|<b>$   </b>4.85|<b>$  
+    </b>500|No fee for some cards.|
+
+    Banco Bolivariano|<b>$   </b>2.00|<b>$  
+    </b>500||'
   - 
   - 
   - 
@@ -4363,26 +4437,45 @@ MonoBehaviour:
   - "Bol\xF3n de Verde is a hearty dish made from green plantains that are mashed
     and shaped into balls, often filled with cheese or pork, and then fried until
     golden and crispy."
-  - 'AzuTazi(Cuenca)
+  - '<size=125%><b>Taxi Service</b></size>
 
-    Click&Go(Portoviejo)
 
-    GoGirl(Women only in Guayaguil)
+    <b>EasyTaxi</b>
 
-    EasyTaxi(Quito)
+    Mostly operates
+    in Quito.
 
-    Cabify'
+
+    <b>AzuTazi</b>
+
+    Mostly operates in Cuenca.
+
+
+    <b>Click&Go</b>
+
+    Mostly
+    operates in Portoviejo.
+
+
+    <b>Cabify</b>
+
+
+    <b>GoGirl</b>
+
+    Female only
+    in taxi service in Guayaguil.'
   - 'When taking buses, opt for the Ejecutivo option. It''s slightly more expensive,
     but they don''t make as many stops along the way.
 
 '
   - 
   - 
-  - 'Has no tipping culture but might be included in the bill.
-
-    tipping staff
-    of restaurant and car parking staff is apprecieted.'
   - 
+  - 'Ecuador generally has no tipping culture but but tipping might be included in
+    the bill at some restaurants.
+
+    Tipping staff of restaurant and parking valet
+    is apprecieted.'
   - 
   - 
   - 
@@ -4467,10 +4560,10 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Banque Misr|E\xA3 0.00|Unknown||\r\nQatar National Bank (QNB)|E\xA3 0.00|Unknown||\r\nBanque
-    du Caire (BDC)|E\xA3 0.00|Unknown||\nCommercial International Bank (CIB)|Unknown|Unknown||\nNational
-    Bank of Egypt (NBE)|Unknown|Unknown||\nHSBC Egypt|Unknown|Unknown||\nArab African
-    International Bank|Unknown|Unknown||"
+  - "Banque Misr|<b>\xA3   </b>0.00|Unknown||\nQatar National Bank (QNB)|<b>\xA3  
+    </b>0.00|Unknown||\nBanque du Caire (BDC)|<b>\xA3   </b>0.00|Unknown||\nCommercial
+    International Bank (CIB)|Unknown|Unknown||\nNational Bank of Egypt (NBE)|Unknown|Unknown||\nHSBC
+    Egypt|Unknown|Unknown||\nArab African International Bank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -4518,16 +4611,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Banco Hipotecario|$ 0.00|Unknown|Only accepts VISA.|
-
-    Scotia Bank|$ 0.00|Unknown||
-
-    Banco
-    Cuscatlan|Unknown|Unknown||
-
-    Banco BAC|Unknown|Unknown||
-
-    Banco Atlantida|Unknown|Unknown||'
+  - "Banco Hipotecario|<b>\xA3   </b>0.00|Unknown|Only accepts VISA.|\nScotia Bank|<b>\xA3  
+    </b>0.00|Unknown||\nBanco Cuscatlan|Unknown|Unknown||\nBanco BAC|Unknown|Unknown||\nBanco
+    Atlantida|Unknown|Unknown||"
   - 
   - 'Small country so its easy to go anywhere in a short amount of time.
 
@@ -4546,15 +4632,23 @@ MonoBehaviour:
   - Pupusas are thick, stuffed tortillas filled with cheese, beans, or meat, and
     often served with a side of pickled cabbage and salsa for a flavorful and satisfying
     meal.
-  - Uber avalible in san salvador
+  - '<size=125%><b>Taxi Service</b></size>
+
+    
+
+    <b>Uber</b>'
   - 
   - 
-  - Ruta de las Flores Driving Route. Flowers Along the road. November to Februari
-    best time. also waterfalls cute towns and coffe plantations
+  - "Ruta de las Flores Driving Route\nExperience the stunning beauty of the Ruta
+    de las Flores, where vibrant flowers line the road. The best time to visit is
+    from November to February. Along the route, you\u2019ll also discover charming
+    towns, picturesque waterfalls, and delightful coffee plantations."
   - 
   - 
-  - 'Paint Tattoo: A guy on the street will paint your arm with paint. At the end
-    he will ask you to pay for it.'
+  - 'Paint Tattoo:
+
+    A guy on the street will paint your arm with paint. At the
+    end he will ask you to pay for it.'
   - 
   - 
   - 
@@ -4713,8 +4807,8 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Swedbank|\u20AC 0.00|Unknown||\nSEB Pank|\u20AC 0.00||Unknown||\nLuminor Bank|\u20AC
-    0.00||Unknown||\nLHV Pank|Unknown|Unknown||\nCoop Pank|Unknown|Unknown||\nCitadele
+  - "Swedbank|<b>\u20AC   </b>0.00|Unknown||\nSEB Pank|<b>\u20AC   </b>0.00||Unknown||\nLuminor
+    Bank|<b>\u20AC   </b>0.00||Unknown||\nLHV Pank|Unknown|Unknown||\nCoop Pank|Unknown|Unknown||\nCitadele
     Bank|Unknown|Unknown||"
   - 
   - 
@@ -4890,7 +4984,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'ANZ Bank|FJ$ 0.00|Unknown||
+  - 'ANZ Bank|<b>FJ$ </b>0.00|Unknown||
 
     Westpac Banking Corporation Fiji|Unknown|Unknown||
 
@@ -4953,8 +5047,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Forex|\u20AC 0.00|Unknown||\nNordea|Unknown|Unknown||\nOP Financial Group|Unknown|Unknown||\nDanske
-    Bank|Unknown|Unknown||\nHandelsbanken|Unknown|Unknown||\nAktia Bank|Unknown|Unknown||\nS-Bank|Unknown|Unknown||"
+  - "Forex|<b>\u20AC   </b>0.00|Unknown||\nNordea|Unknown|Unknown||\nOP Financial
+    Group|Unknown|Unknown||\nDanske Bank|Unknown|Unknown||\nHandelsbanken|Unknown|Unknown||\nAktia
+    Bank|Unknown|Unknown||\nS-Bank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -5012,11 +5107,13 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "BNP Paribas|\u20AC 0|Card Limit||\nCR Agricole|\u20AC 0|Card Limit||\nSociet\xE9
-    G\xE9nerale (SG)|\u20AC 0|Card Limit||\nC Nord|\u20AC 0|Card Limit||\nB populaire|\u20AC
-    0|Card Limit||\nAXA Banque|\u20AC 0|Card Limit||\nCR Mutuel|\u20AC 0|Card Limit||\nHSBC|\u20AC
-    0|Card Limit||\nCooperatif|\u20AC 0|Card Limit||\nBRED Banque|\u20AC 0|Card Limit||\nBanque
-    Postale|\u20AC 0|Card Limit||\nCIC|\u20AC 0|Card Limit||"
+  - "BNP Paribas|<b>\u20AC   </b>0.00|Card Limit||\nCR Agricole|<b>\u20AC   </b>0.00|Card
+    Limit||\nSociet\xE9 G\xE9nerale (SG)|<b>\u20AC   </b>0.00|Card Limit||\nC Nord|<b>\u20AC  
+    </b>0.00|Card Limit||\nB populaire|<b>\u20AC   </b>0.00|Card Limit||\nAXA Banque|<b>\u20AC  
+    </b>0.00|Card Limit||\nCR Mutuel|<b>\u20AC   </b>0.00|Card Limit||\nHSBC|<b>\u20AC  
+    </b>0.00|Card Limit||\nCooperatif|<b>\u20AC   </b>0.00|Card Limit||\nBRED Banque|<b>\u20AC  
+    </b>0.00|Card Limit||\nBanque Postale|<b>\u20AC   </b>0.00|Card Limit||\nCIC|<b>\u20AC  
+    </b>0.00|Card Limit||"
   - 
   - 
   - 
@@ -5743,9 +5840,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "BasisBank|\u20BE 0.00|Unknown||\nKSB Bank|\u20BE 2.00|Unknown||\nBank of Georgia|\u20BE
-    3.00|Unknown||\r\nLiberty Bank|\u20BE 3.00|Unknown||\nTBC Bank|Unknown|Unknown||\nCartu
-    Bank|Unknown|Unknown||"
+  - "BasisBank|<b>\u20BE  </b>0.00|Unknown||\nKSB Bank|<b>\u20BE  </b>2.00|Unknown||\nBank
+    of Georgia|<b>\u20BE  </b>3.00|Unknown||\nLiberty Bank|<b>\u20BE  </b>3.00|Unknown||\nTBC
+    Bank|Unknown|Unknown||\nCartu Bank|Unknown|Unknown||"
   - 
   - 
   - 
@@ -5801,11 +5898,12 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Nord|\u20AC 4|\u20AC 2000||\nLB|\u20AC 4|\u20AC 2000||\nLandesbank|\u20AC 4.55|\u20AC
-    2000||\nHypoVereins|Unknown|\u20AC 1000||\nPost Bank|\u20AC 5.99|\u20AC 1000||\nSparkasse|\u20AC
-    4.95|\u20AC 1000||\nVolksbank|\u20AC 4.95|\u20AC 1000||\nCommerzbank|\u20AC 5|\u20AC
-    500 - 2000||\nDeutschebank|\u20AC 3.95|Unknown||\nING|\u20AC 1.95 - 5.90|\u20AC
-    500||"
+  - "Nord|<b>\u20AC   </b>4.00|<b>\u20AC   </b>2K||\nLB|<b>\u20AC   </b>4.00|<b>\u20AC  
+    </b>2K||\nLandesbank|<b>\u20AC   </b>4.55|<b>\u20AC   </b>2K||\nHypoVereins|Unknown|<b>\u20AC  
+    </b>1K||\nPost Bank|<b>\u20AC   </b>5.99|<b>\u20AC   </b>1K||\nSparkasse|<b>\u20AC  
+    </b>4.95|<b>\u20AC   </b>1K||\nVolksbank|<b>\u20AC   </b>4.95|<b>\u20AC   </b>1K||\nCommerzbank|<b>\u20AC  
+    </b>5.00|<b>\u20AC   </b>500 - 2K||\nDeutschebank|<b>\u20AC   </b>3.95|Unknown||\nING|<b>\u20AC  
+    </b>1.95 - 5.90|<b>\u20AC   </b>500||"
   - 
   - 
   - 
@@ -5852,8 +5950,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Agricultural Development Bank (ADB)|GH\u20B5 10.00|Unknown||\nBarclays Bank
-    Ghana|Unknown|Unknown||\nEcobank Ghana|Unknown|Unknown||\nGCB Bank Limited|Unknown|Unknown||\nStandard
+  - "Agricultural Development Bank (ADB)|<b>GH\u20B5 </b>10.00|Unknown||\nBarclays
+    Bank Ghana|Unknown|Unknown||\nEcobank Ghana|Unknown|Unknown||\nGCB Bank Limited|Unknown|Unknown||\nStandard
     Chartered Bank Ghana|Unknown|Unknown||"
   - 
   - 
@@ -5909,9 +6007,10 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "HSBC|\u20AC 0.00|Unkown||\nPiraeus Bank|\u20AC 2|\u20AC 600||\nAlpha Bank|\u20AC
-    1.80|\u20AC 600 - 850||\nEurobank|\u20AC 1.80|\u20AC 600||\nAttica Bank|\u20AC
-    1.50|\u20AC 840||\nNational Bank of Greece|\u20AC 1.90|\u20AC 600||"
+  - "HSBC|<b>\u20AC   </b>0.00|Unkown||\nAttica Bank|<b>\u20AC   </b>1.50|<b>\u20AC  
+    </b>840||\nAlpha Bank|<b>\u20AC   </b>1.80|<b>\u20AC   </b>600 - 850||\nEurobank|<b>\u20AC  
+    </b>1.80|<b>\u20AC   </b>600||\nNational Bank of Greece|<b>\u20AC   </b>1.90|<b>\u20AC  
+    </b>600||\nPiraeus Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>600||"
   - 
   - 
   - 
@@ -6020,12 +6119,12 @@ MonoBehaviour:
 
     Guatemala relies heavily on cash payments. When paying with
     card a transactions fee might apply and they can be as high as 8%.'
-  - 'BI|Q 0.00|Q 2000||
+  - 'BI|<b>Q   </b>0.00|<b>Q   </b>2K||
 
-    Banco BAC|Q 0.00 - Q 40.00|Q 3000||
+    Banco BAC|<b>Q   </b>0.00 - 40.00|<b>Q  
+    </b>3K||
 
-    5B|Q 31.20
-    - Q 67.00|Q 2000||
+    5B|<b>Q   </b>31.20 - 67.00|<b>Q   </b>2K||
 
     Banco de Guatemala|Unknown|Unknown||'
   - 
@@ -6083,39 +6182,54 @@ MonoBehaviour:
   - "Pepi\xE1n is a rich, spiced stew made with chicken or beef, simmered in a sauce
     of roasted tomatoes, peppers, and seeds, creating a deep, complex flavor often
     served with rice."
-  - Uber avalible in most cities pay by cash because the driver might cancel by card.
-  - 'Fly into Guatemala airpoirt or go by bus from mexico in the north or by bus
-    from Belize in the east
+  - '<size=125%><b>Taxi Service</b></size>
 
 
-    Chicken busses Q10 price
+    <b>Uber</b>
+
+    Uber is avalible
+    in most cities. It''s recomended to pay by cash because the driver might cancel
+    if you book it with card.'
+  - '<size=125%><b>Chicken busses</b></size>
+
+    Local busses are called ""Chicken
+    busses"" and usually cost around <b>Q  </b>10.
 
 
-    airport departure
-    tax of 30 US dollars or the same in GTQ
+    <size=125%><b>Airport </b></size>
+
+    Airports
+    have a departure tax of <b>$  </b>30 or the equivalent in <b>Q  </b>
 
 
-    Transport takes longer because
-    of the windy roads.
 
+    <size=125%><b>Roads</b></size>
 
-    might get car sickness or altitude sickness'
+    Traveling
+    by road may take longer due to the winding routes. Additionally, be prepared
+    for potential car sickness or altitude sickness.'
   - 
   - 
-  - isn't common or expected in Guatemala
   - 
-  - 'Uber: Some Uber drivers may ask for more money than what''s shown on the app.
+  - Tipping is uncommon in Guatemala but always appreciated.
+  - 'Uber:
+
+    Be aware that some Uber drivers in Guatemala might request more
+    money than the amount shown in the app.
 
     
 
     Buses:
-    Some sellers might give wrong info and sell the wrong buses.
 
-    
+    Occasionally,
+    sellers may provide incorrect information and sell tickets for the wrong buses.
+
 
     Fake
-    Bookings: Sometimes the people you book with aren''t the ones you actually travel
-    with, and there''s no one to hold accountable.'
+    Bookings:
+
+    Sometimes the people you book with aren''t the ones you actually
+    travel with, and there''s no one to hold accountable.'
   - Altitude Sickness
   - 
   - 
@@ -6327,7 +6441,8 @@ MonoBehaviour:
   - 
   - 
   - Soupe joumou
-  - 
+  - Soupe Joumou is a traditional pumpkin soup made with beef, vegetables, and spices,
+    creating a rich and flavorful dish often enjoyed as a symbol of freedom and celebration.
   - 
   - 
   - 
@@ -6372,7 +6487,7 @@ MonoBehaviour:
 
     Certain local establishments might not accept large bills
     or may lack change for them.'
-  - 'Banco Atlantida|L 0.00|L 230,000||
+  - 'Banco Atlantida|<b>L   </b>0.00|<b>L   </b>230K||
 
     Banco Ficohsa|Unknown|Unknown||
 
@@ -6394,10 +6509,15 @@ MonoBehaviour:
   - 
   - 
   - "plato t\xEDpico"
+  - "Plato T\xEDpico is a traditional meal featuring grilled meat, refried beans,
+    plantains, rice, cheese, and tortillas, offering a hearty and diverse array of
+    flavors."
   - 
-  - 
-  - Adresses might be different than what youre used to especially in non touristic
-    areas.
+  - '<size=125%><b>Adresses</b></size>
+
+    Adresses might be different than what
+    youre used to especially in non touristic areas. Making it sometimes difficult
+    to get where you want to go.'
   - 
   - 
   - 
@@ -6465,24 +6585,25 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - 'otpbank|Ft 0|Ft 1500,000|When closed the door can still be opned by swiping
-    your card|
+  - 'otpbank|<b>Ft  </b>0.00|<b>Ft  </b>1,5M|When closed the door can still be opned
+    by swiping your card|
 
-    Raiffeisen Bank|Ft 0|Ft 1500,000||
+    Raiffeisen Bank|<b>Ft  </b>0.00|<b>Ft  </b>1,5M||
 
-    Sberbank|Ft 0|Unknown||
+    Sberbank|<b>Ft 
+    </b>0.00|Unknown||
 
-    Budapest
-    bank|Ft 0|Unknown||
+    Budapest bank|<b>Ft  </b>0.00|Unknown||
 
-    MKB|Ft 0|Unknown||
+    MKB|<b>Ft 
+    </b>0.00|Unknown||
 
-    CIB Bank|Ft 0|Unknown||
+    CIB Bank|<b>Ft  </b>0.00|Unknown||
 
-    Unicreditbank|Ft
-    0|Ft 1500,000||
+    Unicreditbank|<b>Ft 
+    </b>0.00|<b>Ft  </b>1,5M||
 
-    Erste Bank|Ft 1,200|Ft 1500,000||'
+    Erste Bank|<b>Ft  </b>1,2K|<b>Ft  </b>1,5M||'
   - 
   - Cheap alchohol!
   - Corruption is quite high.
@@ -6490,12 +6611,20 @@ MonoBehaviour:
   - 
   - 
   - goulash
-  - 
-  - 'Taxi app: Bolt
+  - Goulash is a savory stew made with beef, onions, and paprika, simmered with potatoes
+    and other vegetables to create a rich and hearty dish.
+  - '<size=125%><b>Taxi Service</b></size>
 
-    Food App: Bolt
+    <b>Bolt</b>
 
-    Food App: Wolt'
+
+    <size=125%><b>Food
+    Delivery</b></size>
+
+    <b>Bolt</b>
+
+
+    <b>Wolt</b>'
   - 
   - 
   - 
@@ -6541,13 +6670,13 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - 'Landsbankin|1%|Kr 50,000 - 300,000|Minimum withdrawl fee of Kr 300|
+  - 'Landsbankin|1%|<b>Kr  </b>50K - 300K|Minimum withdrawl fee of <b>Kr  </b>300|
 
-    Islandsbankin|1%|Kr
-    150,000 - 300,000|Minimum withdrawl fee of Kr 275|
+    Islandsbankin|1%|<b>Kr 
+    </b>150K - 300K|Minimum withdrawl fee of <b>Kr  </b>275|
 
-    Arion Bank|Kr 275 + 1.1%|Kr
-    300,000||'
+    Arion Bank|<b>Kr 
+    </b>275 + 1.1%|<b>Kr  </b>300K||'
   - 
   - 
   - 
@@ -6555,7 +6684,9 @@ MonoBehaviour:
   - 
   - 
   - "H\xE1karl"
-  - 
+  - "H\xE1karl is a traditional Icelandic dish consisting of fermented shark, known
+    for its strong, pungent flavor and distinctive ammonia-rich aroma, often served
+    in small bites."
   - 
   - 
   - 
@@ -6593,16 +6724,19 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "State bank India (SBI)|\u20B9 0.00|\u20B9 10,000 ||\nBank of Baroda|\u20B9 0.00|\u20B9
-    10,000 ||\nCanara bank|\u20B9 0.00|Unknown||\nCenral Bank |\u20B9 0.00|\u20B9
-    10,000 ||\nIDBI Bank |\u20B9 0.00|\u20B9 10,000 ||\nDCB Bank |\u20B9 0.00|\u20B9
-    10,000 ||\nHSBC |\u20B9 0.00|\u20B9 10,000 ||\nUnion Bank |\u20B9 0.00|\u20B9
-    10,000 ||\nPunjab NB |\u20B9 0.00 - 150 |\u20B9 10,000 ||\nCanara Bank |\u20B9
-    0.00 - 200 |\u20B9 10,000 ||\nHDFC Bank |\u20B9 0.00 - 200 |\u20B9 10,000 ||\nICICI
-    Bank |\u20B9 200 |\u20B9 10,000 ||\nKotak Bank |\u20B9 200 |\u20B9 10,000 ||\nIndusind
-    Bank |\u20B9 200 |\u20B9 10,000 ||\nCitiBank |\u20B9 200 |\u20B9 10,000 ||\nFederal
-    Bank |\u20B9 235 |\u20B9 10,000 ||\nAxis Bank |\u20B9 300 |\u20B9 10,000 ||\nStan
-    Chart |\u20B9 335 |\u20B9 10,000 ||"
+  - "State bank India (SBI)|<b>\u20B9   </b>0.00|<b>\u20B9   </b>10K||\nBank of Baroda|<b>\u20B9  
+    </b>0.00|<b>\u20B9   </b>10K||\nCanara bank|<b>\u20B9   </b>0.00|Unknown||\nCenral
+    Bank |<b>\u20B9   </b>0.00|<b>\u20B9   </b>10K||\nIDBI Bank |<b>\u20B9   </b>0.00|<b>\u20B9  
+    </b>10K||\nDCB Bank |<b>\u20B9   </b>0.00|<b>\u20B9   </b>10K||\nHSBC |<b>\u20B9  
+    </b>0.00|<b>\u20B9   </b>10K||\nUnion Bank |<b>\u20B9   </b>0.00|<b>\u20B9  
+    </b>10K||\nPunjab NB |<b>\u20B9   </b>0.00 - 150 |<b>\u20B9   </b>10K||\nCanara
+    Bank |<b>\u20B9   </b>0.00 - 200 |<b>\u20B9   </b>10K||\nHDFC Bank |<b>\u20B9  
+    </b>0.00 - 200 |<b>\u20B9   </b>10K||\nICICI Bank |<b>\u20B9   </b>200 |<b>\u20B9  
+    </b>10K||\nKotak Bank |<b>\u20B9   </b>200 |<b>\u20B9   </b>10K||\nIndusind Bank
+    |<b>\u20B9   </b>200 |<b>\u20B9   </b>10K||\nCitiBank |<b>\u20B9   </b>200 |<b>\u20B9  
+    </b>10K||\nFederal Bank |<b>\u20B9   </b>235 |<b>\u20B9   </b>10K||\nAxis Bank
+    |<b>\u20B9   </b>300 |<b>\u20B9   </b>10K||\nStan Chart |<b>\u20B9   </b>335
+    |<b>\u20B9   </b>10K||"
   - 
   - 
   - 
@@ -6610,7 +6744,8 @@ MonoBehaviour:
   - 
   - 
   - Khichdi
-  - 
+  - Khichdi is a comforting dish made from rice and lentils cooked together with
+    spices and vegetables, resulting in a warm, savory porridge-like consistency.
   - 
   - 
   - 
@@ -6648,34 +6783,35 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'BRI|Rp 0|Rp 2,500,000||
+  - 'BRI|<b>Rp  </b>0.00|<b>Rp  </b>2,5M||
 
-    CIMB|Rp 0|Rp 3,000,000||
-
-    Bank Mandiri|Rp
-    0|Rp 3,000,000||
-
-    Stan Chart|Rp 0|Unknown||
-
-    Common Wealth|Rp 0|Unknown||
+    CIMB|<b>Rp  </b>0.00|<b>Rp  </b>3M||
 
     Bank
-    Mandiri|Rp 0 - 50,000|Rp 1,250,000||
+    Mandiri|<b>Rp  </b>0.00|<b>Rp  </b>3M||
 
-    BCA|Rp 0 - 25,000|Rp 2,500,000||
+    Stan Chart|<b>Rp  </b>0.00|Unknown||
+
+    Common
+    Wealth|<b>Rp  </b>0.00|Unknown||
+
+    BCA|<b>Rp  </b>0.00 - 25K|<b>Rp  </b>2,5M||
 
     Bank
-    Danamon|Rp 0 - 25,000|Rp 2,000,000||
+    Danamon|<b>Rp  </b>0.00 - 25K|<b>Rp  </b>2M||
 
-    Permata Bank|Rp 0 - 50,000|Unknown||
+    HSBC|<b>Rp  </b>0.00 - 30K|<b>Rp 
+    </b>2,5M||
 
-    HSBC|Rp
-    0 - 30,000|Rp 2,500,000||
+    BTN|<b>Rp  </b>0.00 - 30K|Unknown||
 
-    BTN|Rp 0 - 30,000|Unknown||
+    Bank Mandiri|<b>Rp 
+    </b>0.00 - 50K|<b>Rp  </b>1,25M||
 
-    BTNPN|Rp 50,000
-    - 100,000|Rp 1,250,000 - 2,500,000||'
+    Permata Bank|<b>Rp  </b>0.00 - 50K|Unknown||
+
+    BTNPN|<b>Rp 
+    </b>50K - 100K|<b>Rp  </b>1,25M - 2,5M||'
   - 
   - 
   - 
@@ -6683,7 +6819,9 @@ MonoBehaviour:
   - 
   - 
   - Nasi goreng
-  - 
+  - Nasi Goreng is a popular fried rice dish cooked with a blend of spices, vegetables,
+    and often meat or shrimp, topped with a fried egg for a flavorful and satisfying
+    meal.
   - 
   - 
   - 
@@ -6746,7 +6884,9 @@ MonoBehaviour:
   - 
   - 
   - chelow kabab
-  - 
+  - Chelow Kabab is a classic dish featuring succulent grilled meat, usually lamb
+    or beef, served with saffron-infused rice, grilled tomatoes, and a side of butter
+    for a rich and flavorful experience.
   - 
   - 
   - 
@@ -6807,7 +6947,9 @@ MonoBehaviour:
   - 
   - 
   - Masgouf
-  - 
+  - Masgouf is a traditional dish featuring grilled carp seasoned with spices and
+    marinated in tamarind, served with rice and vegetables for a flavorful and smoky
+    taste.
   - 
   - 
   - 
@@ -6853,10 +6995,11 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "AIB|\u20AC 0|Card Limit||\nBank Ireland|\u20AC 0|Card Limit||\nPerm TSB|\u20AC
-    0|Card Limit||\nDanske Bank|\u20AC 0|Card Limit||\nEBS|\u20AC 0|Card Limit||\nKBC
-    Bank|\u20AC 0|Card Limit||\nNationwide|\u20AC 0|Card Limit||\nHSBC|\u20AC 0|Card
-    Limit||\nRBS|\u20AC 0|Card Limit||"
+  - "AIB|<b>\u20AC   </b>0.00|Card Limit||\nBank Ireland|<b>\u20AC   </b>0.00|Card
+    Limit||\nPerm TSB|<b>\u20AC   </b>0.00|Card Limit||\nDanske Bank|<b>\u20AC  
+    </b>0.00|Card Limit||\nEBS|<b>\u20AC   </b>0.00|Card Limit||\nKBC Bank|<b>\u20AC  
+    </b>0.00|Card Limit||\nNationwide|<b>\u20AC   </b>0.00|Card Limit||\nHSBC|<b>\u20AC  
+    </b>0.00|Card Limit||\nRBS|<b>\u20AC   </b>0.00|Card Limit||"
   - 
   - 
   - 
@@ -6864,7 +7007,8 @@ MonoBehaviour:
   - 
   - 
   - Irish Stew
-  - 
+  - Irish Stew is a hearty dish made with lamb or beef, potatoes, carrots, and onions,
+    slow-cooked to create a rich and comforting meal.
   - 
   - 
   - 
@@ -6902,8 +7046,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Bank Hapoalim|\u20AA 0.00|Unknown||\nBank Leumi|Unknown|Unknown||\nIsrael Discount
-    Bank|Unknown|Unknown||\nFirst International Bank of Israel|Unknown|Unknown||\nMizrahi
+  - "Bank Hapoalim|<b>\u20AA    </b>0.00|Unknown||\nBank Leumi|Unknown|Unknown||\nIsrael
+    Discount Bank|Unknown|Unknown||\nFirst International Bank of Israel|Unknown|Unknown||\nMizrahi
     Tefahot Bank|Unknown|Unknown||\nMercantile Discount Bank|Unknown|Unknown||\nUnion
     Bank of Israel|Unknown|Unknown||"
   - 
@@ -6913,7 +7057,9 @@ MonoBehaviour:
   - 
   - 
   - Falafel
-  - 
+  - Falafel are crispy, deep-fried balls or patties made from ground chickpeas or
+    fava beans, seasoned with herbs and spices, often served in pita bread with fresh
+    vegetables and tahini sauce.
   - 
   - 
   - 
@@ -6934,9 +7080,7 @@ MonoBehaviour:
   - Italy
   - Welcome to Italy, where history, art, and culinary delights converge. Explore
     ancient ruins in Rome, marvel at Renaissance masterpieces in Florence, or wander
-    through charming medieval villages in Tuscany. Indulge in world-renowned cuisine,
-    from creamy gelato to savory pasta dishes. Whether sipping espresso in a bustling
-    piazza or cruising along the stunning Amalfi Coast, Italy offers a sensory journey
+    through charming medieval villages in Tuscany. Italy offers a sensory journey
     steeped in culture and tradition.
   - Type C, F, L
   - 230 V
@@ -6961,14 +7105,17 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "UniCredit|\u20AC 0 - 5|\u20AC 250||\nCR Agricole|\u20AC 0 - 1.5|\u20AC 250||\nPpd
-    Sondrio|\u20AC 0|\u20AC 1000||\nBCC Roma|\u20AC 0|Unknown||\nPp di Bari|\u20AC
-    0|\u20AC 250||\nBPER Banca|\u20AC 0|\u20AC 250||\nIntesa Sp|\u20AC 4 - 4.75|\u20AC
-    250 - 500||\nCredem|\u20AC 0|\u20AC 250 - 500||\nMediolanum|\u20AC 0|\u20AC 500||\nBNL|\u20AC
-    0 - 3|\u20AC 500 - 2000||\nBanco Desio|\u20AC 0|\u20AC 250||\nM Pashi DS|\u20AC
-    0|\u20AC 250||\nPoste Italy|\u20AC 0|Card Limit||\nBanca Sella|Unknown|\u20AC
-    1000||\nBanco BPM|\u20AC 0|\u20AC 1000||\nBanca di Asti|\u20AC 0|\u20AC 250 -
-    500||"
+  - "Ppd Sondrio|<b>\u20AC   </b>0.00|<b>\u20AC   </b>1K||\nBCC Roma|<b>\u20AC  
+    </b>0.00|Unknown||\nPp di Bari|<b>\u20AC   </b>0.00|<b>\u20AC   </b>250||\nBPER
+    Banca|<b>\u20AC   </b>0.00|<b>\u20AC   </b>250||\nCredem|<b>\u20AC   </b>0.00|<b>\u20AC  
+    </b>250 - 500||\nMediolanum|<b>\u20AC   </b>0.00|<b>\u20AC   </b>500||\nBanco
+    Desio|<b>\u20AC   </b>0.00|<b>\u20AC   </b>250||\nM Pashi DS|<b>\u20AC   </b>0.00|<b>\u20AC  
+    </b>250||\nPoste Italy|<b>\u20AC   </b>0.00|Card Limit||\nBanca Sella|Unknown|<b>\u20AC  
+    </b>1K||\nBanco BPM|<b>\u20AC   </b>0.00|<b>\u20AC   </b>1K||\nBanca di Asti|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>250 - 500||\nCR Agricole|<b>\u20AC   </b>0.00 - 1.50|<b>\u20AC  
+    </b>250||\nBNL|<b>\u20AC   </b>0.00 - 3.00|<b>\u20AC   </b>500 - 2K||\nUniCredit|<b>\u20AC  
+    </b>0.00 - 5.00|<b>\u20AC   </b>250||\nIntesa Sp|<b>\u20AC   </b>4.00 - 4.75|<b>\u20AC  
+    </b>250 - 500||"
   - 
   - 
   - 
@@ -6976,7 +7123,9 @@ MonoBehaviour:
   - 
   - 
   - Ragu alla Bolognese
-  - 
+  - Ragu alla Bolognese is a rich, slow-cooked meat sauce made with beef or pork,
+    tomatoes, onions, and wine, often served over pasta for a deeply flavorful and
+    satisfying meal.
   - 
   - 
   - 
@@ -7049,7 +7198,9 @@ MonoBehaviour:
   - 
   - 
   - Ackee and saltfish
-  - 
+  - "Ackee and Saltfish is a traditional dish featuring salted cod saut\xE9ed with
+    ackee fruit, onions, peppers, and spices, creating a flavorful and savory combination
+    often served with dumplings or fried plantains."
   - 
   - 
   - 
@@ -7087,11 +7238,13 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Mizuho Bank|\xA5 0 - 220|\xA5 50,000||\nResona Bank|\xA5 0 - 220|\xA5 500,000||\nSeven
-    Bank|\xA5 0 - 220|\xA5 30,000 - 100,000||\nJapan Post|\xA5 0 - 220|\xA5 50,000||\nAeon
-    Bank|\xA5 0 - 220|\xA5 50,000||\nLawson Bank|\xA5 0 - 110|\xA5 50,000||\nSMBC|\xA5
-    110 - 220|\xA5 10,000 - 50,000||\nMUFG|\xA5 110 - 220|\xA5 10,000 - 50,000||\nE-net|\xA5
-    110 - 220|\xA5 40,000 - 100,000||"
+  - "Mizuho Bank|<b>\xA5   </b>0.00 - 220|<b>\xA5   </b>50K||\nResona Bank|<b>\xA5  
+    </b>0.00 - 220|<b>\xA5   </b>500K||\nSeven Bank|<b>\xA5   </b>0.00 - 220|<b>\xA5  
+    </b>30K - 100K||\nJapan Post|<b>\xA5   </b>0.00 - 220|<b>\xA5   </b>50K||\nAeon
+    Bank|<b>\xA5   </b>0.00 - 220|<b>\xA5   </b>50K||\nLawson Bank|<b>\xA5   </b>0.00
+    - 110|<b>\xA5   </b>50K||\nSMBC|<b>\xA5   </b>110 - 220|<b>\xA5   </b>10K - 50K||\nMUFG|<b>\xA5  
+    </b>110 - 220|<b>\xA5   </b>10K - 50K||\nE-net|<b>\xA5   </b>110 - 220|<b>\xA5  
+    </b>40K - 100K||"
   - 
   - 
   - 
@@ -7099,7 +7252,9 @@ MonoBehaviour:
   - 
   - 
   - Curry with rice
-  - 
+  - Japanese Curry with Rice is a comforting dish featuring a thick, mildly spicy
+    curry sauce with chunks of meat and vegetables, served over fluffy rice for a
+    rich and satisfying meal.
   - 
   - 
   - 
@@ -7166,7 +7321,9 @@ MonoBehaviour:
   - 
   - 
   - Mansaf
-  - 
+  - Mansaf is a traditional Jordanian dish consisting of lamb cooked in a yogurt
+    sauce, served over rice and garnished with almonds and pine nuts, offering a
+    rich and flavorful meal.
   - 
   - 
   - 
@@ -7204,7 +7361,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Halyk Bank|\u043B\u0432 0.00|Unknown||\nKazkommertsbank|Unknown|Unknown||\nSberbank|Unknown|Unknown||\nBank
+  - "Halyk Bank|<b>\u043B\u0432  </b>0.00|Unknown||\nKazkommertsbank|Unknown|Unknown||\nSberbank|Unknown|Unknown||\nBank
     CenterCredit|Unknown|Unknown||\nATFBank|Unknown|Unknown||\nEurasian Bank|Unknown|Unknown||\nBank
     RBK|Unknown|Unknown||"
   - 
@@ -7214,7 +7371,9 @@ MonoBehaviour:
   - 
   - 
   - besbarmaq
-  - 
+  - Beshbarmak is a traditional Kazakh dish featuring boiled meat like lamb or beef.
+    Served over flat noodles and topped with onions and a savory broth for a hearty
+    and flavorful meal.
   - 
   - 
   - 
@@ -7252,36 +7411,38 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Eco Bank|KSh 0|KSh 40,000||
+  - 'Eco Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    Absa Bank|$ 4.30|KSh 40,000||
+    Absa Bank|<b>$   </b>4.30|<b>KSh
+    </b>40K||
 
-    DTB|KSh
-    0|KSh 40,000||
+    DTB|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    Equity Bank|KSh 0|KSh 40,000||
+    Equity Bank|<b>KSh </b>0.00|<b>KSh
+    </b>40K||
 
-    Stanbic Bank|KSh 300
-    - 413|KSh 40,000||
+    Stanbic Bank|<b>KSh </b>300 - 413|<b>KSh </b>40K||
 
-    National Bank|KSh 0|KSh 40,000||
+    National
+    Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    Prime Bank|KSh
-    0|KSh 40,000||
+    Prime Bank|<b>KSh </b>0.00|<b>KSh
+    </b>40K||
 
-    Gulf African Bank|KSh 0|KSh 40,000||
+    Gulf African Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    I&M Bank|KSh 0|KSh
-    40,000||
+    I&M Bank|<b>KSh
+    </b>0.00|<b>KSh </b>40K||
 
-    NCBA Bank|KSh 0|KSh 40,000||
+    NCBA Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    Sidian Bank|KSh 0|KSh 40,000||
+    Sidian
+    Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    GT
-    Bank|KSh 0|KSh 40,000||
+    GT Bank|<b>KSh </b>0.00|<b>KSh </b>40K||
 
-    KCB|$ 4|KSh 40,000||'
+    KCB|<b>$  
+    </b>4.00|<b>KSh </b>40K||'
   - 
   - 
   - 
@@ -7289,7 +7450,9 @@ MonoBehaviour:
   - 
   - 
   - Ugali
-  - 
+  - Ugali is a staple side dish made from maize flour cooked with water until thick
+    and dough-like, serving as a neutral base that accompanies stews, vegetables,
+    and meats.
   - 
   - 
   - 
@@ -7341,7 +7504,8 @@ MonoBehaviour:
   - 
   - 
   - 'Palusami '
-  - 
+  - Palusami is a dish made from taro leaves cooked in coconut milk, often with onions
+    and meat or fish, creating a creamy, flavorful, and aromatic dish.
   - 
   - 
   - 
@@ -7390,7 +7554,9 @@ MonoBehaviour:
   - 
   - 
   - Flija
-  - 
+  - Flija is a traditional layered pastry made with thin crepes and a savory mixture
+    of cream, yogurt, and sometimes meat or vegetables, baked to a crispy, golden
+    perfection.
   - 
   - 
   - 
@@ -7427,7 +7593,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Al Ahli Bank|KD 0.00|Unknown||
+  - 'Al Ahli Bank|<b>KD  </b>0.00|Unknown||
 
     National Bank of Kuwait|Unknown|Unknown||
 
@@ -7447,7 +7613,8 @@ MonoBehaviour:
   - 
   - 
   - Machboos Laham
-  - 
+  - Machboos Laham is a spiced rice dish with tender lamb, cooked with aromatic spices,
+    tomatoes, and vegetables, offering a rich and flavorful meal.
   - 
   - 
   - 
@@ -7484,9 +7651,10 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "KICB Bank|\u043B\u0432 0.00|\u043B\u0432 8000||\nDosredobank |\u043B\u0432 0.00|\u043B\u0432
-    2000||\nBai Tushum Bank|Unknown|Unknown||\nOptima Bank|Unknown|Unknown||\nKyrgyz
-    Investment and Credit Bank|Unknown|Unknown||\nDemir Kyrgyz International Bank|Unknown|Unknown||\nKyrgyzstan|Unknown|Unknown||\nKompanion
+  - "KICB Bank|<b>\u043B\u0432  </b>0.00|<b>\u043B\u0432  </b>8K||\nDosredobank |<b>\u043B\u0432 
+    </b>0.00|<b>\u043B\u0432  </b>2K||\nBai Tushum Bank|Unknown|Unknown||\nOptima
+    Bank|Unknown|Unknown||\nKyrgyz Investment and Credit Bank|Unknown|Unknown||\nDemir
+    Kyrgyz International Bank|Unknown|Unknown||\nKyrgyzstan|Unknown|Unknown||\nKompanion
     Bank|Unknown|Unknown||"
   - 
   - 
@@ -7495,7 +7663,9 @@ MonoBehaviour:
   - 
   - 
   - Beshbarmak
-  - 
+  - Beshbarmak is a traditional Kyrgyz dish featuring boiled meat (usually lamb or
+    beef) served over flat noodles and topped with onions, often enjoyed with a flavorful
+    broth.
   - 
   - 
   - 
@@ -7532,9 +7702,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "LDB|\u20AD 0 - 40,000|\u20AD 1,500,000||\nLaoViet Bank|\u20AD 20,000|\u20AD
-    1,000,000||\nPhongsavanh|\u20AD 20,000|\u20AD 1,000,000||\nBFL|\u20AD 40,000|\u20AD
-    2,000,000||\nBCEL|\u20AD 25,000 - 30,000|\u20AD 2,000,000||"
+  - "LDB|<b>\u20AD   </b>0 - 40K|<b>\u20AD   </b>1,500K||\nLaoViet Bank|<b>\u20AD  
+    </b>20K|<b>\u20AD   </b>1M||\nPhongsavanh|<b>\u20AD   </b>20K|<b>\u20AD   </b>1M||\nBFL|<b>\u20AD  
+    </b>40K|<b>\u20AD   </b>2M||\nBCEL|<b>\u20AD   </b>25K - 30K|<b>\u20AD   </b>2M||"
   - 
   - 
   - 
@@ -7542,7 +7712,9 @@ MonoBehaviour:
   - 
   - 
   - Larb
-  - 
+  - Larb is a flavorful, spicy salad made with minced meat like chicken, beef, or
+    pork and mixed with fresh herbs, lime juice, and fish sauce, creating a tangy
+    and aromatic dish.
   - 
   - 
   - 
@@ -7604,7 +7776,9 @@ MonoBehaviour:
   - 
   - 
   - "Pel\u0113kie zir\u0146i ar spe\u0137i"
-  - 
+  - "Pel\u0113kie Zir\u0146i ar Spe\u0137i is a traditional Latvian dish featuring
+    grey peas cooked with savory bacon, creating a hearty and flavorful combination
+    often enjoyed as a comforting meal."
   - 
   - 
   - 
@@ -7653,7 +7827,9 @@ MonoBehaviour:
   - 
   - 
   - Kibbeh
-  - 
+  - Kibbeh is a traditional dish made from spiced ground meat (usually lamb or beef)
+    mixed with bulgur, shaped into patties or spheres, and either baked or fried,
+    often served with yogurt or salad.
   - 
   - 
   - 
@@ -7710,7 +7886,9 @@ MonoBehaviour:
   - 
   - 
   - Pap-pap
-  - 
+  - Pap-pap is a traditional dish made from maize meal, cooked to a thick, porridge-like
+    consistency, often served with meat, vegetables, or stews for a hearty and filling
+    meal.
   - 
   - 
   - 
@@ -7764,8 +7942,11 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Dumboy '
-  - 
+  - Dumboy
+  - 'Dumboy is a traditional Liberian dish made from pounded cassava or yams, often
+    served with a rich, spicy soup or stew, creating a hearty and flavorful meal.
+
+'
   - 
   - 
   - 
@@ -7819,8 +8000,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Couscous '
-  - 
+  - Couscous
+  - Couscous is a North African dish made from steamed semolina wheat granules, often
+    served with a savory stew of meat and vegetables, creating a light yet flavorful
+    and satisfying meal.
   - 
   - 
   - 
@@ -7875,7 +8058,9 @@ MonoBehaviour:
   - 
   - 
   - "K\xE4skn\xF6pfle"
-  - 
+  - "K\xE4skn\xF6pfle is a traditional dish featuring soft egg noodles mixed with
+    melted cheese and often topped with crispy onions, creating a rich and comforting
+    meal."
   - 
   - 
   - 
@@ -7936,8 +8121,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 'Cepelinai '
-  - 
+  - Cepelinai
+  - Cepelinai are large, potato-based dumplings filled with meat or cheese, typically
+    served with sour cream and bacon, offering a hearty and flavorful meal.
   - 
   - 
   - 
@@ -7984,7 +8170,8 @@ MonoBehaviour:
   - 
   - 
   - Judd mat Gaardebounen
-  - 
+  - Judd mat Gaardebounen is a traditional dish featuring smoked pork neck served
+    with broad beans in a savory sauce, creating a hearty and flavorful meal.
   - 
   - 
   - 
@@ -8032,7 +8219,8 @@ MonoBehaviour:
   - 
   - 
   - 'Romazava '
-  - 
+  - Romazava is a traditional Malagasy stew made with beef or pork and a mix of greens,
+    such as spinach and mustard greens, cooked in a savory broth with aromatic spices.
   - 
   - 
   - 
@@ -8094,7 +8282,9 @@ MonoBehaviour:
   - 
   - 
   - Nsima
-  - 
+  - Nsima is a staple dish made from maize flour cooked with water to a thick, porridge-like
+    consistency, often served with meat, vegetables, or spicy relishes for a hearty
+    meal.
   - 
   - 
   - 
@@ -8131,33 +8321,36 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'UOB|RM 0|Unknown||
+  - 'Stan Chart|<b>RM   </b>0.00|<b>RM   </b>3K||
 
-    OCBC Bank|RM 0|RM 2000||
+    OCBC Bank|<b>RM   </b>0.00|<b>RM  
+    </b>2K||
 
-    Stan Chart|RM 0|RM 3000||
+    RHB Bank|<b>RM   </b>0.00|<b>RM   </b>2K||
+
+    UOB|<b>RM   </b>0.00|Unknown||
 
     Allience
-    Bank|RM 0 - 8|RM 1500||
+    Bank|<b>RM   </b>0.00 - 8.00|<b>RM   </b>1,5K||
 
-    Public Bank|RM 0 - 10|Unknown||
+    Public Bank|<b>RM   </b>0.00
+    - 10.00|Unknown||
 
-    CIMB|RM 0 -
-    10|Unknown||
+    CIMB|<b>RM   </b>0.00 - 10.00|Unknown||
 
-    AM Bank|RM 0 - 10|RM 1500||
+    AM Bank|<b>RM  
+    </b>0.00 - 10.00|<b>RM   </b>1,5K||
 
-    HSBC|RM 0 - 10|RM 5000||
+    HSBC|<b>RM   </b>0.00 - 10.00|<b>RM  
+    </b>5K||
 
-    Hong
-    Leong|RM 0 - 12|RM 2000||
+    Hong Leong|<b>RM   </b>0.00 - 12.00|<b>RM   </b>2K||
 
-    RHB Bank|RM 0|RM 2000||
+    Affin
+    Bank|<b>RM   </b>12.00|<b>RM   </b>1,5K||
 
-    Affin Bank|RM 12|RM
-    1500||
-
-    Simpanan Bank|RM 12|RM 1500||'
+    Simpanan Bank|<b>RM   </b>12.00|<b>RM  
+    </b>1,5K||'
   - 
   - 
   - 
@@ -8165,7 +8358,9 @@ MonoBehaviour:
   - 
   - 
   - Nasi Lemak
-  - 
+  - Nasi Lemak is a traditional Malaysian dish consisting of fragrant coconut rice
+    served with spicy sambal, crispy anchovies, peanuts, boiled egg, and cucumber,
+    often accompanied by rendang or other curries.
   - 
   - 
   - 
@@ -8202,25 +8397,26 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Maldives Bank|(Rf)100|(Rf)2000||
+  - 'Islamic Bank|(Rf) 0.00|(Rf) 2K||
 
-    MCB|(Rf) 100|Unknown||
+    Habib Bank|(Rf) 0.00 - 2.00|(Rf) 2K|||
 
-    Islamic Bank|(Rf)
-    0|(Rf) 2000||
+    CBM|(Rf)
+    0.00 - 100|(Rf) 2K||
 
-    Habib Bank|(Rf) 0 - 2|(Rf) 2000|||
+    Maldives Bank|(Rf) 100|(Rf) 2K||
 
-    CBM|(Rf) 100 - 0|(Rf)
-    2000||'
+    MCB|(Rf) 100|Unknown||'
   - 
   - 
   - 
   - 
   - 
   - 
-  - 'Huni '
-  - 
+  - Huni
+  - Huni is a traditional Maldivian dish made from grated coconut mixed with onion,
+    chili, and sometimes tuna, often served with flatbread or as a side for a flavorful
+    and aromatic taste.
   - 
   - 
   - 
@@ -8275,7 +8471,9 @@ MonoBehaviour:
   - 
   - 
   - Tiguadege Na
-  - 
+  - Tiguadege Na is a hearty Mali stew made with meat (usually beef or lamb) simmered
+    with vegetables and spices, creating a rich, savory dish often enjoyed with rice
+    or millet.
   - 
   - 
   - 
@@ -8320,10 +8518,13 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "HSBC Malta|\u20AC2|\u20AC500||\nBank of Valletta|\u20AC2|\u20AC500||\nAPS Bank|\u20AC2|\u20AC500||\nBNF
-    Bank|\u20AC2|\u20AC500||\nFIMBank|\u20AC2|\u20AC500||\nMeDirect Bank|\u20AC2|\u20AC500||\nSparkasse
-    Bank Malta|\u20AC2|\u20AC500||\nLombard Bank Malta|\u20AC2|\u20AC500||\nBanif
-    Bank|\u20AC2|\u20AC500||\nCredorax Bank|\u20AC2|\u20AC500||"
+  - "HSBC Malta|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nBank of Valletta|<b>\u20AC  
+    </b>2.00|<b>\u20AC   </b>500||\nAPS Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nBNF
+    Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nFIMBank|<b>\u20AC   </b>2.00|<b>\u20AC  
+    </b>500||\nMeDirect Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nSparkasse
+    Bank Malta|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nLombard Bank Malta|<b>\u20AC  
+    </b>2.00|<b>\u20AC   </b>500||\nBanif Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||\nCredorax
+    Bank|<b>\u20AC   </b>2.00|<b>\u20AC   </b>500||"
   - 
   - 
   - 
@@ -8331,7 +8532,9 @@ MonoBehaviour:
   - 
   - 
   - Stuffatt tal-fenek
-  - 
+  - Stuffat tal-Fenek is a traditional Maltese dish featuring rabbit slow-cooked
+    in a rich tomato-based sauce with garlic, wine, and herbs, creating a savory
+    and flavorful stew.
   - 
   - 
   - 
@@ -8381,7 +8584,9 @@ MonoBehaviour:
   - 
   - 
   - Barramundi cod
-  - 
+  - Barramundi Cod is a popular fish dish featuring tender, flaky barramundi cooked
+    to perfection, often seasoned with local spices and served with vegetables or
+    rice for a flavorful and satisfying meal.
   - 
   - 
   - 
@@ -8430,7 +8635,9 @@ MonoBehaviour:
   - 
   - 
   - Thieboudienne
-  - 
+  - Thieboudienne is a traditional Mauritanian dish consisting of fish cooked with
+    rice and a variety of vegetables in a spiced tomato sauce, creating a rich and
+    flavorful one-pot meal.
   - 
   - 
   - 
@@ -8467,8 +8674,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "SBA Bank|\u20A8 0.00|Unknown||\r\nABSA Bank|\u20A8 230|Unknown||\nState Bank
-    of Mauritius (SBM)|Unknown|Unknown||\nMauritius Commercial Bank (MCB)|Unknown|Unknown||\nBarclays
+  - "SBA Bank|<b>\u20A8  </b>0.00|Unknown||\r\nABSA Bank|<b>\u20A8  </b>230|Unknown||\nState
+    Bank of Mauritius (SBM)|Unknown|Unknown||\nMauritius Commercial Bank (MCB)|Unknown|Unknown||\nBarclays
     Bank Mauritius (now AfrAsia Bank Mauritius)|Unknown|Unknown||\nStandard Chartered
     Bank Mauritius|Unknown|Unknown||\nBank One Mauritius|Unknown|Unknown||"
   - 
@@ -8478,7 +8685,9 @@ MonoBehaviour:
   - 
   - 
   - dholl puri
-  - 
+  - Dholl Puri is a popular Mauritian dish featuring flatbread stuffed with yellow
+    split peas, served with a variety of curries, pickles, and chutneys for a flavorful
+    and satisfying meal.
   - 
   - 
   - 
@@ -8504,7 +8713,7 @@ MonoBehaviour:
   - Type A, B
   - 127V
   - Mexican peso
-  - Mex$
+  - M$
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -8530,40 +8739,40 @@ MonoBehaviour:
     busy times like the 15th and 30th of the month because it''s payday, and machines
     may be busier or even run out of cash. Also, make sure your dollar bills are
     in good condition otherwise they might be refused.'
-  - 'Inbursa|<b>M$</b> 22.04|<b>M$</b> 2K||
+  - 'Inbursa|<b>M$  </b>22.04|<b>M$  </b>2K||
 
-    BanBajio|<b>M$</b> 20 - 23|<b>M$</b>
-    10k||
+    BanBajio|<b>M$  </b>20.00 - 23.00|<b>M$ 
+    </b>10k||
 
-    Banca Mifel|<b>M$</b> 27|Unknown||
+    Banca Mifel|<b>M$  </b>27.00|Unknown||
 
-    BanCoppel|<b>M$</b> 29|<b>M$</b>
-    10k||
+    BanCoppel|<b>M$  </b>29.00|<b>M$ 
+    </b>10k||
 
-    CitiBanamex|<b>M$</b> 30.74|<b>M$</b> 9k||
+    CitiBanamex|<b>M$  </b>30.74|<b>M$  </b>9k||
 
-    Banco Azteca|<b>M$</b>
-    34.80|Unknown||
+    Banco Azteca|<b>M$ 
+    </b>34.80|Unknown||
 
-    Santander|<b>M$</b>27 - <b>M$</b>36|<b>M$</b> 9k||
+    Santander|<b>M$  </b>27.00 - 36.00|<b>M$  </b>9k||
 
-    HSBC|<b>M$</b>
-    36 - <b>M$</b> 81.20|<b>M$</b> 15k||
+    HSBC|<b>M$ 
+    </b>36.00 - 81.20|<b>M$  </b>15k||
 
-    Banregio|<b>M$</b> 36|<b>M$</b>10,000||
+    Banregio|<b>M$  </b>36.00|<b>M$  </b>10K||
 
-    Banorte|<b>M$</b>
-    58|<b>M$</b>  20,000||
+    Banorte|<b>M$ 
+    </b>58.00|<b>M$  </b>20K||
 
-    Multiva|<b>M$</b> 67.00 - <b>M$</b> 109.04|<b>M$</b> 
-    10k||
+    Multiva|<b>M$  </b>67.00 - <b>M$  </b>109.04|<b>M$ 
+    </b>10k||
 
-    ScotiaBank|<b>M$</b> 30.00 - 100|<b>M$</b> 20k||
+    ScotiaBank|<b>M$  </b>30.00 - 100|<b>M$  </b>20k||
 
-    Banco Azteca|<b>M$</b>
-    35.00|<b>M$</b> 10k||
+    Banco
+    Azteca|<b>M$  </b>35.00|<b>M$  </b>10k||
 
-    BBVA|<b>M$</b> 174|<b>M$</b> 10k||'
+    BBVA|<b>M$  </b>74.00|<b>M$  </b>10k||'
   - 
   - 'The value for money is amazing in mexico.
 
@@ -8629,87 +8838,97 @@ MonoBehaviour:
     days\n500 Mex$: 7.5 GB Internet valid for 30 days\n1,000 Mex$: 15 GB Internet
     valid for 30 days"
   - Mole poblano
-  - 
-  - '<b>Rappi</b>(Food Delivery)
+  - Mole Poblano is a rich, complex sauce made from chili peppers, chocolate, and
+    spices, typically served over chicken or turkey, creating a deep, flavorful dish
+    with a hint of sweetness.
+  - '<size=125%><b>Food Delivery</b></size>
 
 
-    <b>DIDI Food</b>(Food Delivery)
+    <b>Rappi</b>
+
+
+    <b>DIDI Food</b>
 
 
     <b>Uber
-    Eats</b>(Food Delivery)
+    Eats</b>
 
 
-    <b>BlaBlaCar</b>(Ride Share)
-
-    Share a ride
-    from one city to another for a small fee.
+    <size=125%><b>Taxi Service</b></size>
 
 
-    <b>Uber(Taxi Service)
+    <b>Uber</b>
 
     Widely
     Avalible
 
 
-    <b>Ola Cabs</b>(Taxi Service)
+    <b>Ola Cabs</b>
 
 
-    <b>DIDI</b>(Taxi Service)
+    <b>DIDI</b>
 
 
-    <b>CABIFY</b>(Taxi
-    Service)
+    <b>CABIFY</b>
 
-    Extra Safety Features
-
-
-    <b>BEAT</b>(Taxi Service)
+    Extra
+    Safety Features
 
 
-    <b>LYFT</b>(Taxi
-    Service)
+    <b>BEAT</b>
 
 
-    <b>WINGZ</b>(Taxi Service)
+    <b>LYFT</b>
 
 
-    <b>HEETCH</b>(Taxi Service)'
-  - 'Navigating Mexico City is easily done using the metro or taxis. It''s recommended
-    to use taxi apps or taxi stands to secure licensed taxis and prevent overpaying
-    or getting into unlicensed ones.
+    <b>WINGZ</b>
 
 
-    Colectivos, also referred to as peseros
-    or combis, are privately owned buses that operate along specific routes. They
-    lack a fixed schedule, allowing them to pick up and drop off passengers along
-    the way to their designated destinations, indicated on signs in the window. Bringing
-    luggage on board may pose challenges due to potential overcrowding. Fares typically
-    range from M$30 to M$50, and they only accept cash. If a colectivo is at full
-    capacity, it won''t Stop to pick up new people.'
-  - 'ETN Turistar Lujo APP
+    <b>HEETCH</b>
 
 
-    Mexico city app'
-  - 'keep the immigration card they give you.bathrooms. not a lot of public bathrooms.
-
-    5-10
-    pesos. usually you pay extra for toilet paper
-
-    doesn''t flush toilet paper
-    down the toilet
-
-    M = for ladies bathroom. mexico city car plates not all
-    allowed all the time. emission zone Mexico city
-
-    Watchout with driving at
-    night. unmarked speedbumps can damage the car.
+    <size=125%><b>Buss
+    App</b></size>
 
 
+    <b>ETN Turistar Lujo</b>
 
-    Toll Roads'
-  - "Taxi: uncommon\nStreet Food: \nRestaurants:10-15%\nTours: 10%"
-  - "Taxi: uncommon\nStreet Food: \nRestaurants:10-15%\nTours: 10%"
+
+    <size=125%><b>Other</b></size>
+
+
+    <b>BlaBlaCar</b>(Ride
+    Share)
+
+    Share a ride from one city to another for a small fee.
+
+    Less
+    reliable than busses or taxi''s'
+  - '<size=125%><b>Mexico City</b></size>
+
+    Navigating Mexico City is easily done
+    using the metro or taxis. It''s best to use taxi apps or official taxi stands
+    to ensure you''re getting a licensed cab and avoid overcharging or ending up
+    in an unlicensed vehicle.
+
+
+    <size=125%><b>Colectivos</b></size>
+
+    Colectivos,
+    also referred to as peseros or combis, are privately owned buses that operate
+    along specific routes. They lack a fixed schedule, allowing them to pick up and
+    drop off passengers along the way to their designated destinations, indicated
+    on signs in the window. Bringing luggage on board may pose challenges due to
+    potential overcrowding. Fares typically range from M$ 30 - 50, and they only
+    accept cash. If a colectivo is at full capacity, it won''t Stop to pick up new
+    passengers.'
+  - 
+  - "Mexico City has an emissions zone, so be aware of that. Also, watch out for
+    unmarked speedbumps when driving at night, as they can damage your car. Additionally,
+    there are toll roads you\u2019ll need to pay for."
+  - 
+  - Tipping taxis are uncommon. For street food, tipping is not a normal thing to
+    do. In restaurants, a 10-15% tip is customary. For tours, a 10% tip is appropriate.
   - "Customs:\nWhen flying into Mexico, you might encounter customs officials who
     accuse you of bringing in too many cigarettes and demand a fine.\n\nServices:\nIn
     various situations, you may pay for a service only to find it incomplete or not
@@ -8748,7 +8967,7 @@ MonoBehaviour:
 
     shorts are for the beach and sundays'
   - 
-  - Test SoloFemaleTraveler
+  - 
   - "Feast of San Antonio Abad|Celebrated across Mexico|01-17|\nD\xEDa de los Reyes|Celebrated
     across Mexico|01-06|\nDay of the Virgin of Guadalupe|Mexico City|12-12|\nChristmas
     Posadas|Celebrated across Mexico|12-16 ~ 12-24|\n>2024\nLa Fiesta Grande De Enero(Parachico
@@ -8765,8 +8984,23 @@ MonoBehaviour:
 
     Possession of guns and ammunition is highly
     illegal in Mexico and will result in imprisonment.'
-  - 
-  - 
+  - '<b>Public Bathrooms</b>
+
+    There are not a lot of public bathrooms. When available,
+    they usually cost 5-10 pesos, and you often pay extra for toilet paper. Flushing
+    the toilet paper in Mexico is not posible.
+
+
+    The M stand for Homer and M
+    for Marge at bathrooms. Make sure to choose the correct one.
+
+
+    <b>Immigration
+    Card</b>
+
+    Keep the immigration card they give you. You will need it when
+    leaving otherwise you have to pay a fine of <b>M$</b> 500.'
+  - Mexico city app
   - Oceania
   - Micronesia
   - Micronesia
@@ -8788,9 +9022,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Bank of Guam|$ 4.00|Unknown||
+  - 'Bank of Guam|<b>$   </b>4.00|Unknown||
 
-    FSM Development Bank|$ 5.00|Unknown||
+    FSM Development Bank|<b>$   </b>5.00|Unknown||
 
     Bank
     of Hawaii|Unknown|Unknown||
@@ -8862,7 +9096,9 @@ MonoBehaviour:
   - 
   - 
   - "M\u0103m\u0103lig\u0103 "
-  - 
+  - "M\u0103m\u0103lig\u0103 is a traditional Moldovan dish made from cornmeal cooked
+    to a thick, porridge-like consistency, often served as a side or main dish with
+    cheese, sour cream, or meat stews."
   - 
   - 
   - 
@@ -8908,7 +9144,9 @@ MonoBehaviour:
   - 
   - 
   - Barbajuan
-  - 
+  - Barbajuan are savory fritters filled with a mixture of ricotta, herbs, and sometimes
+    spinach or other vegetables, offering a crispy exterior and a flavorful, creamy
+    filling.
   - 
   - 
   - 
@@ -8964,7 +9202,8 @@ MonoBehaviour:
   - 
   - 
   - Buuz
-  - 
+  - Buuz are steamed dumplings filled with seasoned minced meat and sometimes vegetables,
+    offering a savory and juicy bite with a soft, delicate wrapper.
   - 
   - 
   - 
@@ -9010,11 +9249,12 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Ziraat bank|\u20AC 0.00|Unknown|These ATMs are a rare in Montenegro.|\nAddiko
-    bank|\u20AC 5.00|Unknown||\nCrnogorska Komercijalna Banka(CKB)|2.5%|Unknown|Minimum
-    withdrawl fee is \u20AC 4.99|\nErste Bank|2.5%|\u20AC  2000|Minimum withdrawl
-    fee is \u20AC 5.00|\nLovcen bank|\u20AC 4.99|Unknown||\nHipotekarna Banka|\u20AC
-    4.99|Unknown||\nNLB Banka|\u20AC 4.99|Unknown||\nPrva Banka|\u20AC 4.99|Unknown||"
+  - "Ziraat bank|<b>\u20AC   </b>0.00|Unknown|These ATMs are a rare in Montenegro.|\nLovcen
+    bank|<b>\u20AC   </b>4.99|Unknown||\nHipotekarna Banka|<b>\u20AC   </b>4.99|Unknown||\nNLB
+    Banka|<b>\u20AC   </b>4.99|Unknown||\nPrva Banka|<b>\u20AC   </b>4.99|Unknown||\nAddiko
+    bank|<b>\u20AC   </b>5.00|Unknown||\nCrnogorska Komercijalna Banka (CKB)|2.5%|Unknown|Minimum
+    withdrawl fee is <b>\u20AC   </b>4.99|\r\nErste Bank|2.5%|<b>\u20AC   </b>2K|Minimum
+    withdrawl fee is <b>\u20AC   </b>5.00|"
   - 
   - 
   - 
@@ -9022,7 +9262,9 @@ MonoBehaviour:
   - 
   - 
   - Njegusi prosciutto
-  - 
+  - "Njegu\u0161i Prosciutto is a dry-cured ham from Montenegro, aged for several
+    months to develop a rich, smoky flavor and tender texture, often enjoyed thinly
+    sliced as an appetizer or in sandwiches."
   - 
   - 
   - 
@@ -9047,7 +9289,7 @@ MonoBehaviour:
   - Type C, E
   - 220 V
   - Moroccan Dirham
-  - DH
+  - Dh
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -9067,9 +9309,9 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Al-Barid Bank|DH 0.00|Unknown||\nBMCI|DH28.0.00|Unknown||\nCr\xE9dit Agricole|DH
-    36.00|Unknown||\nBank of Africa|4%|Unknown||\nAttijariwafa Bank|Unknown|Unknown||\nBanque
-    Populaire du Maroc|Unknown|Unknown||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9
+  - "Al-Barid Bank|<b>Dh  </b>0.00|Unknown||\nBMCI|<b>Dh  </b>28.00|Unknown||\nCr\xE9dit
+    Agricole|<b>Dh  </b>36.00|Unknown||\nBank of Africa|4%|Unknown||\nAttijariwafa
+    Bank|Unknown|Unknown||\nBanque Populaire du Maroc|Unknown|Unknown||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9
     G\xE9n\xE9rale|Unknown|Unknown||\nBank Al-Maghrib|Unknown|Unknown||\nCIH Bank|Unknown|Unknown||"
   - 
   - 
@@ -9078,7 +9320,9 @@ MonoBehaviour:
   - 
   - 
   - Couscous
-  - 
+  - Couscous is a traditional Moroccan dish of steamed semolina wheat granules, often
+    served with a savory stew of meat and vegetables, creating a light yet flavorful
+    and satisfying meal.
   - 
   - 
   - 
@@ -9126,7 +9370,9 @@ MonoBehaviour:
   - 
   - 
   - 'Xima '
-  - 
+  - Xima is a staple dish made from maize flour cooked to a thick, porridge-like
+    consistency, commonly served with meats, stews, or vegetables for a hearty and
+    filling meal.
   - 
   - 
   - 
@@ -9183,7 +9429,9 @@ MonoBehaviour:
   - 
   - 
   - Mohinga
-  - 
+  - Mohinga is a traditional Burmese soup made with fish, lemongrass, and turmeric,
+    served with rice noodles and garnished with crispy fritters, herbs, and lime,
+    creating a rich and flavorful dish.
   - 
   - 
   - 
@@ -9239,7 +9487,9 @@ MonoBehaviour:
   - 
   - 
   - braai
-  - 
+  - Braai is a traditional Namibian barbecue featuring a variety of meats, such as
+    beef, lamb, or sausages, grilled over an open flame, often served with sides
+    like salads, bread, and sauces.
   - 
   - 
   - 
@@ -9295,7 +9545,9 @@ MonoBehaviour:
   - 
   - 
   - Coconut fish
-  - 
+  - Coconut Fish is a traditional dish featuring fish cooked in a creamy coconut
+    milk sauce with aromatic spices, creating a rich and flavorful meal often enjoyed
+    with rice or vegetables.
   - 
   - 
   - 
@@ -9333,12 +9585,14 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Citizens Bank|\u0930\u0941 500|\u0930\u0941 25,000||\nSBI|\u0930\u0941 500|\u0930\u0941
-    20,000||\nNIC Asia|\u0930\u0941 500|\u0930\u0941 25000||\nADBL|\u0930\u0941 500|\u0930\u0941
-    20000||\nLaxmi Bank|\u0930\u0941 600|\u0930\u0941 25000||\nPrabhu Bank|\u0930\u0941
-    500|\u0930\u0941 25000|Mastercard not supported.|\nNMB Bank|\u0930\u0941 500|\u0930\u0941
-    25,000||\nSiddhartha|\u0930\u0941 500|\u0930\u0941 25,000||\nNabil Bank|\u0930\u0941
-    700|\u0930\u0941 35,000||\nEverest Bank|\u0930\u0941 625|\u0930\u0941 10,000||"
+  - "Citizens Bank|<b>\u0930\u0941   </b>500|<b>\u0930\u0941   </b>25K||\nSBI|<b>\u0930\u0941  
+    </b>500|<b>\u0930\u0941   </b>20K||\nNIC Asia|<b>\u0930\u0941   </b>500|<b>\u0930\u0941  
+    </b>25K||\nADBL|<b>\u0930\u0941   </b>500|<b>\u0930\u0941   </b>20K||\nLaxmi
+    Bank|<b>\u0930\u0941   </b>600|<b>\u0930\u0941   </b>25K||\nPrabhu Bank|<b>\u0930\u0941  
+    </b>500|<b>\u0930\u0941   </b>25K|Mastercard not supported.|\nNMB Bank|<b>\u0930\u0941  
+    </b>500|<b>\u0930\u0941   </b>25K||\nSiddhartha|<b>\u0930\u0941   </b>500|<b>\u0930\u0941  
+    </b>25K||\nNabil Bank|<b>\u0930\u0941   </b>700|<b>\u0930\u0941   </b>35K||\nEverest
+    Bank|<b>\u0930\u0941   </b>625|<b>\u0930\u0941   </b>10K||"
   - 
   - 
   - 
@@ -9346,7 +9600,9 @@ MonoBehaviour:
   - 
   - 
   - Dal bhat
-  - 
+  - Dal Bhat is a staple Nepalese meal consisting of steamed rice served with lentil
+    soup, accompanied by vegetables, pickles, and sometimes meat, creating a hearty
+    and well-balanced dish.
   - 
   - 
   - 
@@ -9401,8 +9657,9 @@ MonoBehaviour:
     not operated by banks, like Euronet, Cashpoint, Cashzone, or Travelex, as they
     typically have high fees and unfavorable exchange rates. Only use them if absolutely
     necessary.'
-  - "Geldmaat|\u20AC 4|Card Limit||\nRabobank|\u20AC 4|Card Limit||\nING|\u20AC 4|Card
-    Limit||\nSNS bank|\u20AC 4|Card Limit||\nABN Amro|\u20AC 4|Card Limit||"
+  - "Geldmaat|<b>\u20AC   </b>4.00|Card Limit||\nRabobank|<b>\u20AC   </b>4.00|Card
+    Limit||\nING|<b>\u20AC   </b>4.00|Card Limit||\nSNS bank|<b>\u20AC   </b>4.00|Card
+    Limit||\nABN Amro|<b>\u20AC   </b>4.00|Card Limit||"
   - 
   - 
   - 
@@ -9410,7 +9667,9 @@ MonoBehaviour:
   - 
   - 
   - stamppot
-  - 
+  - Stamppot is a traditional Dutch dish made by mashing potatoes with vegetables
+    like kale, sauerkraut, or carrots, often served with sausages or bacon for a
+    hearty and comforting meal.
   - 
   - 
   - 
@@ -9763,18 +10022,20 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Kiwibank|NZ$ 0|NZ$ 2500||
+  - 'Kiwibank|<b>NZ$ </b>0.00|<b>NZ$ </b>2,5K||
 
-    Westpac|NZ$ 0|NZ$ 2000||
+    Westpac|<b>NZ$ </b>0.00|<b>NZ$
+    </b>2K||
 
-    BNZ|NZ$ 0|NZ$ 400||
+    BNZ|<b>NZ$ </b>0.00|<b>NZ$ </b>400||
 
-    TSB|NZ$
-    0|NZ$ 200 - 1000||
+    TSB|<b>NZ$ </b>0.00|<b>NZ$
+    </b>200 - 1K||
 
-    ANZ|NZ$ 3|NZ$ 2000||
+    ANZ|<b>NZ$ </b>3.00|<b>NZ$ </b>2K||
 
-    ASB|NZ$ 3|NZ$ 2000||'
+    ASB|<b>NZ$ </b>3.00|<b>NZ$
+    </b>2K||'
   - 
   - 
   - 
@@ -9782,7 +10043,9 @@ MonoBehaviour:
   - 
   - 
   - pavlova
-  - 
+  - Pavlova is a classic dessert featuring a crisp meringue base topped with whipped
+    cream and fresh fruit, such as kiwi, berries, and passion fruit, creating a light
+    and sweet treat.
   - 
   - 
   - 
@@ -9981,19 +10244,19 @@ MonoBehaviour:
     information</b>
 
     Not all atms will give dollars'
-  - 'BDF|C$ 0.00|Unknown||
+  - 'BDF|<b>C$  </b>0.00|Unknown||
 
-    Bancared|C$ 0.00|Unknown||
+    Bancared|<b>C$  </b>0.00|Unknown||
 
-    Banco BAC|C$ 0.00|Unknown|Only
-    accepts Mastercard|
+    Banco
+    BAC|<b>C$  </b>0.00|Unknown|Only accepts Mastercard|
 
-    Banpro|C$136|Unknown||
+    Banpro|<b>C$  </b>136|Unknown||
 
-    NIO|C$136|Unknown||
+    NIO|<b>C$ 
+    </b>136|Unknown||
 
-    Lafise|C$
-    146|Unknown||
+    Lafise|<b>C$  </b>146|Unknown||
 
     Banco LAFISE|Unknown|Unknown||'
   - 
@@ -10003,7 +10266,9 @@ MonoBehaviour:
   - 
   - 
   - gallo pinto
-  - 
+  - Gallo Pinto is a traditional Nicaraguan dish of rice and black beans stir-fried
+    with onions, peppers, and spices, often served with eggs, plantains, or meat
+    for a flavorful and satisfying meal.
   - 
   - 
   - 
@@ -10051,7 +10316,9 @@ MonoBehaviour:
   - 
   - 
   - Djerma Stew
-  - 
+  - Djerma Stew is a traditional dish made with meat (often lamb or beef) and vegetables,
+    simmered in a rich and spicy tomato-based sauce, typically served with rice or
+    millet.
   - 
   - 
   - 
@@ -10118,7 +10385,9 @@ MonoBehaviour:
   - 
   - 
   - Jollof rice
-  - 
+  - Jollof Rice is a flavorful West African dish made with rice cooked in a spiced
+    tomato sauce with onions, peppers, and sometimes meat or seafood, creating a
+    vibrant and aromatic meal.
   - 
   - 
   - 
@@ -10171,7 +10440,9 @@ MonoBehaviour:
   - 
   - 
   - Kimchi
-  - 
+  - Kimchi is a staple Korean side dish made from fermented vegetables, primarily
+    cabbage or radishes, seasoned with chili peppers, garlic, and ginger, resulting
+    in a tangy, spicy, and flavorful accompaniment.
   - 
   - 
   - 
@@ -10209,10 +10480,10 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Komercijalna Banka|\u0434\u0435\u043D 0.00|Unknown||\nNBL Banka|\u0434\u0435\u043D
-    0.00|Unknown||\nCentral Cooperative Bank (CCB)|\u0434\u0435\u043D 0.00|Unknown||\nHalkbank|\u0434\u0435\u043D
-    150|Unknown||\nStopanska Banka|\u0434\u0435\u043D 250|Unknown||\nNLB Banka AD
-    Skopje|Unknown|Unknown||\nSparkasse Banka Makedonija AD Skopje|Unknown|Unknown||\nTTK
+  - "Komercijalna Banka|<b>\u0434\u0435\u043D </b>0.00|Unknown||\nNBL Banka|<b>\u0434\u0435\u043D
+    </b>0.00|Unknown||\nCentral Cooperative Bank (CCB)|<b>\u0434\u0435\u043D </b>0.00|Unknown||\nHalkbank|<b>\u0434\u0435\u043D
+    </b>150|Unknown||\nStopanska Banka|<b>\u0434\u0435\u043D </b>250|Unknown||\nNLB
+    Banka AD Skopje|Unknown|Unknown||\nSparkasse Banka Makedonija AD Skopje|Unknown|Unknown||\nTTK
     Banka AD Skopje|Unknown|Unknown||\nOhridska Banka AD Skopje|Unknown|Unknown||\nProCredit
     Bank AD Skopje|Unknown|Unknown||"
   - 
@@ -10222,7 +10493,9 @@ MonoBehaviour:
   - 
   - 
   - "Tav\u010De grav\u010De"
-  - 
+  - "Tav\u010De Grav\u010De is a traditional Macedonian dish made with beans slow-cooked
+    in a savory tomato sauce with onions and spices, creating a hearty and flavorful
+    stew often enjoyed with bread."
   - 
   - 
   - 
@@ -10290,7 +10563,9 @@ MonoBehaviour:
   - 
   - 
   - "f\xE5rik\xE5l"
-  - 
+  - "F\xE5rik\xE5l is a traditional Norwegian stew made with lamb and cabbage, simmered
+    together with black pepper and a bit of flour, resulting in a rich, hearty, and
+    comforting dish."
   - 
   - 
   - 
@@ -10550,7 +10825,9 @@ MonoBehaviour:
   - 
   - 
   - 'Shuwa '
-  - 
+  - Shuwa is a traditional Omani dish featuring marinated lamb or goat slow-cooked
+    in an underground sand oven, resulting in tender, flavorful meat served with
+    rice and often accompanied by flatbread.
   - 
   - 
   - 
@@ -10587,10 +10864,11 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Habib Bank|\u20A8 0|\u20A8 20,000 - 100,000||\nMeezan Bank|\u20A8 1000|\u20A8
-    20,000||\nAlfalag Bank|\u20A8 750|\u20A8 20,000 - 25,000||\nMCB|5%|\u20A8 10,000
-    - 20,000|Minimum withdrawl fee of \u20A8 1000|\nFaysal Bank|4%|\u20A8 20,000|Minimum
-    withdrawl fee of \u20A8 600|\nAllied Bank|\u20A8 1000|\u20A8 20,000 - 50,000|"
+  - "Habib Bank|<b>\u20A8  </b>0.00|<b>\u20A8  </b>20K - 100K||\nAlfalag Bank|<b>\u20A8 
+    </b>750|<b>\u20A8  </b>20K - 25K||\nAllied Bank|<b>\u20A8  </b>1K<b>\u20A8  </b>20K
+    - 50K|\nMeezan Bank|<b>\u20A8  </b>1K|<b>\u20A8  </b>20K||\nFaysal Bank|4%|<b>\u20A8 
+    </b>20K|Minimum withdrawl fee of <b>\u20A8  </b>600|\nMCB|5%|<b>\u20A8  </b>10K
+    - 20K|Minimum withdrawl fee of <b>\u20A8  </b>1K|"
   - 
   - 
   - 
@@ -10598,7 +10876,9 @@ MonoBehaviour:
   - 
   - 
   - Nihari
-  - 
+  - Nihari is a rich, slow-cooked stew made with beef or lamb, simmered in a spiced
+    gravy with aromatic herbs, often enjoyed as a hearty breakfast dish with naan
+    or rice.
   - 
   - 
   - 
@@ -10711,7 +10991,9 @@ MonoBehaviour:
   - 
   - 
   - Musakhan
-  - 
+  - Musakhan is a traditional Palestinian dish featuring roasted chicken cooked with
+    onions, sumac, and olive oil, served over flatbread and garnished with toasted
+    pine nuts for a flavorful and aromatic meal.
   - 
   - 
   - 
@@ -10761,24 +11043,24 @@ MonoBehaviour:
     The official currency of Panama is the Panamanian Balboa,
     which is pegged to the United States Dollar at a rate of B/. 1 to $1, resulting
     in widespread and interchangeable use of the US Dollar alongside the Balboa.'
-  - 'Scotiabank|$ 3.00|$ 500||
+  - 'Scotiabank|<b>$   </b>3.00|<b>$   </b>500||
 
-    Banco General|Unknown|$ 250||
+    Banco General|Unknown|<b>$  
+    </b>250||
 
-    Banistmo|Unknown|$
-    250||
+    Banistmo|Unknown|<b>$   </b>250||
 
-    Banco Nacional|Unknown|$ 250||
+    Banco Nacional|Unknown|<b>$  
+    </b>250||
 
     Caja de Ahorros|Unknown|Unknown||
 
-    Global
-    Bank Corporation|Unknown|Unknown||
-
-    Banco BAC|Unknown|Unknown||
+    Global Bank Corporation|Unknown|Unknown||
 
     Banco
-    Azteca|Unknown|Unknown||'
+    BAC|Unknown|Unknown||
+
+    Banco Azteca|Unknown|Unknown||'
   - 
   - 
   - 
@@ -10786,16 +11068,19 @@ MonoBehaviour:
   - 
   - 
   - sancocho
-  - 
+  - Sancocho is a traditional Panamanian stew made with chicken or beef, yucca, corn,
+    and other vegetables, simmered with herbs and spices to create a rich and flavorful
+    dish often enjoyed with rice.
   - 
   - 
   - 
   - 
   - Hotel rooms have a 10% tourism tax, and there's a 5% sales tax on nonfood items.
-    Flights usually include a $40 airport departure tax but this is usually included
-    in the flight price. In restaurants, 10% tipping is common, and service providers
-    like porters and drivers are tipped varying amounts, usually between $0.25 and
-    $1. Guides in rural areas may also be tipped, but taxi drivers don't expect tips.
+    Flights usually have a <b>$ </b>40 airport departure tax but this is usually
+    included in the flight price. In restaurants, 10% tipping is common, and service
+    providers like porters and drivers are tipped varying amounts, usually between
+    <b>$ </b>0.25 and <b>$ </b>1. Guides in rural areas may also be tipped, but taxi
+    drivers don't expect tips.
   - 
   - 
   - 
@@ -10850,7 +11135,9 @@ MonoBehaviour:
   - 
   - 
   - Mumu
-  - 
+  - Mumu is a traditional Papua New Guinean dish featuring meat (usually pork) and
+    vegetables cooked in an earth oven, resulting in tender, smoky flavors and a
+    rich, savory meal.
   - 
   - 
   - 
@@ -10902,9 +11189,14 @@ MonoBehaviour:
   - 
   - 
   - Sopa paraguaya
-  - 
-  - Uber
-  - Cant book busses online
+  - Sopa Paraguaya is a traditional Paraguayan cornbread made with cornmeal, cheese,
+    onions, and eggs, resulting in a dense, savory, and flavorful dish often enjoyed
+    as a side or main course.
+  - '<size=125%><b>Taxi Service</b></size>
+
+
+    <b>Uber</b>'
+  - Busses are usually not bookable online.
   - 
   - 
   - 
@@ -10961,12 +11253,13 @@ MonoBehaviour:
 
     Not all ATM''s accept more than 4Pin''s for
     your card.'
-  - "Banco de la Nacion|S/. 0.00|S/. 400||\nCaja Arequipa|S/. 0.00|S/. 500 - 700||\nCaja
-    Cusco|S/. 0.00 - 18.00|S/. 500 - 1500||\nCaja Piura|S/. 0.00 - 18.00|S/.  700||\nBanBif|S/.
-    18.00|S/. 1000 - 2000||\nInterbank|S/. 25.00|S/. 400 - 2000||\nGlobalNet|S/.
-    25.00|S/. 800 - 2500||\nScotiabank|S/. 25.00 - 28.00|S/. 400|Cards from Scotiabank,
-    Bank of America or Westpac may have free withdrawls.|\nBanco de Cr\xE9dito del
-    Per\xFA(BCP)|S/. 36|S/. 700||\nBBVA Continental|Unknown|Unknown||"
+  - "Banco de la Nacion|<b>S/. </b>0.00|<b>S/. </b>400||\nCaja Arequipa|<b>S/. </b>0.00|<b>S/.
+    </b>500 - 700||\nCaja Cusco|<b>S/. </b>0.00 - 18.00|<b>S/. </b>500 - 1,5K||\nCaja
+    Piura|<b>S/. </b>0.00 - 18.00|<b>S/. </b> 700||\nBanBif|<b>S/. </b>18.00|<b>S/.
+    </b>1K- 2K||\nInterbank|<b>S/. </b>25.00|<b>S/. </b>400 - 2K||\nGlobalNet|<b>S/.
+    </b>25.00|<b>S/. </b>800 - 2,5K||\nScotiabank|<b>S/. </b>25.00 - 28.00|<b>S/.
+    </b>400|Cards from Scotiabank, Bank of America or Westpac may have free withdrawls.|\nBanco
+    de Cr\xE9dito del Per\xFA(BCP)|<b>S/. </b>36.00|<b>S/. </b>700||\nBBVA Continental|Unknown|Unknown||"
   - 
   - 
   - 'Landslides are not uncommon in peru
@@ -10979,15 +11272,23 @@ MonoBehaviour:
 
     claro'
   - Ceviche
+  - Ceviche is a refreshing dish made from raw fish marinated in citrus juice, mixed
+    with onions, cilantro, and chili peppers, creating a tangy and flavorful seafood
+    salad.
+  - '<size=125%><b>Taxi Service</b></size>
+
+
+    <b>Uber</b>
+
+
+    <size=125%><b>Activities</b></size>
+
+
+    <b>Meetup</b>
+
+    App
+    to meet people and to join comunity events'
   - 
-  - 'Uber
-
-    meetup'
-  - 'ollantaytambo to machu picchu train
-
-
-    Use Uber or one of the registered
-    taxis'
   - 
   - 
   - 
@@ -11022,12 +11323,14 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "HSBC|\u20B1 0.00|\u20B1 40,000||\nMetrobank|\u20B1 150 - 250|\u20B1 10,000||\r\nRCBC|\u20B1
-    150 - 250|\u20B1 10,000 - 20,000||\nDBP|\u20B1 250|\u20B1 20,000||\nPNB|\u20B1
-    250|\u20B1 10,000 - 20,000||\nBDO|\u20B1 250|\u20B1 10,000 - 25,000||\nBPI|\u20B1
-    250|\u20B1 20,000||\nChina Bank|\u20B1 250|\u20B1 20,000||\nPBCOM|\u20B1 250|\u20B1
-    10,000 - 20,000||\nLand Bank|\u20B1 250|\u20B1 10,000 - 20,000||\nSecurity Bank|\u20B1
-    300|\u20B1 10,000 - 20,000||\nUnion Bank|Unknown|\u20B1 10,000 - 20,000||"
+  - "HSBC|<b>\u20B1   </b>0.00|<b>\u20B1   </b>40K||\nMetrobank|<b>\u20B1   </b>150
+    - 250|<b>\u20B1   </b>10K||\nRCBC|<b>\u20B1   </b>150 - 250|<b>\u20B1   </b>10K
+    - 20K||\nDBP|<b>\u20B1   </b>250|<b>\u20B1   </b>20K||\nPNB|<b>\u20B1   </b>250|<b>\u20B1  
+    </b>10K - 20K||\nBDO|<b>\u20B1   </b>250|<b>\u20B1   </b>10K - 25K||\nBPI|<b>\u20B1  
+    </b>250|<b>\u20B1   </b>20K||\nChina Bank|<b>\u20B1   </b>250|<b>\u20B1   </b>20K||\nPBCOM|<b>\u20B1  
+    </b>250|<b>\u20B1   </b>10K - 20K||\nLand Bank|<b>\u20B1   </b>250|<b>\u20B1  
+    </b>10K - 20K||\nSecurity Bank|<b>\u20B1   </b>300|<b>\u20B1   </b>10K - 20K||\nUnion
+    Bank|Unknown|<b>\u20B1   </b>10K - 20K||"
   - 
   - 
   - 
@@ -11035,7 +11338,9 @@ MonoBehaviour:
   - 
   - 
   - adobo
-  - 
+  - Adobo is a popular Filipino dish made by marinating meat (often chicken or pork)
+    in a mixture of soy sauce, vinegar, garlic, and spices, then simmering it until
+    tender, resulting in a savory and tangy stew.
   - 
   - 
   - 
@@ -11080,10 +11385,11 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Santander Bank Polska|z\u0142 0.00|Unknown||\r\nMillenium Bank|z\u0142 0.00|Unknown||\nPKO
-    Bank Polski|Unknown|Unknown||\nBank Pekao|Unknown|Unknown||\nING Bank \u015Al\u0105ski|Unknown|Unknown||\nmBank|Unknown|Unknown||\nBZ
-    WBK (Santander Group)|Unknown|Unknown||\nAlior Bank|Unknown|Unknown||\nGetin
-    Bank|Unknown|Unknown||\nCredit Agricole Bank Polska|Unknown|Unknown||\nBank Millennium|Unknown|Unknown||"
+  - "Santander Bank Polska|<b>z\u0142  </b>0.00|Unknown||\nMillenium Bank|<b>z\u0142 
+    </b>0.00|Unknown||\nPKO Bank Polski|Unknown|Unknown||\nBank Pekao|Unknown|Unknown||\nING
+    Bank \u015Al\u0105ski|Unknown|Unknown||\nmBank|Unknown|Unknown||\nBZ WBK (Santander
+    Group)|Unknown|Unknown||\nAlior Bank|Unknown|Unknown||\nGetin Bank|Unknown|Unknown||\nCredit
+    Agricole Bank Polska|Unknown|Unknown||\nBank Millennium|Unknown|Unknown||"
   - 
   - 
   - 
@@ -11091,7 +11397,9 @@ MonoBehaviour:
   - 
   - 
   - Bigos stew
-  - 
+  - Bigos is a hearty Polish stew made with sauerkraut, fresh cabbage, and a variety
+    of meats, including pork and sausage, simmered with spices for a rich, flavorful
+    dish often enjoyed in colder months.
   - 
   - 
   - 
@@ -11136,10 +11444,13 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Novo Bank|\u20AC 0|\u20AC 200||\nCaixa Geral|\u20AC 0|\u20AC 200||\nMBMultibanco|\u20AC
-    0|\u20AC 200||\nSantander|\u20AC 0|\u20AC 200||\nMill BCP|\u20AC 0|\u20AC 200||\nBanco
-    BPI|\u20AC 0|\u20AC 200||\nEurobic|\u20AC 0|\u20AC 200||\nBanco CTT|\u20AC 0|\u20AC
-    200||\nActivo Bank|\u20AC 0|\u20AC 200||\nMontepio|\u20AC 0|\u20AC 200||"
+  - "Novo Bank|<b>\u20AC   </b>0.00|<b>\u20AC   </b>200||\nCaixa Geral|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>200||\nMBMultibanco|<b>\u20AC   </b>0.00|<b>\u20AC  
+    </b>200||\nSantander|<b>\u20AC   </b>0.00|<b>\u20AC   </b>200||\nMill BCP|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>200||\nBanco BPI|<b>\u20AC   </b>0.00|<b>\u20AC   </b>200||\nEurobic|<b>\u20AC  
+    </b>0.00|<b>\u20AC   </b>200||\nBanco CTT|<b>\u20AC   </b>0.00|<b>\u20AC   </b>200||\nActivo
+    Bank|<b>\u20AC   </b>0.00|<b>\u20AC   </b>200||\nMontepio|<b>\u20AC   </b>0.00|<b>\u20AC  
+    </b>200||"
   - 
   - 
   - 
@@ -11147,7 +11458,9 @@ MonoBehaviour:
   - 
   - 
   - Bacalhau
-  - 
+  - Bacalhau is a traditional Portuguese dish featuring salt-cured cod, often cooked
+    with potatoes, onions, and olives, creating a flavorful and savory meal enjoyed
+    in various preparations.
   - 
   - 
   - 
@@ -11269,7 +11582,9 @@ MonoBehaviour:
   - 
   - 
   - Majboos
-  - 
+  - Bacalhau is a traditional Portuguese dish featuring salt-cured cod, often cooked
+    with potatoes, onions, and olives, creating a flavorful and savory meal enjoyed
+    in various preparations.
   - 
   - 
   - 
@@ -11318,7 +11633,9 @@ MonoBehaviour:
   - 
   - 
   - Moambe chicken
-  - 
+  - Moambe Chicken is a traditional dish featuring chicken simmered in a rich sauce
+    made from palm nuts or peanut butter, often with vegetables and spices, creating
+    a savory and aromatic meal.
   - 
   - 
   - 
@@ -11364,37 +11681,38 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - 'BCR|lei 0|lei 900||
+  - 'BCR|<b>lei </b>0.00|<b>lei </b>900||
 
-    BRD|lei 0|lei 1000 - 2000||
+    BRD|<b>lei </b>0.00|<b>lei </b>1K
+    - 2K||
 
-    Translavania|lei 0|lei
-    1000 - 2000||
+    Translavania|<b>lei </b>0.00|<b>lei </b>1K - 2K||
 
-    CEC Bank|lei 0|lei 1000 - 2000||
+    CEC Bank|<b>lei
+    </b>0.00|<b>lei </b>1K - 2K||
 
-    ING|lei 0|lei 1000 -
-    2000||
+    ING|<b>lei </b>0.00|<b>lei </b>1K - 2K||
 
-    Raiffeneisen|lei 0|lei 1000 - 2000||
+    Raiffeneisen|<b>lei
+    </b>0.00|<b>lei </b>1K - 2K||
 
-    Unicredit|lei 0|lei 1000
-    - 2000||
+    Unicredit|<b>lei </b>0.00|<b>lei </b>1K -
+    2K||
 
-    Eximbank|lei 0|lei 1000 - 2000||
+    Eximbank|<b>lei </b>0.00|<b>lei </b>1K - 2K||
 
-    Alpha Bank|lei 0|lei 1000
-    - 2000||
+    Alpha Bank|<b>lei
+    </b>0.00|<b>lei </b>1K - 2K||
 
-    OTP Bank|lei 0|lei 1000 - 2000||
+    OTP Bank|<b>lei </b>0.00|<b>lei </b>1K - 2K||
 
-    Garanti|lei 0|lei 1000 -
-    2000||
+    Garanti|<b>lei
+    </b>0.00|<b>lei </b>1K - 2K||
 
-    TechVentures|lei 0|lei 1000 - 2000||
+    TechVentures|<b>lei </b>0.00|<b>lei </b>1K
+    - 2K||
 
-    FirstBank|lei 0|lei 1000
-    - 2000||'
+    FirstBank|<b>lei </b>0.00|<b>lei </b>1K - 2K||'
   - 
   - 
   - 
@@ -11402,7 +11720,9 @@ MonoBehaviour:
   - 
   - 
   - Sarmale
-  - 
+  - Sarmale are traditional Romanian stuffed cabbage rolls filled with a mixture
+    of ground meat, rice, and spices, then simmered in a tomato sauce for a rich
+    and savory meal.
   - 
   - 
   - 
@@ -11467,7 +11787,9 @@ MonoBehaviour:
   - 
   - 
   - Pelmeni
-  - 
+  - Pelmeni are Russian dumplings filled with seasoned ground meat, typically beef
+    or pork, wrapped in a thin dough and boiled until tender, often served with sour
+    cream or in a broth.
   - 
   - 
   - 
@@ -11527,7 +11849,9 @@ MonoBehaviour:
   - 
   - 
   - Ibihaza
-  - 
+  - Ibihaza is a traditional Rwandan dish made from beans and cooked with maize or
+    plantains, seasoned with spices and sometimes mixed with vegetables, creating
+    a hearty and nutritious meal.
   - 
   - 
   - 
@@ -11580,7 +11904,9 @@ MonoBehaviour:
   - 
   - 
   - jackfish and breadfruit
-  - 
+  - Jackfish and Breadfruit is a traditional dish featuring grilled or fried jackfish
+    served with roasted or boiled breadfruit, offering a flavorful and satisfying
+    meal with a blend of textures.
   - 
   - 
   - 
@@ -11635,7 +11961,8 @@ MonoBehaviour:
   - 
   - 
   - 'Panipopo '
-  - 
+  - Panipopo is a Samoan dish of sweet, coconut milk-soaked bread rolls, baked until
+    tender and golden, creating a deliciously rich and indulgent treat.
   - 
   - 
   - 
@@ -11685,7 +12012,9 @@ MonoBehaviour:
   - 
   - 
   - Torta Tre Monti
-  - 
+  - Torta Tre Monti is an Italian dessert featuring layers of crispy wafers and creamy
+    chocolate or hazelnut filling, creating a rich and decadent cake often enjoyed
+    as a special treat.
   - 
   - 
   - 
@@ -11731,7 +12060,9 @@ MonoBehaviour:
   - 
   - 
   - Calulu
-  - 
+  - "Calulu is a traditional dish from S\xE3o Tom\xE9 and Pr\xEDncipe made with fish
+    or meat stewed with okra, tomatoes, and spices, often served with rice or cassava
+    for a rich and flavorful meal."
   - 
   - 
   - 
@@ -11793,7 +12124,9 @@ MonoBehaviour:
   - 
   - 
   - Kabsa
-  - 
+  - Kabsa is a traditional Saudi Arabian dish featuring spiced rice cooked with meat
+    (such as chicken or lamb), vegetables, and a blend of aromatic spices, creating
+    a rich and flavorful one-pot meal.
   - 
   - 
   - 
@@ -11830,8 +12163,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Banque de Dakar|F.CFA 0.00|Unknown||\nSoci\xE9t\xE9 G\xE9n\xE9rale de Banques
-    au S\xE9n\xE9gal|Unknown|Unknown||\nBanque Atlantique S\xE9n\xE9gal|Unknown|Unknown||\nEcobank
+  - "Banque de Dakar|<b>F.CFA </b>0.00|Unknown||\nSoci\xE9t\xE9 G\xE9n\xE9rale de
+    Banques au S\xE9n\xE9gal|Unknown|Unknown||\nBanque Atlantique S\xE9n\xE9gal|Unknown|Unknown||\nEcobank
     S\xE9n\xE9gal|Unknown|Unknown||\nBanque Internationale pour le Commerce et l'Industrie
     du S\xE9n\xE9gal (BICIS)|Unknown|Unknown||\nCr\xE9dit du S\xE9n\xE9gal|Unknown|Unknown||\nBanque
     de l'Habitat du S\xE9n\xE9gal|Unknown|Unknown||"
@@ -11842,7 +12175,8 @@ MonoBehaviour:
   - 
   - 
   - Thieboudienne
-  - 
+  - Thieboudienne is a classic Senegalese dish of fish and vegetables cooked with
+    rice in a spiced tomato sauce, creating a rich and flavorful one-pot meal.
   - 
   - 
   - 
@@ -11879,9 +12213,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Eurobank|\u0434\u0438\u043D 0.00|Unknown||\r\nCredit Agricole|\u0434\u0438\u043D
-    0.00|Unknown||\r\nOTP banka|\u0434\u0438\u043D 0.00|Unknown||\nAddiko|\u0434\u0438\u043D
-    400|Unknown||\nKomercijalna banka|Unknown|Unknown||\nUniCredit Bank Serbia|Unknown|Unknown||\nRaiffeisen
+  - "Eurobank|<b>\u0434\u0438\u043D </b>0.00|Unknown||\nCredit Agricole|<b>\u0434\u0438\u043D
+    </b>0.00|Unknown||\nOTP banka|<b>\u0434\u0438\u043D </b>0.00|Unknown||\nAddiko|<b>\u0434\u0438\u043D
+    </b>400|Unknown||\nKomercijalna banka|Unknown|Unknown||\nUniCredit Bank Serbia|Unknown|Unknown||\nRaiffeisen
     Bank Serbia|Unknown|Unknown||\nSociete Generale Serbia|Unknown|Unknown||\nBanca
     Intesa|Unknown|Unknown||\nAIK Banka|Unknown|Unknown||"
   - 
@@ -11891,7 +12225,9 @@ MonoBehaviour:
   - 
   - 
   - sarma
-  - 
+  - Sarma is a traditional Serbian dish consisting of cabbage rolls stuffed with
+    a mixture of ground meat and rice, simmered in a savory tomato sauce for a rich
+    and comforting meal.
   - 
   - 
   - 
@@ -11928,9 +12264,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Mauritius Commercial Bank (MCB)|\u20A8 0.00|Unknown||\nBarclays Bank Seychelles
-    Limited|Unknown|Unknown||\nNouvobanq|Unknown|Unknown||\nBank of Baroda (Seychelles)
-    Ltd|Unknown|Unknown||\nCentral Bank of Seychelles|Unknown|Unknown||"
+  - "Mauritius Commercial Bank (MCB)|<b>\u20A8  </b>0.00|Unknown||\nBarclays Bank
+    Seychelles Limited|Unknown|Unknown||\nNouvobanq|Unknown|Unknown||\nBank of Baroda
+    (Seychelles) Ltd|Unknown|Unknown||\nCentral Bank of Seychelles|Unknown|Unknown||"
   - 
   - 
   - 
@@ -11996,7 +12332,9 @@ MonoBehaviour:
   - 
   - 
   - Stews
-  - 
+  - Sierra Leone stews typically feature a variety of meats or fish cooked with vegetables,
+    spices, and often palm oil, resulting in rich, flavorful dishes commonly served
+    with rice or fufu.
   - 
   - 
   - 
@@ -12033,29 +12371,32 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'HSBC|S$ 0|S$ 1000 - 2000||
+  - 'HSBC|<b>S$  </b>0.00|<b>S$  </b>1K- 2K||
 
-    Bank of China|S$ 0|S$ 1000 - 2000||
+    Bank of China|<b>S$  </b>0.00|<b>S$ 
+    </b>1K- 2K||
 
-    Citibank|S$
-    3|S$ 1000 - 2000||
+    Citibank|<b>S$  </b>3.00|<b>S$  </b>1K - 2K||
 
-    UOB|S$ 5|S$ 1000||
+    UOB|<b>S$ 
+    </b>5.00|<b>S$  </b>1K||
 
-    DBS|S$ 5|S$ 1000||
+    DBS|<b>S$  </b>5.00|<b>S$  </b>1K||
 
-    OCBC|S$
-    8|S$ 1000||
+    OCBC|<b>S$ 
+    </b>8.00|<b>S$  </b>1K||
 
-    POSB|S$ 8|S$ 1000||'
+    POSB|<b>S$  </b>8.00|<b>S$  </b>1K||'
   - 
   - 
   - 
   - 
   - 
   - 
-  - Hainanese chicken rice
-  - 
+  - chili crab
+  - Chili Crab is a renowned Singaporean dish featuring crab cooked in a spicy, tangy
+    tomato-based sauce, creating a flavorful and aromatic seafood experience often
+    enjoyed with bread or rice.
   - 
   - 
   - 
@@ -12110,7 +12451,9 @@ MonoBehaviour:
   - 
   - 
   - "Bryndzov\xE9 halu\u0161ky"
-  - 
+  - "Bryndzov\xE9 Halu\u0161ky is a traditional Slovak dish made of potato dumplings
+    mixed with creamy sheep's cheese (bryndza) and often topped with crispy bacon,
+    creating a rich and hearty meal."
   - 
   - 
   - 
@@ -12155,8 +12498,8 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "SBERBANK|\u20AC 0.00||Unknown||\r\nDelavska Hranilnica|\u20AC 0.00||Unknown||\r\nIntesa
-    Sanpaolo Bank|\u20AC 0.00||Unknown||\nSKB Banka |No Fee|Unknown||\nUniCredit
+  - "SBERBANK|<b>\u20AC   </b>0.00||Unknown||\nDelavska Hranilnica|<b>\u20AC   </b>0.00||Unknown||\nIntesa
+    Sanpaolo Bank|<b>\u20AC   </b>0.00||Unknown||\nSKB Banka |No Fee|Unknown||\nUniCredit
     bank|No Fee|Unknown||\nNova Ljubljanska Banka (NLB)|Unknown|Unknown||\nAbanka|Unknown|Unknown||\nNova
     Kreditna Banka Maribor|Unknown|Unknown||\nAddiko Bank|Unknown|Unknown||"
   - 
@@ -12166,7 +12509,9 @@ MonoBehaviour:
   - 
   - 
   - Veal and buckwheat dumplings
-  - 
+  - Veal and Buckwheat Dumplings is a Slovenian dish featuring tender veal served
+    with dumplings made from buckwheat, often cooked in a savory sauce for a hearty
+    and flavorful meal.
   - 
   - 
   - 
@@ -12308,7 +12653,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Capitec Bank Limited|R 0.00|Unknown||
+  - 'Capitec Bank Limited|<b>R   </b>0.00|Unknown||
 
     Absa Bank Limited|Unknown|Unknown||
 
@@ -12328,7 +12673,9 @@ MonoBehaviour:
   - 
   - 
   - Bobotie
-  - 
+  - Poi is a traditional dish from the Solomon Islands made from mashed taro root,
+    which is often seasoned or mixed with coconut milk, creating a smooth, creamy
+    side or base for other dishes.
   - 
   - 
   - 
@@ -12366,7 +12713,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Nonghyup Bank(NH)|EC$ 0.00|Unknown||
+  - 'Nonghyup Bank(NH)|<b>EC$ </b>0.00|Unknown||
 
     KEB Hana Bank|Unknown|Unknown||
 
@@ -12388,7 +12735,9 @@ MonoBehaviour:
   - 
   - 
   - Kimchi
-  - 
+  - Bobotie is a South African dish featuring spiced minced meat (often beef or lamb)
+    baked with a custard topping made from eggs and milk, creating a flavorful and
+    aromatic meal often served with rice and chutney.
   - 
   - 
   - 
@@ -12448,7 +12797,9 @@ MonoBehaviour:
   - 
   - 
   - Ful medames
-  - 
+  - Ful Medames is a traditional dish from South Sudan made from stewed fava beans
+    seasoned with olive oil, garlic, and spices, often served with bread or rice
+    for a hearty and nutritious meal.
   - 
   - 
   - 
@@ -12474,7 +12825,7 @@ MonoBehaviour:
   - Type C, F
   - 230 V
   - Euro
-  - "\u20AC"
+  - "\u20AC "
   - '<b>General information</b>
 
     Before using an ATM, it''s wise to inspect for
@@ -12494,18 +12845,23 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "CajaSur Bank|\u20AC 0.00|Unknown||\nCajero Autom\xE1tico Ibercaja|\u20AC 0.00|Unknown||\nTelebanco|\u20AC
-    0.00|Unknown||\nUnicaja|\u20AC 0.00|Unknown||\nKutxabank|\u20AC 1.50 - 3|\u20AC
-    500||\nCaixa Bank|\u20AC 2.50 - 7|\u20AC 300||\nUnicaja|Unknown|\u20AC 1000||\nSabadell|\u20AC
-    1.80|\u20AC 300 - 500||\nSantander|\u20AC 2.95 - 7|\u20AC 300||\nBBVA|\u20AC
-    7|\u20AC 300|Withdrawl fee of \u20AC 2.70 for EU Cards.|\nDeutsche Bank|4%|\u20AC
-    300 - 500|Minimun withdrawl fee of \u20AC 3|\nBankinter|\u20AC 3.95|\u20AC 300
-    - 500||\nAbanca|\u20AC 0 - 2|\u20AC 500||\nBancaMarch|\u20AC 0.00 - 3.80|\u20AC
-    300 - 500||\nING|\u20AC 0 - 3.95|\u20AC 600||\nCR Navarra|\u20AC 3|\u20AC 300
-    - 500|No withdrawl fee for EU Cards.|\nCR Gelega|\u20AC 5|\u20AC 300 - 500|No
-    withdrawl fee for EU Cards.|\nCR Coves|\u20AC 5|\u20AC 300 - 500||\nCR Central|\u20AC
-    5|\u20AC 300 - 500|No withdrawl fee for EU Cards.|\nCajamar|\u20AC 6|\u20AC 500|Withdrawl
-    fee of \u20AC 2.90 for EU Cards.|\nCajamar|\u20AC 5|\u20AC 300 - 500||"
+  - "CajaSur Bank|<b>\u20AC   </b>0.00|Unknown||\nCajero Autom\xE1tico Ibercaja|<b>\u20AC  
+    </b>0.00|Unknown||\nTelebanco|<b>\u20AC   </b>0.00|Unknown||\nUnicaja|<b>\u20AC  
+    </b>0.00|Unknown||\nAbanca|<b>\u20AC   </b>0.00 - 2.00|<b>\u20AC   </b>500||\nKutxabank|<b>\u20AC  
+    </b>1.50 - 3.00|<b>\u20AC   </b>500||\nSabadell|<b>\u20AC   </b>1.80|<b>\u20AC  
+    </b>300 - 500||\nCR Navarra|<b>\u20AC   </b>3.00|<b>\u20AC   </b>300 - 500|No
+    withdrawl fee for EU Cards.|\nBancaMarch|<b>\u20AC   </b>0.00 - 3.80|<b>\u20AC  
+    </b>300 - 500||\nING|<b>\u20AC   </b>0.00 - 3.95|<b>\u20AC   </b>600||\nBankinter|<b>\u20AC  
+    </b>3.95|<b>\u20AC   </b>300 - 500||\nCR Gelega|<b>\u20AC   </b>5.00|<b>\u20AC  
+    </b>300 - 500|No withdrawl fee for EU Cards.|\nCR Central|<b>\u20AC   </b>5.00|<b>\u20AC  
+    </b>300 - 500|No withdrawl fee for EU Cards.|\nCR Coves|<b>\u20AC   </b>5.00|<b>\u20AC  
+    </b>300 - 500||\nCajamar|<b>\u20AC   </b>5.00|<b>\u20AC   </b>300 - 500||\nCajamar|<b>\u20AC  
+    </b>6.00|<b>\u20AC   </b>500|Withdrawl fee of <b>\u20AC   </b>2.90 for EU Cards.|\nCaixa
+    Bank|<b>\u20AC   </b>2.50 - 7.00|<b>\u20AC   </b>300||\r\nSantander|<b>\u20AC  
+    </b>2.95 - 7.00|<b>\u20AC   </b>300||\r\nBBVA|<b>\u20AC   </b>7.00|<b>\u20AC  
+    </b>300|Withdrawl fee of <b>\u20AC   </b>2.70 for EU Cards.|\nDeutsche Bank|4%|<b>\u20AC  
+    </b>300 - 500|Minimun withdrawl fee of <b>\u20AC   </b>3.00|\nUnicaja|Unknown|<b>\u20AC  
+    </b>1K|"
   - 
   - 
   - 
@@ -12513,7 +12869,9 @@ MonoBehaviour:
   - 
   - 
   - rice paella
-  - 
+  - Paella is a classic Spanish dish made with rice cooked in a flavorful broth and
+    mixed with a variety of ingredients such as seafood, chicken, and vegetables,
+    often seasoned with saffron for a rich, aromatic meal.
   - 
   - 
   - 
@@ -12626,16 +12984,18 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Cargills Bank|\u20A8 0|Card Limit||\nNDB|\u20A8 0|Card Limit||\nBank of Ceylon
-    (BOC)|\u20A8 0|Unknown||\nCommercial Bank and People\u2019s Bank|\u20A8 0|Unknown||\nNations
-    Trust Bank|\u20A8 0|\u20A8 200,000||\nCommon Bank|\u20A8 0|\u20A8 20,000||\nNSB|\u20A8
-    0|Unknown||\nPan Asia Bank|\u20A8 0 - 400|\u20A8 25,000- 80,000||\nHSBC|\u20A8
-    0 - 400|\u20A8 25,000- 80,000||\nStan Chart|\u20A8 0 - 500|\u20A8 200,000||\nBank
-    of Ceylon|\u20A8 0 - 500|\u20A8 80,000- 150,000||\nAmana Bank|\u20A8 0 - 950|\u20A8
-    25,000- 80,000||\nPeople Bank|\u20A8 0 - 1000|\u20A8 25,000- 80,000||\nSeylan
-    Bank|\u20A8 0 - 1000|\u20A8 25,000- 80,000||\nUnion Bank|\u20A8 30 - 1000|Unknown||\nHatton
-    Bank|\u20A8 800|\u20A8 25,000- 200,000||\nSampath Bank|Unknown|\u20A8 25,000-
-    80,000||"
+  - "Cargills Bank|<b>\u20A8  </b>0.00|Card Limit||\nNDB|<b>\u20A8  </b>0.00|Card
+    Limit||\nBank of Ceylon (BOC)|<b>\u20A8  </b>0.00|Unknown||\nCommercial Bank
+    and People\u2019s Bank|<b>\u20A8  </b>0.00|Unknown||\nNations Trust Bank|<b>\u20A8 
+    </b>0.00|<b>\u20A8  </b>200K||\nCommon Bank|<b>\u20A8  </b>0.00|<b>\u20A8  </b>20K||\nNSB|<b>\u20A8 
+    </b>0.00|Unknown||\nPan Asia Bank|<b>\u20A8  </b>0.00 - 400|<b>\u20A8  </b>25K-
+    80K||\nHSBC|<b>\u20A8  </b>0.00 - 400|<b>\u20A8  </b>25K- 80K||\nStan Chart|<b>\u20A8 
+    </b>0.00 - 500|<b>\u20A8  </b>200K||\nBank of Ceylon|<b>\u20A8  </b>0.00 - 500|<b>\u20A8 
+    </b>80K- 150K||\nAmana Bank|<b>\u20A8  </b>0.00 - 950|<b>\u20A8  </b>25K- 80K||\nPeople
+    Bank|<b>\u20A8  </b>0.00 - 1K|<b>\u20A8  </b>25K- 80K||\nSeylan Bank|<b>\u20A8 
+    </b>0.00 - 1K|<b>\u20A8  </b>25K- 80K||\nUnion Bank|<b>\u20A8  </b>30.00 - 1K|Unknown||\nHatton
+    Bank|<b>\u20A8  </b>800|<b>\u20A8  </b>25K- 200K||\nSampath Bank|Unknown|<b>\u20A8 
+    </b>25K- 80K||"
   - 
   - 
   - 
@@ -12643,7 +13003,9 @@ MonoBehaviour:
   - 
   - 
   - 'Kottu '
-  - 
+  - Kottu is a popular Sri Lankan dish made from chopped roti mixed with vegetables,
+    meat, or eggs, and stir-fried with spices, creating a flavorful and satisfying
+    street food meal.
   - 
   - 
   - 
@@ -12691,9 +13053,9 @@ MonoBehaviour:
 
     Most
     taxi''s are mostly cash only but you can use card with most places.'
-  - 'Republic Bank|EC$ 0.00|Unknown||
+  - 'Republic Bank|<b>EC$ </b> 0.00|Unknown||
 
-    Bank of Nevis|EC$ 8.00|Unknown||
+    Bank of Nevis|<b>EC$ </b> 8.00|Unknown||
 
     St.
     Kitts-Nevis-Anguilla National Bank (SKNA)|Unknown|Unknown||
@@ -12709,12 +13071,14 @@ MonoBehaviour:
   - 
   - 
   - Stewed saltfish
+  - Stewed Saltfish is a traditional dish from Saint Kitts and Nevis featuring salted
+    cod cooked in a rich, savory sauce with onions, peppers, and tomatoes, often
+    served with rice, plantains, or dumplings.
   - 
   - 
   - 
-  - 
-  - Car ferry is expensive and late often and there might be more cars waiting than
-    posible to go on the ferry.
+  - "The car ferry can be expensive and often runs late. Additionally, there might
+    be more cars waiting than there\u2019s space for on the ferry."
   - 
   - 
   - 
@@ -12763,8 +13127,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - "green figs and salt fish\r"
-  - 
+  - green figs and salt fish
+  - Green Figs and Saltfish is a traditional Saint Lucian dish featuring boiled green
+    bananas (figs) served with salted cod cooked in a savory sauce with onions, peppers,
+    and spices, creating a flavorful and satisfying meal.
   - 
   - 
   - 
@@ -12827,7 +13193,9 @@ MonoBehaviour:
   - 
   - 
   - Ful medames
-  - 
+  - Ful Medames is a traditional Sudanese dish made from stewed fava beans seasoned
+    with olive oil, garlic, and spices, often enjoyed with bread or as part of a
+    larger meal.
   - 
   - 
   - 
@@ -12885,7 +13253,9 @@ MonoBehaviour:
   - 
   - 
   - Pom
-  - 
+  - Pom is a traditional Surinamese dish made from grated pomelo (or other citrus
+    fruit) mixed with seasoned chicken and baked to create a flavorful and aromatic
+    casserole often served with rice.
   - 
   - 
   - 
@@ -12931,23 +13301,25 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - 'Danske Bank|Kr 0|Kr 2000||
+  - 'Danske Bank|<b>Kr  </b>0.00|<b>Kr  </b>2K||
 
-    Nordea|Kr 0|Kr 2000||
+    Nordea|<b>Kr  </b>0.00|<b>Kr 
+    </b>2K||
 
-    Danske Bank|Kr 0|Kr
-    2000||
+    Danske Bank|<b>Kr  </b>0.00|<b>Kr  </b>2K||
 
-    SEB|Kr 0|Kr 2000||
+    SEB|<b>Kr  </b>0.00|<b>Kr 
+    </b>2K||
 
-    Sweden Bank|Kr 0|Kr 2000||
+    Sweden Bank|<b>Kr  </b>0.00|<b>Kr  </b>2K||
 
-    Forex Bank|Kr
-    30 - 35|Kr 5000||
+    Bankomat|<b>Kr 
+    </b>0.00|<b>Kr  </b>2K||
 
-    Bankomat|Kr 0|Kr 2000||
+    Forex Bank|<b>Kr  </b>30.00 - 35.00|<b>Kr  </b>5K||
 
-    Nokas|Kr 50|Unknown||'
+    Nokas|<b>Kr 
+    </b>50.00|Unknown||'
   - 
   - 
   - 
@@ -12955,7 +13327,9 @@ MonoBehaviour:
   - 
   - 
   - meatballs and lingonberries
-  - 
+  - Swedish Meatballs are seasoned ground meat balls, typically served with lingonberry
+    sauce and creamy gravy, often accompanied by potatoes or lingonberry jam for
+    a hearty and flavorful meal.
   - 
   - 
   - 
@@ -13001,9 +13375,9 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Z\xFCrcher Kantonalbank (ZKB)|\u20A3 0.00|Unknown||\nUnion Bank of Switzerland(UBS)|Unknown|Unknown||\nCredit
-    Suisse|Unknown|Unknown||\nRaiffeisen Group|Unknown|Unknown||\nPostFinance|Unknown|Unknown||\nJulius
-    Baer|Unknown|Unknown||\nSwissquote|Unknown|Unknown||"
+  - "Z\xFCrcher Kantonalbank (ZKB)|<b>\u20A3   </b>0.00|Unknown||\nUnion Bank of
+    Switzerland(UBS)|Unknown|Unknown||\nCredit Suisse|Unknown|Unknown||\nRaiffeisen
+    Group|Unknown|Unknown||\nPostFinance|Unknown|Unknown||\nJulius Baer|Unknown|Unknown||\nSwissquote|Unknown|Unknown||"
   - 
   - 
   - 
@@ -13011,7 +13385,9 @@ MonoBehaviour:
   - 
   - 
   - Rosti
-  - 
+  - "R\xF6sti is a Swiss dish made from grated potatoes pan-fried until crispy and
+    golden, often enjoyed as a side dish or breakfast item, with variations including
+    additions like cheese, onions, or herbs."
   - 
   - 
   - 
@@ -13069,7 +13445,9 @@ MonoBehaviour:
   - 
   - 
   - Kibbeh
-  - 
+  - Kibbeh is a traditional Syrian dish consisting of spiced ground meat (often lamb
+    or beef) mixed with bulgur wheat, shaped into patties or spheres, and either
+    baked or fried for a savory and flavorful meal.
   - 
   - 
   - 
@@ -13107,38 +13485,40 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Bank of Taiwan|NT$ 0|NT$ 20,000||
+  - 'Bank of Taiwan|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    CTBC Bank|NT$ 100|NT$ 20,000||
+    Mega International|<b>NT$
+    </b>0.00|<b>NT$ </b>20K||
 
-    Mega
-    International|NT$ 0|NT$ 20,000||
-
-    TaipetFubon|NT$ 0|NT$ 20,000||
+    TaipetFubon|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
     Cathay
-    United|NT$ 0|NT$ 20,000||
+    United|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    Hua Nan|NT$ 0|NT$ 20,000||
+    Hua Nan|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    Tashin|NT$ 100|NT$
-    20,000||
+    Chang
+    Hwa|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    Chang Hwa|NT$ 0|NT$ 20,000||
+    Far Eastern|<b>NT$ </b>0.00|<b>NT$
+    </b>20K||
 
-    Far Eastern|NT$ 0|NT$ 20,000||
+    Union Bank|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    Union
-    Bank|NT$ 0|NT$ 20,000||
+    Sinopac|<b>NT$
+    </b>0.00|<b>NT$ </b>20K||
 
-    Sinopac|NT$ 0|NT$ 20,000||
+    Kaoshiung|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    Kaoshiung|NT$ 0|NT$
-    20,000||
+    HSBC|<b>NT$
+    </b>0.00|<b>NT$ </b>20K||
 
-    HSBC|NT$ 0|NT$ 20,000||
+    E-sun|<b>NT$ </b>0.00|<b>NT$ </b>20K||
 
-    E-sun|NT$ 0|NT$ 20,000||'
+    Tashin|<b>NT$
+    </b>100|<b>NT$ </b>20K||
+
+    CTBC Bank|<b>NT$ </b>100|<b>NT$ </b>20K||'
   - 
   - 
   - 
@@ -13146,7 +13526,9 @@ MonoBehaviour:
   - 
   - 
   - Beef Noodle Soup
-  - 
+  - Beef Noodle Soup is a popular Taiwanese dish featuring tender beef braised in
+    a savory broth with noodles, vegetables, and aromatic spices, creating a rich
+    and comforting meal.
   - 
   - 
   - 
@@ -13184,7 +13566,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'JSC Eskhata Bank|SM 0.00|Unknown|only Visa cards accepted|
+  - 'JSC Eskhata Bank|<b>SM  </b>0.00|Unknown|only Visa cards accepted|
 
     Orienbank|Unknown|Unknown||
 
@@ -13203,7 +13585,9 @@ MonoBehaviour:
   - 
   - 
   - Plov
-  - 
+  - Plov is a traditional Tajik dish made with rice cooked with meat (usually lamb
+    or beef), carrots, and onions, often seasoned with spices, creating a flavorful
+    and hearty one-pot meal.
   - 
   - 
   - 
@@ -13241,29 +13625,30 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'DTB|TZS 0|TZS 300,000||
+  - 'EcoBank|<b>TZS </b>0.00|<b>TZS </b>400K||
 
-    EcoBank|TZS 0|TZS 400,000||
+    KCB|<b>TZS </b>0.00|<b>TZS </b>
+    400K||
 
-    Stanbic Bank|TZS
-    14000|TZS 400,000||
+    DTB|<b>TZS </b>0.00|<b>TZS </b>300K||
 
-    NMB Bank|TZS 14750|TZS 300,000||
+    Absa|<b>TZS </b>10K|<b>TZS
+    </b>400K - 600K||
 
-    CRDB Bank|TZS
-    11,500 - 14,000|TZS 400,000 - 600,000||
+    I&M Bank|<b>TZS </b>12K|<b>TZS </b>400K||
 
-    Stan Chart|TZS 16000|TZS 200,000
-    - 400,000||
+    CRDB Bank|<b>TZS
+    </b>11,5K - 14K|<b>TZS </b>400K - 600K||
 
-    KCB|TZS 0|TZS  400,000||
+    Stanbic Bank|<b>TZS </b>14K<b>TZS
+    </b>400K||
 
-    Absa|TZS 10,000|TZS 400,000 -
-    600,000||
+    NMB Bank|<b>TZS </b>14750|<b>TZS </b>300K||
 
-    I&M Bank|TZS 12,000|TZS 400,000||
+    NBC|<b>TZS </b>15,4K|<b>TZS
+    </b>300K||
 
-    NBC|TZS 15,400|TZS 300,000||'
+    Stan Chart|<b>TZS </b>16K|<b>TZS </b>200K - 400K||'
   - 
   - 
   - 
@@ -13271,7 +13656,9 @@ MonoBehaviour:
   - 
   - 
   - ugali
-  - 
+  - Ugali is a staple Tanzanian dish made from maize flour cooked with water to a
+    thick, porridge-like consistency, often served as an accompaniment to meat, vegetables,
+    or stews.
   - 
   - 
   - 
@@ -13309,11 +13696,12 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Bangkok Bank|\u0E3F 220|\u0E3F 25,000||\nKTB|\u0E3F 220|\u0E3F 20,000||\nSainComm
-    Bank|\u0E3F 220|\u0E3F 20,000 - 30,000||\nKrungsri Bank|\u0E3F 220|\u0E3F 30,000||\nOUB|\u0E3F
-    220|\u0E3F 20,000|No withdrawl fee for Citibank Cards.|\nAeon Thana|\u0E3F 150|\u0E3F
-    20,000||\nKasikorn Bank|\u0E3F 220|\u0E3F 30,000||\nThanachart|\u0E3F 220|\u0E3F
-    20,000||\nStan Chart|\u0E3F 220|\u0E3F 20,000|"
+  - "Aeon Thana|<b>\u0E3F   </b>150|<b>\u0E3F   </b>20K||\nKrungsri Bank|<b>\u0E3F  
+    </b>220|<b>\u0E3F   </b>30K||\nKasikorn Bank|<b>\u0E3F   </b>220|<b>\u0E3F  
+    </b>30K||\nBangkok Bank|<b>\u0E3F   </b>220|<b>\u0E3F   </b>25K||\nSainComm Bank|<b>\u0E3F  
+    </b>220|<b>\u0E3F   </b>20K - 30K||\nKTB|<b>\u0E3F   </b>220|<b>\u0E3F   </b>20K||\nOUB|<b>\u0E3F  
+    </b>220|<b>\u0E3F   </b>20K|No withdrawl fee for Citibank Cards.|\nThanachart|<b>\u0E3F  
+    </b>220|<b>\u0E3F   </b>20K||\nStan Chart|<b>\u0E3F   </b>220|<b>\u0E3F   </b>20K||"
   - 
   - 
   - 
@@ -13321,7 +13709,9 @@ MonoBehaviour:
   - 
   - 
   - Pad thai
-  - 
+  - Pad Thai is a popular Thai dish consisting of stir-fried rice noodles with shrimp,
+    chicken, or tofu, mixed with eggs, bean sprouts, and peanuts, all tossed in a
+    tangy tamarind sauce for a flavorful and satisfying meal.
   - 
   - 
   - 
@@ -13381,7 +13771,9 @@ MonoBehaviour:
   - 
   - 
   - Conch
-  - 
+  - Conch is a traditional Bahamian seafood dish made from the meat of conch shellfish,
+    often prepared as fritters, ceviche, or in a stew, creating a flavorful and tender
+    delicacy.
   - 
   - 
   - 
@@ -13440,7 +13832,9 @@ MonoBehaviour:
   - 
   - 
   - Domoda
-  - 
+  - Domoda is a traditional Gambian stew made with meat (usually beef or chicken),
+    tomatoes, and ground peanuts, simmered to create a rich and savory sauce often
+    served with rice or couscous.
   - 
   - 
   - 
@@ -13500,7 +13894,9 @@ MonoBehaviour:
   - 
   - 
   - fufu
-  - 
+  - Fufu is a staple dish in Togo made from pounded starchy vegetables, such as yam
+    or cassava, mixed into a smooth, dough-like consistency, typically served with
+    soups or stews for a hearty and filling meal.
   - 
   - 
   - 
@@ -13537,7 +13933,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'ANZ Bank|T$ 0.00|Unknown||
+  - 'ANZ Bank|<b>T$  </b>0.00|Unknown||
 
     Bank of South Pacific|Unknown|Unknown||
 
@@ -13552,7 +13948,9 @@ MonoBehaviour:
   - 
   - 
   - "\u02BBOta \u02BBika"
-  - 
+  - "\u02BBOta \u02BBika is a traditional Tongan dish featuring raw fish marinated
+    in coconut milk, lime juice, and mixed with vegetables, creating a fresh and
+    flavorful seafood salad."
   - 
   - 
   - 
@@ -13611,7 +14009,9 @@ MonoBehaviour:
   - 
   - 
   - Callaloo
-  - 
+  - Callaloo is a traditional dish from Trinidad and Tobago made with leafy greens
+    (such as taro or spinach), cooked in a savory stew with ingredients like okra,
+    coconut milk, and sometimes crab or pork, creating a rich and flavorful meal.
   - 
   - 
   - 
@@ -13656,7 +14056,7 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Al Baraka Bank|DT 0.00|Unknown||\nBanque de Tunisie|Unknown|Unknown||\nBanque
+  - "Al Baraka Bank|<b>DT  </b>0.00|Unknown||\nBanque de Tunisie|Unknown|Unknown||\nBanque
     Internationale Arabe de Tunisie|Unknown|Unknown||\nSoci\xE9t\xE9 Tunisienne de
     Banque|Unknown|Unknown||\nAmen Bank|Unknown|Unknown||\nBanque de l'Habitat|Unknown|Unknown||"
   - 
@@ -13666,7 +14066,9 @@ MonoBehaviour:
   - 
   - 
   - Couscous
-  - 
+  - Couscous is a traditional Tunisian dish consisting of steamed semolina granules,
+    often served with a flavorful stew of meat, vegetables, and aromatic spices,
+    creating a satisfying and well-balanced meal.
   - 
   - 
   - 
@@ -13704,15 +14106,18 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Ziraat Bank|\u20BA 0.00|\u20BA 1500 - 5000||\nAkbank|6%|\u20BA 1500 - 5000||\nIs
-    Bankasi|\u20BA 350 - 400|\u20BA 5000||\nQNB Finansas|\u20BA 120|\u20BA 1500||\nDenzibank|7%|\u20BA
-    1000||\nVakif Bank|6,99%|Unknown||\nYapi Kredi|\u20BA 120 - 600|\u20BA 1500 -
-    7500||\nGranti|\u20BA 400|\u20BA 5000||\nTEB|\u20BA 500|Unknown||\nSekerbank|\u20BA
-    350|\u20BA 5000||\nAlternatif Bank|Unknown|\u20BA 4000 - 10,000||\nOdea Bank|Unknown|\u20BA
-    8000||\nHalkbank|\u20BA 0|\u20BA 5000||\nING|\u20BA 0|\u20BA 9000||\nFibabanka|\u20BA
-    250|\u20BA 5000||\nHSBC|\u20BA 0|\u20BA 1500 - 4000||\nKuveyt Turk|\u20BA 0|\u20BA
-    5000||\nAlbaraka|\u20BA 1.04 + 1.15%|\u20BA 3000 - 5000||\nPTT|\u20BA 0|\u20BA
-    1500 - 5000||\nAnadolubank|\u20BA 750|\u20BA 5000|\nHalk Bank|\u20BA 0.00|Unknown||"
+  - "ING|<b>\u20BA   </b>0.00|<b>\u20BA   </b>9K||\nHalkbank|<b>\u20BA   </b>0.00|<b>\u20BA  
+    </b>5K||\nHSBC|<b>\u20BA   </b>0.00|<b>\u20BA   </b>1,5K - 4K||\nKuveyt Turk|<b>\u20BA  
+    </b>0.00|<b>\u20BA   </b>5K||\nZiraat Bank|<b>\u20BA   </b>0.00|<b>\u20BA   </b>1,5K
+    - 5K||\nHalk Bank|<b>\u20BA   </b>0.00|Unknown||\nPTT|<b>\u20BA   </b>0.00|<b>\u20BA  
+    </b>1,5K- 5K||\nQNB Finansas|<b>\u20BA   </b>120|<b>\u20BA   </b>1,5K||\nFibabanka|<b>\u20BA  
+    </b>250|<b>\u20BA   </b>5K||\nSekerbank|<b>\u20BA   </b>350|<b>\u20BA   </b>5K||\nIs
+    Bankasi|<b>\u20BA   </b>350 - 400|<b>\u20BA   </b>5K||\nGranti|<b>\u20BA   </b>400|<b>\u20BA  
+    </b>5K||\r\nTEB|<b>\u20BA   </b>500|Unknown||\nYapi Kredi|<b>\u20BA   </b>120
+    - 600|<b>\u20BA   </b>1,5K - 7,5K||\r\nAnadolubank|<b>\u20BA   </b>750|<b>\u20BA  
+    </b>5K||\nAlbaraka|<b>\u20BA   </b>1.04 + 1.15%|<b>\u20BA   </b>3K - 5K||\nAkbank|6%|<b>\u20BA  
+    </b>1,5K - 5K||\nVakif Bank|6,99%|Unknown||\nDenzibank|7%|<b>\u20BA   </b>1K||\nAlternatif
+    Bank|Unknown|<b>\u20BA   </b>4K - 10K||\r\nOdea Bank|Unknown|<b>\u20BA   </b>8K||"
   - 
   - 
   - 
@@ -13720,7 +14125,9 @@ MonoBehaviour:
   - 
   - 
   - Kuru fasulye
-  - 
+  - Kuru Fasulye is a traditional Turkish dish made with dried white beans stewed
+    in a savory tomato sauce with onions, garlic, and sometimes meat, creating a
+    hearty and flavorful meal.
   - 
   - 
   - 
@@ -13767,8 +14174,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - Turkmen Shepherd's Pie (Ishleki)
-  - 
+  - Turkmen Shepherd's Pie
+  - Turkmen Shepherd's Pie is a traditional dish featuring spiced ground meat (often
+    lamb or beef) layered with a creamy mashed potato topping and baked until golden,
+    creating a comforting and savory meal.
   - 
   - 
   - 
@@ -13816,7 +14225,9 @@ MonoBehaviour:
   - 
   - 
   - Pulaka
-  - 
+  - Pulaka is a traditional Tuvaluan dish made from taro root, which is boiled or
+    baked and often served with a variety of accompaniments, such as fish or meat,
+    creating a hearty and staple meal.
   - 
   - 
   - 
@@ -13854,9 +14265,9 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Orient Bank|Ush 0.00|Unknown||
+  - 'Orient Bank|<b>Ush </b>0.00|Unknown||
 
-    Diamond Trust Bank|Ush 0.00|Unknown||
+    Diamond Trust Bank|<b>Ush </b>0.00|Unknown||
 
     Stanbic
     Bank Uganda|Unknown|Unknown||
@@ -13882,7 +14293,9 @@ MonoBehaviour:
   - 
   - 
   - Matoke
-  - 
+  - Matoke is a traditional Ugandan dish made from green bananas (plantains) cooked
+    with onions, tomatoes, and spices, often served with meat or beans for a flavorful
+    and satisfying meal.
   - 
   - 
   - 
@@ -13952,7 +14365,9 @@ MonoBehaviour:
   - 
   - 
   - red borscht
-  - 
+  - Red Borscht is a traditional Ukrainian soup made from beets, giving it a distinctive
+    red color, and typically cooked with vegetables, beef, and sometimes cabbage,
+    often served with a dollop of sour cream for a rich and flavorful meal.
   - 
   - 
   - 
@@ -13990,28 +14405,29 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'United Arab Bank|Dh 0|Card Limit||
+  - 'United Arab Bank|<b>Dh  </b>0.00|Card Limit||
 
-    EmiratesNBD|Dh 0|Dh 5000||
+    EmiratesNBD|<b>Dh  </b>0.00|<b>Dh 
+    </b>5K||
 
-    ADCB|Dh
-    0|Dh 5000||
+    ADCB|<b>Dh  </b>0.00|<b>Dh  </b>5K||
 
-    RAK|Dh 0|Dh 5000||
+    RAK|<b>Dh  </b>0.00|<b>Dh 
+    </b>5K||
 
-    HSBC|Dh 0|Unknown||
+    HSBC|<b>Dh  </b>0.00|Unknown||
 
-    Citibank|Dh
-    0|Unknown||
+    Citibank|<b>Dh  </b>0.00|Unknown||
 
-    FAB|Dh 0 - 22|Dh 5000||
+    FAB|<b>Dh 
+    </b>0.00 - 22.00|<b>Dh  </b>5K||
 
-    ADIB|Dh 0 - 25|Dh 5000||
+    ADIB|<b>Dh  </b>0.00 - 25.00|<b>Dh  </b>5K||
 
-    Masheq|Dh
-    26|Dh 5000||
+    Masheq|<b>Dh 
+    </b>26.00|<b>Dh  </b>5K||
 
-    DIB|Unknown|Dh 3000||'
+    DIB|Unknown|<b>Dh  </b>3K||'
   - 
   - 
   - 
@@ -14019,7 +14435,9 @@ MonoBehaviour:
   - 
   - 
   - Khuzi
-  - 
+  - Khuzi is a traditional Emirati dish made with slow-cooked lamb or chicken served
+    over spiced rice, often garnished with toasted nuts and raisins, creating a rich
+    and aromatic meal.
   - 
   - 
   - 
@@ -14069,12 +14487,15 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet,
     Cashpoint, Cashzone, or Travelex, as they typically have high fees and unfavorable
     exchange rates. Only use them if absolutely necessary.'
-  - "Barclays|\xA3 0|\xA3 300 - 500||\nLioyds Bank|\xA3 0|\xA3 500||\nHSBC|\xA3 0|\xA3
-    300 - 500||\nSantander|\xA3 0|\xA3 300 - 500||\nNatwest|\xA3 0|\xA3 250 - 750||\nStan
-    Chart|\xA3 0|Card Limit||\nScotiabank|\xA3 0|Card Limit||\nMetro Bank|\xA3 0|\xA3
-    300 - 500||\nWaitroseATM|3%|\xA3 300 - 500|Minimun withdrawl fee of \xA3 3|\nTBS
-    Bank|\xA3 0|\xA3 500||\nRBS|\xA3 0|\xA3 800||\nBank of Ireland|\xA3 0|Card Limit||\nMetro
-    Bank|\xA3 0|\xA3 300 - 500||"
+  - "Barclays|<b>\xA3   </b>0.00|<b>\xA3   </b>300 - 500||\nLioyds Bank|<b>\xA3  
+    </b>0.00|<b>\xA3   </b>500||\nHSBC|<b>\xA3   </b>0.00|<b>\xA3   </b>300 - 500||\nSantander|<b>\xA3  
+    </b>0.00|<b>\xA3   </b>300 - 500||\nNatwest|<b>\xA3   </b>0.00|<b>\xA3   </b>250
+    - 750||\nStan Chart|<b>\xA3   </b>0.00|Card Limit||\nScotiabank|<b>\xA3   </b>0.00|Card
+    Limit||\nMetro Bank|<b>\xA3   </b>0.00|<b>\xA3   </b>300 - 500||\nWaitroseATM|3%|<b>\xA3  
+    </b>300 - 500|Minimun withdrawl fee of <b>\xA3   </b>3.00|\nTBS Bank|<b>\xA3  
+    </b>0.00|<b>\xA3   </b>500||\nRBS|<b>\xA3   </b>0.00|<b>\xA3   </b>800||\nBank
+    of Ireland|<b>\xA3   </b>0.00|Card Limit||\nMetro Bank|<b>\xA3   </b>0.00|<b>\xA3  
+    </b>300 - 500||"
   - 
   - 
   - 
@@ -14082,7 +14503,9 @@ MonoBehaviour:
   - 
   - 
   - chicken tikka masala
-  - 
+  - Chicken Tikka Masala is a popular dish from the UK featuring marinated chicken
+    chunks grilled and then simmered in a creamy, spiced tomato sauce, creating a
+    rich and flavorful curry often served with rice or naan bread.
   - 
   - 
   - 
@@ -14387,7 +14810,7 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Esso gas stations|CI$ 0.00|Unknown||
+  - 'Esso gas stations|<b>CI$ </b>0.00|Unknown||
 
     Butterfield Bank|Unknown|Unknown||
 
@@ -15157,37 +15580,37 @@ MonoBehaviour:
 
     In some supermarkets, there are ATMs that do charge
     a fee, but then give you a coupon for the same amount.'
-  - 'Comerica Bank|<b>$</b> 0.00|Unkonwn||
+  - 'Comerica Bank|<b>$   </b>0.00|Unkonwn||
 
-    Synovus Bank|<b>$</b> 0.00|Unkonwn||
+    Synovus Bank|<b>$   </b>0.00|Unkonwn||
 
     Truist
-    Bank|<b>$</b> 0.00|Unkonwn||
+    Bank|<b>$   </b>0.00|Unkonwn||
 
-    Actors Federal Credit Union|<b>$</b> 1.19|Unkonwn||
+    Actors Federal Credit Union|<b>$   </b>1.19|Unkonwn||
 
-    Citibank|<b>$</b>
-    3|<b>$</b> 500||
+    Citibank|<b>$  
+    </b>3.00|<b>$   </b>500||
 
-    Chase|<b>$</b> 3.50|<b>$</b> 200||
+    Chase|<b>$   </b>3.50|<b>$   </b>200||
 
-    TD Bank|<b>$</b>
-    3.50|<b>$</b> 500||
+    TD
+    Bank|<b>$   </b>3.50|<b>$   </b>500||
 
-    Citizens Bank|<b>$</b> 3.50|<b>$</b> 100||
+    Citizens Bank|<b>$   </b>3.50|<b>$  
+    </b>100||
 
-    PNC|<b>$</b>
-    3.75|<b>$</b> 800||
+    PNC|<b>$   </b>3.75|<b>$   </b>800||
 
-    BankUnited|<b>$</b> 4.00|Unkonwn||
+    BankUnited|<b>$   </b>4.00|Unkonwn||
 
-    Bank of America|<b>$</b>
-    4.00|Unkonwn||
+    Bank
+    of America|<b>$   </b>4.00|Unkonwn||
 
-    Citibank|<b>$</b> 3.50 - 6.95|<b>$</b> 200||
+    Citibank|<b>$   </b>3.50 - 6.95|<b>$  
+    </b>200||
 
-    Travelex|<b>$</b>
-    6.95|<b>$</b> 100||'
+    Travelex|<b>$   </b>6.95|<b>$   </b>100||'
   - 
   - 'Amazing National parks
 
@@ -15208,19 +15631,15 @@ MonoBehaviour:
   - 
   - 
   - Apple pie
+  - Apple Pie is a classic American dessert made with a buttery, flaky crust filled
+    with spiced, baked apples, creating a sweet and comforting treat often enjoyed
+    with a scoop of vanilla ice cream.
   - 
   - 
   - 
   - 
-  - 
-  - 'Restaurants: 20-25%
-
-    Street food: 10-20%
-
-    Taxi: 20%
-
-    Food Delivery:
-    10-20%'
+  - In terms of tipping culture, it's customary to give 20-25% at restaurants, 10-20%
+    for street food, 20% for taxis, and 10-20% for food delivery.
   - 
   - 
   - 
@@ -15260,8 +15679,10 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Apple pie
+  - Apple Pie is a classic American dessert made with a buttery, flaky crust filled
+    with spiced, baked apples, creating a sweet and comforting treat often enjoyed
+    with a scoop of vanilla ice cream.
   - 
   - 
   - 
@@ -15310,8 +15731,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Poke
+  - Made with raw marinated fish, usually tuna, mixed with seasonings and served
+    with rice or salad.
   - 
   - 
   - 
@@ -15359,7 +15781,9 @@ MonoBehaviour:
   - 
   - 
   - Luau Palusami
-  - 
+  - Palusami is a traditional dish from American Samoa featuring taro leaves cooked
+    in coconut milk, often with onions and sometimes meat, creating a rich, creamy,
+    and flavorful side or main dish.
   - 
   - 
   - 
@@ -15408,8 +15832,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - South Georgia and the South Sandwich Islands does not have a national dish.
   - 
   - 
   - 
@@ -15457,8 +15881,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - king crab legs
+  - Fresh, steamed crab legs from the region's abundant king crabs, typically served
+    with melted butter.
   - 
   - 
   - 
@@ -15506,8 +15931,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Saltfish and fungi
+  - salted codfish cooked with vegetables and spices, paired with fungi, a cornmeal-based
+    side similar to polenta.
   - 
   - 
   - 
@@ -15548,7 +15974,7 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Banco Popular|$ 0.00|Unknown||
+  - 'Banco Popular|<b>$   </b>0.00|Unknown||
 
     FirstBank Puerto Rico|Unknown|Unknown||
 
@@ -15580,8 +16006,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Mofongo
+  - Savory mash made from fried plantains, typically mixed with garlic, broth, and
+    sometimes meat or seafood.
   - 
   - 
   - 
@@ -15627,8 +16054,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Baker Island does not have a national dish.
   - 
   - 
   - 
@@ -15677,8 +16104,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Red rice
+  - Rice cooked with achiote for its distinctive color and flavor, often served with
+    barbecue meats or seafood.
   - 
   - 
   - 
@@ -15727,8 +16155,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Howland Island does not have a national dish.
   - 
   - 
   - 
@@ -15775,8 +16203,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Jarvis Island does not have a national dish.
   - 
   - 
   - 
@@ -15823,8 +16251,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Johnston Atoll does not have a national dish.
   - 
   - 
   - 
@@ -15871,8 +16299,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Kingman Reef does not have a national dish.
   - 
   - 
   - 
@@ -15919,8 +16347,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Midway Islands does not have a national dish.
   - 
   - 
   - 
@@ -15970,8 +16398,9 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Red rice
+  - Rice cooked with achiote for its distinctive color and flavor, often served with
+    barbecue meats or seafood.
   - 
   - 
   - 
@@ -16018,8 +16447,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Palmyra Atoll does not have a national dish.
   - 
   - 
   - 
@@ -16066,8 +16495,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - N/A
+  - Wake Island does not have a national dish.
   - 
   - 
   - 
@@ -16115,10 +16544,10 @@ MonoBehaviour:
 
     If you use your bank card for paying at restaurants and
     hotels you will get a 18% tax rebate on your card a day or 2 later'
-  - "Banco de la Rep\xFAblica Oriental del Uruguay (BROU)|$U 0.00|Unknown||\nBanco
-    Pichincha|$U 0.00|Unknown||\nBanco Ita\xFA Uruguay|Unknown|Unknown||\nBanco Santander
-    Uruguay|Unknown|Unknown||\nBanco BBVA Uruguay|Unknown|Unknown||\nScotiabank Uruguay|Unknown|Unknown||\nBanco
-    Bandes Uruguay|Unknown|Unknown||"
+  - "Banco de la Rep\xFAblica Oriental del Uruguay (BROU)|<b>$U   </b>0.00|Unknown||\nBanco
+    Pichincha|<b>$U   </b>0.00|Unknown||\nBanco Ita\xFA Uruguay|Unknown|Unknown||\nBanco
+    Santander Uruguay|Unknown|Unknown||\nBanco BBVA Uruguay|Unknown|Unknown||\nScotiabank
+    Uruguay|Unknown|Unknown||\nBanco Bandes Uruguay|Unknown|Unknown||"
   - 
   - 'Easy to get around.
 
@@ -16130,7 +16559,9 @@ MonoBehaviour:
   - 
   - 
   - Chivito
-  - 
+  - Chivito is a popular Uruguayan sandwich made with a tender steak or thinly sliced
+    beef, topped with lettuce, tomato, bacon, cheese, and often a fried egg, served
+    on a crusty roll for a hearty and satisfying meal.
   - 
   - 
   - 
@@ -16205,7 +16636,9 @@ MonoBehaviour:
   - 
   - 
   - Plov
-  - 
+  - Plov is a traditional Uzbek dish made with rice, meat (usually lamb or beef),
+    and vegetables, all cooked together with aromatic spices and sometimes dried
+    fruits, creating a flavorful and hearty one-pot meal.
   - 
   - 
   - 
@@ -16243,7 +16676,7 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'BRED Bank Vanuatu|Unknown|VT 100,000||
+  - 'BRED Bank Vanuatu|Unknown|<b>VT  </b>100K||
 
     ANZ Bank Vanuatu|Unknown|Unknown||
 
@@ -16261,7 +16694,9 @@ MonoBehaviour:
   - 
   - 
   - Lap lap
-  - 
+  - Lap Lap is a traditional Vanuatu dish made from grated root vegetables (such
+    as yam or taro) mixed with meat or seafood, seasoned with coconut milk and spices,
+    and baked in an earth oven for a flavorful and hearty meal.
   - 
   - 
   - 
@@ -16356,7 +16791,9 @@ MonoBehaviour:
   - 
   - 
   - "Pabell\xF3n criollo"
-  - 
+  - "Pabell\xF3n Criollo is a traditional Venezuelan dish featuring shredded beef
+    cooked with tomatoes and onions, served with black beans, rice, and fried plantains,
+    creating a hearty and flavorful meal."
   - 
   - 
   - 
@@ -16395,14 +16832,15 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "HSBC|\u20AB 0|\u20AB 5,000,000||\nVP Bank|\u20AB 0|\u20AB 2,000,000||\nEXIM|\u20AB
-    0|Unknown||\nSCB|\u20AB 0|Unknown||\nAgribank|\u20AB 22,000 - 66,000|\u20AB 3,000,000||\nSacombank|\u20AB
-    30,000|\u20AB 3,000,000||\nVIB Bank|\u20AB 3300 - 50,000|\u20AB 3,000,000 - 9,000,000||\nMB
-    Bank|\u20AB 45,000 - 49,500|\u20AB 3,000,000 - 5,000,000||\nVietcombank|\u20AB
-    50,000|\u20AB 3,000,000||\nShinhan Bank|\u20AB 50,000|\u20AB 3,000,000||\nVietinbank|\u20AB
-    55,000|$ 500|No withdrawl fee for EU Cards.|\nTechcombank|\u20AB 66,000|\u20AB
-    2,000,000||\nBIDV|3%|\u20AB 5,000,000|Minimum withdrawl fee of \u20AB 50,000|\nTB
-    Bank|Unknown|\u20AB 5,000,000 - 10,000,000||"
+  - "HSBC||<b>\u20AB   </b>0||<b>\u20AB   </b>5M||\nVP Bank||<b>\u20AB   </b>0||<b>\u20AB  
+    </b>2M||\nEXIM||<b>\u20AB   </b>0|Unknown||\nSCB||<b>\u20AB   </b>0|Unknown||\nAgribank||<b>\u20AB  
+    </b>22K - 66K||<b>\u20AB   </b>3M||\nSacombank||<b>\u20AB   </b>30K||<b>\u20AB  
+    </b>3M||\nVIB Bank||<b>\u20AB   </b>3,3K - 50K||<b>\u20AB   </b>3M - 9M||\nMB
+    Bank||<b>\u20AB   </b>45K - 49,5K||<b>\u20AB   </b>3M - 5M||\nVietcombank||<b>\u20AB  
+    </b>50K||<b>\u20AB   </b>3M||\nShinhan Bank||<b>\u20AB   </b>50K||<b>\u20AB  
+    </b>3M||\nVietinbank||<b>\u20AB   </b>55K|$ 500|No withdrawl fee for EU Cards.|\nTechcombank||<b>\u20AB  
+    </b>66K||<b>\u20AB   </b>2M||\nBIDV|3%||<b>\u20AB   </b>5M|Minimum withdrawl
+    fee of |<b>\u20AB   </b>50K|\nTB Bank|Unknown||<b>\u20AB   </b>5M - 10M||"
   - 
   - 
   - 
@@ -16410,7 +16848,9 @@ MonoBehaviour:
   - 
   - 
   - 'Pho '
-  - 
+  - Pho is a traditional Vietnamese noodle soup made with a fragrant broth, rice
+    noodles, and typically beef or chicken, garnished with fresh herbs, bean sprouts,
+    and lime for a flavorful and aromatic meal.
   - 
   - 
   - 
@@ -16466,7 +16906,9 @@ MonoBehaviour:
   - 
   - 
   - 'Saltah '
-  - 
+  - Saltah is a traditional Yemeni stew made with meat (such as lamb or beef) simmered
+    with vegetables, spices, and sometimes a spicy fenugreek-based sauce called sahawiq,
+    often served with rice or flatbread for a rich and flavorful meal.
   - 
   - 
   - 
@@ -16528,8 +16970,8 @@ MonoBehaviour:
   - 
   - 
   - 
-  - 
-  - 
+  - Ffahsa
+  - Stew made with beef or goat, flavored with spices and served with flatbread.
   - 
   - 
   - 
@@ -16590,7 +17032,8 @@ MonoBehaviour:
   - 
   - 
   - Nshima
-  - 
+  - Nshima is a very thick porridge made from finely ground corn meal, called mealie
+    meal.
   - 
   - 
   - 
@@ -16651,7 +17094,7 @@ MonoBehaviour:
   - 
   - 
   - Sadza
-  - 
+  - sadza is a thick porridge made from finely ground white corn mealie meal.
   - 
   - 
   - 

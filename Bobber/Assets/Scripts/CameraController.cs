@@ -122,12 +122,15 @@ public class CameraController : MonoBehaviour {
 
     void ZoomCamera() {
         float zoomInput = 0f;
+        PlayerControllerManager.Instance.isZooming = false;
+
         if(!PlayerControllerManager.Instance.MouseOverUI) {
 
 #if UNITY_EDITOR || UNITY_PLAYMODE
             zoomInput = Input.GetAxis("Mouse ScrollWheel") * zoomSpeed * pcZoomSpeedMultiplier * normalizedDistance;
 #else
             if(Input.touchCount == 2) {
+            PlayerControllerManager.Instance.isZooming = true;
                 Touch touchZero = Input.GetTouch(0);
                 Touch touchOne = Input.GetTouch(1);
 

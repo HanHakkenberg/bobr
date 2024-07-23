@@ -5,12 +5,14 @@ using UnityEngine;
 public class RegionNameHolder : MonoBehaviour {
     public string[] regions;
     public MeshRenderer myRenderer;
+    public RegionNameHolder[] regionNameHolderChilderen;
     public int[] regionIndex;
     public int borderIndex = 1;
     public string defaultIndex;
 
     private void Awake() {
         myRenderer = GetComponent<MeshRenderer>();
+        regionNameHolderChilderen = GetComponentsInChildren<RegionNameHolder>();
         for(int i = 0; i < myRenderer.materials.Length; i++) {
             if(myRenderer.materials[i].name == "Country Edge (Instance)") {
                 borderIndex = i;
@@ -30,16 +32,26 @@ public class RegionNameHolder : MonoBehaviour {
 
         regionIndex = new int[regions.Length];
 
-        if(defaultIndex == "") { 
+        if(defaultIndex == "") {
             defaultIndex = gameObject.name;
         }
     }
 
     public void SelectCountry() {
-        myRenderer.materials[borderIndex].SetColor("_Color", new Color32(20, 75, 102, 255));
+        myRenderer.materials[borderIndex].SetColor("_Color", new Color32(20, 75, 124, 255));
+        foreach(var index in regionNameHolderChilderen) {
+            if(index != this) {
+                index.SelectCountry();
+            }
+        }
     }
 
     public void DeSelectCountry() {
         myRenderer.materials[borderIndex].color = Color.black;
+        foreach(var index in regionNameHolderChilderen) {
+            if(index != this) {
+                index.DeSelectCountry();
+            }
+        }
     }
 }

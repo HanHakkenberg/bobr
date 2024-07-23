@@ -132,10 +132,22 @@ public class DateManager : MonoBehaviour {
     public static int selectedDay;
 
     private int currentDataIndex = 0;
-    private int _currentDataIndex {
+    public int _currentDataIndex {
         set {
             if(currentDataIndex != value) {
+
                 currentDataIndex = value;
+                for(int i = 0; i < liveData.Length; i++) {
+                    if(currentDataIndex > liveData.Length - 1) {
+                        currentDataIndex = 0;
+                    }
+                    Debug.Log(liveData[currentDataIndex].countryRegionName[1]);
+                    if(liveData[currentDataIndex].countryRegionName[1].ToLower() == "stop") {
+                        currentDataIndex++;
+                    } else {
+                        break;
+                    }
+                }
                 mapChanged.Invoke();
                 nonYearChange.Invoke();
             }
