@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 
 public class ChangeColor : MonoBehaviour {
-    private RegionNameHolder[] countryRegionRenderers;
+    public RegionNameHolder[] countryRegionRenderers;
 
     void Start() {
         countryRegionRenderers = gameObject.GetComponentsInChildren<RegionNameHolder>();

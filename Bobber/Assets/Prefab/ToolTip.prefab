@@ -303,6 +303,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99caf5ef15cdb034bb9702eaa3ba064b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  toolTipPanel: {fileID: 7257558280574284672}
+  toolTipPanel: {fileID: 3462083208579552782}
   toolTipText: {fileID: 6196638580892242263}
   tooltipDuration: 3

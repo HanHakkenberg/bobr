@@ -29,6 +29,6 @@ public class ImageResizer : MonoBehaviour {
         toUse.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, newWidth);
 
         Vector2 currentPosition = toUse.rectTransform.localPosition;
-        toUse.rectTransform.localPosition = new Vector2(currentPosition.x - (newWidth - currentWidth) / 2f, currentPosition.y);
+        toUse.rectTransform.localPosition = new Vector2(currentPosition.x + (newWidth - currentWidth) / 2f, currentPosition.y);
     }
 }

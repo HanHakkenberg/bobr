@@ -1,0 +1,5 @@
+# ninja log v5
+2	1257	7663341293812380	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9d56f769d65d7f4
+1260	1670	7663341297949962	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	17748b64362abc1
+1698	88420	7663485818261285	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9d56f769d65d7f4
+88421	92730	7663485866092739	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	17748b64362abc1

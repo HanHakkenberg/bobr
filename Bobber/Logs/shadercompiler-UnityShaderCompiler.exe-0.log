@@ -1,3 +1,4 @@
-Base path: 'D:/Unity/Installs/2023.2.8f1/Editor/Data', plugins path 'D:/Unity/Installs/2023.2.8f1/Editor/Data/PlaybackEngines'
+Base path: 'D:/Unity/Installs/6000.0.45f1-x86_64/Editor/Data', plugins path 'D:/Unity/Installs/6000.0.45f1-x86_64/Editor/Data/PlaybackEngines'
 Cmd: initializeCompiler
 
+Cmd: shutdown

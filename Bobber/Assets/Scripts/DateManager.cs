@@ -9,6 +9,7 @@ using System.Linq;
 using static DateManager;
 
 public class DateManager : MonoBehaviour {
+    public List<List<string>> countryNames = new List<List<string>>();
 
     private DateTime currentDate;
 
@@ -222,6 +223,7 @@ public class DateManager : MonoBehaviour {
             if(liveCountryInfoData.countryRegionName.Count > 0 && newData.countryRegionName.Count > 0 && liveCountryInfoData.countryRegionName[0] == newData.countryRegionName[0]) {
                 liveCountryInfoData.data = newData.data;
                 liveCountryInfoData.SetDirty();
+                //EditorUtility.SetDirty(liveCountryInfoData);
                 Debug.Log("CountryInfoData Accepted");
             } else {
                 Debug.LogError("LoadUnsuccesfull");

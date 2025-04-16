@@ -399,25 +399,18 @@ MonoBehaviour:
   - 230 V
   - Albanian Lek
   - Lek
-  - '<b>General information</b>
-
-
-    Before using an ATM, it''s wise to inspect
-    for skimming devices, small gadgets placed on top of the machine that can copy
-    your card information when you insert it.
-
-
-    If an ATM suggests converting
-    currency using their rate, it''s Best to refuse. Your bank typically offers a
-    more favorable exchange rate, helping you save money in most instances. This
-    is also true when you pay with a card at a restaurant or shop using a card machine.
-
-
-    <b>Albania
-    information</b>
-
-
-    Some ATM''s also offer the option to withdrawl Euro.'
+  - "<b>General information</b>\n\nBefore using an ATM, it's wise to inspect for
+    skimming devices, small gadgets placed on top of the machine that can copy your
+    card information when you insert it.\n\nIf an ATM suggests converting currency
+    using their rate, it's Best to refuse. Your bank typically offers a more favorable
+    exchange rate, helping you save money in most instances. This is also true when
+    you pay with a card at a restaurant or shop using a card machine.\n\n<b>Albania
+    information</b>\n\nCard is accepted at most major stores and many locations in
+    tourist areas, but not everywhere. It\u2019s advisable to always carry some cash.\n\nWhile
+    euros are often accepted near tourist spots, some places may not accept them,
+    and smaller establishments like bars and taxis might not have the correct change
+    in euros, so you could receive change in lek. Some ATMs also offer the option
+    to withdraw euros."
   - "Banka Komb\xEBtare Tregtare(BKT)|<b>\u20AC   </b>5.00|<b>\u20AC   </b>1K||\nCredins
     Bank|<b>Lek </b>0 - 600|<b>Lek </b>50K||\nBanca Intesa Sanpaolo|<b>\u20AC   </b>7.00|<b>\u20AC  
     </b>500||\nRaiffeisen Bank|<b>Lek </b>800|<b>Lek </b>50K||\nFibank|2%|Unknown|Minimum
@@ -1769,7 +1762,7 @@ MonoBehaviour:
     Fridays are typically also buzzier than orhter days. ATMs are not readily available
     especially on the islands. There is only one ATM on Caye Caulker which accepts
     foreign cards and only four in San Pedro.'
-  - 'Atlantic Bank|<b>BZ$ </b>0.00|No Limit||
+  - 'Atlantic Bank|<b>BZ$ </b>0.25|No Limit||
 
     Heritage Bank|<b>BZ$ </b>6.00|<b>BZ$
     </b>1K||
@@ -2921,10 +2914,10 @@ MonoBehaviour:
 
     Paying for tours in dollars might be cheaper than paying
     by card or Chilian pesos.'
-  - 'Scotiabank|<b>CL$ </b>0.00 - 5,5K|<b>CL$ </b>200K||
+  - 'Scotiabank|<b>CL$ </b>0.00 - 8,5K|<b>CL$ </b>200K||
 
     Banco de Chile|<b>CL$
-    </b>8,5K|<b>CL$ </b>200K||
+    </b>9,5K|<b>CL$ </b>200K||
 
     Santander|<b>CL$ </b>8,5K|<b>CL$ </b>200K||
 
@@ -3245,23 +3238,24 @@ MonoBehaviour:
 
     Withdrawl
     fees can be up to Col$25,000'
-  - 'Davivienda|<b>Col$ </b>0.00|<b>Col$ </b>2M|Might now charge a fee|
+  - 'Davivienda|<b>Col$ </b>0.00 - 26K|<b>Col$ </b>400K|The ATM will not tell you
+    if it will charge you a fee or not|
 
-    Banco
-    Caja Social|<b>Col$ </b>0.00|<b>Col$ </b>300K||
+    Banco Caja Social|<b>Col$ </b>0.00|<b>Col$
+    </b>300K||
 
-    Colpatria|<b>Col$ </b>0.00|<b>Col$
-    </b>900K||
+    Colpatria|<b>Col$ </b>25K|<b>Col$ </b>300K||
 
-    BBVA|<b>Col$ </b>20,150|<b>Col$ </b>300K||
+    BBVA|<b>Col$
+    </b>20,150|<b>Col$ </b>300K||
 
-    Banco de Bogota|<b>Col$
-    </b>20,200|<b>Col$ </b>2M||
+    Banco de Bogota|<b>Col$ </b>25,800|<b>Col$
+    </b>2M||
 
     Servibanca|<b>Col$ </b>22,5K|<b>Col$ </b>2M||
 
-    Banco
-    Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||'
+    Banco Colombia|<b>Col$
+    </b>28,500|<b>Col$ </b>600K||'
   - 
   - 
   - More expensive than you might expect.
@@ -3347,10 +3341,10 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Davivienda|No Fee|<b>Col$ </b>2M||
+  - 'Davivienda|<b>Col$ </b>0.00|<b>Col$ </b>400K||
 
-    Banco de Bogota|<b>Col$ </b>20,2K|<b>Col$
-    </b>2M||
+    Banco de Bogota|<b>Col$
+    </b>20,8K|<b>Col$ </b>2M||
 
     Banco Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||'
   - 
@@ -3402,15 +3396,15 @@ MonoBehaviour:
     currency using their rate, it''s Best to refuse. Your bank typically offers a
     more favorable exchange rate, helping you save money in most instances. This
     is also true when you pay with a card at a restaurant or shop using a card machine.'
-  - 'Davivienda|No Fee|<b>Col$ </b>2M||
+  - 'Davivienda|<b>Col$ </b>0.00|<b>Col$ </b>2M||
 
-    Banco de Bogota|<b>Col$ </b>20,2K|<b>Col$
+    Banco de Bogota|<b>Col$ </b>25,8K|<b>Col$
     </b>2M||
 
-    Banco Colombia|<b>Col$ </b>26,990|<b>Col$ </b>600K||
+    Banco Colombia|<b>Col$ </b>28,500|<b>Col$ </b>600K||
 
     Banco
-    de Occidente|Unknown|Unknown||'
+    de Occidente|<b>Col$ </b>25,50|Unknown||'
   - 
   - 
   - 
@@ -3743,10 +3737,8 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - "Soci\xE9t\xE9 G\xE9n\xE9rale de Banques en C\xF4te d'Ivoire|Unknown|Unknown||\r\nBICICI
-    (Banque Internationale pour le Commerce et l'Industrie de la C\xF4te d'Ivoire)|Unknown|Unknown||\r\nBanque
-    Atlantique C\xF4te d'Ivoire|Unknown|Unknown||\r\nBanque de l'Habitat de C\xF4te
-    d'Ivoire|Unknown|Unknown||\r\nStandard Chartered Bank C\xF4te d'Ivoire|Unknown|Unknown||\r\nEcobank
+  - "SGBCI|Unknown|Unknown||\nBICICI|Unknown|Unknown||\nBanque Atlantique C\xF4te
+    d'Ivoire|Unknown|Unknown||\nBanque de l'Habitat de C\xF4te d'Ivoire|Unknown|Unknown||\nSCB|Unknown|Unknown||\nEcobank
     C\xF4te d'Ivoire|Unknown|Unknown||"
   - 
   - 
@@ -4415,7 +4407,7 @@ MonoBehaviour:
     Banco del Austro|<b>$   </b>4.00|<b>$   </b>500||
 
     Banco
-    de Guayaquil|<b>$   </b>0.50 - <b>$   </b>1.50|<b>$   </b>300||
+    de Guayaquil|<b>$   </b>0.50 - <b>$   </b>1.52|<b>$   </b>600||
 
     Banco del
     Pacifico|<b>$   </b>6.00|<b>$   </b>500||
@@ -6119,7 +6111,7 @@ MonoBehaviour:
 
     Guatemala relies heavily on cash payments. When paying with
     card a transactions fee might apply and they can be as high as 8%.'
-  - 'BI|<b>Q   </b>0.00|<b>Q   </b>2K||
+  - 'BI|<b>Q   </b>4.00|<b>$   </b>2K||
 
     Banco BAC|<b>Q   </b>0.00 - 40.00|<b>Q  
     </b>3K||
@@ -7453,7 +7445,20 @@ MonoBehaviour:
   - Ugali is a staple side dish made from maize flour cooked with water until thick
     and dough-like, serving as a neutral base that accompanies stews, vegetables,
     and meats.
-  - 
+  - '<size=125%><b>Payment Apps</b></size>
+
+    <b>Empeza</b>
+
+    Widely accepted
+    mobile payment service.
+
+
+    <size=125%><b>Taxi Service</b></size>
+
+    <b>Uber</b>
+
+    Available
+    in big cities.'
   - 
   - 
   - 
@@ -9249,12 +9254,11 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Ziraat bank|<b>\u20AC   </b>0.00|Unknown|These ATMs are a rare in Montenegro.|\nLovcen
-    bank|<b>\u20AC   </b>4.99|Unknown||\nHipotekarna Banka|<b>\u20AC   </b>4.99|Unknown||\nNLB
-    Banka|<b>\u20AC   </b>4.99|Unknown||\nPrva Banka|<b>\u20AC   </b>4.99|Unknown||\nAddiko
-    bank|<b>\u20AC   </b>5.00|Unknown||\nCrnogorska Komercijalna Banka (CKB)|2.5%|Unknown|Minimum
-    withdrawl fee is <b>\u20AC   </b>4.99|\r\nErste Bank|2.5%|<b>\u20AC   </b>2K|Minimum
-    withdrawl fee is <b>\u20AC   </b>5.00|"
+  - "OTP|<b>\u20AC   </b>4.99|Unknown||\nLovcen bank|<b>\u20AC   </b>4.99|Unknown||\nHipotekarna
+    Banka|<b>\u20AC   </b>4.99|Unknown||\nNLB Banka|<b>\u20AC   </b>4.99|Unknown||\nPrva
+    Banka|<b>\u20AC   </b>4.99|Unknown||\nAddiko bank|<b>\u20AC   </b>5.00|Unknown||\nCrnogorska
+    Komercijalna Banka (CKB)|2.5%|Unknown|Minimum withdrawl fee is <b>\u20AC   </b>4.99|\r\nErste
+    Bank|2.5%|<b>\u20AC   </b>2K|Minimum withdrawl fee is <b>\u20AC   </b>5.00|"
   - 
   - 
   - 
@@ -9309,10 +9313,12 @@ MonoBehaviour:
     Avoid ATMs not operated by banks, like Euronet, Cashpoint,
     Cashzone, or Travelex, as they typically have high fees and unfavorable exchange
     rates. Only use them if absolutely necessary.'
-  - "Al-Barid Bank|<b>Dh  </b>0.00|Unknown||\nBMCI|<b>Dh  </b>28.00|Unknown||\nCr\xE9dit
-    Agricole|<b>Dh  </b>36.00|Unknown||\nBank of Africa|4%|Unknown||\nAttijariwafa
-    Bank|Unknown|Unknown||\nBanque Populaire du Maroc|Unknown|Unknown||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9
-    G\xE9n\xE9rale|Unknown|Unknown||\nBank Al-Maghrib|Unknown|Unknown||\nCIH Bank|Unknown|Unknown||"
+  - "Al-Barid Bank|<b>Dh  </b>0.00|<b>Dh  </b>2K||\nBMCI|<b>Dh  </b>28.00|Unknown||\nCr\xE9dit
+    Agricole|<b>Dh  </b>36.00|Unknown||\nBank of Africa|<b>Dh  </b>35.00|<b>Dh  </b>3K||\nAttijariwafa
+    Bank|<b>Dh  </b>35.00|<b>Dh  </b>8K||\nBanque Populaire du Maroc|<b>Dh  </b>33.00|<b>Dh 
+    </b>2K||\nBMCE Bank|Unknown|Unknown||\nSoci\xE9t\xE9 G\xE9n\xE9rale|<b>Dh  </b>39.00|<b>Dh 
+    </b>4K||\nBank Al-Maghrib|Unknown|Unknown||\nCIH Bank|<b>Dh  </b>35.00|<b>Dh 
+    </b>2K||"
   - 
   - 
   - 
@@ -10249,14 +10255,14 @@ MonoBehaviour:
     Bancared|<b>C$  </b>0.00|Unknown||
 
     Banco
-    BAC|<b>C$  </b>0.00|Unknown|Only accepts Mastercard|
+    BAC|<b>C$  </b>185|Unknown|Only accepts Mastercard|
 
     Banpro|<b>C$  </b>136|Unknown||
 
     NIO|<b>C$ 
     </b>136|Unknown||
 
-    Lafise|<b>C$  </b>146|Unknown||
+    Lafise|<b>C$  </b>220|Unknown||
 
     Banco LAFISE|Unknown|Unknown||'
   - 
@@ -10424,13 +10430,12 @@ MonoBehaviour:
     using their rate, it''s Best to refuse. Your bank typically offers a more favorable
     exchange rate, helping you save money in most instances. This is also true when
     you pay with a card at a restaurant or shop using a card machine.'
-  - 'Central Bank of the Democratic People''s Republic of Korea|Unknown|Unknown||
+  - 'Central Bank of North Korea|Unknown|Unknown||
 
-    Foreign
-    Trade Bank of the Democratic People''s Republic of Korea|Unknown|Unknown||
+    Foreign Trade Bank of North
+    Korea|Unknown|Unknown||
 
-    Daesong
-    Bank|Unknown|Unknown||
+    Daesong Bank|Unknown|Unknown||
 
     Koryo Bank|Unknown|Unknown||'
   - 
@@ -11043,22 +11048,22 @@ MonoBehaviour:
     The official currency of Panama is the Panamanian Balboa,
     which is pegged to the United States Dollar at a rate of B/. 1 to $1, resulting
     in widespread and interchangeable use of the US Dollar alongside the Balboa.'
-  - 'Scotiabank|<b>$   </b>3.00|<b>$   </b>500||
+  - 'Scotiabank|<b>$   </b>6.80|<b>$   </b>500||
 
-    Banco General|Unknown|<b>$  
-    </b>250||
+    Banco General|<b>$   </b>6.80|<b>$  
+    </b>500||
 
     Banistmo|Unknown|<b>$   </b>250||
 
-    Banco Nacional|Unknown|<b>$  
+    Banco Nacional|<b>$   </b>6.80|<b>$  
     </b>250||
 
-    Caja de Ahorros|Unknown|Unknown||
+    Caja de Ahorros|<b>$   </b>6.80|Unknown||
 
-    Global Bank Corporation|Unknown|Unknown||
+    Global Bank Corporation|<b>$  
+    </b>6.80|Unknown||
 
-    Banco
-    BAC|Unknown|Unknown||
+    Banco BAC|<b>$   </b>6.80|Unknown||
 
     Banco Azteca|Unknown|Unknown||'
   - 
@@ -15585,7 +15590,7 @@ MonoBehaviour:
     Synovus Bank|<b>$   </b>0.00|Unkonwn||
 
     Truist
-    Bank|<b>$   </b>0.00|Unkonwn||
+    Bank|<b>$   </b>3.00|Unkonwn||
 
     Actors Federal Credit Union|<b>$   </b>1.19|Unkonwn||
 
@@ -16543,8 +16548,9 @@ MonoBehaviour:
 
 
     If you use your bank card for paying at restaurants and
-    hotels you will get a 18% tax rebate on your card a day or 2 later'
-  - "Banco de la Rep\xFAblica Oriental del Uruguay (BROU)|<b>$U   </b>0.00|Unknown||\nBanco
+    hotels you will get a 18% tax rebate on your card. This can be instant or take
+    a few days.'
+  - "Banco de la Rep\xFAblica Oriental del Uruguay (BROU)|<b>$U   </b>0.00 - 100|Unknown||\nBanco
     Pichincha|<b>$U   </b>0.00|Unknown||\nBanco Ita\xFA Uruguay|Unknown|Unknown||\nBanco
     Santander Uruguay|Unknown|Unknown||\nBanco BBVA Uruguay|Unknown|Unknown||\nScotiabank
     Uruguay|Unknown|Unknown||\nBanco Bandes Uruguay|Unknown|Unknown||"
