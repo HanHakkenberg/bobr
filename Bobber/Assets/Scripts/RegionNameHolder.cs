@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class RegionNameHolder : MonoBehaviour {
     public string[] regions;
-    public MeshRenderer myRenderer;
-    public RegionNameHolder[] regionNameHolderChilderen;
-    public int[] regionIndex;
+    [HideInInspector] public MeshRenderer myRenderer;
+    [HideInInspector] public RegionNameHolder[] regionNameHolderChilderen;
+    [HideInInspector] public int[] regionIndex;
     public int borderIndex = 1;
     public string defaultIndex;
 
