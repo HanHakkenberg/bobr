@@ -33,6 +33,7 @@ public class SearchBox : MonoBehaviour {
                 _newCountryItem = Instantiate(countryItemPrefab, scrollRect.transform);
                 SearchImagePuller toEdit = _newCountryItem.GetComponent<SearchImagePuller>();
                 toEdit.myText.text = countryNames[i][j];
+                toEdit.myUICountrySelector.nameToUse = countryNames[i][0];
                 bool foundFlag = false;
                 for(int b = 0; b < posibleImmagesList.Count; b++) {
                     if(posibleImmagesList[b].name.ToLower() == countryNames[i][j].ToLower()) {

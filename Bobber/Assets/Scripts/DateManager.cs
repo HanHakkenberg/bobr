@@ -192,12 +192,29 @@ public class DateManager : MonoBehaviour {
             _currentDataIndex++;
         }
     }
+    [SerializeField] private GameObject _parent;
+
+    private Dictionary<string, CountrySelector> _countrySelectors = new Dictionary<string, CountrySelector>();
+
 
     private void Awake() {
         myLoader = GetComponent<SheetsLoader>();
         LoadData();
+
+        var _selectors = _parent.GetComponentsInChildren<CountrySelector>(includeInactive: true);
+        foreach(var _selector in _selectors) {
+            var _name = _selector.gameObject.name.ToLower();
+            if(!_countrySelectors.ContainsKey(_name)) {
+                _countrySelectors.Add(_name, _selector);
+            } else {
+                Debug.LogWarning($"Duplicate GameObject name under parent: {_name}");
+            }
+        }
     }
 
+    public void SetSelectorWithName(string name) {
+        currentlySelectedCountry = _countrySelectors.TryGetValue(name.ToLower(), out var _selector) ? _selector : null;
+    }
 
     public void LoadData() {
         //ColorIndexData[] newColorIndexData = Resources.LoadAll<ColorIndexData>("/Data/Download/ColorMapData"); ;
