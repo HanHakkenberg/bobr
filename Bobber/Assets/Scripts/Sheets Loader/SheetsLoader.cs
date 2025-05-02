@@ -73,9 +73,7 @@ public class SheetsLoader : MonoBehaviour {
 
     public void InstantAfterDownload(string data) {
         if(null == data) {
-            Debug.LogError("Was not able to download data or retrieve stale data.");
-            // TODO: Display a notification that this is likely due to poor internet connectivity
-            //       Maybe ask them about if they want to report a bug over this, though if there's no internet I guess they can't
+            Debug.LogError("Unable to recieve data");
         } else {
             if(Application.isPlaying) {
                 StartCoroutine(StartProcessData(data, AfterProcessData));
@@ -91,8 +89,7 @@ public class SheetsLoader : MonoBehaviour {
 
     private void AfterProcessData(string errorMessage) {
         if(null != errorMessage) {
-            Debug.LogError("Was not able to process data: " + errorMessage);
-            // TODO:
+            Debug.LogError("Not able to process data!");
         } else {
             if(currentDataType == DataType.ColorIndexData) {
                 currentEddit.SetDirty();
