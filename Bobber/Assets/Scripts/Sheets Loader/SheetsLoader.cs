@@ -101,10 +101,16 @@ public class SheetsLoader : MonoBehaviour {
 
     public IEnumerator StartProcessData(string data, System.Action<string> onCompleted) {
         yield return new WaitForEndOfFrame();
-        StartCoroutine(ProcessDataInstantly(data, onCompleted));
+        ProcessDataInstantly(data, onCompleted);
     }
 
-    public IEnumerator ProcessDataInstantly(string data, System.Action<string> onCompleted) {
+    public IEnumerator WaitFrame() {
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
+        yield return new WaitForEndOfFrame();
+    }
+
+    public void ProcessDataInstantly(string data, System.Action<string> onCompleted) {
         // Line level
         int currLineIndex = 0;
         bool inQuote = false;
@@ -146,10 +152,12 @@ public class SheetsLoader : MonoBehaviour {
 
                 linesSinceUpdate++;
                 if(linesSinceUpdate > kLinesBetweenUpdate) {
-                    if(Application.isPlaying) {
-                        yield return new WaitForSeconds(0.1f);
-                    }
                     linesSinceUpdate = 0;
+                    if(Application.isPlaying) {
+                        StartCoroutine(WaitFrame());
+                        IEnumerator waitFor = WaitFrame();
+                        while(waitFor.MoveNext()) { }
+                    }
                 }
             } else {
                 if(data[currCharIndex] == '"') {
