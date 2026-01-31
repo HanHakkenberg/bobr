@@ -1,13 +1,20 @@
 {
     "m_SelectedDeviceId": "32011JEHN06333",
     "m_SelectedProcess": {
-        "deviceId": "",
-        "name": "",
-        "processId": 0,
+        "deviceId": "32011JEHN06333",
+        "name": "com.thebobrcompany.cobr",
+        "processId": 16858,
         "exited": false
     },
     "m_SelectedPriority": 0,
-    "m_KnownProcessesForSerialization": [],
+    "m_KnownProcessesForSerialization": [
+        {
+            "deviceId": "32011JEHN06333",
+            "name": "com.thebobrcompany.cobr",
+            "processId": 16858,
+            "exited": false
+        }
+    ],
     "m_Tags": {
         "m_Entries": [
             {

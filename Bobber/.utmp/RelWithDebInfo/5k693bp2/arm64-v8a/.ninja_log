@@ -1,5 +1,5 @@
 # ninja log v5
-2	1257	7663341293812380	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9d56f769d65d7f4
-1260	1670	7663341297949962	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	17748b64362abc1
-1698	88420	7663485818261285	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	9d56f769d65d7f4
-88421	92730	7663485866092739	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	17748b64362abc1
+1	5069	7749823063628667	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	16173d43854c5619
+5071	5319	7749823066259974	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	4c1342964906cef
+716	42391	7749853549029533	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	16173d43854c5619
+42392	47843	7749853604104401	D:/Unity/Projects/Bobber/bobr/Bobber/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5k693bp2/obj/arm64-v8a/libswappywrapper.so	4c1342964906cef
